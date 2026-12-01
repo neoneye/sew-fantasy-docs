@@ -134,3 +134,25 @@ The **quilted trousers** are cut wide in nylon quilted in diamonds over wadding,
 in above the ankle by an elastic in the hem. A long patch pocket lies on the front of each thigh.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=quiltpants)
+
+### Olive and black hiking trousers
+
+The **hiking trousers** are in two cloths: olive at the hips, on the inside of the thighs and behind the knees, and a
+dark one (black or brown) for the seat, the legs and the big thigh pockets. The pockets close with a slanting zip, and a
+longer one behind them opens a vent. Belt loops, a fly, and brass snaps at the back of the hem.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hikepants)
+
+### Burgundy wide ponte trousers
+
+The **ponte trousers** are wide and straight in a firm jersey, with a narrow elastic waist and no fly. A raised tuck is
+stitched down the front of each leg.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pontepants)
+
+### Black boxers
+
+The **boxers** are short, close legs under a wide elastic waistband, with a second, shaped panel sewn over the front
+with flat seams; a slider gives it more or less room.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=boxers)

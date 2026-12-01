@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 190 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 200 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -122,6 +122,10 @@ All 190 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Grey mohair sweater](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater) | Brushed mohair knit | `mohairsweater` |
+| [Blue-grey fine cardigan](https://neoneye.github.io/sew-fantasy/?stage=6&g=bluecardigan) | Fine-gauge knit | `bluecardigan` |
+| [Cream tee, brown raglan sleeves](https://neoneye.github.io/sew-fantasy/?stage=6&g=raglantee) | Cotton jersey | `raglantee` |
+| [Black pointelle cardigan](https://neoneye.github.io/sew-fantasy/?stage=6&g=pointelletop) | Pointelle knit | `pointelletop` |
 | [Camel hoodie, half zip](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie) | Sweatshirt fleece | `hoodie` |
 | [Glossy crop top](https://neoneye.github.io/sew-fantasy/?stage=6&g=croptop) | Glossy tricot | `croptop` |
 | [Zip tube top](https://neoneye.github.io/sew-fantasy/?stage=6&g=tubetop) | Wet-look vinyl | `tubetop` |
@@ -208,6 +212,7 @@ All 190 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black boxers](https://neoneye.github.io/sew-fantasy/?stage=6&g=boxers) | Cotton jersey | `boxers` |
 | [Shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=shorts) | Chino twill | `shorts` |
 | [Jean shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=jeanshorts) | Stretch denim | `jeanshorts` |
 | [Blue stretch-denim micro shorts with a heart](https://neoneye.github.io/sew-fantasy/?stage=6&g=denimhearts) | Stretch denim | `denimhearts` |
@@ -229,6 +234,8 @@ All 190 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Olive and black hiking trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=hikepants) | Wool gabardine | `hikepants` |
+| [Burgundy wide ponte trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=pontepants) | Ponte jersey | `pontepants` |
 | [Orange-brown corduroy trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordpants) | Corduroy | `cordpants` |
 | [Brown quilted winter trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=quiltpants) | Diamond-quilted nylon | `quiltpants` |
 | [Jeans](https://neoneye.github.io/sew-fantasy/?stage=6&g=jeans) | Denim | `jeans` |
@@ -268,6 +275,8 @@ All 190 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Dark taupe belted jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=beltedjacket) | Smooth nappa leather | `beltedjacket` |
+| [Taupe wool jacket, stand collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=wooljacket) | Double-faced wool | `wooljacket` |
 | [Red band jacket, gold braid](https://neoneye.github.io/sew-fantasy/?stage=6&g=bandjacket) | Wool gabardine | `bandjacket` |
 | [White fur jacket, hood up](https://neoneye.github.io/sew-fantasy/?stage=6&g=furjacket) | Long faux fur | `furjacket` |
 | [Camel hoodie, half zip](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie) | Sweatshirt fleece | `hoodie` |
@@ -289,6 +298,7 @@ All 190 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Grey wool coat, fur collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=furcollarcoat) | Wool coating | `furcollarcoat` |
 | [Burgundy faux mink coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=minkcoat) | Faux mink | `minkcoat` |
 | [Puffer coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=puffercoat) | Quilted nylon | `puffercoat` |
 | [Long black vinyl coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=coatvinyl) | Wet-look vinyl | `coatvinyl` |

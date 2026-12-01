@@ -186,3 +186,34 @@ pocket lies on the front and a zipped pocket on the left sleeve, which is too lo
 cuff.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie)
+
+## Knits
+
+### Blue-grey fine cardigan
+
+The **fine cardigan** is a smooth, thin knit that hangs straight to the hip, with a round neck, eight dark buttons, a
+rib at the hem and deep ribbed cuffs. It is drawn buttoned.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bluecardigan)
+
+### Grey mohair sweater
+
+The **mohair sweater** is wide and fuzzy, with a round neck, dropped shoulders, full sleeves and narrow ribs. The haze
+of hairs is drawn as very short fur. Simplified: the part of the body that lies on the upper arm is a piece of its own
+on the flat pattern; its seam at the armhole is not drawn.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater)
+
+### Cream tee, brown raglan sleeves
+
+The **raglan tee** is close, with long brown sleeves that run up to the neck, a brown neck band, and a hem that is
+higher at the sides. Simplified: each sleeve is drawn as three parts whose seams do not show.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=raglantee)
+
+### Black pointelle cardigan
+
+The **pointelle cardigan** is an open knit with columns of holes: a short, fitted cardigan with a deep V, seven small
+buttons, narrow frilled edges and long sleeves. The skin shows through the holes.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pointelletop)

@@ -146,3 +146,31 @@ The **white fur jacket** ends at the hip. Its hood is worn up, of two halves wit
 stands out round the face; a facing of fur runs down the fronts and round the hood. The sleeves are very full.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=furjacket)
+
+## Wool, and a belted leather jacket
+
+### Grey wool coat, fur collar
+
+The **wool coat** is close to the waist and flares to below the knee. Its side panels, in front and behind, run from the
+hem into the armholes; the sleeves have two parts, and the middle of the back is slit below. Broad lapels turn back
+above three buttons, two upright welt pockets lie at the hips, and the wide collar is long faux fur in burgundy, black
+or beige.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=furcollarcoat)
+
+### Taupe wool jacket, stand collar
+
+The **wool jacket** is a straight, boxy jacket in double-faced wool, with a small stand collar whose ends stand apart,
+four buttons and two slanting pockets. The back is cut longer than the front, and the side seam stops where the front
+ends.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=wooljacket)
+
+### Dark taupe belted jacket
+
+The **belted jacket** is a wide, short jacket in smooth leather with a large pointed collar. The front zip lies under
+the turned edges of the fronts; there are slanting pockets, a short zip at each wrist, and a seam along the top of each
+sleeve. A belt with a square buckle and eyelets draws the hem in. Simplified: the dropped shoulder is left out, and so
+is the tab that closes the collar under the chin.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=beltedjacket)

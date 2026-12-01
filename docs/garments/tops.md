@@ -235,3 +235,13 @@ embroidered, scalloped collar, embroidered fronts with nine buttons, and a tape 
 arms and is tied in front. The embroidery is white on white.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=chemisette)
+
+## Halter corset with spikes
+
+The **spike corset** is a halter top in black faux leather: hooks down the front, a seam under each cup, and a long seam
+that runs from the halter over the bust and slants in to the point of the front. The back is low and straight and is
+laced with satin ribbon that ends in long loops. Screw-on metal spikes stand along the seams, down the front and over
+the sides of the cups; one slider sets their length, and a choice halves their number. The choker and the brief in the
+photos are not part of it.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=spikecorset)

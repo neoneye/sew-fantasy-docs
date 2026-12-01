@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 205 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 206 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -107,6 +107,7 @@ All 205 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black halter corset with spikes](https://neoneye.github.io/sew-fantasy/?stage=6&g=spikecorset) | Matt coated stretch | `spikecorset` |
 | [White combinations, cotton lace](https://neoneye.github.io/sew-fantasy/?stage=6&g=combinations) | Cotton batiste | `combinations` |
 | [Ivory silk gown, ruffled neck](https://neoneye.github.io/sew-fantasy/?stage=6&g=silkgown) | Viscose crepe | `silkgown` |
 | [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=camisole) | Cotton batiste | `camisole` |
@@ -125,6 +126,7 @@ All 205 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black halter corset with spikes](https://neoneye.github.io/sew-fantasy/?stage=6&g=spikecorset) | Matt coated stretch | `spikecorset` |
 | [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=camisole) | Cotton batiste | `camisole` |
 | [White voile chemisette](https://neoneye.github.io/sew-fantasy/?stage=6&g=chemisette) | Cotton voile (sheer) | `chemisette` |
 | [Grey mohair sweater](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater) | Brushed mohair knit | `mohairsweater` |

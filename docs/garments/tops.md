@@ -232,7 +232,6 @@ peplum that is longer behind.
 
 The **chemisette** is a false front and back in see-through voile, worn under a dress: open at the sides, with an
 embroidered, scalloped collar, embroidered fronts with nine buttons, and a tape in its hem that goes round under the
-arms and is tied in front. The embroidery is white on white; it shows best in another colour or over a dark garment's
-cloth.
+arms and is tied in front. The embroidery is white on white.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=chemisette)

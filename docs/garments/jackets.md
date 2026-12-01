@@ -119,3 +119,30 @@ Not made: lapels and fold-down collars (every coat has the stand collar or the h
 or the buttons (the front is one piece), princess seams, pocket flaps, cuffs straps, the dark piping along the
 raincoat's edges, and gloves. The long coats flare less than the references: each front and back is one piece, and a
 fuller one would not fit the 150 cm cloth on the largest figure.
+
+## Red band jacket, gold braid
+
+The **band jacket** is short, close and worn open, with a stand collar and fronts that run down to a point. Six domed
+brass buttons on each front have gold braid from the button to the edge, and three gold bands go round each sleeve. The
+seams of the back run over the shoulder blades.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bandjacket)
+
+## Faux fur
+
+Fur is drawn as hairs: the piece is drawn over and over, each time a little further out and with less of it left. The
+hairs are combed downwards and lie together in locks. Both coats are worn open.
+
+### Burgundy faux mink coat
+
+The **mink coat** hangs from the chest to below the knee, with wide lapels, a broad collar and roomy sleeves of two
+parts. The tips of the hairs are paler than the underfur.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=minkcoat)
+
+### White fur jacket, hood up
+
+The **white fur jacket** ends at the hip. Its hood is worn up, of two halves with the edge rolled in so that the fur
+stands out round the face; a facing of fur runs down the fronts and round the hood. The sleeves are very full.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=furjacket)

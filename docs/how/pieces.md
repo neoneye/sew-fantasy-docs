@@ -13,4 +13,11 @@ ease).
 interferes, so the highlights take on colours that shift with the viewing angle (three.js thin-film iridescence; on the
 vinyl the film thickness varies gently across the cloth so one highlight splits into several colours).
 
+## Velvet, fur and sheer cloth
+
+**Velvet** and **corduroy** are dark seen face on and bright along their edges, as a pile is: its fibres stand up and
+swallow the light, and catch it only where one looks across them. **Faux fur** is drawn as hairs: the piece is drawn
+twenty-six times, each a little further out and with less of it left, combed downwards and in locks. A **sheer net**
+hides more where it is seen at a slant, which is what makes its folds visible.
+
 All cloths and prints are in [a list](../garments/cloths.md).

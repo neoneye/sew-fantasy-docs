@@ -172,3 +172,52 @@ root.
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bardotdress)
 
 The belted uniform dress, the officer coat dress and the striped prison dress are under [Uniforms](uniforms.md).
+
+## Velvet, lace and knits
+
+### Black velvet dress, dotted net
+
+The **black velvet dress** has a velvet bodice with a sweetheart edge, and above it a yoke of fine net with velvety dots
+that goes on over the shoulders and back. The sleeves are of the same net, full, and gathered into velvet cuffs; a
+velvet neck band carries a frill. A circle skirt hangs from the waist, and a hidden zip closes the back.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetdress)
+
+### Black velvet dress, sheer flounce
+
+The **long velvet dress** is close to the thighs, where a seam that arches over them in front takes a gathered flounce
+of sheer net down to the calf. The yoke and the long sleeves are sheer too, with a narrow velvet band round the neck.
+The folds of the net show because a sheer net hides more where it is seen at a slant.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetgown)
+
+### Red velvet corset dress, black lace
+
+The **corset dress** has a red velvet bodice in three front panels and one back, with five strips of beading lace down
+the front and a lace frill along the neckline. The skirt is a red slip, a longer net underskirt, two gathered ruffles of
+fine lace and a short heading of it. The shoulder straps are satin ribbon, tied in bows whose ends fall over the arms;
+smaller bows sit at the neckline and the hips.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=gothdress)
+
+### Light blue cable-knit dress
+
+The **cable-knit dress** has a top and sleeves in a knit of ropes and ribs, a deep ribbed waist, a roll collar folded
+over once, and long ribbed cuffs that widen over the hand. The skirt is gathered from a fine, slightly felted knit.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cabledress)
+
+### Burgundy zip dress, lace yoke
+
+The **zip dress** is eight panels of soft, matt faux leather from the armhole to a flared hem, with no seam at the
+waist. A yoke and sleeves of flowered lace lie on it with scalloped edges. A metal zip runs from the stand collar to the
+hem; a slider sets how far up it is closed, and above that the two sides part.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacezip)
+
+### Black bare-back knitted dress
+
+The **bare-back dress** is a chunky rib with a cable panel on each side in front. Its armholes are cut in to the neck,
+where a wide roll collar stands; the plain back begins only at the seat. Two knitted ties hang from the nape.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=barebackknit)

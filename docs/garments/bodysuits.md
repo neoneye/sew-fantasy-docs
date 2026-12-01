@@ -193,3 +193,11 @@ it; like the shoes, it is not cut or sewn. The notes explain that the stitched s
 with welded tape.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hazmat)
+
+## White lace brief with tulle drapes
+
+The **lace brief with drapes** is a brief in fine flowered lace with scalloped legs, tied with ribbon bows over both
+hips. From its top two lengths of gathered tulle run over the breasts and round the neck, where they end in a large bow
+at the nape. The back is bare. It is in the group Lingerie and corsets.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tulleteddy)

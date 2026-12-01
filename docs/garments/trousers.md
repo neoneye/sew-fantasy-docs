@@ -120,3 +120,17 @@ The jeans in smooth leather, slim, each leg in three lengths with slanting seams
 and an ankle zip in each side seam. The zips are drawn closed.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=riderpants)
+
+### Orange-brown corduroy trousers
+
+The **corduroy trousers** are straight, with a fly, belt loops, slanting front pockets and two pointed patch pockets
+behind. Corduroy is a velvet cut in ribs: it is darker face on and paler along its edges.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordpants)
+
+### Brown quilted winter trousers
+
+The **quilted trousers** are cut wide in nylon quilted in diamonds over wadding, on a gathered elastic waist, and drawn
+in above the ankle by an elastic in the hem. A long patch pocket lies on the front of each thigh.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=quiltpants)

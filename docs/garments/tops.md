@@ -177,3 +177,12 @@ Ten boned panels, a zip in front and lacing down an open back, in *crinkled holo
 out from each hip and two rise from each shoulder. The hip wings do not know about the arms.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=wingcorset)
+
+## Camel hoodie, half zip
+
+The **hoodie** is a loose pullover in sweatshirt fleece, drawn in by a ribbed band at the hip. The hood lies on the
+back. A short black zip with an orange cord on its slider is drawn open; two black cords hang from the hood. A kangaroo
+pocket lies on the front and a zipped pocket on the left sleeve, which is too long and lies in folds over its ribbed
+cuff.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie)

@@ -52,3 +52,12 @@ they go through it.
 The flared skirt on a narrow waistband, in a cloth: a see-through film with a holographic sheen;
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=holoskirt)
+
+### Cream corduroy skirt, lace hem
+
+The **corduroy skirt** has a wide waistband with four long belt loops, and inverted pleats (a slider sets how many) that
+are stitched shut for seven centimetres and then open towards the hem. Each half is cut as a straight piece, so the ribs
+run down every panel. A gathered frill of fine lace, scalloped along its edge, shows below the hem. A hidden zip closes
+the left side.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordskirt)

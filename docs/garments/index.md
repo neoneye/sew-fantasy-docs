@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 176 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 190 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -107,6 +107,7 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White lace brief with tulle drapes](https://neoneye.github.io/sew-fantasy/?stage=6&g=tulleteddy) | Hosiery net | `tulleteddy` |
 | [Holographic corset with wings](https://neoneye.github.io/sew-fantasy/?stage=6&g=wingcorset) | Crinkled holographic foil | `wingcorset` |
 | [Heart-lace halter teddy](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacehalter) | Hosiery net | `lacehalter` |
 | [Pink bralette, lace back](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacebralette) | Cotton jersey | `lacebralette` |
@@ -121,6 +122,7 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Camel hoodie, half zip](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie) | Sweatshirt fleece | `hoodie` |
 | [Glossy crop top](https://neoneye.github.io/sew-fantasy/?stage=6&g=croptop) | Glossy tricot | `croptop` |
 | [Zip tube top](https://neoneye.github.io/sew-fantasy/?stage=6&g=tubetop) | Wet-look vinyl | `tubetop` |
 | [Leather zip vest](https://neoneye.github.io/sew-fantasy/?stage=6&g=vesttop) | Faux leather | `vesttop` |
@@ -154,6 +156,12 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black velvet dress, dotted yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetdress) | Stretch velvet | `velvetdress` |
+| [Black velvet dress, sheer flounce](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetgown) | Stretch velvet | `velvetgown` |
+| [Red velvet corset dress, black lace](https://neoneye.github.io/sew-fantasy/?stage=6&g=gothdress) | Stretch velvet | `gothdress` |
+| [Light blue cable-knit dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=cabledress) | Cable knit | `cabledress` |
+| [Burgundy zip dress, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacezip) | Matt coated stretch | `lacezip` |
+| [Black bare-back knitted dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=barebackknit) | Ribbed wool knit | `barebackknit` |
 | [Dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=dress) | Viscose crepe | `dress` |
 | [Blue dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=bluedress) | Wet-look vinyl | `bluedress` |
 | [Gold dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=golddress) | Satin | `golddress` |
@@ -186,6 +194,7 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Cream corduroy skirt, lace hem](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordskirt) | Corduroy | `cordskirt` |
 | [Tennis skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=tennisskirt) | Swim tricot | `tennisskirt` |
 | [Tiered polka-dot skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=dotskirt) | Viscose crepe | `dotskirt` |
 | [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherskirt) | Faux leather | `leatherskirt` |
@@ -220,6 +229,8 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Orange-brown corduroy trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordpants) | Corduroy | `cordpants` |
+| [Brown quilted winter trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=quiltpants) | Diamond-quilted nylon | `quiltpants` |
 | [Jeans](https://neoneye.github.io/sew-fantasy/?stage=6&g=jeans) | Denim | `jeans` |
 | [Balloon cargo trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=cargopants) | Cotton poplin | `cargopants` |
 | [Flared pants](https://neoneye.github.io/sew-fantasy/?stage=6&g=flarepants) | Cotton jersey | `flarepants` |
@@ -257,6 +268,9 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Red band jacket, gold braid](https://neoneye.github.io/sew-fantasy/?stage=6&g=bandjacket) | Wool gabardine | `bandjacket` |
+| [White fur jacket, hood up](https://neoneye.github.io/sew-fantasy/?stage=6&g=furjacket) | Long faux fur | `furjacket` |
+| [Camel hoodie, half zip](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie) | Sweatshirt fleece | `hoodie` |
 | [Leather jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherjacket) | Leather | `leatherjacket` |
 | [Black biker jacket, laced sides](https://neoneye.github.io/sew-fantasy/?stage=6&g=bikerjacket) | Leather | `bikerjacket` |
 | [Brown-black rider jacket, round pocket](https://neoneye.github.io/sew-fantasy/?stage=6&g=riderjacket) | Leather | `riderjacket` |
@@ -275,6 +289,7 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Burgundy faux mink coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=minkcoat) | Faux mink | `minkcoat` |
 | [Puffer coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=puffercoat) | Quilted nylon | `puffercoat` |
 | [Long black vinyl coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=coatvinyl) | Wet-look vinyl | `coatvinyl` |
 | [Long black buttoned coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=coatbutton) | Viscose crepe | `coatbutton` |

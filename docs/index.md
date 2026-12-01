@@ -25,7 +25,7 @@ other and sewn step by step on the machines a factory would use. Instructions fo
 
 -   **The garments**
 
-    [All 176](garments/index.md), each with a link that opens it, and [61 cloths and 63 prints](garments/cloths.md).
+    [All 176](garments/index.md), each with a link that opens it, and [62 cloths and 63 prints](garments/cloths.md).
 
 -   **How it works**
 

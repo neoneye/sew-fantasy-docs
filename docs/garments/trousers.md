@@ -32,7 +32,8 @@ The **faux-leather shorts** are the knit shorts in a polyurethane-coated stretch
 
 ### Glossy blue shorts
 
-The **glossy blue shorts** are the knit hot shorts in glossy tricot.
+The **glossy blue shorts** are the knit hot shorts in *shiny spandex*: a soft shine in the cloth's own colour, which turns
+deeper where the cloth turns away, and fine creases across the body.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=blueshorts)
 

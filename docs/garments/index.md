@@ -204,7 +204,7 @@ All 176 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Blue stretch-denim micro shorts with a heart](https://neoneye.github.io/sew-fantasy/?stage=6&g=denimhearts) | Stretch denim | `denimhearts` |
 | [Hot shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=hotshorts) | Cotton jersey | `hotshorts` |
 | [Bike shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=bikeshorts) | Swim tricot | `bikeshorts` |
-| [Glossy blue shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=blueshorts) | Glossy tricot | `blueshorts` |
+| [Glossy blue shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=blueshorts) | Shiny spandex | `blueshorts` |
 | [Rainbow shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=rainbowshorts) | Swim tricot | `rainbowshorts` |
 | [Silver shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=metalshorts) | Foil-coated stretch | `metalshorts` |
 | [Gold shorts](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldshorts) | Foil-coated stretch | `goldshorts` |

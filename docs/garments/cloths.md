@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-The 61 cloths and 63 prints that **Cloth → Customize** offers. The weight is that of a square metre. A cloth changes how a garment looks, the needles and the care in its instructions, and how much a seam may ease; it does not change how the garment is cut.
+The 62 cloths and 63 prints that **Cloth → Customize** offers. The weight is that of a square metre. A cloth changes how a garment looks, the needles and the care in its instructions, and how much a seam may ease; it does not change how the garment is cut.
 
 ## Knits
 
@@ -43,6 +43,7 @@ The 61 cloths and 63 prints that **Cloth → Customize** offers. The weight is t
 | Soft tulle | 40 g | 20 % | A very fine warp-knitted net of nylon with six-sided holes too small to see. One layer is half see-through; gathered into many it looks solid, and pale along every edge where only one is left. It weighs next to nothing, holds a fold, and does not fray. | `softtulle` |
 | Snake-pressed foil jersey | 260 g | 45 % | A dark stretch jersey printed with a snake pattern, covered with a clear glossy film and pressed between rollers that leave a relief of fine scales. Every scale catches the light a little differently. The film cannot be ironed, and needle holes stay. | `snakefoil` |
 | Crinkled holographic foil | 230 g | 30 % | A silver film embossed with lines too fine to see, bonded to a firm backing. The lines split light into its colours, and every crease turns the film a little, so it breaks up into patches of pink, yellow, green and blue. It creases for good, and every needle hole stays. | `rainbowfoil` |
+| Shiny spandex | 200 g | 90 % | A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body. | `spandex` |
 | Swim tricot | 190 g | 80 % | Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back. | `tricot` |
 
 ## Wovens

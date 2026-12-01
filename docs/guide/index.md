@@ -6,7 +6,7 @@ The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose
 | Page | What it is for |
 |---|---|
 | [Studio](studio.md) | the backdrop the figure stands in front of |
-| [Model](model.md) | the figure: measurements, head, hands, hair, legs, bust and finish |
+| [Model](model.md) | the figure: measurements, head, hair, legs, bust and finish |
 | [Pose](pose.md) | arms, elbows, feet and head |
 | [Shoes](shoes.md) | what the figure wears on its feet |
 | [Cloth](cloth.md) | the garment, and the cloth of every piece |
@@ -25,7 +25,7 @@ its own view and comes back to where it was left, unless the garment changed. Th
 
 ## What is remembered
 
-The figure, the Model and Pose sliders, hair, hands, finish, backdrop, shoes, the garment and the Lab's settings are kept
+The figure, the Model and Pose sliders, hair, finish, backdrop, shoes, the garment and the Lab's settings are kept
 in the browser and restored on the next visit. The garment's fit sliders and fabric are not. A
 [link](../develop/links.md) that names a figure, shoe or garment uses that instead.
 

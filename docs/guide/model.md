@@ -32,15 +32,6 @@ ears. The Head card shapes it with 21 sliders: size, skull width, depth, crown a
 their spacing, cheekbones, nose length, projection and width, mouth position, width and lip fullness, ear size and angle,
 and how far the head blends into the neck.
 
-## Hands
-
-Three ways to draw them:
-
-- **Ellipsoids**: plain mitts.
-- **Ball joints**: a palm, four fingers and a thumb, each bone a separate piece with a ball at every joint, like an artist's
-  wooden hand (`&hands=jointed` in a link).
-- **Natural**: one smooth surface from the forearm to the fingertips (`&hands=natural`).
-
 ## Hair
 
 The figure is hairless or has one of four styles: two-tone long, black curls, brown waves and a blonde slicked-back bun.

@@ -15,7 +15,6 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `shoe` | from [the list of shoes](../guide/shoes.md) |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick` |
 | `haircut` | `loose`, `slick` |
-| `hands` | `ellipsoid`, `jointed`, `natural` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |
 | `backdrop` | `charcoal`, `greybrown`, `cloud`, `slate`, `teal`, `midnight`, `blush` |
 | `dress` | `0` takes the garment off on the Model page |

@@ -188,9 +188,8 @@ part between the shoulder blades (`wideStrap` for the straps). The buckles are d
 ## Hazmat suit
 
 A loose one-piece coverall in yellow coated cloth: bodice and legs joined at an elasticated waist, a front zip, and a
-hood worn up that is open only round the face. A ready-made respirator (face piece, visor, two filters) is worn with
-it; like the shoes, it is not cut or sewn. The notes explain that the stitched seams of a real suit are then sealed
-with welded tape.
+hood worn up that is open only round the face. The notes explain that the stitched seams of a real suit are then
+sealed with welded tape.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hazmat)
 

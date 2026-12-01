@@ -1,0 +1,90 @@
+# Read by Zensical, and by MkDocs with Material, which it succeeds.
+site_name: Sew Fantasy
+site_description: A mannequin, 176 garments and a lot of sliders.
+site_url: https://neoneye.github.io/sew-fantasy/documentation/
+repo_url: https://github.com/neoneye/sew-fantasy
+repo_name: neoneye/sew-fantasy
+edit_uri: https://github.com/neoneye/sew-fantasy-docs/edit/main/docs/
+copyright: MIT license
+
+nav:
+  - Welcome: index.md
+  - Guide:
+      - The tour: guide/index.md
+      - Studio: guide/studio.md
+      - Model: guide/model.md
+      - People's measurements: guide/people.md
+      - Pose: guide/pose.md
+      - Shoes: guide/shoes.md
+      - Cloth: guide/cloth.md
+      - Finished: guide/finished.md
+      - Sewing instructions: guide/instructions.md
+      - Generated pictures: guide/pictures.md
+  - Garments:
+      - Every garment: garments/index.md
+      - Cloths and prints: garments/cloths.md
+      - Swimsuits: garments/swimsuits.md
+      - Monokinis and bikinis: garments/monokinis.md
+      - Bodysuits, catsuits, jumpsuits: garments/bodysuits.md
+      - Dresses: garments/dresses.md
+      - Skirts: garments/skirts.md
+      - Tops and shirts: garments/tops.md
+      - Shorts, leggings, trousers: garments/trousers.md
+      - Jackets and coats: garments/jackets.md
+      - Uniforms and workwear: garments/uniforms.md
+      - Tights and stockings: garments/hosiery.md
+  - How it works:
+      - How the pieces are made: how/pieces.md
+      - The figure's body: how/body.md
+      - Machines: how/machines.md
+      - What is simplified: how/simplified.md
+  - Development:
+      - Working on the page: develop/index.md
+      - Links: develop/links.md
+      - The local server: develop/server.md
+      - Tests: develop/tests.md
+      - This documentation: develop/docs.md
+
+theme:
+  name: material
+  font: false   # the reader's own fonts; nothing is fetched from Google
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.magiclink
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true

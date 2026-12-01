@@ -1,0 +1,121 @@
+# Jackets and coats
+
+Every garment, with a link that opens it, is in [the list](index.md).
+
+## Leather and snake skin
+
+A short zip-front jacket on the shirt's block (two fronts, back, yoke, set-in sleeves, cuffs, collar), with an
+open-ended front zip, a slanted zip pocket on each front and cuff snaps in place of buttons. The leather jacket is
+plain black leather with a pebbled grain; the snake-skin jacket is glossy leather embossed with scales (how most
+"exotic" jackets are made). Both are sewn on the lockstitch machine only, and the operation notes say what leather
+changes: wedge-point needle, roller foot, long stitches, tape instead of pins, seams glued and hammered open, no
+overlock. Grain and scales are relief on the surface, built from the same pattern as the colour.
+
+Open: [Leather jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherjacket) · [Snake-skin
+jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=snakejacket)
+
+## Biker, rider and zip jackets
+
+After reference photos (`parts/shared-08s-leathers.js`). The jackets share `jacketBlock`: a roomy body hung from the
+chest, the T-shirt's armholes and sleeves of two parts (pieces `capL` and `underL`). All three are drawn hanging open,
+as in the photos; how far is a slider.
+
+### Black biker jacket, laced sides
+
+Wide lapels, a zip down the left edge and its other half set into the right front, a sloping and an upright zip
+pocket, a pointed flap, a back with a pointed yoke and a lower hem, side laces, wrist zips, and a belt with hanging
+ends. The lapel is cut in one with the front (`lapelFront`): on the figure it is turned back along the line of its
+fold, on the flat piece it is folded out again. The facings have no piece of their own. In the photos the collar is
+turned up behind; here it lies down.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bikerjacket)
+
+### Brown-black rider jacket, round pocket
+
+The same jacket with shorter lapels whose edge carries the zip, edges that meet to one side, a D-shaped panel with a
+round pocket, a seam across the back above the belt and brown leather zip pulls.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=riderjacket)
+
+### Red zip jacket, metal-mesh shoulders
+
+In the cloth *ring mesh*, whose holes are real. a tall stand collar with a zip round it, fifteen zips on the body and
+four in the hem band, zips round the armholes, and sleeves cut much too long that elastic draws up into folds along
+their outer seam. The sleeves are not shown zipped off.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=zipjacket)
+
+Sliders' tabs can point any way along the cloth (`dir` on a trim), and there are two new kinds of trim, a press stud
+and a buckle. Zips and buttons that need more than one column beside the cloth on the cutting table get one. The audit
+adds up the zips of a step that sets several.
+
+## Crocodile jacket and nappa trousers
+
+The red-brown crocodile leather jacket is in a generated crocodile emboss: rows of large belly tiles shrinking to
+small flank scales. It is fitted, with a stand collar open in a deep V, three buttons with buttonholes cut across the
+overlap, three-quarter sleeves with turned-back cuffs, and three parallel seams down the back. The centre back seam is
+left open below the collar over a leather underlay, with an arrowhead patch at each end of the opening.
+
+The red leather bootcut trousers are in a smooth, dark red nappa leather: low rise, close to the knee, flaring to the
+hem. The two can be worn together, each in its own leather and sewn by its own steps; the jacket hangs outside the
+trousers.
+
+Open: [Red-brown crocodile leather jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=crocjacket) · [Red leather
+bootcut trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherpants) · [Crocodile jacket with leather
+trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=crocsuit)
+
+## Quilted winter jackets
+
+The puffer jacket (grey, hip length) and the puffer coat (red, flaring to an A-line above the knee, with zip pockets)
+are the jacket block in a quilted nylon cloth whose channels are relief on the surface. A hood replaces the collar; it
+is shown worn down, hanging behind the shoulders. The line starts with a quilting operation, and the notes describe
+sewing through wadding (walking foot, wadding trimmed out of the seam allowances, bound edges).
+
+Open: [Puffer jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=pufferjacket) · [Puffer
+coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=puffercoat)
+
+## Bomber
+
+### Teal-violet cropped bomber
+
+A stand collar, a zip, and shirred elastic at the hem and wrists, in *two-colour foil taffeta* (cloth, teal seen
+square on and violet at a slant).
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bomber)
+
+## Coats
+
+After reference photos, all on the uniform form of the sheath builder, which gained a zip that can stop part-way, one
+or two columns of any number of buttons, a collar that closes, and a hood worn up.
+
+### Long black vinyl coat
+
+Ankle length and flared, a stand collar, a zip from the neck down past the hip. Two sets of reference photos show this
+coat. One has two stitched panels on the chest, a longer zip and a fuller skirt: the *Chest*, *End of the zip* and
+*Flare* settings make it.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=coatvinyl)
+
+### Long black buttoned coat
+
+Matte, nearly floor length, a closed stand collar and thirteen small buttons from the neck to the hip.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=coatbutton)
+
+### Double-breasted vinyl coat
+
+Mid-thigh, two columns of four metal buttons.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=coatdouble)
+
+### Clear raincoat
+
+Knee length in a new see-through cloth, *Clear PVC film*, with a hood worn up, two columns of dark buttons and a dark
+belt.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=raincoat)
+
+Not made: lapels and fold-down collars (every coat has the stand collar or the hood), the front opening below the zip
+or the buttons (the front is one piece), princess seams, pocket flaps, cuffs straps, the dark piping along the
+raincoat's edges, and gloves. The long coats flare less than the references: each front and back is one piece, and a
+fuller one would not fit the 150 cm cloth on the largest figure.

@@ -1,0 +1,54 @@
+# Skirts
+
+Every garment, with a link that opens it, is in [the list](index.md).
+
+One block makes six skirts: a fitted yoke band from the waist, and below it a skirt that flares away from the body.
+The flare is extra cloth, which cannot hang flat, so each skirt deals with it differently:
+
+### Iridescent and silver flared skirts
+
+The hem falls into soft waves. Both yokes dip to a V at the centre front.
+
+Open: [Iridescent flared skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=pinkskirt) · [Silver flared
+skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=silverskirt)
+
+### Pleated leather skirt and tennis skirt
+
+The skirt is pressed into knife pleats that open towards the hem (30 wide pleats in faux leather, 56 narrow ones in
+white tricot).
+
+Open: [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherskirt) · [Tennis
+skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=tennisskirt)
+
+### Tiered polka-dot skirt
+
+Two gathered ruffles, the upper overlapping the lower, under a shirred waistband.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=dotskirt)
+
+### Gold mesh skirt
+
+No yoke. A straight panel of metal mesh hangs low from a chain that rests on the hips. The chain's ends link to the
+two top corners of the front, and a short chain drops from its middle to the centre of the back. The top edge is
+highest at those three points and sags between them, deepest over each hip.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=chainskirt)
+
+The pleats and gathers are drawn as folds in the surface. The flat pattern is unrolled from that surface, so it shows
+roughly how much wider the skirt piece is than the yoke, but not the true depth of a pressed pleat (a real
+knife-pleated strip is about three times the finished width).
+
+### Dusty-pink tulle skirt, frilled hem
+
+A wide elastic waistband, three gathered tiers of *soft tulle* and four rows of frills at the hem, over an underskirt
+with two more rows that hold it out. Every tier and frill is a straight strip, gathered on to the edge above it.
+Sliders for the length, and for how far the skirt stands out. It does not know about the arms: hung straight down,
+they go through it.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tutu)
+
+### Clear holographic circle skirt
+
+The flared skirt on a narrow waistband, in a cloth: a see-through film with a holographic sheen;
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=holoskirt)

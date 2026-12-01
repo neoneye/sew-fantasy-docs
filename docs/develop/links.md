@@ -1,0 +1,42 @@
+# Links
+
+Everything after the `?` in the page's address picks what it opens with. For example:
+
+<https://neoneye.github.io/sew-fantasy/?stage=6&g=bardotdress&hair=waves&backdrop=teal>
+
+## What to show
+
+| Parameter | Values |
+|---|---|
+| `stage` | 1 Studio, 2 Model, 3 Pose, 4 Shoes, 5 Cloth, 6 Finished |
+| `tab` | with `stage=5`: `categories`, `customize`; with `stage=6`: `sew`, `export`, `picture` (with the local server) |
+| `g` | the garment's id, from [the list](../garments/index.md) |
+| `form` | `w`, `m` (medium woman, man), `wl`, `ml` (large), `monroe`, `currin`, `campbell`, `arnold`, `dabe`, `wadlow` |
+| `shoe` | from [the list of shoes](../guide/shoes.md) |
+| `hair` | `none`, `twotone`, `curls`, `waves`, `slick` |
+| `haircut` | `loose`, `slick` |
+| `hands` | `ellipsoid`, `jointed`, `natural` |
+| `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |
+| `backdrop` | `charcoal`, `greybrown`, `cloud`, `slate`, `teal`, `midnight`, `blush` |
+| `dress` | `0` takes the garment off on the Model page |
+| `mode` | `stand` shows it on a dress form |
+| `xray` | `robot` for the robot mannequin, anything else for the skeleton |
+| `cloth`, `print`, `colour` | ids from [the list of cloths](../garments/cloths.md); the colour as `RRGGBB` |
+| `zip` | `0`, `1`, `2`: none, front, back, for garments with a Zip option |
+
+A measurement or a pose is set by its key: `armOut`, `armFwd`, `elbow`, `stance`, `headTurn`, `headNod` and, for the
+figure's right side alone, `armOutR`, `armFwdR`, `elbowR`, `stanceR`. A garment's fit sliders are set by theirs.
+
+## For screenshots and reviews
+
+| Parameter | What it does |
+|---|---|
+| `still` | renders one settled frame, and leaves out what is saved in the browser |
+| `bare` | hides the header and the panel |
+| `op`, `t` | on Sew: the operation (from 0) and how far it has come (0 to 1) |
+| `cyc` | on Sew, with `still`: the machine's cycle, such as `6.55` |
+| `az`, `el`, `zoom`, `ty` | with `still`: the camera's angle, height, distance and target |
+| `rot` | turns the figure, in radians |
+| `sel` | the selected piece |
+
+`window.__sf` exposes the state and a `tick`/`render` pair.

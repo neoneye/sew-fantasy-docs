@@ -1,0 +1,37 @@
+# The tour
+
+The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose**, **4 Shoes**, **5 Cloth** and
+**6 Finished**. It opens on Studio. Go through them in any order; nothing is lost on the way.
+
+| Page | What it is for |
+|---|---|
+| [Studio](studio.md) | the backdrop the figure stands in front of |
+| [Model](model.md) | the figure: measurements, head, hands, hair, legs, bust and finish |
+| [Pose](pose.md) | arms, elbows, feet and head |
+| [Shoes](shoes.md) | what the figure wears on its feet |
+| [Cloth](cloth.md) | the garment, and the cloth of every piece |
+| [Finished](finished.md) | the garment on the figure, the sewing line, and the [instructions](instructions.md) |
+
+![The Pose page: the mannequin in a red vinyl dress with its arms out](../images/pose.jpg)
+
+## Moving around
+
+Drag to orbit, scroll to zoom, right-drag to pan. **F** fills the screen with the 3D view alone, without the header and
+the panel; **Esc** (or F again) brings them back.
+
+Switching tabs keeps the camera. The tabs that show the figure (Model, Pose, Shoes, Lab, Finished) share one view, so an
+orbit or zoom set on one carries over to the others. The preview on Customize is that same view. The cutting table has
+its own view and comes back to where it was left, unless the garment changed. The sewing line turns to face each seam.
+
+## What is remembered
+
+The figure, the Model and Pose sliders, hair, hands, finish, backdrop, shoes, the garment and the Lab's settings are kept
+in the browser and restored on the next visit. The garment's fit sliders and fabric are not. A
+[link](../develop/links.md) that names a figure, shoe or garment uses that instead.
+
+## Randomize and Reset
+
+Each section of the Model page has a **Randomize** and a **Reset** button. The mannequin's Randomize changes the
+measurements and leaves the choices above them (Woman/Man, Medium/Large) alone. Body measurements are drawn within about a
+fifth of each slider's range of the chosen figure, so the result is still a plausible body; shape sliders are drawn from
+their whole range. Reset returns a section to the chosen figure's values.

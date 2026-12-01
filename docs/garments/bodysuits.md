@@ -201,3 +201,11 @@ hips. From its top two lengths of gathered tulle run over the breasts and round 
 at the nape. The back is bare. It is in the group Lingerie and corsets.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tulleteddy)
+
+## White combinations, cotton lace
+
+The **combinations** are a bodice and knee-length drawers in one, as worn around 1900: white cotton with broad gathered
+lace round the neck, the armholes and the knees, tied with tapes, and buttons down the front. Simplified: the bodice and
+the drawers are joined by a narrow band, and the buttons below it lie on the seam.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=combinations)

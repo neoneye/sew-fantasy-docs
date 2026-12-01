@@ -16,7 +16,7 @@ dress form has no feet and wears none.
 | Hazmat boots | green | `hazmat` |
 | Yellow platform knee boots | block heel, square toe, a white zip up the inside of the leg | `yellowboots` |
 | Black Chelsea rain boots | ankle height, elastic gores at both sides, a pull tab at the back | `rainboots` |
-| White split-toe boots | a round heel, and a groove between the big toe and the rest | `tabi` |
+| White split-toe boots | off-white ankle boots in one skin from the sole to the top of a straight shaft, with a deep cleft between the big toe and the rest, a seam from it up the front, a thin brown sole and a round heel | `tabi` |
 | Tall black patrol boots | to below the knee, laced over the instep | `patrolboots` |
 | Black cap-toe shoes | low, laced, a seam across the toe | `derby` |
 | Black engineer boots with heel chains | pull-on, with a straight mid-calf shaft, a stitched welt on a lug sole, a buckled strap over the instep and a small one at the top, and a curb chain from the instep strap round the back of the heel | `engineer` |

@@ -221,3 +221,11 @@ The **bare-back dress** is a chunky rib with a cable panel on each side in front
 where a wide roll collar stands; the plain back begins only at the seat. Two knitted ties hang from the nape.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=barebackknit)
+
+### Ivory silk gown, ruffled neck
+
+The **silk gown** has a bodice gathered into a high waist, full sleeves with narrow cuffs, and a skirt cut on the bias.
+A gathered ruffle runs in a V from the shoulders to the middle of the chest below a shaped neckline, with a small bow on
+each side of the neck and a tie behind.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=silkgown)

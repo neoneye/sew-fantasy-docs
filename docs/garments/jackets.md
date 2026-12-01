@@ -174,3 +174,12 @@ sleeve. A belt with a square buckle and eyelets draws the hem in. Simplified: th
 is the tab that closes the collar under the chin.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=beltedjacket)
+
+## Camel trench coat, storm flap
+
+The **trench coat** has raglan sleeves, a storm flap over the right chest with a slanting row of buttons, a cape over
+the back that ends in a point above the belt, epaulettes, buckled wrist straps, slanting pockets, a belt tied in front
+and a vent behind. Simplified: each sleeve is drawn as three parts whose joins at the armhole do not show, and the
+corduroy under the collar is left out.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=trenchcoat)

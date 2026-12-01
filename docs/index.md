@@ -5,7 +5,7 @@ hide:
 
 # Sew Fantasy
 
-A mannequin, 200 garments and a lot of sliders. Set the figure's measurements, pose it, give it hair and shoes, pick a
+A mannequin, 205 garments and a lot of sliders. Set the figure's measurements, pose it, give it hair and shoes, pick a
 garment or let Randomize pick one, and change the cloth, print and fit of every piece.
 
 [Open Sew Fantasy](https://neoneye.github.io/sew-fantasy/){ .md-button .md-button--primary }
@@ -25,7 +25,7 @@ other and sewn step by step on the machines a factory would use. Instructions fo
 
 -   **The garments**
 
-    [All 200](garments/index.md), each with a link that opens it, and [78 cloths and 69 prints](garments/cloths.md).
+    [All 205](garments/index.md), each with a link that opens it, and [80 cloths and 70 prints](garments/cloths.md).
 
 -   **How it works**
 

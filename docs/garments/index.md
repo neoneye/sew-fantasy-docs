@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 200 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 205 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -107,6 +107,9 @@ All 200 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White combinations, cotton lace](https://neoneye.github.io/sew-fantasy/?stage=6&g=combinations) | Cotton batiste | `combinations` |
+| [Ivory silk gown, ruffled neck](https://neoneye.github.io/sew-fantasy/?stage=6&g=silkgown) | Viscose crepe | `silkgown` |
+| [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=camisole) | Cotton batiste | `camisole` |
 | [White lace brief with tulle drapes](https://neoneye.github.io/sew-fantasy/?stage=6&g=tulleteddy) | Hosiery net | `tulleteddy` |
 | [Holographic corset with wings](https://neoneye.github.io/sew-fantasy/?stage=6&g=wingcorset) | Crinkled holographic foil | `wingcorset` |
 | [Heart-lace halter teddy](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacehalter) | Hosiery net | `lacehalter` |
@@ -122,6 +125,8 @@ All 200 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=camisole) | Cotton batiste | `camisole` |
+| [White voile chemisette](https://neoneye.github.io/sew-fantasy/?stage=6&g=chemisette) | Cotton voile (sheer) | `chemisette` |
 | [Grey mohair sweater](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater) | Brushed mohair knit | `mohairsweater` |
 | [Blue-grey fine cardigan](https://neoneye.github.io/sew-fantasy/?stage=6&g=bluecardigan) | Fine-gauge knit | `bluecardigan` |
 | [Cream tee, brown raglan sleeves](https://neoneye.github.io/sew-fantasy/?stage=6&g=raglantee) | Cotton jersey | `raglantee` |
@@ -160,6 +165,7 @@ All 200 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Ivory silk gown, ruffled neck](https://neoneye.github.io/sew-fantasy/?stage=6&g=silkgown) | Viscose crepe | `silkgown` |
 | [Black velvet dress, dotted yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetdress) | Stretch velvet | `velvetdress` |
 | [Black velvet dress, sheer flounce](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetgown) | Stretch velvet | `velvetgown` |
 | [Red velvet corset dress, black lace](https://neoneye.github.io/sew-fantasy/?stage=6&g=gothdress) | Stretch velvet | `gothdress` |
@@ -298,6 +304,7 @@ All 200 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Camel trench coat, storm flap](https://neoneye.github.io/sew-fantasy/?stage=6&g=trenchcoat) | Wool gabardine | `trenchcoat` |
 | [Grey wool coat, fur collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=furcollarcoat) | Wool coating | `furcollarcoat` |
 | [Burgundy faux mink coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=minkcoat) | Faux mink | `minkcoat` |
 | [Puffer coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=puffercoat) | Quilted nylon | `puffercoat` |

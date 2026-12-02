@@ -14,6 +14,7 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `form` | `w`, `m` (medium woman, man), `wl`, `ml` (large), `monroe`, `currin`, `campbell`, `arnold`, `dabe`, `wadlow` |
 | `shoe` | from [the list of shoes](../guide/shoes.md) |
 | `hat` | a hat or face cover, from [the list of headwear](../guide/shoes.md#headwear) |
+| `glasses` | from [the list of glasses](../guide/shoes.md#glasses) |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick` |
 | `haircut` | `loose`, `slick` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |

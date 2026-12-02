@@ -8,7 +8,7 @@ The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose
 | [Studio](studio.md) | the backdrop the figure stands in front of |
 | [Model](model.md) | the figure: measurements, head, hair, legs, bust and finish |
 | [Pose](pose.md) | arms, elbows, feet and head |
-| [Shoes](shoes.md) | what the figure wears on its feet, and on its head: hats and face covers |
+| [Shoes](shoes.md) | what the figure wears on its feet, and on its head: hats, face covers and glasses |
 | [Cloth](cloth.md) | the garment, and the cloth of every piece |
 | [Finished](finished.md) | the garment on the figure, the sewing line, and the [instructions](instructions.md) |
 

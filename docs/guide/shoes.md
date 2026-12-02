@@ -27,6 +27,22 @@ a face cover stays on. **Randomize** puts on another one from the list, picked a
 | Blue surgical face mask | three pleats, drawn taut over the nose and chin, with white ear loops | `surgical` |
 | Black knitted balaclava | covers the head and neck, with one opening across both eyes | `balaclava` |
 
+## Glasses
+
+Under Headwear is **Glasses**, worn with or without a hat. The front stands clear of the brow and cheeks, and the arms run back
+over the ears. Over a face mask or a balaclava they sit out by its thickness; under the full-face helmet they are left off.
+**Randomize** puts on another pair from the list, picked at random.
+
+| Glasses | What they look like | In a link, `&glasses=` |
+|---|---|---|
+| None | | `none` |
+| Gold aviator sunglasses | thin gold wire, teardrop green lenses, a second bar across the top, nose pads | `aviators` |
+| Black square sunglasses | a heavy black frame a little wider at the top, dark lenses | `squaresun` |
+| Red cat-eye sunglasses | a red frame swept up into points at its outer top corners, brown lenses | `cateye` |
+| Round gold wire glasses | thin round gold rims, clear lenses, nose pads | `roundwire` |
+| Black rectangular glasses | a heavy black frame, narrow clear lenses | `rectblack` |
+| Tortoiseshell browline glasses | a heavy tortoiseshell top along the brows over thin gold rims, clear lenses | `browline` |
+
 ## Shoes
 
 | Shoe | What it looks like | In a link, `&shoe=` |

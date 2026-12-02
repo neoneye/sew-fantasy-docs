@@ -4,7 +4,7 @@
 
 Shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be tried with them.
 Each shoe sets the heel height the foot is posed at and the thickness under it, and the figure stands that much taller. The
-dress form has no feet and wears none. The left and right arrow keys step through the shoes, wrapping round at the ends.
+dress form has no feet and wears none. The left and right arrow keys step through the shoes, wrapping round at the ends. **Randomize**, at the top of the list, puts on another shoe from it, picked at random.
 
 | Shoe | What it looks like | In a link, `&shoe=` |
 |---|---|---|

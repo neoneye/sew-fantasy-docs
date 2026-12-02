@@ -8,7 +8,7 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 
 | Parameter | Values |
 |---|---|
-| `stage` | 1 Studio, 2 Model, 3 Pose, 4 Shoes, 5 Cloth, 6 Finished |
+| `stage` | 1 Studio, 2 Model, 3 Pose, 4 Accessories, 5 Cloth, 6 Finished |
 | `tab` | with `stage=5`: `categories`, `customize`; with `stage=6`: `sew`, `export`, `picture` (with the local server) |
 | `g` | the garment's id, from [the list](../garments/index.md) |
 | `form` | `w`, `m` (medium woman, man), `wl`, `ml` (large), `monroe`, `currin`, `campbell`, `arnold`, `dabe`, `wadlow` |

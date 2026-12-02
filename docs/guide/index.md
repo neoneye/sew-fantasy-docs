@@ -1,6 +1,6 @@
 # The tour
 
-The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose**, **4 Shoes**, **5 Cloth** and
+The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose**, **4 Accessories**, **5 Cloth** and
 **6 Finished**. It opens on Studio. Go through them in any order; nothing is lost on the way.
 
 | Page | What it is for |
@@ -8,7 +8,7 @@ The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose
 | [Studio](studio.md) | the backdrop the figure stands in front of |
 | [Model](model.md) | the figure: measurements, head, hair, legs, bust and finish |
 | [Pose](pose.md) | arms, elbows, feet and head |
-| [Shoes](shoes.md) | what the figure wears on its feet, and on its head: hats, face covers and glasses |
+| [Accessories](shoes.md) | what the figure wears on its head and feet: hats, face covers, glasses and shoes |
 | [Cloth](cloth.md) | the garment, and the cloth of every piece |
 | [Finished](finished.md) | the garment on the figure, the sewing line, and the [instructions](instructions.md) |
 
@@ -19,7 +19,7 @@ The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose
 Drag to orbit, scroll to zoom, right-drag to pan. **F** fills the screen with the 3D view alone, without the header and
 the panel; **Esc** (or F again) brings them back.
 
-Switching tabs keeps the camera. The tabs that show the figure (Model, Pose, Shoes, Lab, Finished) share one view, so an
+Switching tabs keeps the camera. The tabs that show the figure (Model, Pose, Accessories, Lab, Finished) share one view, so an
 orbit or zoom set on one carries over to the others. The preview on Customize is that same view. The cutting table has
 its own view and comes back to where it was left, unless the garment changed. The sewing line turns to face each seam.
 

@@ -1,17 +1,16 @@
-# Shoes
+# Accessories
 
-![The Shoes page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
+![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be tried with them.
-Each shoe sets the heel height the foot is posed at and the thickness under it, and the figure stands that much taller. The
-dress form has no feet and wears none. The left and right arrow keys step through the shoes, wrapping round at the ends. **Randomize**, at the top of the list, puts on another shoe from it, picked at random.
+Headwear, glasses and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
+which puts on another item from it, picked at random.
 
 ## Headwear
 
-Above the shoes is **Headwear**: hats and face covers, ready-made like the shoes and worn at every stage. Each is shaped to the
-head as the Head sliders on the Model page leave it, and nods and turns with it. Under a hat the hair is pressed flat and falls out
+Hats and face covers. Each is shaped to the head as the Head sliders on the Model page leave it, and nods and turns with it. Under a hat the hair is pressed flat and falls out
 below the hat's band; the helmet and the balaclava hide the hair and the ears. A hat is left off when a garment's hood is worn up;
-a face cover stays on. **Randomize** puts on another one from the list, picked at random.
+a face cover stays on.
 
 | Headwear | What it looks like | In a link, `&hat=` |
 |---|---|---|
@@ -31,7 +30,6 @@ a face cover stays on. **Randomize** puts on another one from the list, picked a
 
 Under Headwear is **Glasses**, worn with or without a hat. The front stands clear of the brow and cheeks, and the arms run back
 over the ears. Over a face mask or a balaclava they sit out by its thickness; under the full-face helmet they are left off.
-**Randomize** puts on another pair from the list, picked at random.
 
 | Glasses | What they look like | In a link, `&glasses=` |
 |---|---|---|
@@ -44,6 +42,9 @@ over the ears. Over a face mask or a balaclava they sit out by its thickness; un
 | Tortoiseshell browline glasses | a heavy tortoiseshell top along the brows over thin gold rims, clear lenses | `browline` |
 
 ## Shoes
+
+Each shoe sets the heel height the foot is posed at and the thickness under it, and the figure stands that much taller. The left
+and right arrow keys step through the shoes, wrapping round at the ends.
 
 | Shoe | What it looks like | In a link, `&shoe=` |
 |---|---|---|

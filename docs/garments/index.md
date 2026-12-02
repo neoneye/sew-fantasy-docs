@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 211 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 212 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -75,6 +75,7 @@ All 211 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Bronze shimmer long-sleeve bodysuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=bronzebody) | Holographic dot lycra | `bronzebody` |
 | [Black bodysuit with a sheer V](https://neoneye.github.io/sew-fantasy/?stage=6&g=sheervbody) | Cotton jersey | `sheervbody` |
 | [Heart-lace halter teddy](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacehalter) | Hosiery net | `lacehalter` |
+| [Black vinyl lace-up halter body, mesh panels](https://neoneye.github.io/sew-fantasy/?stage=6&g=meshlace) | Stretch mesh (sheer) | `meshlace` |
 
 ## Rompers and unitards
 
@@ -121,6 +122,7 @@ All 211 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Sequin bustier bodysuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=sequinbody) | Sequin mesh | `sequinbody` |
 | [Fishnet tights](https://neoneye.github.io/sew-fantasy/?stage=6&g=fishnets) | Hosiery net | `fishnets` |
 | [Lace stockings](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacestockings) | Hosiery net | `lacestockings` |
+| [Black vinyl lace-up halter body, mesh panels](https://neoneye.github.io/sew-fantasy/?stage=6&g=meshlace) | Stretch mesh (sheer) | `meshlace` |
 
 ## Tops
 

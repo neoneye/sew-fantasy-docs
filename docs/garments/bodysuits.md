@@ -213,3 +213,13 @@ lace round the neck, the armholes and the knees, tied with tapes, and buttons do
 the drawers are joined by a narrow band, and the buttons below it lie on the seam.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=combinations)
+
+## Vinyl lace-up halter on a mesh body
+
+A one-piece in two cloths, after the owner's photos. The top is a high-necked halter in black vinyl, laced up the front
+through small metal eyelets over a teardrop keyhole between the cups, the ends of the lace hanging in it. Under the bust
+it is joined to a body of sheer black mesh cut very high at the hips, and a band of black guipure lace covers the join.
+A long panel of the mesh hangs in front and one behind, open at the sides, the front one with lace down its middle.
+Sliders set the leg cut, the back depth, the panels' length and their width.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=meshlace)

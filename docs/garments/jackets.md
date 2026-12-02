@@ -64,6 +64,28 @@ Open: [Red-brown crocodile leather jacket](https://neoneye.github.io/sew-fantasy
 bootcut trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherpants) · [Crocodile jacket with leather
 trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=crocsuit)
 
+## Black leather costume
+
+After the owner's photos of a black leather costume. The **jacket** is short, cut to the waist and set into a waistband
+lapped at the front and closed with two snaps. Its shirt collar is worn turned up, with its points spread apart, and it is
+lined in red, which shows behind the collar and in the opening at the neck. It has four snaps down the front, a flapped
+pocket with a box pleat on each side of the chest, a piped seam from each pocket down to the band, and cuffs with a snap.
+The **trousers** are cut like jeans in the same leather, without back pockets: a piped seam runs down the middle of each
+leg, front and back, and a seam crosses the front of the knee. They can be worn together; the jacket hangs outside the
+trousers' waistband.
+
+Open: [Jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumejacket) · [Trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumepants) · [Both](https://neoneye.github.io/sew-fantasy/?stage=6&g=leathercostume)
+
+## Gold lamé jacket
+
+A hip-length jacket in crinkled gold lamé, after the owner's photos, closed with one gold button at the waist. Its shawl
+collar runs from the button round the back of the neck with no notch, and is faced with a new cloth: cream satin set with
+rows of rhinestones. Below the button the front edges are studded in gold, and there are rhinestone welts over the hip
+pockets and the breast pocket, and turned-back rhinestone cuffs. Sliders set the length, the sleeves, the width of the
+shawl and the ease.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldlame)
+
 ## Quilted winter jackets
 
 The puffer jacket (grey, hip length) and the puffer coat (red, flaring to an A-line above the knee, with zip pockets)

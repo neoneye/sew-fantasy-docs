@@ -156,3 +156,11 @@ The **boxers** are short, close legs under a wide elastic waistband, with a seco
 with flat seams; a slider gives it more or less room.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=boxers)
+
+## Black leather trousers, piped seams
+
+Cut like jeans in smooth black leather, without back pockets: a piped seam down the middle of each leg, front and back,
+and a seam across the front of the knee. They come with the short black leather jacket as a costume, which is also one
+garment; see [Jackets](jackets.md#black-leather-costume).
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumepants)

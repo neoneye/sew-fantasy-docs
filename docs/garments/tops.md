@@ -245,3 +245,11 @@ the sides of the cups; one slider sets their length, and a choice halves their n
 photos are not part of it.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=spikecorset)
+
+## Coral tie-dye henley
+
+A long-sleeved henley in cotton jersey, after the owner's photos, printed with a new crumpled tie-dye: coral, with pale
+veins and blotches where the dye did not reach. It pulls on over the head, with a placket of four small buttons down the
+front and a small flat collar. Sliders set its length, the depth of the placket, the sleeves and the ease.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tiedyehenley)

@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 206 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 211 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -152,6 +152,7 @@ All 206 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown gathered halter top](https://neoneye.github.io/sew-fantasy/?stage=6&g=brownhalter) | Cotton jersey | `brownhalter` |
 | [Pink bralette, lace back](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacebralette) | Cotton jersey | `lacebralette` |
 | [Holographic corset with wings](https://neoneye.github.io/sew-fantasy/?stage=6&g=wingcorset) | Crinkled holographic foil | `wingcorset` |
+| [Coral tie-dye henley](https://neoneye.github.io/sew-fantasy/?stage=6&g=tiedyehenley) | Cotton jersey | `tiedyehenley` |
 
 ## Shirts
 
@@ -258,6 +259,8 @@ All 206 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=6&g=patrol) | Chino twill | `patrol` |
 | [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=convictstripe) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=tickstripesuit) | Chino twill | `tickstripesuit` |
+| [Black leather trousers, piped seams](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumepants) | Smooth nappa leather | `costumepants` |
+| [Black leather jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=leathercostume) | Smooth nappa leather | `leathercostume` |
 
 ## Leggings
 
@@ -301,6 +304,9 @@ All 206 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Grey crew jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=crewgrey) | Chino twill | `crewgrey` |
 | [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=convictstripe) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=tickstripesuit) | Chino twill | `tickstripesuit` |
+| [Black leather jacket, collar up over red](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumejacket) | Smooth nappa leather | `costumejacket` |
+| [Black leather jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=leathercostume) | Smooth nappa leather | `leathercostume` |
+| [Gold lamé jacket, rhinestone shawl collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldlame) | Metallic satin (lamé) | `goldlame` |
 
 ## Coats
 
@@ -342,3 +348,4 @@ All 206 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=6&g=patrol) | Chino twill | `patrol` |
 | [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=convictstripe) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=tickstripesuit) | Chino twill | `tickstripesuit` |
+| [Black leather jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=leathercostume) | Smooth nappa leather | `leathercostume` |

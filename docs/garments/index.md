@@ -154,7 +154,7 @@ All 212 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown gathered halter top](https://neoneye.github.io/sew-fantasy/?stage=6&g=brownhalter) | Cotton jersey | `brownhalter` |
 | [Pink bralette, lace back](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacebralette) | Cotton jersey | `lacebralette` |
 | [Holographic corset with wings](https://neoneye.github.io/sew-fantasy/?stage=6&g=wingcorset) | Crinkled holographic foil | `wingcorset` |
-| [Coral tie-dye henley](https://neoneye.github.io/sew-fantasy/?stage=6&g=tiedyehenley) | Cotton jersey | `tiedyehenley` |
+| [Salmon-pink tie-dye henley](https://neoneye.github.io/sew-fantasy/?stage=6&g=tiedyehenley) | Cotton jersey | `tiedyehenley` |
 
 ## Shirts
 

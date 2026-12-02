@@ -138,7 +138,7 @@ catsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=catsuitbeige)
 
 The **gold-shoulder suit** is the catsuit in black satin lycra, soft-sheened rather than wet-look, with pieces of
 smooth gold foil lycra stitched on top (bust panels, an under-bust band, a belt, cuffs), a gold stand collar, and a
-giant ribbed gold shell bartacked over each shoulder.
+rounded gold shell of rolled ribs domed over each shoulder and the top of the arm.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldsuit)
 

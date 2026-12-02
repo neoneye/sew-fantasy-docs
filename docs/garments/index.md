@@ -2,7 +2,7 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 212 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 213 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -132,6 +132,7 @@ All 212 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=camisole) | Cotton batiste | `camisole` |
 | [White voile chemisette](https://neoneye.github.io/sew-fantasy/?stage=6&g=chemisette) | Cotton voile (sheer) | `chemisette` |
 | [Grey mohair sweater](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater) | Brushed mohair knit | `mohairsweater` |
+| [Olive V-neck sweater](https://neoneye.github.io/sew-fantasy/?stage=6&g=vnecksweater) | Fine wool knit | `vnecksweater` |
 | [Blue-grey fine cardigan](https://neoneye.github.io/sew-fantasy/?stage=6&g=bluecardigan) | Fine-gauge knit | `bluecardigan` |
 | [Cream tee, brown raglan sleeves](https://neoneye.github.io/sew-fantasy/?stage=6&g=raglantee) | Cotton jersey | `raglantee` |
 | [Black pointelle cardigan](https://neoneye.github.io/sew-fantasy/?stage=6&g=pointelletop) | Pointelle knit | `pointelletop` |

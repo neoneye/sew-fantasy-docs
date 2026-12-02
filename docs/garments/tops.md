@@ -204,6 +204,15 @@ on the flat pattern; its seam at the armhole is not drawn.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater)
 
+### Olive V-neck sweater
+
+The **V-neck sweater** is a plain pullover of the 1980s in fine wool, as worn over a collared shirt. It has a V neck with a
+narrow rib, set-in sleeves that blouse a little over deep rib cuffs, and a deep rib at the hem. The rib of the neck is one
+straight strip whose two ends meet in a mitre at the point of the V. The depth of the V, the widths of the ribs and the
+fullness above the cuffs can be set.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=vnecksweater)
+
 ### Cream tee, brown raglan sleeves
 
 The **raglan tee** is close, with long brown sleeves that run up to the neck, a brown neck band, and a hem that is

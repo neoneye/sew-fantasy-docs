@@ -93,7 +93,7 @@ All 206 garments, in the groups of **Cloth → Categories**. A garment can be in
 |---|---|---|
 | [Red catsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=catsuitred) | Wet-look vinyl | `catsuitred` |
 | [Beige catsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=catsuitbeige) | Wet-look vinyl | `catsuitbeige` |
-| [Gold-shoulder suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldsuit) | Glossy tricot | `goldsuit` |
+| [Gold-shoulder suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldsuit) | Satin lycra | `goldsuit` |
 | [Black catsuit, ladder back](https://neoneye.github.io/sew-fantasy/?stage=6&g=ladderjersey) | Cotton jersey | `ladderjersey` |
 | [Wet-look catsuit, ladder back](https://neoneye.github.io/sew-fantasy/?stage=6&g=ladderwet) | Glossy tricot | `ladderwet` |
 | [Sequin jumpsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=sequinsuit) | Sequin mesh | `sequinsuit` |

@@ -223,3 +223,22 @@ A long panel of the mesh hangs in front and one behind, open at the sides, the f
 Sliders set the leg cut, the back depth, the panels' length and their width.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=meshlace)
+
+## Famous outfits in cloths of their own
+
+Garments known for what they are made of, each with a cloth made for it. The names describe the garment, not who wore
+it.
+
+### Black latex catsuit
+
+The catsuit in a new cloth: a sheet of rubber with no weave, polished to a mirror, so it reflects the room in broad,
+unbroken highlights. The notes say how latex is really made up: the sheet is cut and the seams are glued, not sewn.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=latexsuit)
+
+### Black neoprene wetsuit
+
+The catsuit in neoprene: a closed-cell foam laminated with jersey on both faces, which gives a soft matt surface with a
+fine knit relief. It is plain black.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=wetsuit)

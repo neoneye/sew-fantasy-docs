@@ -205,3 +205,65 @@ and a vent behind. Simplified: each sleeve is drawn as three parts whose joins a
 corduroy under the collar is left out.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=trenchcoat)
+
+## Famous outfits in cloths of their own
+
+Garments known for what they are made of, each with a cloth made for it. The names describe the garment, not who wore
+it.
+
+### Silver Mylar raincoat
+
+A belted raincoat with a hood and two columns of steel buttons, in metallised polyester film. The film has no relief of
+its own, so it is drawn with the crumpled shine of foil; the belt is silver vinyl.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=mylarcoat)
+
+### Seersucker and tonic suits
+
+Two lounge suits: a single-breasted jacket with notched lapels, made as the coat with a fur collar but cut at the hip
+and with a collar of its own cloth, over trousers of the same cloth. The seersucker is woven in stripes, alternately
+puckered and flat, which shows in the relief as well as in the blue and white stripes. The tonic is a mohair suiting
+woven with one colour in the warp and another in the weft, so it is navy face on and turns violet at a slant; its jacket
+has three buttons. Sliders set the length of the jacket, where the lapels begin, their width, the sleeves, and the
+length and opening of the legs.
+
+Open: [Seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=seersuckersuit) · [Tonic
+suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=tonicsuit)
+
+### Hi-vis bomber jacket
+
+The bomber in fluorescent yellow polyester that glows a little even in shade, with two bands of silver reflective tape
+round the body.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hivisjacket)
+
+### Velvet smoking jacket
+
+The gold lamé jacket made again in burgundy silk velvet: its shawl collar, turned-back cuffs and pocket welts are faced
+with black silk satin in place of rhinestones, there are no studs on the front edges, and it closes with one covered
+button. The notes say how velvet is cut and pressed: the pile runs down every piece, and seams are pressed on a needle
+board.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=smokingjacket)
+
+### Pink bouclé suit
+
+A short collarless jacket with a shallow V neck and four gold buttons, over a straight skirt to the knee on a narrow
+band, both in a loose bouclé tweed: fancy yarns spun with loops, in pink flecked with cream and other colours. Sliders
+set the length of the jacket, the neckline, the sleeves, the ease and the skirt length.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bouclesuit)
+
+### Sheepskin flying jacket
+
+A hip-length jacket in brown suede with a broad collar of sheepskin, worn with the wool outside, three buttons and welt
+pockets. Its hem stays below the pockets.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=flyingjacket)
+
+### Waxed cotton field jacket
+
+A jacket in olive cotton twill dressed with wax, which gives it a dull, uneven sheen and pale lines where it has been
+folded, with a brown corduroy collar and four buttons. The notes warn against pressing it: the iron melts the wax.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=waxjacket)

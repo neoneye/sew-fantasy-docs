@@ -265,3 +265,15 @@ points lies flat round it. Sliders set its length, the
 depth of the placket, how many buttons are left open, the sleeves and the ease.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tiedyehenley)
+
+## Famous outfits in cloths of their own
+
+Garments known for what they are made of, each with a cloth made for it. The names describe the garment, not who wore
+it.
+
+### Hibiscus aloha shirt
+
+The shirt cut loose with short sleeves, in rayon challis printed with large hibiscus flowers and palm leaves on deep
+blue. The print repeats over two tiles, so the same flower does not come round too often.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=alohashirt)

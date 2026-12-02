@@ -2,12 +2,13 @@
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 213 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 232 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
 
 ## Swimsuits
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black neoprene wetsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=wetsuit) | Neoprene | `wetsuit` |
 | [Swimsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=swimsuit) | Swim tricot | `swimsuit` |
 | [Racer-back swimsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=racersuit) | Glossy tricot | `racersuit` |
 | [Long-sleeve swimsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=rashsuit) | Swim tricot | `rashsuit` |
@@ -92,6 +93,8 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black latex catsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=latexsuit) | Latex sheet | `latexsuit` |
+| [Black neoprene wetsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=wetsuit) | Neoprene | `wetsuit` |
 | [Red catsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=catsuitred) | Wet-look vinyl | `catsuitred` |
 | [Beige catsuit](https://neoneye.github.io/sew-fantasy/?stage=6&g=catsuitbeige) | Wet-look vinyl | `catsuitbeige` |
 | [Gold-shoulder suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldsuit) | Satin lycra | `goldsuit` |
@@ -161,6 +164,7 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Hibiscus aloha shirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=alohashirt) | Rayon challis | `alohashirt` |
 | [Shirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=shirt) | Cotton poplin | `shirt` |
 | [Mint satin shirt, painted flowers](https://neoneye.github.io/sew-fantasy/?stage=6&g=satinshirt) | Glossy satin | `satinshirt` |
 | [Red snap shirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=snapshirt) | Wet-look vinyl | `snapshirt` |
@@ -171,6 +175,13 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black dress held with gold safety pins](https://neoneye.github.io/sew-fantasy/?stage=6&g=pindress) | Viscose crepe | `pindress` |
+| [Red micro-pleated dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=pleatsdress) | Permanently pleated polyester | `pleatsdress` |
+| [Pleated silk column gown](https://neoneye.github.io/sew-fantasy/?stage=6&g=delphosgown) | Pleated silk | `delphosgown` |
+| [Crystal-covered sheer gown](https://neoneye.github.io/sew-fantasy/?stage=6&g=crystalgown) | Crystal-set soufflé (sheer) | `crystalgown` |
+| [Black chiffon off-shoulder dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=chiffondress) | Chiffon (sheer) | `chiffondress` |
+| [White feather dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=featherdress) | Feather trim on tulle | `featherdress` |
+| [Silver linked-disc mini dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=discdress) | Linked metal discs | `discdress` |
 | [Ivory silk gown, ruffled neck](https://neoneye.github.io/sew-fantasy/?stage=6&g=silkgown) | Viscose crepe | `silkgown` |
 | [Black velvet dress, dotted yoke](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetdress) | Stretch velvet | `velvetdress` |
 | [Black velvet dress, sheer flounce](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetgown) | Stretch velvet | `velvetgown` |
@@ -210,6 +221,8 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink bouclé suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=bouclesuit) | Bouclé tweed | `bouclesuit` |
+| [Red tartan kilt](https://neoneye.github.io/sew-fantasy/?stage=6&g=kilt) | Wool gabardine | `kilt` |
 | [Cream corduroy skirt, lace hem](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordskirt) | Corduroy | `cordskirt` |
 | [Tennis skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=tennisskirt) | Swim tricot | `tennisskirt` |
 | [Tiered polka-dot skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=dotskirt) | Viscose crepe | `dotskirt` |
@@ -246,6 +259,8 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Blue seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=seersuckersuit) | Seersucker | `seersuckersuit` |
+| [Two-tone tonic suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=tonicsuit) | Two-tone mohair suiting (tonic) | `tonicsuit` |
 | [Olive and black hiking trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=hikepants) | Wool gabardine | `hikepants` |
 | [Burgundy wide ponte trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=pontepants) | Ponte jersey | `pontepants` |
 | [Orange-brown corduroy trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordpants) | Corduroy | `cordpants` |
@@ -289,6 +304,13 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Velvet smoking jacket, satin shawl collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=smokingjacket) | Silk velvet | `smokingjacket` |
+| [Pink bouclé suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=bouclesuit) | Bouclé tweed | `bouclesuit` |
+| [Sheepskin flying jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=flyingjacket) | Suede | `flyingjacket` |
+| [Waxed cotton field jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=waxjacket) | Waxed cotton | `waxjacket` |
+| [Hi-vis bomber jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=hivisjacket) | Fluorescent polyester | `hivisjacket` |
+| [Blue seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=seersuckersuit) | Seersucker | `seersuckersuit` |
+| [Two-tone tonic suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=tonicsuit) | Two-tone mohair suiting (tonic) | `tonicsuit` |
 | [Dark taupe belted jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=beltedjacket) | Smooth nappa leather | `beltedjacket` |
 | [Taupe wool jacket, stand collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=wooljacket) | Double-faced wool | `wooljacket` |
 | [Red band jacket, gold braid](https://neoneye.github.io/sew-fantasy/?stage=6&g=bandjacket) | Wool gabardine | `bandjacket` |
@@ -315,6 +337,7 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Silver Mylar raincoat](https://neoneye.github.io/sew-fantasy/?stage=6&g=mylarcoat) | Metallised film (Mylar) | `mylarcoat` |
 | [Camel trench coat, storm flap](https://neoneye.github.io/sew-fantasy/?stage=6&g=trenchcoat) | Wool gabardine | `trenchcoat` |
 | [Grey wool coat, fur collar](https://neoneye.github.io/sew-fantasy/?stage=6&g=furcollarcoat) | Wool coating | `furcollarcoat` |
 | [Burgundy faux mink coat](https://neoneye.github.io/sew-fantasy/?stage=6&g=minkcoat) | Faux mink | `minkcoat` |
@@ -329,6 +352,7 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Hi-vis bomber jacket](https://neoneye.github.io/sew-fantasy/?stage=6&g=hivisjacket) | Fluorescent polyester | `hivisjacket` |
 | [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=6&g=patrol) | Chino twill | `patrol` |
 | [White belted uniform dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=uniformbelt) | Chino twill | `uniformbelt` |
 | [White officer coat dress](https://neoneye.github.io/sew-fantasy/?stage=6&g=uniformcoat) | Chino twill | `uniformcoat` |
@@ -344,6 +368,9 @@ All 213 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink bouclé suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=bouclesuit) | Bouclé tweed | `bouclesuit` |
+| [Blue seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=seersuckersuit) | Seersucker | `seersuckersuit` |
+| [Two-tone tonic suit](https://neoneye.github.io/sew-fantasy/?stage=6&g=tonicsuit) | Two-tone mohair suiting (tonic) | `tonicsuit` |
 | [Silver two-piece, high neck](https://neoneye.github.io/sew-fantasy/?stage=6&g=neckset) | Metallic lycra | `neckset` |
 | [White rib set, lace and hearts](https://neoneye.github.io/sew-fantasy/?stage=6&g=heartset) | Fine rib | `heartset` |
 | [Crocodile jacket with leather trousers](https://neoneye.github.io/sew-fantasy/?stage=6&g=crocsuit) | Crocodile-embossed leather | `crocsuit` |

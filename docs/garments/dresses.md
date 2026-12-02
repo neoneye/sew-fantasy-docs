@@ -229,3 +229,54 @@ A gathered ruffle runs in a V from the shoulders to the middle of the chest belo
 each side of the neck and a tie behind.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=silkgown)
+
+## Famous dresses in cloths of their own
+
+Dresses known for what they are made of, each with a cloth made for it. The names describe the dress, not who wore it.
+
+### Red micro-pleated dress
+
+A long-sleeved sheath with a boat neck in polyester that was pressed into fine permanent pleats after it was sewn, so
+the pleats run down the dress and spring back when stretched.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pleatsdress)
+
+### Pleated silk column gown
+
+The same sheath, long and with short sleeves, in silk pleated by hand into tiny uneven pleats that catch the light like
+satin.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=delphosgown)
+
+### Crystal-covered sheer gown
+
+A close gown on thin straps in a net the colour of skin, set all over with crystals in claws that sparkle as it turns.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=crystalgown)
+
+### Black chiffon off-shoulder dress
+
+The off-shoulder dress with its yoke and ruffles in black chiffon as well, in place of lace and printed cherries.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=chiffondress)
+
+### White feather dress
+
+A flared dress on thin straps covered in downy white feathers, sewn on tulle row over row so each row hides the
+stitching of the one above.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=featherdress)
+
+### Silver linked-disc mini dress
+
+A mini dress in small polished metal discs linked by rings, with gaps between them where the skin shows.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=discdress)
+
+### Black dress held with gold safety pins
+
+A slip dress in black crepe, open down one side from the underarm to the hem, held across the opening by seven large
+gold safety pins, so the skin shows between them. The pins are a new trim: two wires, a coil at one end and a clasp at
+the other.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pindress)

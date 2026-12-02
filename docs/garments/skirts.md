@@ -61,3 +61,15 @@ run down every panel. A gathered frill of fine lace, scalloped along its edge, s
 the left side.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordskirt)
+
+## Famous outfits in cloths of their own
+
+Garments known for what they are made of, each with a cloth made for it. The names describe the garment, not who wore
+it.
+
+### Red tartan kilt
+
+The skirt with forty knife pleats on a six-centimetre band, in a twill tartan: the stripes of the warp and the weft
+cross, and where they meet the colours mix in the diagonal steps of the twill.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=kilt)

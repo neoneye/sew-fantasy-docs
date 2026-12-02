@@ -34,12 +34,15 @@ and how far the head blends into the neck.
 
 ## Hair
 
-The figure is hairless or has one of four styles: two-tone long, black curls, brown waves and a blonde slicked-back bun.
+The figure is hairless or has one of five styles: two-tone long, black curls, brown waves, a blonde slicked-back bun
+and feathered 1980s layers.
 Two colours are used as one colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume.
 
-The hair is worn loose, or slicked back into a bun (`&haircut=slick`): combed flat from the hairline with a parting in front
-and wound into a knot low on the back of the head, where Length sets the size of the knot and Volume how far the hair stands
-off the scalp.
+The hair is worn loose, in feathered layers (`&haircut=shag`), or slicked back into a bun (`&haircut=slick`).
+Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a wispy fringe
+cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from the hairline with
+a parting in front and wound into a knot low on the back of the head, where Length sets the size of the knot and Volume how far
+the hair stands off the scalp.
 
 Hair hangs under gravity, lies on the head, neck and shoulders, and is tucked away under a hood. Like the shoes, it is worn,
 not cut or sewn.

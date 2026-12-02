@@ -13,6 +13,7 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `g` | the garment's id, from [the list](../garments/index.md) |
 | `form` | `w`, `m` (medium woman, man), `wl`, `ml` (large), `monroe`, `currin`, `campbell`, `arnold`, `dabe`, `wadlow` |
 | `shoe` | from [the list of shoes](../guide/shoes.md) |
+| `hat` | a hat or face cover, from [the list of headwear](../guide/shoes.md#headwear) |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick` |
 | `haircut` | `loose`, `slick` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |

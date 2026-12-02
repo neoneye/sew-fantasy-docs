@@ -6,6 +6,29 @@ Shoes are ready-made: nothing about them is cut or sewn. They stay on at every s
 Each shoe sets the heel height the foot is posed at and the thickness under it, and the figure stands that much taller. The
 dress form has no feet and wears none. The left and right arrow keys step through the shoes, wrapping round at the ends. **Randomize**, at the top of the list, puts on another shoe from it, picked at random.
 
+## Headwear
+
+Above the shoes is **Headwear**: hats and face covers, ready-made like the shoes and worn at every stage. Each is shaped to the
+head as the Head sliders on the Model page leave it, and nods and turns with it. Under a hat the hair is pressed flat and falls out
+below the hat's band; the helmet and the balaclava hide the hair and the ears. A hat is left off when a garment's hood is worn up;
+a face cover stays on. **Randomize** puts on another one from the list, picked at random.
+
+| Headwear | What it looks like | In a link, `&hat=` |
+|---|---|---|
+| None | | `none` |
+| Yellow hard hat | a glossy dome with a ridge from front to back, a narrow brim and a peak in front | `hardhat` |
+| Navy baseball cap | six panels with a button on top, a bill curved down at its sides | `cap` |
+| Black silk top hat | a tall crown a little wider at the top, a grosgrain band, the brim curled up at the sides | `tophat` |
+| Mustard ribbed beanie | rib knit with a turned-up cuff, slouched a little at the back, a pompom on top | `beanie` |
+| Brown felt fedora | the crown creased down the middle and pinched at the front, a black ribbon with a flat bow, the brim snapped down in front and up behind | `fedora` |
+| Black wool beret | worn full and low on the right, with a little stalk in the middle | `beret` |
+| Red full-face motorbike helmet | a glossy shell with a chin bar, a dark visor, a rubber edge round the bottom | `helmet` |
+| White grinning mask with moustache | rosy cheeks, high arched eyebrows, a wide smile under a thin moustache curled up at its ends, and a thin pointed beard; held on by black elastic | `smilemask` |
+| Blue surgical face mask | three pleats, drawn taut over the nose and chin, with white ear loops | `surgical` |
+| Black knitted balaclava | covers the head and neck, with one opening across both eyes | `balaclava` |
+
+## Shoes
+
 | Shoe | What it looks like | In a link, `&shoe=` |
 |---|---|---|
 | Barefoot | the feet stand flat | `none` |

@@ -25,6 +25,5 @@ More that is simplified or left out:
   operators.
 - Fabric changes the look only. The construction is fixed per garment, so an unsuitable cloth gets a note, not a
   different set of machines.
-- The weave of each cloth is drawn enlarged. Zebra and leopard prints come from the zebra-pattern and leopard-pattern
-  pages of [vibe-coding-lab](https://github.com/neoneye/vibe-coding-lab).
+- The weave of each cloth is drawn enlarged.
 - A real marker nests many garments and sizes to reach 80–90 % cloth use; this one lays out a single garment.

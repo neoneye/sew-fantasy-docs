@@ -52,6 +52,8 @@ size the price is for. A failed call is not tried again by itself. To start with
 
 - **Back and front.** A model may put what it sees in the back view, such as back pockets, where it can be seen. For a picture
   from the front, leave out the back view if that happens.
+- **Woman or man.** The model is told who to show: as the mannequin (Woman or Man under Model), a woman, a man, a person
+  who is neither, or nothing, which leaves it to the model.
 - **The face is invented.** The model is told to make an adult who resembles no real person.
 - **Nothing is left bare.** Where an outfit leaves the breasts or the lower body bare, as jeans without a top do, the model is
   told to add a plain white top or underwear.

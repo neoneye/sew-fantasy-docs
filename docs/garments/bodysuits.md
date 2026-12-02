@@ -242,3 +242,20 @@ The catsuit in neoprene: a closed-cell foam laminated with jersey on both faces,
 fine knit relief. It is plain black.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=wetsuit)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Teal terry-towelling romper
+
+The sports romper in terry towelling: a cotton with little uncut loops on its face, which show in the relief.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=terryromper)
+
+### Brown duck-canvas overalls
+
+The denim overalls in heavy brown cotton duck, a coarse plain weave, stitched in gold thread.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=canvasoveralls)

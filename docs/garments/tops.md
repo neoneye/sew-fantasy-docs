@@ -277,3 +277,43 @@ The shirt cut loose with short sleeves, in rayon challis printed with large hibi
 blue. The print repeats over two tiles, so the same flower does not come round too often.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=alohashirt)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Shirts in new cloths
+
+The shirt made four more ways: in chambray (a blue warp and a white weft, so it is a soft faded blue), in pale pink
+oxford, in green and black buffalo-check flannel cut a little looser, and in mint silk organza, sheer and crisp.
+
+Open: [Chambray](https://neoneye.github.io/sew-fantasy/?stage=6&g=chambrayshirt) ·
+[Oxford](https://neoneye.github.io/sew-fantasy/?stage=6&g=oxfordshirt) ·
+[Flannel](https://neoneye.github.io/sew-fantasy/?stage=6&g=flannelshirt) ·
+[Organza](https://neoneye.github.io/sew-fantasy/?stage=6&g=organzablouse)
+
+### Navy and white Breton top
+
+A long-sleeved jersey top with a wide boat neck, in navy stripes across white, cut as the pleated dress is but at the
+hip.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bretontop)
+
+### Purple argyle sweater
+
+The V-neck sweater knitted in purple and green argyle diamonds crossed by thin cream lines; its ribs are plain purple.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=argylesweater)
+
+### Forest-green fleece half-zip
+
+The half-zip hoodie in polar fleece: a soft brushed pile that needs no hems and is never pressed.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=fleecehoodie)
+
+### Lilac angora cardigan
+
+The cropped cardigan in an angora knit, with a short soft haze standing out of it.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=angoracardigan)

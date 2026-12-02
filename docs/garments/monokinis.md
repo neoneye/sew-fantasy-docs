@@ -115,3 +115,20 @@ A short top with a tall neck band and armholes cut away to the neck, and a brief
 hips, in silver *metallic lycra*. The back of the top is a guess.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=neckset)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Green gingham bikini
+
+The bikini in swim tricot printed with a green and white gingham check.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=ginghambikini)
+
+### Zebra monokini
+
+The red keyhole monokini made again in swim tricot with a black and white zebra print; its straps are still chains.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=zebramonokini)

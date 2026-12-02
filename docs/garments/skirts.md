@@ -73,3 +73,15 @@ The skirt with forty knife pleats on a six-centimetre band, in a twill tartan: t
 cross, and where they meet the colours mix in the diagonal steps of the twill.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=kilt)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Purple shot-taffeta skirt
+
+A full skirt to the knee on a narrow yoke, in silk taffeta woven with a purple warp and a green weft, so it is purple
+face on and turns green where it falls away.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=taffetaskirt)

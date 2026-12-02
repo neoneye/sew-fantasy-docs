@@ -280,3 +280,14 @@ gold safety pins, so the skin shows between them. The pins are a new trim: two w
 the other.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pindress)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Teal damask qipao
+
+The qipao in teal satin woven with a damask: rosettes, rings and leaves in a lighter shine on the same colour.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=damaskqipao)

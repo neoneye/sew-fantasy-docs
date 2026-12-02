@@ -14,3 +14,14 @@ grip are only described in the step's note.
 
 Open: [Fishnet tights](https://neoneye.github.io/sew-fantasy/?stage=6&g=fishnets) · [Lace
 stockings](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacestockings)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Purple lurex tights
+
+Opaque tights in a fine stretch knit with a metallic yarn running through it, so they glitter in tiny points.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=lurextights)

@@ -267,3 +267,29 @@ A jacket in olive cotton twill dressed with wax, which gives it a dull, uneven s
 folded, with a brown corduroy collar and four buttons. The notes warn against pressing it: the iron melts the wax.
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=waxjacket)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Brown houndstooth coat
+
+The long wool coat with its collar in its own cloth, woven in a brown and cream houndstooth: a twill with four dark and
+four light threads in turn both ways, which breaks the checks into little four-pointed teeth.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=houndstoothcoat)
+
+### Brown herringbone tweed jacket
+
+A hip-length jacket with notched lapels and three buttons, in a woollen tweed whose twill turns back every eight
+millimetres, so it runs in narrow zigzag stripes.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tweedjacket)
+
+### Teal ripstop anorak
+
+A hip-length jacket with a hood and a front zip, in coated ripstop nylon: a thin nylon with a thicker thread every few
+millimetres both ways, so that a tear stops at the next one.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=ripstopanorak)

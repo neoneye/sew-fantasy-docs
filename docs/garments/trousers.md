@@ -164,3 +164,21 @@ and a seam across the front of the knee. They come with the short black leather 
 garment; see [Jackets](jackets.md#black-leather-costume).
 
 [Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumepants)
+
+## Colours and cloths the list had few of
+
+Garments made as others in the list are, in a cloth, print or colour it had few of: greens, purples, browns and teals;
+towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, crushed velvet and tweed.
+
+### Purple crushed-velvet leggings
+
+The leggings in a stretch velvet whose pile was crushed every which way, so it lies in patches that catch the light
+differently.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetleggings)
+
+### Camouflage cargo trousers
+
+The balloon cargo trousers in cotton twill printed with green, brown and black camouflage.
+
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=camocargo)

@@ -58,6 +58,7 @@ size the price is for. A failed call is not tried again by itself. To start with
 - **Nothing is left bare.** Where an outfit leaves the breasts or the lower body bare, as jeans without a top do, the model is
   told to add a plain white top or underwear.
 - **Pictures are kept** in `server/pictures/`, with the text the model was given and what each cost.
+- **Your choices are kept** in the browser: the views, the person, the scene, the model and the shape.
 - **Only for your own machine.** The server listens on this machine only and takes requests only from its own page. It is not
   made to be put on the web: it has no accounts, and anyone who could reach it could spend your credit.
 

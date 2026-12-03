@@ -74,6 +74,10 @@ theme:
 plugins:
   - search
 
+# Google Analytics; it switches itself off anywhere but the published site
+extra_javascript:
+  - javascripts/analytics.js
+
 markdown_extensions:
   - admonition
   - attr_list

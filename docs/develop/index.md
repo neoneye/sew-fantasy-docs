@@ -88,3 +88,11 @@ In the order they are joined:
 
 The `shared-*` files together are one `<script>`, and the `ui-*` files together are one `<script type="module">`. A part
 is a slice of that script, not a module of its own: it cannot be loaded or syntax-checked alone, and the order matters.
+
+## Google Analytics
+
+The published site counts visits with Google Analytics (`G-2F6NE7JWTR`): the page loads it from a short script at the
+top of `index.html`, the documentation from `docs/javascripts/analytics.js`. Both load it only when the address is
+`neoneye.github.io` and the browser is not driven by a test or a script, so it stays off on localhost, with the local
+server, in a page opened from disk, and in a copy published under another account. A custom domain would have to be
+added to both checks.

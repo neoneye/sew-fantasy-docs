@@ -1,0 +1,345 @@
+{
+ "id": "tonicsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 27,
+  "steps": 24,
+  "machines": 6,
+  "cloths": 1,
+  "buy": "320 cm of 150 cm wide",
+  "seam": 2792.900968633468,
+  "thread": 229.68849187204597,
+  "sewMin": 167.25042971899077,
+  "cutMin": 124,
+  "level": "Advanced",
+  "weight": 746
+ },
+ "notions": [
+  "Fly zip: one zip about 13 cm long",
+  "1 × button, 1.5 cm across",
+  "3 × button, 2.3 cm across",
+  "Iron-on interfacing for waistband, collar: about 1300 cm²",
+  "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker",
+  "Thin lining or pocketing cloth: about 21500 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the side panels to the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the panels of the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press in the vent",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the welt pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the two halves of each sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the fronts and line the jacket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hems",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Seat seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Set the zip into the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front rise below the fly",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the belt loops",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonhole in the waistband",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the button",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Trouser front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket front and lapel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket front and lapel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Two-tone mohair suiting (tonic), solid colour",
+   "cid": "tonic",
+   "colour": "#2b3550",
+   "kind": "woven",
+   "weight": 260,
+   "stretch": 0,
+   "note": "A fine worsted of wool and mohair woven with a warp of one colour and a weft of another. The mohair has a lustre, so the cloth shows one colour face on and the other at a slant, and changes as the wearer moves: the suiting of the 1960s mods.",
+   "main": true,
+   "buy": 320,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 28682,
+   "buyText": "320 cm of 150 cm wide",
+   "ids": [
+    "legFrontL",
+    "backL",
+    "legFrontR",
+    "backR",
+    "band",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4",
+    "loop5",
+    "loop6",
+    "loop7",
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar",
+    "pocketWL",
+    "pocketWR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tonic",
+   "print": "solid",
+   "colour": "#2b3550",
+   "ids": [
+    "legFrontL",
+    "backL",
+    "legFrontR",
+    "backR",
+    "band",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4",
+    "loop5",
+    "loop6",
+    "loop7",
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar",
+    "pocketWL",
+    "pocketWR"
+   ],
+   "slug": "tonic-solid-2b3550"
+  }
+ ],
+ "fp": "27f22343"
+}

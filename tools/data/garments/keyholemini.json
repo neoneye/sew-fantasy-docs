@@ -1,0 +1,122 @@
+{
+ "id": "keyholemini",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "70 cm of 150 cm wide",
+  "seam": 257.02522821132897,
+  "thread": 33.29356740135769,
+  "sewMin": 25.25636097076005,
+  "cutMin": 39,
+  "level": "Beginner",
+  "weight": 73
+ },
+ "notions": [
+  "2 × trim, 1 cm across",
+  "Elastic: step 4 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam, up to the keyhole",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Ruche the side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Wire the edge of the keyhole",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Wired edge, left",
+   "cloth": 0
+  },
+  {
+   "name": "Wired edge, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#2a2a2f",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4552,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "wireL",
+    "wireR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#2a2a2f",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "wireL",
+    "wireR"
+   ],
+   "slug": "jersey-solid-2a2a2f"
+  }
+ ],
+ "fp": "6fc018f0"
+}

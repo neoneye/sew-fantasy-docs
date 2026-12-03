@@ -1,0 +1,151 @@
+{
+ "id": "bluebikini",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 1195.310483126626,
+  "thread": 142.54535229168556,
+  "sewMin": 44.66511805668193,
+  "cutMin": 45,
+  "level": "Beginner",
+  "weight": 40
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 227 cm (nine tenths of the 252 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Gather the cups",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the cups to the band over the underwires",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Bartack the centre loop and the straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Under-bust band",
+   "cloth": 0
+  },
+  {
+   "name": "Cup, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cup, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Centre loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#a9bfe8",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2117,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "band",
+    "cupL",
+    "strapL",
+    "cupR",
+    "strapR",
+    "knot",
+    "botF",
+    "botB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#a9bfe8",
+   "ids": [
+    "band",
+    "cupL",
+    "strapL",
+    "cupR",
+    "strapR",
+    "knot",
+    "botF",
+    "botB"
+   ],
+   "slug": "tricot-solid-a9bfe8"
+  }
+ ],
+ "fp": "58d08614"
+}

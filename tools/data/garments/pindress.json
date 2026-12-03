@@ -1,0 +1,125 @@
+{
+ "id": "pindress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 5,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 933.3359999772196,
+  "thread": 138.31609582680767,
+  "sewMin": 49.009387016223954,
+  "cutMin": 39,
+  "level": "Beginner",
+  "weight": 90
+ },
+ "notions": [
+  "1 × trim, 12.4 cm across",
+  "1 × trim, 11.9 cm across",
+  "1 × trim, 11.3 cm across",
+  "1 × trim, 11.6 cm across",
+  "1 × trim, 12.7 cm across",
+  "1 × trim, 12.9 cm across",
+  "1 × trim, 12.8 cm across",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the top edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Pin the open side",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#0c0c0e",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6936,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#0c0c0e",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "crepe-solid-0c0c0e"
+  }
+ ],
+ "fp": "92177e5f"
+}

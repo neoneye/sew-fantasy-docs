@@ -1,0 +1,228 @@
+{
+ "id": "crosshalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "180 cm off the roll in 3 cloths",
+  "seam": 1644.2647997563329,
+  "thread": 221.60021734195382,
+  "sewMin": 72.58375630247022,
+  "cutMin": 86,
+  "level": "Intermediate",
+  "weight": 71
+ },
+ "notions": [
+  "1 × metal button or ornament, 2.4 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 177 cm (nine tenths of the 197 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elasticate and hem the panels of the top",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew the panels into the band",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join top and bottom",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Under-bust band",
+   "cloth": 1
+  },
+  {
+   "name": "Crossing panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sash, left",
+   "cloth": 1
+  },
+  {
+   "name": "Crossing panel, right",
+   "cloth": 2
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 2
+  },
+  {
+   "name": "Sash, right",
+   "cloth": 1
+  },
+  {
+   "name": "Centre loop",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#cc1f2c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2235,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "crossL",
+    "tieL",
+    "knot"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f22fc2",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 906,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "band",
+    "sashL",
+    "sashR"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#6a22b4",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 614,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "crossR",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#cc1f2c",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "crossL",
+    "tieL",
+    "knot"
+   ],
+   "slug": "tricot-solid-cc1f2c"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f22fc2",
+   "ids": [
+    "band",
+    "sashL",
+    "sashR"
+   ],
+   "slug": "tricot-solid-f22fc2"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#6a22b4",
+   "ids": [
+    "crossR",
+    "tieR"
+   ],
+   "slug": "tricot-solid-6a22b4"
+  }
+ ],
+ "fp": "3f5865f9"
+}

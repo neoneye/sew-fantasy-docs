@@ -1,0 +1,111 @@
+{
+ "id": "taffetaskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "120 cm of 150 cm wide",
+  "seam": 795.7405950236058,
+  "thread": 141.1420248844683,
+  "sewMin": 32.4897159287159,
+  "cutMin": 41,
+  "level": "Beginner",
+  "weight": 76
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Shot silk taffeta, solid colour",
+   "cid": "taffeta",
+   "colour": "#6a2f86",
+   "kind": "woven",
+   "weight": 90,
+   "stretch": 0,
+   "note": "A crisp plain weave of silk with a warp of one colour and a weft of another, so it shows one colour face on and the other at a slant, and it rustles. It stands away from the body in folds of its own, and every needle hole shows.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8422,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "taffeta",
+   "print": "solid",
+   "colour": "#6a2f86",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ],
+   "slug": "taffeta-solid-6a2f86"
+  }
+ ],
+ "fp": "fae4067c"
+}

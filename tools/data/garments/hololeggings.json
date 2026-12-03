@@ -1,0 +1,117 @@
+{
+ "id": "hololeggings",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "180 cm of 150 cm wide",
+  "seam": 543.55272223675,
+  "thread": 93.3612269402415,
+  "sewMin": 29.527426290527195,
+  "cutMin": 43,
+  "level": "Beginner",
+  "weight": 244
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.6 cm wide: 66 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Holographic vinyl, solid colour",
+   "cid": "holo",
+   "colour": "#0d0d10",
+   "kind": "knit",
+   "weight": 270,
+   "stretch": 40,
+   "note": "Wet-look vinyl with a clear top film a few hundred nanometres thick. Light reflected from the top and the bottom of that film interferes, so highlights split into rainbow colours that shift as the cloth moves. It is sewn like any coated stretch cloth.",
+   "main": true,
+   "buy": 180,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9024,
+   "buyText": "180 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holo",
+   "print": "solid",
+   "colour": "#0d0d10",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "holo-solid-0d0d10"
+  }
+ ],
+ "fp": "712d0d88"
+}

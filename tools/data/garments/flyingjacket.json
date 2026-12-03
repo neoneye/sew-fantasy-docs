@@ -1,0 +1,241 @@
+{
+ "id": "flyingjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 15,
+  "steps": 13,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "2.18 m² of leather",
+  "seam": 1102.1103920586488,
+  "thread": 35.35909097764216,
+  "sewMin": 76.07294935847439,
+  "cutMin": 92,
+  "level": "Advanced",
+  "weight": 934
+ },
+ "notions": [
+  "3 × button, 2.3 cm across",
+  "Sewing thread: about 40 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 21800 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the side panels to the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the panels of the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press in the vent",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the welt pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the two halves of each sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the fur collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the fronts and line the jacket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hems",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front and lapel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front and lapel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Fur collar",
+   "cloth": 1
+  },
+  {
+   "name": "Pocket welt, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Suede, solid colour",
+   "cid": "suede",
+   "colour": "#6b4128",
+   "kind": "leather",
+   "weight": 420,
+   "stretch": 0,
+   "note": "The flesh side of a hide, buffed to a short, soft nap (or a microfibre cloth finished to look like it). The nap lies one way and is darker against it, so handling leaves light and dark patches, and every piece has to be cut the same way round.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 1.8435759563481555,
+   "area": 14181,
+   "buyText": "1.84 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "pocketWL",
+    "pocketWR"
+   ]
+  },
+  {
+   "text": "Shearling (sheepskin fleece), solid colour",
+   "cid": "shearling",
+   "colour": "#d9c6a2",
+   "kind": "leather",
+   "weight": 1300,
+   "stretch": 0,
+   "note": "A sheepskin tanned with its wool on, worn suede side out and wool side in, so that the wool shows only where it is turned back, at the collar, cuffs and edges. It is cut skin by skin, and the seams are lapped and sewn through or butted and covered with tape.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.3388359953621647,
+   "area": 2606,
+   "buyText": "0.34 m² of skin (about 4 sq ft), in skins with a clear area of at least 18 cm × 75 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "suede",
+   "print": "solid",
+   "colour": "#6b4128",
+   "ids": [
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "pocketWL",
+    "pocketWR"
+   ],
+   "slug": "suede-solid-6b4128"
+  },
+  {
+   "cloth": "shearling",
+   "print": "solid",
+   "colour": "#d9c6a2",
+   "ids": [
+    "collar"
+   ],
+   "slug": "shearling-solid-d9c6a2"
+  }
+ ],
+ "fp": "d4fa9ef"
+}

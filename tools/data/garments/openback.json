@@ -1,0 +1,158 @@
+{
+ "id": "openback",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 10,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "150 cm of 150 cm wide",
+  "seam": 970.2915988745729,
+  "thread": 140.13261628146017,
+  "sewMin": 55.351860225555555,
+  "cutMin": 48,
+  "level": "Intermediate",
+  "weight": 215
+ },
+ "notions": [
+  "1 × dark button, 1.2 cm across",
+  "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 4",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seam below the opening",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the back opening",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem the legs and the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Button and loop at the nape",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Matt coated stretch, solid colour",
+   "cid": "mattcoat",
+   "colour": "#1d1d1f",
+   "kind": "knit",
+   "weight": 290,
+   "stretch": 35,
+   "note": "A stretch knit with a thin, smooth, matt polyurethane film on its face. It has the broad, soft sheen of leather gloves and none of the glare of wet-look vinyl. Needle holes stay, so it is clipped, not pinned.",
+   "main": true,
+   "buy": 150,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7406,
+   "buyText": "150 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "backL",
+    "backR",
+    "gusset",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "mattcoat",
+   "print": "solid",
+   "colour": "#1d1d1f",
+   "ids": [
+    "front",
+    "backL",
+    "backR",
+    "gusset",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ],
+   "slug": "mattcoat-solid-1d1d1f"
+  }
+ ],
+ "fp": "bdf2d607"
+}

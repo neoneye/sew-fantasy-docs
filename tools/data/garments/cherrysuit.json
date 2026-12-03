@@ -1,0 +1,202 @@
+{
+ "id": "cherrysuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 9,
+  "machines": 5,
+  "cloths": 2,
+  "buy": "150 cm off the roll in 2 cloths",
+  "seam": 1674.065825947891,
+  "thread": 196.12917448674446,
+  "sewMin": 61.74458662481419,
+  "cutMin": 70,
+  "level": "Intermediate",
+  "weight": 107
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 413 cm (nine tenths of the 459 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Roll-hem the ruffles",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Gather the ruffles on to the leg openings",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Thread the drawstring",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Leg ruffle, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Leg ruffle, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Leg ruffle, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Leg ruffle, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Drawstring bow",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, cherries",
+   "cid": "tricot",
+   "colour": "#a8dcf3",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5414,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR",
+    "ruffleFL",
+    "ruffleFR",
+    "ruffleBL",
+    "ruffleBR"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#d81e2c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 195,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "bow"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "cherries",
+   "colour": "#a8dcf3",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR",
+    "ruffleFL",
+    "ruffleFR",
+    "ruffleBL",
+    "ruffleBR"
+   ],
+   "slug": "tricot-cherries-a8dcf3"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#d81e2c",
+   "ids": [
+    "bow"
+   ],
+   "slug": "tricot-solid-d81e2c"
+  }
+ ],
+ "fp": "ac42f1e8"
+}

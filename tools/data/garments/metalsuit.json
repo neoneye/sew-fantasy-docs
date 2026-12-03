@@ -1,0 +1,312 @@
+{
+ "id": "metalsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 10,
+  "machines": 5,
+  "cloths": 5,
+  "buy": "130 cm off the roll in 2 cloths, 3 small remnants",
+  "seam": 1569.3962969012555,
+  "thread": 174.43325685981912,
+  "sewMin": 72.67190091613236,
+  "cutMin": 90,
+  "level": "Advanced",
+  "weight": 93
+ },
+ "notions": [
+  "2 × press stud, 1 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 280 cm (nine tenths of the 311 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the parts of the back",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the straps to the yoke",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew on the sequin scrolls",
+   "machine": "Button press"
+  },
+  {
+   "name": "Set the studs",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Seat, left",
+   "cloth": 1
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Gold band, left",
+   "cloth": 2
+  },
+  {
+   "name": "Yoke, left",
+   "cloth": 1
+  },
+  {
+   "name": "Seat, right",
+   "cloth": 1
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gold band, right",
+   "cloth": 2
+  },
+  {
+   "name": "Yoke, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gold sequin scroll, left",
+   "cloth": 3
+  },
+  {
+   "name": "Gold sequin scroll, right",
+   "cloth": 4
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Pearl-finish tricot, solid colour",
+   "cid": "pearl",
+   "colour": "#e6e8ee",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 70,
+   "note": "Glossy swim tricot printed with a pearlescent coating: mica flakes coated in a thin oxide film, the same pigment as in car paint. The film makes the highlights shift between pale pink, green and blue.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2327,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "sideL",
+    "sideR",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Glossy tricot, zebra, grey",
+   "cid": "gloss",
+   "colour": "#dfe3ea",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1431,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "seatL",
+    "yokeL",
+    "seatR",
+    "yokeR",
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Foil-coated stretch, solid colour",
+   "cid": "foil",
+   "colour": "#d9ab3c",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 45,
+   "note": "A stretch knit with a thin metallic film bonded to its face (the \"wet look\"). Needle holes do not close again, so it cannot be unpicked or pinned.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 207,
+   "buyText": "A remnant at least 28 cm × 16 cm",
+   "ids": [
+    "bandL",
+    "bandR"
+   ]
+  },
+  {
+   "text": "Satin lycra, sequin scroll, left (placement print)",
+   "cid": "satinlycra",
+   "colour": "#f0b53a",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 70,
+   "note": "Warp-knitted nylon and elastane whose long, bright floats all lie one way on the face, so it has the broad, soft shine of satin and still stretches both ways.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 275,
+   "buyText": "A remnant at least 15 cm × 24 cm",
+   "ids": [
+    "scrollL"
+   ]
+  },
+  {
+   "text": "Satin lycra, sequin scroll, right (placement print)",
+   "cid": "satinlycra",
+   "colour": "#f0b53a",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 70,
+   "note": "Warp-knitted nylon and elastane whose long, bright floats all lie one way on the face, so it has the broad, soft shine of satin and still stretches both ways.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 275,
+   "buyText": "A remnant at least 15 cm × 24 cm",
+   "ids": [
+    "scrollR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "pearl",
+   "print": "solid",
+   "colour": "#e6e8ee",
+   "ids": [
+    "front",
+    "sideL",
+    "sideR",
+    "gusset"
+   ],
+   "slug": "pearl-solid-e6e8ee"
+  },
+  {
+   "cloth": "gloss",
+   "print": "zebragrey",
+   "colour": "#dfe3ea",
+   "ids": [
+    "seatL",
+    "yokeL",
+    "seatR",
+    "yokeR",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "gloss-zebragrey-dfe3ea"
+  },
+  {
+   "cloth": "foil",
+   "print": "solid",
+   "colour": "#d9ab3c",
+   "ids": [
+    "bandL",
+    "bandR"
+   ],
+   "slug": "foil-solid-d9ab3c"
+  },
+  {
+   "cloth": "satinlycra",
+   "print": "goldscroll",
+   "colour": "#f0b53a",
+   "ids": [
+    "scrollL"
+   ],
+   "slug": "satinlycra-goldscroll-f0b53a"
+  },
+  {
+   "cloth": "satinlycra",
+   "print": "goldscroll2",
+   "colour": "#f0b53a",
+   "ids": [
+    "scrollR"
+   ],
+   "slug": "satinlycra-goldscroll2-f0b53a"
+  }
+ ],
+ "fp": "ae33b2d9"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "chiffondress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "190 cm of 150 cm wide",
+  "seam": 2018.1676204364883,
+  "thread": 241.7485185678227,
+  "sewMin": 63.92722481508325,
+  "cutMin": 77,
+  "level": "Beginner",
+  "weight": 65
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 218 cm (nine tenths of the 242 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 250 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the flounce",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the flounce to the dress",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the strips of the ruffles into rings",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Hem the ruffles",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Gather the lower ruffle on to the lace",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the upper ruffle on at the neckline",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Elastic round the neckline",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Flounce, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Flounce, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Flounce, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Flounce, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke, front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke, back",
+   "cloth": 0
+  },
+  {
+   "name": "Lower ruffle, front",
+   "cloth": 0
+  },
+  {
+   "name": "Lower ruffle, back",
+   "cloth": 0
+  },
+  {
+   "name": "Upper ruffle, front",
+   "cloth": 0
+  },
+  {
+   "name": "Upper ruffle, back",
+   "cloth": 0
+  },
+  {
+   "name": "Heading of the neckline, front",
+   "cloth": 0
+  },
+  {
+   "name": "Heading of the neckline, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Chiffon (sheer), solid colour",
+   "cid": "chiffon",
+   "colour": "#111114",
+   "kind": "woven",
+   "weight": 40,
+   "stretch": 0,
+   "note": "A very thin plain weave of hard-twisted yarn, soft and slightly crinkled. One layer is see-through; gathered it looks nearly solid. It slips and frays, so it is cut between sheets of paper and sewn with a fine needle.",
+   "main": true,
+   "buy": 190,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 16197,
+   "buyText": "190 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "fl1",
+    "fl2",
+    "fl3",
+    "fl4",
+    "yoke1",
+    "yoke2",
+    "rufB1",
+    "rufB2",
+    "rufA1",
+    "rufA2",
+    "head1",
+    "head2"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "chiffon",
+   "print": "solid",
+   "colour": "#111114",
+   "ids": [
+    "front",
+    "back",
+    "fl1",
+    "fl2",
+    "fl3",
+    "fl4",
+    "yoke1",
+    "yoke2",
+    "rufB1",
+    "rufB2",
+    "rufA1",
+    "rufA2",
+    "head1",
+    "head2"
+   ],
+   "slug": "chiffon-solid-111114"
+  }
+ ],
+ "fp": "ecb28ece"
+}

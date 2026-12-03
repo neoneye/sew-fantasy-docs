@@ -1,0 +1,158 @@
+{
+ "id": "camocargo",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 934.5850952748244,
+  "thread": 127.7876495138738,
+  "sewMin": 47.06837228617412,
+  "cutMin": 62,
+  "level": "Beginner",
+  "weight": 397
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 93 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Iron-on interfacing for elastic waistband: about 500 cm²",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the cargo pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the drawstring",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cargo pocket, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cargo pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Drawstring end",
+   "cloth": 0
+  },
+  {
+   "name": "Drawstring end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Chino twill, camouflage",
+   "cid": "chino",
+   "colour": "#5d6b3f",
+   "kind": "woven",
+   "weight": 260,
+   "stretch": 0,
+   "note": "A fine, steep cotton twill, dyed after weaving.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 15271,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "cargoL",
+    "frontR",
+    "backR",
+    "cargoR",
+    "band",
+    "tieL",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "chino",
+   "print": "camo",
+   "colour": "#5d6b3f",
+   "ids": [
+    "frontL",
+    "backL",
+    "cargoL",
+    "frontR",
+    "backR",
+    "cargoR",
+    "band",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "chino-camo-5d6b3f"
+  }
+ ],
+ "fp": "5cb515db"
+}

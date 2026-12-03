@@ -1,0 +1,117 @@
+{
+ "id": "velvetleggings",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "170 cm of 150 cm wide",
+  "seam": 513.3079482899983,
+  "thread": 88.1910625566682,
+  "sewMin": 28.469770838345006,
+  "cutMin": 43,
+  "level": "Beginner",
+  "weight": 215
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 7.5 cm wide: 64 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crushed velvet, solid colour",
+   "cid": "crushedvelvet",
+   "colour": "#5b2a7a",
+   "kind": "knit",
+   "weight": 250,
+   "stretch": 45,
+   "note": "A stretch velvet whose pile was twisted and pressed every which way while wet, so it lies in irregular patches that catch the light differently. The pile goes no one way, so the pieces can be cut either way up.",
+   "main": true,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8583,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crushedvelvet",
+   "print": "solid",
+   "colour": "#5b2a7a",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "crushedvelvet-solid-5b2a7a"
+  }
+ ],
+ "fp": "e6431b9b"
+}

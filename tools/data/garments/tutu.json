@@ -1,0 +1,353 @@
+{
+ "id": "tutu",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 34,
+  "steps": 8,
+  "machines": 1,
+  "cloths": 3,
+  "buy": "390 cm off the roll in 3 cloths",
+  "seam": 2972.7253206324303,
+  "thread": 505.3633045075132,
+  "sewMin": 113.5161728603945,
+  "cutMin": 182,
+  "level": "Intermediate",
+  "weight": 244
+ },
+ "notions": [
+  "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 510 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the strips into rings",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the third tier on to the second",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the second tier on to the first",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather on the frills of the outer layer",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather on the frills of the underskirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the ends of the frills",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the waistband into a ring",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt and the underskirt to the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Elastic waistband, back",
+   "cloth": 1
+  },
+  {
+   "name": "Elastic waistband, front",
+   "cloth": 1
+  },
+  {
+   "name": "Underskirt, front",
+   "cloth": 2
+  },
+  {
+   "name": "Underskirt, back",
+   "cloth": 2
+  },
+  {
+   "name": "First tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "First tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Second tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Second tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Third tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Third tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 1, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 1, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 1, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 1, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 2, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 2, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 2, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 2, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 3, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 3, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 3, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 3, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 4, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 4, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 4, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 4, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 5, under the hem, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 5, under the hem, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 5, under the hem, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 5, under the hem, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 6, under the hem, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 6, under the hem, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 6, under the hem, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill 6, under the hem, back left",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Soft tulle, solid colour",
+   "cid": "softtulle",
+   "colour": "#b07a88",
+   "kind": "knit",
+   "weight": 40,
+   "stretch": 20,
+   "note": "A very fine warp-knitted net of nylon with six-sided holes too small to see. One layer is half see-through; gathered into many it looks solid, and pale along every edge where only one is left. It weighs next to nothing, holds a fold, and does not fray.",
+   "main": true,
+   "buy": 260,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 27177,
+   "buyText": "260 cm of 150 cm wide",
+   "ids": [
+    "one1",
+    "one2",
+    "two1",
+    "two2",
+    "three1",
+    "three2",
+    "frillA1",
+    "frillA2",
+    "frillA3",
+    "frillA4",
+    "frillB1",
+    "frillB2",
+    "frillB3",
+    "frillB4",
+    "frillC1",
+    "frillC2",
+    "frillC3",
+    "frillC4",
+    "frillD1",
+    "frillD2",
+    "frillD3",
+    "frillD4",
+    "frillE1",
+    "frillE2",
+    "frillE3",
+    "frillE4",
+    "frillF1",
+    "frillF2",
+    "frillF3",
+    "frillF4"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#b07a88",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 824,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "band2",
+    "band1"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#b07a88",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6419,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "slip1",
+    "slip2"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#b07a88",
+   "ids": [
+    "band2",
+    "band1"
+   ],
+   "slug": "jersey-solid-b07a88"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#b07a88",
+   "ids": [
+    "slip1",
+    "slip2"
+   ],
+   "slug": "tricot-solid-b07a88"
+  },
+  {
+   "cloth": "softtulle",
+   "print": "solid",
+   "colour": "#b07a88",
+   "ids": [
+    "one1",
+    "one2",
+    "two1",
+    "two2",
+    "three1",
+    "three2",
+    "frillA1",
+    "frillA2",
+    "frillA3",
+    "frillA4",
+    "frillB1",
+    "frillB2",
+    "frillB3",
+    "frillB4",
+    "frillC1",
+    "frillC2",
+    "frillC3",
+    "frillC4",
+    "frillD1",
+    "frillD2",
+    "frillD3",
+    "frillD4",
+    "frillE1",
+    "frillE2",
+    "frillE3",
+    "frillE4",
+    "frillF1",
+    "frillF2",
+    "frillF3",
+    "frillF4"
+   ],
+   "slug": "softtulle-solid-b07a88"
+  }
+ ],
+ "fp": "3d77014d"
+}

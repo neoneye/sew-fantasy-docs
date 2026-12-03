@@ -1,0 +1,196 @@
+{
+ "id": "velvetgown",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 9,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "260 cm off the roll in 2 cloths",
+  "seam": 855.5336694738434,
+  "thread": 135.03190133343864,
+  "sewMin": 49.02282311185346,
+  "cutMin": 89,
+  "level": "Intermediate",
+  "weight": 215
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 42 cm (nine tenths of the 46 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the yokes to the dress",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Centre back seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the flounce into a ring",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Gather the flounce on to the dress",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the flounce and the sleeves",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Front yoke",
+   "cloth": 1
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, left",
+   "cloth": 1
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, right",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Neck band",
+   "cloth": 0
+  },
+  {
+   "name": "Flounce, front",
+   "cloth": 1
+  },
+  {
+   "name": "Flounce, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Stretch velvet, solid colour",
+   "cid": "velvet",
+   "colour": "#0f0f11",
+   "kind": "knit",
+   "weight": 260,
+   "stretch": 45,
+   "note": "A knit with a short, dense pile of cut threads standing on its face. Seen from above the pile swallows the light; where the cloth turns away its sides show, so velvet is dark in the middle of a fold and bright along its edges. The pile leans one way, and every piece is cut with it leaning down. It is pressed from the back over a needle board, never from the face.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5574,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "neckBand"
+   ]
+  },
+  {
+   "text": "Fine net (sheer), plain sheer net",
+   "cid": "flocknet",
+   "colour": "#0f0f11",
+   "kind": "knit",
+   "weight": 45,
+   "stretch": 20,
+   "note": "A fine, soft net that is half see-through. Dots of velvety flock may be glued to it.",
+   "main": false,
+   "buy": 180,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 15542,
+   "buyText": "180 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeBL",
+    "yokeBR",
+    "capL",
+    "capR",
+    "flounce1",
+    "flounce2"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "velvet",
+   "print": "solid",
+   "colour": "#0f0f11",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "neckBand"
+   ],
+   "slug": "velvet-solid-0f0f11"
+  },
+  {
+   "cloth": "flocknet",
+   "print": "sheernet",
+   "colour": "#0f0f11",
+   "ids": [
+    "yokeF",
+    "yokeBL",
+    "yokeBR",
+    "capL",
+    "capR",
+    "flounce1",
+    "flounce2"
+   ],
+   "slug": "flocknet-sheernet-0f0f11"
+  }
+ ],
+ "fp": "284e726c"
+}

@@ -1,0 +1,211 @@
+{
+ "id": "tricolor",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "190 cm off the roll in 3 cloths",
+  "seam": 1653.230029301173,
+  "thread": 207.88528282679636,
+  "sewMin": 59.70945857527843,
+  "cutMin": 80,
+  "level": "Intermediate",
+  "weight": 75
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 178 cm (nine tenths of the 198 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elasticate and hem the panels of the top",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join top and bottom",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 1
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 1
+  },
+  {
+   "name": "Top front",
+   "cloth": 0
+  },
+  {
+   "name": "Top back",
+   "cloth": 0
+  },
+  {
+   "name": "Slanting panel",
+   "cloth": 2
+  },
+  {
+   "name": "Shoulder strap",
+   "cloth": 0
+  },
+  {
+   "name": "Waist band",
+   "cloth": 2
+  },
+  {
+   "name": "Side tie",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#27b9ea",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1632,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "topF",
+    "topB",
+    "strap"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#ff2f9c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1521,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "tie"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#ffe338",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 771,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "drape",
+    "wband"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#ff2f9c",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "tie"
+   ],
+   "slug": "tricot-solid-ff2f9c"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#27b9ea",
+   "ids": [
+    "topF",
+    "topB",
+    "strap"
+   ],
+   "slug": "tricot-solid-27b9ea"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#ffe338",
+   "ids": [
+    "drape",
+    "wband"
+   ],
+   "slug": "tricot-solid-ffe338"
+  }
+ ],
+ "fp": "d12aea55"
+}

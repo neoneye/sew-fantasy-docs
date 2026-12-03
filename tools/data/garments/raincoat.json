@@ -1,0 +1,181 @@
+{
+ "id": "raincoat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 10,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "370 cm off the roll in 2 cloths",
+  "seam": 1450.8246937305412,
+  "thread": 76.99298746609462,
+  "sewMin": 69.59169910370532,
+  "cutMin": 74,
+  "level": "Advanced",
+  "weight": 491
+ },
+ "notions": [
+  "6 × dark button, 1.6 cm across",
+  "1 × belt buckle, to take a belt 2.6 cm wide",
+  "Sewing thread: about 80 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the hood",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the front placket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Attach the trims",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hood",
+   "cloth": 0
+  },
+  {
+   "name": "Front placket",
+   "cloth": 0
+  },
+  {
+   "name": "Belt",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Clear PVC film, solid colour",
+   "cid": "clearpvc",
+   "colour": "#e9f0f4",
+   "kind": "woven",
+   "weight": 230,
+   "stretch": 0,
+   "note": "A transparent plastic film, not a woven cloth at all. It does not fray and cannot be pinned or unpicked: every needle hole stays. Rainwear in it is often welded and its edges bound in a dark tape.",
+   "main": true,
+   "buy": 250,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 20350,
+   "buyText": "250 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "hood",
+    "placket"
+   ]
+  },
+  {
+   "text": "Faux leather, solid colour",
+   "cid": "pu",
+   "colour": "#17171a",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 25,
+   "note": "A stretch knit coated with polyurethane and embossed with a leather grain. Like the foil cloth, every needle hole stays, so it is clipped, not pinned, and sewn with a longer stitch.",
+   "main": false,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 731,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "belt"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "clearpvc",
+   "print": "solid",
+   "colour": "#e9f0f4",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "hood",
+    "placket"
+   ],
+   "slug": "clearpvc-solid-e9f0f4"
+  },
+  {
+   "cloth": "pu",
+   "print": "solid",
+   "colour": "#17171a",
+   "ids": [
+    "belt"
+   ],
+   "slug": "pu-solid-17171a"
+  }
+ ],
+ "fp": "c7602291"
+}

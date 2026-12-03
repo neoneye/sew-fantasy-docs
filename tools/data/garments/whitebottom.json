@@ -1,0 +1,109 @@
+{
+ "id": "whitebottom",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 5,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "40 cm of 150 cm wide",
+  "seam": 710.9803521650927,
+  "thread": 87.45594498623936,
+  "sewMin": 29.057730071130415,
+  "cutMin": 30,
+  "level": "Beginner",
+  "weight": 28
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 171 cm (nine tenths of the 190 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crinkle swim cloth, solid colour",
+   "cid": "crinkle",
+   "colour": "#f5f5f2",
+   "kind": "knit",
+   "weight": 230,
+   "stretch": 90,
+   "note": "A knit with elastic yarns laid in at intervals. When it relaxes they pull the cloth up into small puckers, like seersucker. It stretches so far that one size fits a wide range of bodies.",
+   "main": true,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1215,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crinkle",
+   "print": "solid",
+   "colour": "#f5f5f2",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset"
+   ],
+   "slug": "crinkle-solid-f5f5f2"
+  }
+ ],
+ "fp": "9b01a53e"
+}

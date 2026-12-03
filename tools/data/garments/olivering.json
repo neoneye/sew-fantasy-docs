@@ -1,0 +1,158 @@
+{
+ "id": "olivering",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 1258.5946297771716,
+  "thread": 134.71318569744957,
+  "sewMin": 50.387322896878345,
+  "cutMin": 49,
+  "level": "Beginner",
+  "weight": 55
+ },
+ "notions": [
+  "2 × metal ring, 3.4 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 253 cm (nine tenths of the 281 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Hip tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hip tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back tie",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#6c7748",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2761,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#6c7748",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband"
+   ],
+   "slug": "gloss-solid-6c7748"
+  }
+ ],
+ "fp": "ad161561"
+}

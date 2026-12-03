@@ -1,0 +1,121 @@
+{
+ "id": "greytee",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 510.63301122543976,
+  "thread": 89.70700703292783,
+  "sewMin": 29.19074204339475,
+  "cutMin": 39,
+  "level": "Beginner",
+  "weight": 74
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the shirt and the sleeves",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, fine heather",
+   "cid": "jersey",
+   "colour": "#cdd1df",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4624,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "neckBand"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "heather",
+   "colour": "#cdd1df",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "neckBand"
+   ],
+   "slug": "jersey-heather-cdd1df"
+  }
+ ],
+ "fp": "82019392"
+}

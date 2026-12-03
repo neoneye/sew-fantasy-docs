@@ -1,0 +1,189 @@
+{
+ "id": "halterdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "360 cm off the roll in 2 cloths",
+  "seam": 1980.465688372307,
+  "thread": 101.44767280489978,
+  "sewMin": 64.29869722963703,
+  "cutMin": 87,
+  "level": "Intermediate",
+  "weight": 353
+ },
+ "notions": [
+  "Side zip: one zip about 29 cm long",
+  "Iron-on interfacing for eyelet band, skirt, front, eyelet band, skirt, back, eyelet band, hem, front, eyelet band, hem, back: about 1300 cm²",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Waist seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side seam with the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the eyelet trim and neck band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Stitch the eyelet bands on to the skirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the top of the bib",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bib front",
+   "cloth": 0
+  },
+  {
+   "name": "Back bodice",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Eyelet trim and neck band, left",
+   "cloth": 1
+  },
+  {
+   "name": "Eyelet trim and neck band, right",
+   "cloth": 1
+  },
+  {
+   "name": "Eyelet trim, back",
+   "cloth": 1
+  },
+  {
+   "name": "Eyelet band, skirt, front",
+   "cloth": 1
+  },
+  {
+   "name": "Eyelet band, skirt, back",
+   "cloth": 1
+  },
+  {
+   "name": "Eyelet band, hem, front",
+   "cloth": 1
+  },
+  {
+   "name": "Eyelet band, hem, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Linen, solid colour",
+   "cid": "linen",
+   "colour": "#f3f0e8",
+   "kind": "woven",
+   "weight": 180,
+   "stretch": 0,
+   "note": "Plain weave of flax; the uneven yarn shows as slubs.",
+   "main": true,
+   "buy": 220,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 16319,
+   "buyText": "220 cm of 150 cm wide",
+   "ids": [
+    "bib",
+    "bodB",
+    "skF",
+    "skB"
+   ]
+  },
+  {
+   "text": "Linen, eyelet (broderie anglaise)",
+   "cid": "linen",
+   "colour": "#f3f0e8",
+   "kind": "woven",
+   "weight": 180,
+   "stretch": 0,
+   "note": "Plain weave of flax; the uneven yarn shows as slubs.",
+   "main": false,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3293,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "trimL",
+    "trimR",
+    "trimB",
+    "bandAF",
+    "bandAB",
+    "bandHF",
+    "bandHB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "linen",
+   "print": "solid",
+   "colour": "#f3f0e8",
+   "ids": [
+    "bib",
+    "bodB",
+    "skF",
+    "skB"
+   ],
+   "slug": "linen-solid-f3f0e8"
+  },
+  {
+   "cloth": "linen",
+   "print": "eyelet",
+   "colour": "#f3f0e8",
+   "ids": [
+    "trimL",
+    "trimR",
+    "trimB",
+    "bandAF",
+    "bandAB",
+    "bandHF",
+    "bandHB"
+   ],
+   "slug": "linen-eyelet-f3f0e8"
+  }
+ ],
+ "fp": "50c11bc5"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "bluewrap",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 1533.061054100093,
+  "thread": 185.78103597152773,
+  "sewMin": 52.70057070545117,
+  "cutMin": 43,
+  "level": "Beginner",
+  "weight": 50
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 237 cm (nine tenths of the 264 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 190 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elasticate and hem the crossing halves",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the straps and join top to bottom",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Crossing half, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cross-back strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Crossing half, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cross-back strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#1c36e2",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2621,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "bodL",
+    "strapL",
+    "bodR",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#1c36e2",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "bodL",
+    "strapL",
+    "bodR",
+    "strapR"
+   ],
+   "slug": "tricot-solid-1c36e2"
+  }
+ ],
+ "fp": "b2f6f2c5"
+}

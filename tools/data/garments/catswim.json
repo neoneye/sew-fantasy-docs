@@ -1,0 +1,168 @@
+{
+ "id": "catswim",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "180 cm off the roll in 2 cloths, 1 small remnant",
+  "seam": 1159.3908858989926,
+  "thread": 142.49865847301584,
+  "sewMin": 41.53304824782559,
+  "cutMin": 51,
+  "level": "Beginner",
+  "weight": 77
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 258 cm (nine tenths of the 286 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 3",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 1
+  },
+  {
+   "name": "Back",
+   "cloth": 2
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#1f2f5c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 150,
+   "buyText": "A remnant at least 13 cm × 21 cm",
+   "ids": [
+    "gusset"
+   ]
+  },
+  {
+   "text": "Swim tricot, two cats (placement print)",
+   "cid": "tricot",
+   "colour": "#1f2f5c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1834,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front"
+   ]
+  },
+  {
+   "text": "Swim tricot, two curled cats (placement print)",
+   "cid": "tricot",
+   "colour": "#1f2f5c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2050,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "back"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "yincats",
+   "colour": "#1f2f5c",
+   "ids": [
+    "front"
+   ],
+   "slug": "tricot-yincats-1f2f5c"
+  },
+  {
+   "cloth": "tricot",
+   "print": "yincats2",
+   "colour": "#1f2f5c",
+   "ids": [
+    "back"
+   ],
+   "slug": "tricot-yincats2-1f2f5c"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#1f2f5c",
+   "ids": [
+    "gusset"
+   ],
+   "slug": "tricot-solid-1f2f5c"
+  }
+ ],
+ "fp": "baf54cb9"
+}

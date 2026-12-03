@@ -1,0 +1,111 @@
+{
+ "id": "pinkskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "50 cm of 150 cm wide",
+  "seam": 644.024968969385,
+  "thread": 114.32932588086715,
+  "sewMin": 28.55322695384755,
+  "cutMin": 35,
+  "level": "Beginner",
+  "weight": 75
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 120 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Iridescent foil, solid colour",
+   "cid": "holofoil",
+   "colour": "#e58ac0",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 45,
+   "note": "Foil-coated stretch cloth with an interference film over the metal layer, so the colour shifts between pink, violet and gold with the angle of the light.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3429,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holofoil",
+   "print": "solid",
+   "colour": "#e58ac0",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ],
+   "slug": "holofoil-solid-e58ac0"
+  }
+ ],
+ "fp": "921349f9"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "bouclesuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 14,
+  "machines": 5,
+  "cloths": 1,
+  "buy": "180 cm of 150 cm wide",
+  "seam": 1344.7679184407218,
+  "thread": 145.71822432114539,
+  "sewMin": 74.19429404151468,
+  "cutMin": 62,
+  "level": "Advanced",
+  "weight": 592
+ },
+ "notions": [
+  "4 × metal button or ornament, 1.9 cm across",
+  "Elastic: step 14 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Iron-on interfacing for front placket: about 200 cm²",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the neckline",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the jacket and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the front placket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Jacket front",
+   "cloth": 0
+  },
+  {
+   "name": "Jacket back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front placket",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Bouclé tweed, multicoloured tweed flecks",
+   "cid": "boucle",
+   "colour": "#e3a1b4",
+   "kind": "woven",
+   "weight": 380,
+   "stretch": 3,
+   "note": "A loose plain weave of fancy yarns spun with little loops, often in several colours. It is soft and springy, frays readily, and is quilted to its silk lining in vertical rows so that it keeps its shape; the edges are finished with braid instead of being turned in.",
+   "main": true,
+   "buy": 180,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 15582,
+   "buyText": "180 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "placket",
+    "skirtYokeF",
+    "skirtYokeB",
+    "skirtSkF",
+    "skirtSkB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "boucle",
+   "print": "tweedmix",
+   "colour": "#e3a1b4",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "placket",
+    "skirtYokeF",
+    "skirtYokeB",
+    "skirtSkF",
+    "skirtSkB"
+   ],
+   "slug": "boucle-tweedmix-e3a1b4"
+  }
+ ],
+ "fp": "d4dafe6"
+}

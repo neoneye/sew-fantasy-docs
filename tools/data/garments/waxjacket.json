@@ -1,0 +1,242 @@
+{
+ "id": "waxjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 15,
+  "steps": 13,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "240 cm off the roll in 2 cloths",
+  "seam": 1135.658237692812,
+  "thread": 37.79843065539873,
+  "sewMin": 81.02253573983208,
+  "cutMin": 92,
+  "level": "Advanced",
+  "weight": 561
+ },
+ "notions": [
+  "4 × button, 2.3 cm across",
+  "Iron-on interfacing for corduroy collar: about 900 cm²",
+  "Sewing thread: about 40 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 22500 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the side panels to the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the panels of the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press in the vent",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the welt pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the two halves of each sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the corduroy collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the fronts and line the jacket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hems",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front and lapel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front and lapel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Corduroy collar",
+   "cloth": 1
+  },
+  {
+   "name": "Pocket welt, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Waxed cotton, solid colour",
+   "cid": "waxcotton",
+   "colour": "#4a4a2e",
+   "kind": "woven",
+   "weight": 320,
+   "stretch": 0,
+   "note": "A close cotton twill soaked in paraffin wax, so it keeps out rain and wind. It is stiff and a little greasy, darker and shinier where it is creased, and is rewaxed every year or two.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 14772,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "pocketWL",
+    "pocketWR"
+   ]
+  },
+  {
+   "text": "Corduroy, solid colour",
+   "cid": "corduroy",
+   "colour": "#5a3a22",
+   "kind": "woven",
+   "weight": 320,
+   "stretch": 3,
+   "note": "A cotton velvet whose pile is cut in rows along the cloth, the wales, with the bare ground showing between them. The pile leans one way, so every piece is cut with its top towards the same end of the cloth.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2761,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "waxcotton",
+   "print": "solid",
+   "colour": "#4a4a2e",
+   "ids": [
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "pocketWL",
+    "pocketWR"
+   ],
+   "slug": "waxcotton-solid-4a4a2e"
+  },
+  {
+   "cloth": "corduroy",
+   "print": "solid",
+   "colour": "#5a3a22",
+   "ids": [
+    "collar"
+   ],
+   "slug": "corduroy-solid-5a3a22"
+  }
+ ],
+ "fp": "8210449f"
+}

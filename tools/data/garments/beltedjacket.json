@@ -1,0 +1,208 @@
+{
+ "id": "beltedjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 11,
+  "machines": 1,
+  "cloths": 1,
+  "buy": "2.41 m² of skin (about 26 sq ft), in skins with a clear area of at least 36 cm × 125 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 2004.5894123752537,
+  "thread": 56.12850354650711,
+  "sewMin": 92.55792562823541,
+  "cutMin": 82,
+  "level": "Advanced",
+  "weight": 965
+ },
+ "notions": [
+  "Front zip: one zip about 59 cm long",
+  "Wrist zip, left: one zip about 12 cm long",
+  "Wrist zip, right: one zip about 12 cm long",
+  "1 × belt buckle, to take a belt 4.8 cm wide",
+  "5 × metal ring, 0.8 cm across",
+  "Sewing thread: about 60 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 2400 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the slanting pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the zips into the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the halves of the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the loops and thread the belt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, right",
+   "cloth": 0
+  },
+  {
+   "name": "Belt",
+   "cloth": 0
+  },
+  {
+   "name": "Belt end with holes",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Smooth nappa leather, solid colour",
+   "cid": "nappa",
+   "colour": "#46413e",
+   "kind": "leather",
+   "weight": 520,
+   "stretch": 0,
+   "note": "A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 2.411561158850951,
+   "area": 18550,
+   "buyText": "2.41 m² of skin (about 26 sq ft), in skins with a clear area of at least 36 cm × 125 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar",
+    "pocketWL",
+    "pocketWR",
+    "belt",
+    "beltEnd",
+    "loop1",
+    "loop2",
+    "loop3"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "nappa",
+   "print": "solid",
+   "colour": "#46413e",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar",
+    "pocketWL",
+    "pocketWR",
+    "belt",
+    "beltEnd",
+    "loop1",
+    "loop2",
+    "loop3"
+   ],
+   "slug": "nappa-solid-46413e"
+  }
+ ],
+ "fp": "b85f561c"
+}

@@ -28,4 +28,4 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 
 Opaque tights in a fine stretch knit with a metallic yarn running through it, so they glitter in tiny points.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lurextights)
+[Its page](../garment/lurextights.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lurextights)

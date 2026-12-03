@@ -1,0 +1,138 @@
+{
+ "id": "leatherpants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "1.50 m² of skin (about 17 sq ft), in skins with a clear area of at least 43 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 920.5851921382362,
+  "thread": 27.276385379870607,
+  "sewMin": 53.37676338019126,
+  "cutMin": 46,
+  "level": "Intermediate",
+  "weight": 599
+ },
+ "notions": [
+  "Fly zip: one zip about 12 cm long",
+  "1 × dark button, 1.5 cm across",
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Seat seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the zip into the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front rise below the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonhole in the waistband",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the button",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Smooth nappa leather, solid colour",
+   "cid": "nappa",
+   "colour": "#701a2b",
+   "kind": "leather",
+   "weight": 520,
+   "stretch": 0,
+   "note": "A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 1.4968533534507313,
+   "area": 11514,
+   "buyText": "1.50 m² of skin (about 17 sq ft), in skins with a clear area of at least 43 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "nappa",
+   "print": "solid",
+   "colour": "#701a2b",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "nappa-solid-701a2b"
+  }
+ ],
+ "fp": "b652c5b3"
+}

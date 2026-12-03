@@ -1,0 +1,158 @@
+{
+ "id": "cutdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 5,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 605.7779016953843,
+  "thread": 77.30221446218357,
+  "sewMin": 37.39432106645138,
+  "cutMin": 57,
+  "level": "Beginner",
+  "weight": 148
+ },
+ "notions": [
+  "1 × metal ring, 1.6 cm across",
+  "Elastic: step 3 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 80 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Right side seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Left side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind every cut edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the strap, the band and the string",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Band over the opening",
+   "cloth": 0
+  },
+  {
+   "name": "Waist string",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, waist opening, front",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, waist opening, back",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, armhole, front",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, armhole, back",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, top, front",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, top, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Matt coated stretch, solid colour",
+   "cid": "mattcoat",
+   "colour": "#c00f1c",
+   "kind": "knit",
+   "weight": 290,
+   "stretch": 35,
+   "note": "A stretch knit with a thin, smooth, matt polyurethane film on its face. It has the broad, soft sheen of leather gloves and none of the glare of wet-look vinyl. Needle holes stay, so it is clipped, not pinned.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5090,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strap",
+    "bar",
+    "string",
+    "bindCF",
+    "bindCB",
+    "bindAF",
+    "bindAB",
+    "bindTF",
+    "bindTB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "mattcoat",
+   "print": "solid",
+   "colour": "#c00f1c",
+   "ids": [
+    "front",
+    "back",
+    "strap",
+    "bar",
+    "string",
+    "bindCF",
+    "bindCB",
+    "bindAF",
+    "bindAB",
+    "bindTF",
+    "bindTB"
+   ],
+   "slug": "mattcoat-solid-c00f1c"
+  }
+ ],
+ "fp": "30ad635d"
+}

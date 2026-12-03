@@ -1,0 +1,158 @@
+{
+ "id": "ladderhalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 5,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "110 cm off the roll in 2 cloths",
+  "seam": 827.7336087719881,
+  "thread": 101.34397164252759,
+  "sewMin": 31.955630674825137,
+  "cutMin": 55,
+  "level": "Beginner",
+  "weight": 38
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 149 cm (nine tenths of the 166 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Set in the mesh strip",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to the edges",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Mesh strip",
+   "cloth": 1
+  },
+  {
+   "name": "Back band",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f6f6f3",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1835,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "tieL",
+    "tieR"
+   ]
+  },
+  {
+   "text": "Swim tricot, open mesh",
+   "cid": "tricot",
+   "colour": "#f6f6f3",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 160,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "mesh"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f6f6f3",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "tricot-solid-f6f6f3"
+  },
+  {
+   "cloth": "tricot",
+   "print": "mesh",
+   "colour": "#f6f6f3",
+   "ids": [
+    "mesh"
+   ],
+   "slug": "tricot-mesh-f6f6f3"
+  }
+ ],
+ "fp": "43c304d"
+}

@@ -1,0 +1,271 @@
+{
+ "id": "zipsilver",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 22,
+  "steps": 8,
+  "machines": 5,
+  "cloths": 2,
+  "buy": "80 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1013.2689015168504,
+  "thread": 106.08819779315921,
+  "sewMin": 59.2531833651627,
+  "cutMin": 93,
+  "level": "Intermediate",
+  "weight": 111
+ },
+ "notions": [
+  "Front zip: one zip about 40 cm long",
+  "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam below the zip",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Topstitch the zip facing",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind every edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Zip tape, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front leg left",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, back leg left",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front armhole left",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, back armhole left",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front leg right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, back leg right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front armhole right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, back armhole right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front neck left",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front neck right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, back neck",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, strap left 1",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, strap left 2",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, strap right 1",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, strap right 2",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Pearl-foil lycra, solid colour",
+   "cid": "champfoil",
+   "colour": "#e8e0d4",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Swim tricot with a print of tiny pearlescent foil dots. The dots are pale gold seen square on and turn bluish at a slant, so the same suit is champagne in the light and lilac-grey in the shade.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5529,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "back",
+    "frontL",
+    "frontR",
+    "gusset",
+    "strapL",
+    "strapR",
+    "bindLFL",
+    "bindLBL",
+    "bindAFL",
+    "bindABL",
+    "bindLFR",
+    "bindLBR",
+    "bindAFR",
+    "bindABR",
+    "bindNFL",
+    "bindNFR",
+    "bindNB",
+    "bindSL1",
+    "bindSL2",
+    "bindSR1",
+    "bindSR2"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 33,
+   "buyText": "A remnant at least 3.7 cm × 13 cm",
+   "ids": [
+    "zipR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "champfoil",
+   "print": "solid",
+   "colour": "#e8e0d4",
+   "ids": [
+    "back",
+    "frontL",
+    "frontR",
+    "gusset",
+    "strapL",
+    "strapR",
+    "bindLFL",
+    "bindLBL",
+    "bindAFL",
+    "bindABL",
+    "bindLFR",
+    "bindLBR",
+    "bindAFR",
+    "bindABR",
+    "bindNFL",
+    "bindNFR",
+    "bindNB",
+    "bindSL1",
+    "bindSL2",
+    "bindSR1",
+    "bindSR2"
+   ],
+   "slug": "champfoil-solid-e8e0d4"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "zipR"
+   ],
+   "slug": "tricot-solid-141416"
+  }
+ ],
+ "fp": "16f12372"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "seamtee",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 555.8509347046419,
+  "thread": 44.036283272103745,
+  "sewMin": 30.421602426833456,
+  "cutMin": 53,
+  "level": "Intermediate",
+  "weight": 57
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 3",
+  "Sewing thread: about 50 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Join the panels, seams outside",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front side panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front centre panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front centre panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back centre panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back centre panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#9aa76b",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3548,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontRo",
+    "frontRi",
+    "frontLo",
+    "frontLi",
+    "backLo",
+    "backLi",
+    "backRo",
+    "backRi",
+    "sleeveL",
+    "sleeveR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#9aa76b",
+   "ids": [
+    "frontRo",
+    "frontRi",
+    "frontLo",
+    "frontLi",
+    "backLo",
+    "backLi",
+    "backRo",
+    "backRi",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "jersey-solid-9aa76b"
+  }
+ ],
+ "fp": "7ad84b3c"
+}

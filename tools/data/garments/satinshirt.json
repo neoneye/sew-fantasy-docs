@@ -1,0 +1,229 @@
+{
+ "id": "satinshirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 9,
+  "machines": 2,
+  "cloths": 4,
+  "buy": "290 cm off the roll in 4 cloths",
+  "seam": 800.4381433566452,
+  "thread": 39.41898303426314,
+  "sewMin": 40.29083916823549,
+  "cutMin": 94,
+  "level": "Advanced",
+  "weight": 93
+ },
+ "notions": [
+  "Front zip: one zip about 58 cm long",
+  "Narrow elastic, 6 to 10 mm wide: about 68 cm (nine tenths of the 76 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
+  "Iron-on interfacing for mandarin collar, cuff, left, cuff, right: about 200 cm²",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the sleeves into the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the shirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 2
+  },
+  {
+   "name": "Back",
+   "cloth": 3
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Mandarin collar",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy satin, dense painted flowers",
+   "cid": "silksatin",
+   "colour": "#a2d8b2",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 8,
+   "note": "A close satin of fine, bright filament with a little elastane: its long floats all lie one way and throw back light like a still pool, in broad soft streaks.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 595,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "collar",
+    "cuffL",
+    "cuffR"
+   ]
+  },
+  {
+   "text": "Stretch mesh (sheer), painted flower sprays",
+   "cid": "tulle",
+   "colour": "#a2d8b2",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2872,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "sleeveL",
+    "sleeveR"
+   ]
+  },
+  {
+   "text": "Glossy satin, flower borders, shirt front (placement print)",
+   "cid": "silksatin",
+   "colour": "#a2d8b2",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 8,
+   "note": "A close satin of fine, bright filament with a little elastane: its long floats all lie one way and throw back light like a still pool, in broad soft streaks.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2622,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front"
+   ]
+  },
+  {
+   "text": "Glossy satin, flower borders, shirt back (placement print)",
+   "cid": "silksatin",
+   "colour": "#a2d8b2",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 8,
+   "note": "A close satin of fine, bright filament with a little elastane: its long floats all lie one way and throw back light like a still pool, in broad soft streaks.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2602,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "back"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "silksatin",
+   "print": "mintfront",
+   "colour": "#a2d8b2",
+   "ids": [
+    "front"
+   ],
+   "slug": "silksatin-mintfront-a2d8b2"
+  },
+  {
+   "cloth": "silksatin",
+   "print": "mintback",
+   "colour": "#a2d8b2",
+   "ids": [
+    "back"
+   ],
+   "slug": "silksatin-mintback-a2d8b2"
+  },
+  {
+   "cloth": "tulle",
+   "print": "mintspray",
+   "colour": "#a2d8b2",
+   "ids": [
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "tulle-mintspray-a2d8b2"
+  },
+  {
+   "cloth": "silksatin",
+   "print": "mintdense",
+   "colour": "#a2d8b2",
+   "ids": [
+    "collar",
+    "cuffL",
+    "cuffR"
+   ],
+   "slug": "silksatin-mintdense-a2d8b2"
+  }
+ ],
+ "fp": "3b00d809"
+}

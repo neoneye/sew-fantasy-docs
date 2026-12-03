@@ -1,0 +1,203 @@
+{
+ "id": "pointelletop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "170 cm off the roll in 2 cloths",
+  "seam": 477.5628874268587,
+  "thread": 85.69288950503969,
+  "sewMin": 57.76427340634237,
+  "cutMin": 77,
+  "level": "Beginner",
+  "weight": 154
+ },
+ "notions": [
+  "7 × button, 1 cm across",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the frilled edges",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Tape the front edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Frilled edge of the hem, front",
+   "cloth": 1
+  },
+  {
+   "name": "Frilled edge of the hem, back",
+   "cloth": 1
+  },
+  {
+   "name": "Frilled edge of the sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Frilled edge of the sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Frilled edge of the neck, left",
+   "cloth": 1
+  },
+  {
+   "name": "Frilled edge of the neck, right",
+   "cloth": 1
+  },
+  {
+   "name": "Frilled edge of the neck, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Pointelle knit, pointelle holes",
+   "cid": "pointelleknit",
+   "colour": "#17171a",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 70,
+   "note": "A knit with rows of holes, made by passing a loop to its neighbour so that its place stays empty. It stretches a great deal, and an edge is bound or finished with a strip of plain knit.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5603,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "capL",
+    "capR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#17171a",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 732,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "edgeF",
+    "edgeB",
+    "edgeWL",
+    "edgeWR",
+    "edgeNL",
+    "edgeNR",
+    "edgeNB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "pointelleknit",
+   "print": "pointelle",
+   "colour": "#17171a",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "capL",
+    "capR"
+   ],
+   "slug": "pointelleknit-pointelle-17171a"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#17171a",
+   "ids": [
+    "edgeF",
+    "edgeB",
+    "edgeWL",
+    "edgeWR",
+    "edgeNL",
+    "edgeNR",
+    "edgeNB"
+   ],
+   "slug": "ribknit-solid-17171a"
+  }
+ ],
+ "fp": "18f2ab5a"
+}

@@ -1,0 +1,303 @@
+{
+ "id": "meshlace",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 13,
+  "steps": 10,
+  "machines": 4,
+  "cloths": 5,
+  "buy": "340 cm off the roll in 5 cloths",
+  "seam": 725.1769429053559,
+  "thread": 103.28961396433218,
+  "sewMin": 70.16744240391165,
+  "cutMin": 127,
+  "level": "Advanced",
+  "weight": 159
+ },
+ "notions": [
+  "12 × metal ring, 0.8 cm across",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 4",
+  "Iron-on interfacing for lace band at the waist: about 300 cm²",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam below the opening",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind every edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join the vinyl top to the mesh",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the lace band",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the eyelets and lace the front",
+   "machine": "Button press"
+  },
+  {
+   "name": "Sew on the hanging panels",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left, mesh",
+   "cloth": 0
+  },
+  {
+   "name": "Front, left, vinyl top",
+   "cloth": 1
+  },
+  {
+   "name": "Front, right, mesh",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right, vinyl top",
+   "cloth": 1
+  },
+  {
+   "name": "Back, mesh",
+   "cloth": 0
+  },
+  {
+   "name": "Back, vinyl top",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Lace band at the waist",
+   "cloth": 2
+  },
+  {
+   "name": "Lace through the eyelets",
+   "cloth": 3
+  },
+  {
+   "name": "Lace through the eyelets",
+   "cloth": 3
+  },
+  {
+   "name": "Front panel",
+   "cloth": 4
+  },
+  {
+   "name": "Back panel",
+   "cloth": 4
+  },
+  {
+   "name": "Lace down the front panel",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Stretch mesh (sheer), solid colour",
+   "cid": "tulle",
+   "colour": "#0a0a0c",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1717,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Wet-look vinyl, solid colour",
+   "cid": "vinyl",
+   "colour": "#0e0e10",
+   "kind": "knit",
+   "weight": 260,
+   "stretch": 40,
+   "note": "A stretch knit with a thick, mirror-smooth polyurethane or PVC coating, made to look like latex. Real latex garments are not sewn at all: the sheet is cut and the seams are glued.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2407,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "frontLTop",
+    "frontRTop",
+    "backTop"
+   ]
+  },
+  {
+   "text": "Satin, guipure flowers",
+   "cid": "satin",
+   "colour": "#0d0d0f",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2006,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "laceBand",
+    "panelLace"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#0c0c0e",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 205,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "laceA",
+    "laceB"
+   ]
+  },
+  {
+   "text": "Stretch mesh (sheer), solid colour",
+   "cid": "tulle",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7288,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "panelF",
+    "panelB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tulle",
+   "print": "solid",
+   "colour": "#0a0a0c",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset"
+   ],
+   "slug": "tulle-solid-0a0a0c"
+  },
+  {
+   "cloth": "vinyl",
+   "print": "solid",
+   "colour": "#0e0e10",
+   "ids": [
+    "frontLTop",
+    "frontRTop",
+    "backTop"
+   ],
+   "slug": "vinyl-solid-0e0e10"
+  },
+  {
+   "cloth": "satin",
+   "print": "guipure",
+   "colour": "#0d0d0f",
+   "ids": [
+    "laceBand",
+    "panelLace"
+   ],
+   "slug": "satin-guipure-0d0d0f"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#0c0c0e",
+   "ids": [
+    "laceA",
+    "laceB"
+   ],
+   "slug": "satin-solid-0c0c0e"
+  },
+  {
+   "cloth": "tulle",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "panelF",
+    "panelB"
+   ],
+   "slug": "tulle-solid-141416"
+  }
+ ],
+ "fp": "a280645a"
+}

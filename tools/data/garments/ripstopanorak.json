@@ -1,0 +1,129 @@
+{
+ "id": "ripstopanorak",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 8,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "140 cm of 150 cm wide",
+  "seam": 967.7781336346709,
+  "thread": 46.91954707295939,
+  "sewMin": 41.750853812073984,
+  "cutMin": 47,
+  "level": "Intermediate",
+  "weight": 101
+ },
+ "notions": [
+  "Front zip: one zip about 63 cm long",
+  "Sewing thread: about 50 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the hood",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hood",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Ripstop nylon, solid colour",
+   "cid": "ripstop",
+   "colour": "#1f7f88",
+   "kind": "woven",
+   "weight": 70,
+   "stretch": 0,
+   "note": "A thin, close nylon with a thicker thread woven in every few millimetres both ways, so that a tear stops at the next one. It is coated to keep the rain out, and its seams are taped inside.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 14415,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "hood"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "ripstop",
+   "print": "solid",
+   "colour": "#1f7f88",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "hood"
+   ],
+   "slug": "ripstop-solid-1f7f88"
+  }
+ ],
+ "fp": "8a08d75d"
+}

@@ -1,0 +1,219 @@
+{
+ "id": "cabledress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 8,
+  "machines": 2,
+  "cloths": 3,
+  "buy": "220 cm off the roll in 3 cloths",
+  "seam": 823.2056135638827,
+  "thread": 142.3596745359626,
+  "sewMin": 44.20626453445411,
+  "cutMin": 96,
+  "level": "Intermediate",
+  "weight": 521
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 1",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link on the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the ribbed waist",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the skirt on to the waist",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the roll collar",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, right",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed waist, front",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed waist, back",
+   "cloth": 1
+  },
+  {
+   "name": "Skirt, front",
+   "cloth": 2
+  },
+  {
+   "name": "Skirt, back",
+   "cloth": 2
+  },
+  {
+   "name": "Roll collar",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cable knit, solid colour",
+   "cid": "cableknit",
+   "colour": "#b3cff0",
+   "kind": "knit",
+   "weight": 480,
+   "stretch": 45,
+   "note": "A wool-mix knit with ropes of stocking stitch, made by crossing one half of each over the other every few rows, between sunk columns of purl. It is knitted to shape or cut from knitted panels.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5556,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#b3cff0",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2141,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "waistF",
+    "waistB",
+    "collar"
+   ]
+  },
+  {
+   "text": "Fine wool knit, solid colour",
+   "cid": "lambswool",
+   "colour": "#b3cff0",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 35,
+   "note": "A fine stocking stitch in soft, slightly felted wool.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5484,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "skirt1",
+    "skirt2"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "cableknit",
+   "print": "solid",
+   "colour": "#b3cff0",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR"
+   ],
+   "slug": "cableknit-solid-b3cff0"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#b3cff0",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "waistF",
+    "waistB",
+    "collar"
+   ],
+   "slug": "ribknit-solid-b3cff0"
+  },
+  {
+   "cloth": "lambswool",
+   "print": "solid",
+   "colour": "#b3cff0",
+   "ids": [
+    "skirt1",
+    "skirt2"
+   ],
+   "slug": "lambswool-solid-b3cff0"
+  }
+ ],
+ "fp": "e44b110a"
+}

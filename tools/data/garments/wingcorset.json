@@ -1,0 +1,300 @@
+{
+ "id": "wingcorset",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 23,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "290 cm off the roll in 3 cloths",
+  "seam": 2088.357641293314,
+  "thread": 68.02401395621277,
+  "sewMin": 123.12100371013888,
+  "cutMin": 128,
+  "level": "Intermediate",
+  "weight": 252
+ },
+ "notions": [
+  "Front zip: one zip about 37 cm long",
+  "26 × metal ring, 0.7 cm across",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the panels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Stitch the bone channels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Wire and bind the wings",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the wings to the corset and the straps",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind the top and the bottom",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the eyelets",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Lace up the back",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Centre front panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Centre front panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Upper hip wing, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper hip wing, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lower hip wing, left",
+   "cloth": 0
+  },
+  {
+   "name": "Lower hip wing, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 2
+  },
+  {
+   "name": "Outer shoulder wing, left",
+   "cloth": 0
+  },
+  {
+   "name": "Inner shoulder wing, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 2
+  },
+  {
+   "name": "Outer shoulder wing, right",
+   "cloth": 0
+  },
+  {
+   "name": "Inner shoulder wing, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace bow",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crinkled holographic foil, solid colour",
+   "cid": "rainbowfoil",
+   "colour": "#e2e7ee",
+   "kind": "knit",
+   "weight": 230,
+   "stretch": 30,
+   "note": "A silver film embossed with lines too fine to see, bonded to a firm backing. The lines split light into its colours, and every crease turns the film a little, so it breaks up into patches of pink, yellow, green and blue. It creases for good, and every needle hole stays.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9786,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "p0L",
+    "p1L",
+    "p2L",
+    "p3L",
+    "p4L",
+    "p0R",
+    "p1R",
+    "p2R",
+    "p3R",
+    "p4R",
+    "wingAL",
+    "wingAR",
+    "wingBL",
+    "wingBR",
+    "leafAL",
+    "leafBL",
+    "leafAR",
+    "leafBR"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f2f3f5",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 789,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "laceL",
+    "laceR",
+    "bow"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#eef0f3",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 603,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "rainbowfoil",
+   "print": "solid",
+   "colour": "#e2e7ee",
+   "ids": [
+    "p0L",
+    "p1L",
+    "p2L",
+    "p3L",
+    "p4L",
+    "p0R",
+    "p1R",
+    "p2R",
+    "p3R",
+    "p4R",
+    "wingAL",
+    "wingAR",
+    "wingBL",
+    "wingBR",
+    "leafAL",
+    "leafBL",
+    "leafAR",
+    "leafBR"
+   ],
+   "slug": "rainbowfoil-solid-e2e7ee"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#eef0f3",
+   "ids": [
+    "strapL",
+    "strapR"
+   ],
+   "slug": "tricot-solid-eef0f3"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f2f3f5",
+   "ids": [
+    "laceL",
+    "laceR",
+    "bow"
+   ],
+   "slug": "tricot-solid-f2f3f5"
+  }
+ ],
+ "fp": "3a468a27"
+}

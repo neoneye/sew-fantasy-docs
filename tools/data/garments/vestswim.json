@@ -1,0 +1,187 @@
+{
+ "id": "vestswim",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "230 cm off the roll in 3 cloths",
+  "seam": 1325.301790466423,
+  "thread": 157.042327568789,
+  "sewMin": 50.44046466116894,
+  "cutMin": 66,
+  "level": "Intermediate",
+  "weight": 84
+ },
+ "notions": [
+  "Back zip: one zip about 55 cm long",
+  "Narrow elastic, 6 to 10 mm wide: about 245 cm (nine tenths of the 272 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 3",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 1
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#5f86d8",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2191,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "back",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Swim tricot, waistcoat, shirt and tie (placement print)",
+   "cid": "tricot",
+   "colour": "#5f86d8",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1895,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f7f7f5",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 329,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "vestsuit",
+   "colour": "#5f86d8",
+   "ids": [
+    "front"
+   ],
+   "slug": "tricot-vestsuit-5f86d8"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#5f86d8",
+   "ids": [
+    "back",
+    "gusset"
+   ],
+   "slug": "tricot-solid-5f86d8"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f7f7f5",
+   "ids": [
+    "collar"
+   ],
+   "slug": "tricot-solid-f7f7f5"
+  }
+ ],
+ "fp": "f366ba09"
+}

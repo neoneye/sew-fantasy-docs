@@ -1,0 +1,126 @@
+{
+ "id": "zipshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 481.9563562127479,
+  "thread": 79.55843403549264,
+  "sewMin": 26.61855648004252,
+  "cutMin": 38,
+  "level": "Intermediate",
+  "weight": 115
+ },
+ "notions": [
+  "Front zip: one zip about 16 cm long",
+  "Wide elastic for the waistband, 3.7 cm wide: 67 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 80 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set the zip into the front",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Faux leather, solid colour",
+   "cid": "pu",
+   "colour": "#141418",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 25,
+   "note": "A stretch knit coated with polyurethane and embossed with a leather grain. Like the foil cloth, every needle hole stays, so it is clipped, not pinned, and sewn with a longer stitch.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3601,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "pu",
+   "print": "solid",
+   "colour": "#141418",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "pu-solid-141418"
+  }
+ ],
+ "fp": "44c70a52"
+}

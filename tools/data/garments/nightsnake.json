@@ -1,0 +1,157 @@
+{
+ "id": "nightsnake",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 1361.023876564654,
+  "thread": 138.6820549343298,
+  "sewMin": 51.481291434833196,
+  "cutMin": 49,
+  "level": "Beginner",
+  "weight": 80
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 253 cm (nine tenths of the 281 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Hip tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hip tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back band",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Iridescent snake-embossed lycra, night-blue scales",
+   "cid": "holosnake",
+   "colour": "#171c2b",
+   "kind": "knit",
+   "weight": 230,
+   "stretch": 60,
+   "note": "A dark stretch cloth with a foil film pressed into a pattern of scales. The film is thin enough to interfere with light, so the scales flash blue and violet as the cloth moves.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3477,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holosnake",
+   "print": "nightscales",
+   "colour": "#171c2b",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband"
+   ],
+   "slug": "holosnake-nightscales-171c2b"
+  }
+ ],
+ "fp": "5384685b"
+}

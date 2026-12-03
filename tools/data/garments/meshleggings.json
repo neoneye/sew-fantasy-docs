@@ -1,0 +1,160 @@
+{
+ "id": "meshleggings",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "200 cm off the roll in 2 cloths",
+  "seam": 1358.3362526189303,
+  "thread": 238.61057510958537,
+  "sewMin": 51.30708788358315,
+  "cutMin": 64,
+  "level": "Beginner",
+  "weight": 164
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.5 cm wide: 63 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 240 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the mesh side panels",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the mesh side panels",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Mesh side panel, left",
+   "cloth": 1
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Mesh side panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#8d90a6",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7312,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  },
+  {
+   "text": "Swim tricot, open mesh",
+   "cid": "tricot",
+   "colour": "#8d90a6",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1325,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "meshL",
+    "meshR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#8d90a6",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "tricot-solid-8d90a6"
+  },
+  {
+   "cloth": "tricot",
+   "print": "mesh",
+   "colour": "#8d90a6",
+   "ids": [
+    "meshL",
+    "meshR"
+   ],
+   "slug": "tricot-mesh-8d90a6"
+  }
+ ],
+ "fp": "ef6bfe24"
+}

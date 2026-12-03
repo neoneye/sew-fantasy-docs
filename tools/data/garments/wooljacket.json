@@ -1,0 +1,163 @@
+{
+ "id": "wooljacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "160 cm of 150 cm wide",
+  "seam": 1246.406308473925,
+  "thread": 40.8993766372699,
+  "sewMin": 73.2002209348573,
+  "cutMin": 59,
+  "level": "Intermediate",
+  "weight": 703
+ },
+ "notions": [
+  "4 × button, 2.1 cm across",
+  "Iron-on interfacing for stand collar: about 200 cm²",
+  "Sewing thread: about 50 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 2200 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the slanting pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn in the edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left (buttons)",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right (buttonholes)",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket edge, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket edge, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Double-faced wool, mélange (heather)",
+   "cid": "doublewool",
+   "colour": "#8e8178",
+   "kind": "woven",
+   "weight": 560,
+   "stretch": 2,
+   "note": "Two layers of wool woven together, with a soft nap that is stroked downwards. At an edge the layers are parted by a few millimetres, turned in against each other and slipstitched, so a jacket of it needs no facing.",
+   "main": true,
+   "buy": 160,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 12551,
+   "buyText": "160 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "capL",
+    "capR",
+    "collar",
+    "pocketWL",
+    "pocketWR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "doublewool",
+   "print": "melange",
+   "colour": "#8e8178",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "capL",
+    "capR",
+    "collar",
+    "pocketWL",
+    "pocketWR"
+   ],
+   "slug": "doublewool-melange-8e8178"
+  }
+ ],
+ "fp": "51a6778a"
+}

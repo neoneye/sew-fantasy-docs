@@ -1,0 +1,115 @@
+{
+ "id": "brownhalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 4,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "60 cm of 150 cm wide",
+  "seam": 736.9770745056223,
+  "thread": 83.07183893685807,
+  "sewMin": 25.965372645228967,
+  "cutMin": 33,
+  "level": "Beginner",
+  "weight": 23
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 165 cm (nine tenths of the 183 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to the edges",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back tie",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#4a3c36",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1467,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "tieL",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#4a3c36",
+   "ids": [
+    "front",
+    "back",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "jersey-solid-4a3c36"
+  }
+ ],
+ "fp": "de88b45b"
+}

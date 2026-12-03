@@ -1,0 +1,179 @@
+{
+ "id": "mohairsweater",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 6,
+  "machines": 1,
+  "cloths": 2,
+  "buy": "180 cm off the roll in 2 cloths",
+  "seam": 496.3978648587034,
+  "thread": 84.38763702597957,
+  "sewMin": 32.42977834894799,
+  "cutMin": 80,
+  "level": "Beginner",
+  "weight": 401
+ },
+ "notions": [
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Continue the body over the shoulder",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link on the ribs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link on the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Dropped shoulder, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Narrow rib of the sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Dropped shoulder, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Narrow rib of the sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Neck band",
+   "cloth": 1
+  },
+  {
+   "name": "Narrow rib of the hem, front",
+   "cloth": 1
+  },
+  {
+   "name": "Narrow rib of the hem, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Brushed mohair knit, solid colour",
+   "cid": "mohair",
+   "colour": "#9c9490",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 40,
+   "note": "A loose knit in mohair and wool, brushed until long fine hairs stand out of it like a haze. The parts are linked together loop by loop, or sewn with a narrow zigzag, so that the seams stretch with the knit.",
+   "main": true,
+   "buy": 150,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 10949,
+   "buyText": "150 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "dropL",
+    "capL",
+    "dropR",
+    "capR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#9c9490",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1201,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "neckBand",
+    "bandF",
+    "bandB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "mohair",
+   "print": "solid",
+   "colour": "#9c9490",
+   "ids": [
+    "front",
+    "back",
+    "dropL",
+    "capL",
+    "dropR",
+    "capR"
+   ],
+   "slug": "mohair-solid-9c9490"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#9c9490",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "neckBand",
+    "bandF",
+    "bandB"
+   ],
+   "slug": "ribknit-solid-9c9490"
+  }
+ ],
+ "fp": "8e59aeae"
+}

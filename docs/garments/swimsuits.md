@@ -18,7 +18,7 @@ Like the plain swimsuit, it has a **Zip** option: none, centre front or centre b
 slashed from the neckline and the zip set into the slash on the lockstitch machine, as its own operation
 (`&zip=0|1|2`).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=rashsuit)
+[Its page](../garment/rashsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=rashsuit)
 
 ### One-sleeve snake swimsuit
 
@@ -28,7 +28,7 @@ edge slants from the neckline down to the underarm, front and back, and a thin s
 print, *snake skin*, is a lattice of small scales, each one flat colour, carrying a large dark pattern of saddles and
 blotches that is the same on both sides of a centre line; the pattern's edges are stepped along the scales.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakesuit)
+[Its page](../garment/snakesuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakesuit)
 
 ### Iridescent high-neck swimsuit
 
@@ -36,20 +36,20 @@ The **iridescent high-neck swimsuit** is the long-sleeved swimsuit without its s
 high-cut legs. Its cloth, **holographic lycra**, is metallic and iridescent but lies smooth, so the colours run in
 broad bands instead of the crumpled glints of the foil cloths.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holosuit)
+[Its page](../garment/holosuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holosuit)
 
 ### Pink glossy racer swimsuit
 
 Sleeveless high-neck swimsuit with a back zip, in pink glossy tricot.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkgloss)
+[Its page](../garment/pinkgloss.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkgloss)
 
 ### Waistcoat swimsuit
 
 Sleeveless high-neck swimsuit. The waistcoat, shirt front, tie and buttons are one placement print on the front, under
 a white stand collar.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vestswim)
+[Its page](../garment/vestswim.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vestswim)
 
 ### Two-cats swimsuit
 
@@ -60,7 +60,7 @@ a second picture with the same property: two cats curled head to tail in a disc,
 and the other way up outside it. A placement print is the only print here that is not designed to repeat; chosen for
 any other piece on Customize it is tiled like the rest, and the picture is cut at the tile edges.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catswim)
+[Its page](../garment/catswim.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catswim)
 
 ## Racing backs
 
@@ -70,7 +70,7 @@ The **racer-back swimsuit** (`racersuit`) is the fly-back swimsuit in three colo
 at the waist, silver sides with a blue tape over each seam, a black panel round each hip, a silver seat with black
 tape up its middle, and a black yoke. The straps are silver in front and black behind.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=racersuit)
+[Its page](../garment/racersuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=racersuit)
 
 ### Pearl racer swimsuit
 
@@ -81,7 +81,7 @@ side of the chest. The scroll is drawn from strokes (`SF.scrollMotif`): a print 
 each stroke, and a mask (`mask` on a piece, an alpha map) cuts the piece out along the motif, whatever cloth it is
 given. It is bought ready made and sewn on by hand.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=metalsuit)
+[Its page](../garment/metalsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=metalsuit)
 
 ### Oil-film fly-back swimsuit
 
@@ -89,7 +89,7 @@ The swimsuit's front with a round scoop, and a new back: two wide straps slant i
 blades, and below it one round opening takes up the whole back down to the waist. Its print, *Oil-film bloom*, is a
 height field read as a film's thickness (violet, olive, green, blue), on the cloth *Thin-film lycra*.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=oilracer)
+[Its page](../garment/oilracer.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=oilracer)
 
 ## Prints and placement pictures
 
@@ -100,34 +100,34 @@ Existing shapes with a print or trim:
 The sleeveless scoop-neck suit with a placement print of pink, green and black bands, two of them on a slant, front
 and back. On the original these are separately cut panels seamed together; here they are one printed piece.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=colorbands)
+[Its page](../garment/colorbands.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=colorbands)
 
 ### Hourglass-stripe swimsuit
 
 A placement print of black stripes drawn in at the waist and fanning out above and below.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hourglass)
+[Its page](../garment/hourglass.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hourglass)
 
 ### Sequin swimsuit with chains
 
 Sequin mesh, with three lengths of gold chain hung in swags across one side of the front. The original's two-tone
 front is one colour here.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinchains)
+[Its page](../garment/sequinchains.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinchains)
 
 ### Plaid boy-leg swimsuit
 
 The strap swimsuit with a low back in a *window plaid* of thin and thick bars. The leg is cut low but has no short
 legs.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plaidromper)
+[Its page](../garment/plaidromper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plaidromper)
 
 ### Holographic swimsuit with neon straps
 
 Iridescent foil, a deep neckline, neon straps, and a wide neon binding round the neck, armholes and leg openings. The
 binding is drawn as separate strips lying on the suit along each edge, not as a strip folded over the edge.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neonholo)
+[Its page](../garment/neonholo.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neonholo)
 
 ### Cherry swimsuit
 
@@ -135,7 +135,7 @@ A *cherries* print on pale blue, wide straps and a red drawstring bow at the nec
 opening: a strip of the suit cloth cut 1.8 times as long as the edge, roll-hemmed and gathered on, drawn standing off
 the suit in small waves. The gathered bust is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cherrysuit)
+[Its page](../garment/cherrysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cherrysuit)
 
 ### Laser-cut swimsuit
 
@@ -143,7 +143,7 @@ The strap swimsuit in black, with a front panel in a *laser-cut leaves* print: p
 lines of a diamond lattice, drawn in the mannequin's colour. Simplified: the holes are a regular lattice rather than
 the original's vines, and the notch at the centre of the neckline is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lasersuit)
+[Its page](../garment/lasersuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lasersuit)
 
 ## Tank suits, zips and lacing
 
@@ -155,7 +155,7 @@ every edge:
 A round neck, a square back, the legs cut up to the waist and the seat cut away to a strip. Print *Python*:
 dark-rimmed saddles in rows, every edge of them stepped along a lattice of small scales. The back is two halves.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pythongold)
+[Its page](../garment/pythongold.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pythongold)
 
 ### Gold and silver zip swimsuits
 
@@ -173,7 +173,7 @@ A deep, narrow V with a cord laced across it, metal tips on its ends, thin strap
 a loop at each inner corner of the back and are tied in a bow over a half-moon opening. Front and back are two halves
 each; the photos show no seam down the middle, so none is drawn.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosslace)
+[Its page](../garment/crosslace.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosslace)
 
 ### White swimsuit with mesh insets
 
@@ -181,7 +181,7 @@ Gathered cups with a strip of see-through mesh along the neck and one along the 
 a strip of mesh below it and mesh at both sides. At the back a narrow band with a ruched clasp, two straps and a bar
 between them. The mesh is a net of diamonds; the original's cells are six-sided.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshinset)
+[Its page](../garment/meshinset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshinset)
 
 ## Cut away
 
@@ -190,7 +190,7 @@ between them. The mesh is a net of diamonds; the original's cells are six-sided.
 The **cut-out swimsuit** has a high neck and a front made of two halves that meet only at two rings, leaving three
 teardrop openings down the centre (a slider sets their size); below the lowest opening the halves are seamed together.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutoutsuit)
+[Its page](../garment/cutoutsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutoutsuit)
 
 ### Blue cross-wrap swimsuit
 
@@ -200,7 +200,7 @@ its own half's outer corner, so the straps cross on the back as well. The bottom
 two narrow points that join the top's outer corners, with no strap between them, so the belly and the small of the
 back are bare. The reference's metal clasp and the cut-out under it are left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluewrap)
+[Its page](../garment/bluewrap.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluewrap)
 
 The next three are not the same on both sides, and are built from flat panels and bands laid on the body over an
 ordinary bikini bottom (`panelsuit`):
@@ -211,14 +211,14 @@ A blue one-shoulder top, a yellow panel slanting from the same shoulder over the
 waist on a slant, and a pink bottom with a side tie. The slit the original leaves open between the two panels is not
 cut.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tricolor)
+[Its page](../garment/tricolor.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tricolor)
 
 ### Black one-shoulder swimsuit
 
 A bandeau in crinkle cloth, a panel draped from one shoulder, and one slanting strap from an ornament at the centre
 down to a second ornament at the opposite hip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackshoulder)
+[Its page](../garment/blackshoulder.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackshoulder)
 
 ### Cross-halter three-colour swimsuit
 
@@ -226,7 +226,7 @@ A red and a purple panel that cross over the chest and tie behind the neck, on a
 back, and two pink sashes from the band to a loop at the top of a high-waisted red bottom. The underwires and the
 small opening in the bottom are left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosshalter)
+[Its page](../garment/crosshalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosshalter)
 
 For these three the joins are shown as stitching and bartacks only; their seam lengths are not checked against each
 other the way the other garments' are.

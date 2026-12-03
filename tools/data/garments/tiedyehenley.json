@@ -1,0 +1,159 @@
+{
+ "id": "tiedyehenley",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 8,
+  "machines": 5,
+  "cloths": 1,
+  "buy": "140 cm of 150 cm wide",
+  "seam": 674.828217053336,
+  "thread": 115.88243504713253,
+  "sewMin": 52.866556824403474,
+  "cutMin": 53,
+  "level": "Intermediate",
+  "weight": 141
+ },
+ "notions": [
+  "4 × button, 0.8 cm across",
+  "Sewing thread: about 120 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Face the slit and sew on the placket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the body and the sleeves",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Button placket",
+   "cloth": 0
+  },
+  {
+   "name": "Placket along the V, left",
+   "cloth": 0
+  },
+  {
+   "name": "Placket along the V, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, crumpled tie-dye",
+   "cid": "jersey",
+   "colour": "#eda39b",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8831,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "placket",
+    "vstripL",
+    "vstripR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "tiedye",
+   "colour": "#eda39b",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "placket",
+    "vstripL",
+    "vstripR",
+    "collar"
+   ],
+   "slug": "jersey-tiedye-eda39b"
+  }
+ ],
+ "fp": "ae76ec97"
+}

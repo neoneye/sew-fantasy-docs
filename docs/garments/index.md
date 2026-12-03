@@ -6,406 +6,406 @@ description: "All 252 garments in Sew Fantasy by category, each with a link that
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 252 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name to open the page with that garment on the figure. The id is what a link needs: `?g=` followed by it.
+All 252 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Black neoprene wetsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wetsuit) | Neoprene | `wetsuit` |
-| [Swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=swimsuit) | Swim tricot | `swimsuit` |
-| [Racer-back swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=racersuit) | Glossy tricot | `racersuit` |
-| [Long-sleeve swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=rashsuit) | Swim tricot | `rashsuit` |
-| [Pearl racer swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=metalsuit) | Pearl-finish tricot | `metalsuit` |
-| [Pink glossy racer swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkgloss) | Glossy tricot | `pinkgloss` |
-| [Iridescent high-neck swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holosuit) | Holographic lycra | `holosuit` |
-| [Oil-film fly-back swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=oilracer) | Thin-film lycra | `oilracer` |
-| [Python swimsuit with gold binding](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pythongold) | Swim tricot | `pythongold` |
-| [Gold zip swimsuit with black binding](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipgold) | Smooth foil lycra | `zipgold` |
-| [Silver zip swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipsilver) | Pearl-foil lycra | `zipsilver` |
-| [One-sleeve snake swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakesuit) | Swim tricot | `snakesuit` |
-| [Holographic swimsuit with neon straps](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neonholo) | Iridescent foil | `neonholo` |
-| [Two-cats swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catswim) | Swim tricot | `catswim` |
-| [Cherry swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cherrysuit) | Swim tricot | `cherrysuit` |
-| [Colour-band swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=colorbands) | Glossy tricot | `colorbands` |
-| [Hourglass-stripe swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hourglass) | Swim tricot | `hourglass` |
-| [Sequin swimsuit with chains](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinchains) | Sequin mesh | `sequinchains` |
-| [Plaid boy-leg swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plaidromper) | Swim tricot | `plaidromper` |
-| [Laser-cut swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lasersuit) | Swim tricot | `lasersuit` |
-| [Cut-out swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutoutsuit) | Glossy tricot | `cutoutsuit` |
-| [White swimsuit with mesh insets](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshinset) | Swim tricot | `meshinset` |
-| [White lace-up swimsuit, crossed straps](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosslace) | Swim tricot | `crosslace` |
-| [Blue cross-wrap swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluewrap) | Swim tricot | `bluewrap` |
-| [Three-colour one-shoulder swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tricolor) | Swim tricot | `tricolor` |
-| [Black one-shoulder swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackshoulder) | Crinkle swim cloth | `blackshoulder` |
-| [Cross-halter three-colour swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosshalter) | Swim tricot | `crosshalter` |
-| [Waistcoat swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vestswim) | Swim tricot | `vestswim` |
+| [Black neoprene wetsuit](../garment/wetsuit.md) | Neoprene | `wetsuit` |
+| [Swimsuit](../garment/swimsuit.md) | Swim tricot | `swimsuit` |
+| [Racer-back swimsuit](../garment/racersuit.md) | Glossy tricot | `racersuit` |
+| [Long-sleeve swimsuit](../garment/rashsuit.md) | Swim tricot | `rashsuit` |
+| [Pearl racer swimsuit](../garment/metalsuit.md) | Pearl-finish tricot | `metalsuit` |
+| [Pink glossy racer swimsuit](../garment/pinkgloss.md) | Glossy tricot | `pinkgloss` |
+| [Iridescent high-neck swimsuit](../garment/holosuit.md) | Holographic lycra | `holosuit` |
+| [Oil-film fly-back swimsuit](../garment/oilracer.md) | Thin-film lycra | `oilracer` |
+| [Python swimsuit with gold binding](../garment/pythongold.md) | Swim tricot | `pythongold` |
+| [Gold zip swimsuit with black binding](../garment/zipgold.md) | Smooth foil lycra | `zipgold` |
+| [Silver zip swimsuit](../garment/zipsilver.md) | Pearl-foil lycra | `zipsilver` |
+| [One-sleeve snake swimsuit](../garment/snakesuit.md) | Swim tricot | `snakesuit` |
+| [Holographic swimsuit with neon straps](../garment/neonholo.md) | Iridescent foil | `neonholo` |
+| [Two-cats swimsuit](../garment/catswim.md) | Swim tricot | `catswim` |
+| [Cherry swimsuit](../garment/cherrysuit.md) | Swim tricot | `cherrysuit` |
+| [Colour-band swimsuit](../garment/colorbands.md) | Glossy tricot | `colorbands` |
+| [Hourglass-stripe swimsuit](../garment/hourglass.md) | Swim tricot | `hourglass` |
+| [Sequin swimsuit with chains](../garment/sequinchains.md) | Sequin mesh | `sequinchains` |
+| [Plaid boy-leg swimsuit](../garment/plaidromper.md) | Swim tricot | `plaidromper` |
+| [Laser-cut swimsuit](../garment/lasersuit.md) | Swim tricot | `lasersuit` |
+| [Cut-out swimsuit](../garment/cutoutsuit.md) | Glossy tricot | `cutoutsuit` |
+| [White swimsuit with mesh insets](../garment/meshinset.md) | Swim tricot | `meshinset` |
+| [White lace-up swimsuit, crossed straps](../garment/crosslace.md) | Swim tricot | `crosslace` |
+| [Blue cross-wrap swimsuit](../garment/bluewrap.md) | Swim tricot | `bluewrap` |
+| [Three-colour one-shoulder swimsuit](../garment/tricolor.md) | Swim tricot | `tricolor` |
+| [Black one-shoulder swimsuit](../garment/blackshoulder.md) | Crinkle swim cloth | `blackshoulder` |
+| [Cross-halter three-colour swimsuit](../garment/crosshalter.md) | Swim tricot | `crosshalter` |
+| [Waistcoat swimsuit](../garment/vestswim.md) | Swim tricot | `vestswim` |
 
 ## Monokinis
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Zebra monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zebramonokini) | Swim tricot | `zebramonokini` |
-| [White chain monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chainsuit) | Swim tricot | `chainsuit` |
-| [Gold lace-up monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldlace) | Foil-coated stretch | `goldlace` |
-| [Olive ring monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=olivering) | Glossy tricot | `olivering` |
-| [Black two-keyhole monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackcutouts) | Swim tricot | `blackcutouts` |
-| [Black and leopard monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leopardblock) | Swim tricot | `leopardblock` |
-| [Two-tone ring monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ringduo) | Swim tricot | `ringduo` |
-| [Dark snake keyhole monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=nightsnake) | Iridescent snake-embossed lycra | `nightsnake` |
-| [Gold ring keyhole monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldkeyhole) | Glossy tricot | `goldkeyhole` |
-| [Red keyhole monokini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redmonokini) | Foil-coated stretch | `redmonokini` |
+| [Zebra monokini](../garment/zebramonokini.md) | Swim tricot | `zebramonokini` |
+| [White chain monokini](../garment/chainsuit.md) | Swim tricot | `chainsuit` |
+| [Gold lace-up monokini](../garment/goldlace.md) | Foil-coated stretch | `goldlace` |
+| [Olive ring monokini](../garment/olivering.md) | Glossy tricot | `olivering` |
+| [Black two-keyhole monokini](../garment/blackcutouts.md) | Swim tricot | `blackcutouts` |
+| [Black and leopard monokini](../garment/leopardblock.md) | Swim tricot | `leopardblock` |
+| [Two-tone ring monokini](../garment/ringduo.md) | Swim tricot | `ringduo` |
+| [Dark snake keyhole monokini](../garment/nightsnake.md) | Iridescent snake-embossed lycra | `nightsnake` |
+| [Gold ring keyhole monokini](../garment/goldkeyhole.md) | Glossy tricot | `goldkeyhole` |
+| [Red keyhole monokini](../garment/redmonokini.md) | Foil-coated stretch | `redmonokini` |
 
 ## Bikinis
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Green gingham bikini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ginghambikini) | Swim tricot | `ginghambikini` |
-| [Bikini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bikini) | Swim tricot | `bikini` |
-| [Striped bikini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripebikini) | Swim tricot | `stripebikini` |
-| [Ruched blue bikini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluebikini) | Swim tricot | `bluebikini` |
-| [White bikini bottom](https://neoneye.github.io/sew-fantasy/?stage=finished&g=whitebottom) | Crinkle swim cloth | `whitebottom` |
-| [Silver two-piece, high neck](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neckset) | Metallic lycra | `neckset` |
-| [White rib set, lace and hearts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=heartset) | Fine rib | `heartset` |
+| [Green gingham bikini](../garment/ginghambikini.md) | Swim tricot | `ginghambikini` |
+| [Bikini](../garment/bikini.md) | Swim tricot | `bikini` |
+| [Striped bikini](../garment/stripebikini.md) | Swim tricot | `stripebikini` |
+| [Ruched blue bikini](../garment/bluebikini.md) | Swim tricot | `bluebikini` |
+| [White bikini bottom](../garment/whitebottom.md) | Crinkle swim cloth | `whitebottom` |
+| [Silver two-piece, high neck](../garment/neckset.md) | Metallic lycra | `neckset` |
+| [White rib set, lace and hearts](../garment/heartset.md) | Fine rib | `heartset` |
 
 ## Bodysuits
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Zip bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipbody) | Wet-look vinyl | `zipbody` |
-| [Halter bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterbody) | Wet-look vinyl | `halterbody` |
-| [Black zip keyhole bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipkeyhole) | Wet-look vinyl | `zipkeyhole` |
-| [Purple zip bodysuit with mesh](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshzip) | Dot-foil lycra | `meshzip` |
-| [Black open-back bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=openback) | Matt coated stretch | `openback` |
-| [Sequin bustier bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinbody) | Sequin mesh | `sequinbody` |
-| [Red foil and mesh bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redfoilbody) | Foil-coated stretch | `redfoilbody` |
-| [Bronze shimmer long-sleeve bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bronzebody) | Holographic dot lycra | `bronzebody` |
-| [Black bodysuit with a sheer V](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sheervbody) | Cotton jersey | `sheervbody` |
-| [Heart-lace halter teddy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacehalter) | Hosiery net | `lacehalter` |
-| [Black vinyl lace-up halter body, mesh panels](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshlace) | Stretch mesh (sheer) | `meshlace` |
+| [Zip bodysuit](../garment/zipbody.md) | Wet-look vinyl | `zipbody` |
+| [Halter bodysuit](../garment/halterbody.md) | Wet-look vinyl | `halterbody` |
+| [Black zip keyhole bodysuit](../garment/zipkeyhole.md) | Wet-look vinyl | `zipkeyhole` |
+| [Purple zip bodysuit with mesh](../garment/meshzip.md) | Dot-foil lycra | `meshzip` |
+| [Black open-back bodysuit](../garment/openback.md) | Matt coated stretch | `openback` |
+| [Sequin bustier bodysuit](../garment/sequinbody.md) | Sequin mesh | `sequinbody` |
+| [Red foil and mesh bodysuit](../garment/redfoilbody.md) | Foil-coated stretch | `redfoilbody` |
+| [Bronze shimmer long-sleeve bodysuit](../garment/bronzebody.md) | Holographic dot lycra | `bronzebody` |
+| [Black bodysuit with a sheer V](../garment/sheervbody.md) | Cotton jersey | `sheervbody` |
+| [Heart-lace halter teddy](../garment/lacehalter.md) | Hosiery net | `lacehalter` |
+| [Black vinyl lace-up halter body, mesh panels](../garment/meshlace.md) | Stretch mesh (sheer) | `meshlace` |
 
 ## Rompers and unitards
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Teal terry-towelling romper](https://neoneye.github.io/sew-fantasy/?stage=finished&g=terryromper) | Terry towelling | `terryromper` |
-| [Floral sequin romper](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flowerromper) | Sequin mesh, in rows | `flowerromper` |
-| [Pink net romper](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkromper) | Hosiery net | `pinkromper` |
-| [Black zip sports romper](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sportromper) | Cotton jersey | `sportromper` |
-| [Plaid boy-leg swimsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plaidromper) | Swim tricot | `plaidromper` |
-| [Red vinyl unitard](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redunitard) | Wet-look vinyl | `redunitard` |
-| [Navy and yellow swim unitard](https://neoneye.github.io/sew-fantasy/?stage=finished&g=yokeunitard) | Swim tricot | `yokeunitard` |
+| [Teal terry-towelling romper](../garment/terryromper.md) | Terry towelling | `terryromper` |
+| [Floral sequin romper](../garment/flowerromper.md) | Sequin mesh, in rows | `flowerromper` |
+| [Pink net romper](../garment/pinkromper.md) | Hosiery net | `pinkromper` |
+| [Black zip sports romper](../garment/sportromper.md) | Cotton jersey | `sportromper` |
+| [Plaid boy-leg swimsuit](../garment/plaidromper.md) | Swim tricot | `plaidromper` |
+| [Red vinyl unitard](../garment/redunitard.md) | Wet-look vinyl | `redunitard` |
+| [Navy and yellow swim unitard](../garment/yokeunitard.md) | Swim tricot | `yokeunitard` |
 
 ## Catsuits and jumpsuits
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Brown duck-canvas overalls](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls) | Cotton duck canvas | `canvasoveralls` |
-| [Black latex catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=latexsuit) | Latex sheet | `latexsuit` |
-| [Black neoprene wetsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wetsuit) | Neoprene | `wetsuit` |
-| [Red catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catsuitred) | Wet-look vinyl | `catsuitred` |
-| [Beige catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catsuitbeige) | Wet-look vinyl | `catsuitbeige` |
-| [Gold-shoulder suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldsuit) | Satin lycra | `goldsuit` |
-| [Black catsuit, ladder back](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderjersey) | Cotton jersey | `ladderjersey` |
-| [Wet-look catsuit, ladder back](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderwet) | Glossy tricot | `ladderwet` |
-| [Sequin jumpsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinsuit) | Sequin mesh | `sequinsuit` |
-| [Tailored jumpsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tailoredsuit) | Chino twill | `tailoredsuit` |
-| [Navy crew suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewnavy) | Cotton jersey | `crewnavy` |
-| [Orange prison coverall](https://neoneye.github.io/sew-fantasy/?stage=finished&g=prisonorange) | Chino twill | `prisonorange` |
-| [Blue denim overalls](https://neoneye.github.io/sew-fantasy/?stage=finished&g=overalls) | Denim | `overalls` |
-| [Hazmat suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hazmat) | Coated barrier cloth | `hazmat` |
+| [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
+| [Black latex catsuit](../garment/latexsuit.md) | Latex sheet | `latexsuit` |
+| [Black neoprene wetsuit](../garment/wetsuit.md) | Neoprene | `wetsuit` |
+| [Red catsuit](../garment/catsuitred.md) | Wet-look vinyl | `catsuitred` |
+| [Beige catsuit](../garment/catsuitbeige.md) | Wet-look vinyl | `catsuitbeige` |
+| [Gold-shoulder suit](../garment/goldsuit.md) | Satin lycra | `goldsuit` |
+| [Black catsuit, ladder back](../garment/ladderjersey.md) | Cotton jersey | `ladderjersey` |
+| [Wet-look catsuit, ladder back](../garment/ladderwet.md) | Glossy tricot | `ladderwet` |
+| [Sequin jumpsuit](../garment/sequinsuit.md) | Sequin mesh | `sequinsuit` |
+| [Tailored jumpsuit](../garment/tailoredsuit.md) | Chino twill | `tailoredsuit` |
+| [Navy crew suit](../garment/crewnavy.md) | Cotton jersey | `crewnavy` |
+| [Orange prison coverall](../garment/prisonorange.md) | Chino twill | `prisonorange` |
+| [Blue denim overalls](../garment/overalls.md) | Denim | `overalls` |
+| [Hazmat suit](../garment/hazmat.md) | Coated barrier cloth | `hazmat` |
 
 ## Lingerie and corsets
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Black halter corset with spikes](https://neoneye.github.io/sew-fantasy/?stage=finished&g=spikecorset) | Matt coated stretch | `spikecorset` |
-| [White combinations, cotton lace](https://neoneye.github.io/sew-fantasy/?stage=finished&g=combinations) | Cotton batiste | `combinations` |
-| [Ivory silk gown, ruffled neck](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silkgown) | Viscose crepe | `silkgown` |
-| [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camisole) | Cotton batiste | `camisole` |
-| [White lace brief with tulle drapes](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tulleteddy) | Hosiery net | `tulleteddy` |
-| [Holographic corset with wings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wingcorset) | Crinkled holographic foil | `wingcorset` |
-| [Heart-lace halter teddy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacehalter) | Hosiery net | `lacehalter` |
-| [Pink bralette, lace back](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacebralette) | Cotton jersey | `lacebralette` |
-| [White rib set, lace and hearts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=heartset) | Fine rib | `heartset` |
-| [Black high-waisted brief, mesh panels](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshbrief) | Swim tricot | `meshbrief` |
-| [Red foil and mesh bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redfoilbody) | Foil-coated stretch | `redfoilbody` |
-| [Sequin bustier bodysuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinbody) | Sequin mesh | `sequinbody` |
-| [Fishnet tights](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fishnets) | Hosiery net | `fishnets` |
-| [Lace stockings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacestockings) | Hosiery net | `lacestockings` |
-| [Black vinyl lace-up halter body, mesh panels](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshlace) | Stretch mesh (sheer) | `meshlace` |
+| [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
+| [White combinations, cotton lace](../garment/combinations.md) | Cotton batiste | `combinations` |
+| [Ivory silk gown, ruffled neck](../garment/silkgown.md) | Viscose crepe | `silkgown` |
+| [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
+| [White lace brief with tulle drapes](../garment/tulleteddy.md) | Hosiery net | `tulleteddy` |
+| [Holographic corset with wings](../garment/wingcorset.md) | Crinkled holographic foil | `wingcorset` |
+| [Heart-lace halter teddy](../garment/lacehalter.md) | Hosiery net | `lacehalter` |
+| [Pink bralette, lace back](../garment/lacebralette.md) | Cotton jersey | `lacebralette` |
+| [White rib set, lace and hearts](../garment/heartset.md) | Fine rib | `heartset` |
+| [Black high-waisted brief, mesh panels](../garment/meshbrief.md) | Swim tricot | `meshbrief` |
+| [Red foil and mesh bodysuit](../garment/redfoilbody.md) | Foil-coated stretch | `redfoilbody` |
+| [Sequin bustier bodysuit](../garment/sequinbody.md) | Sequin mesh | `sequinbody` |
+| [Fishnet tights](../garment/fishnets.md) | Hosiery net | `fishnets` |
+| [Lace stockings](../garment/lacestockings.md) | Hosiery net | `lacestockings` |
+| [Black vinyl lace-up halter body, mesh panels](../garment/meshlace.md) | Stretch mesh (sheer) | `meshlace` |
 
 ## Tops
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Navy and white Breton top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bretontop) | Cotton jersey | `bretontop` |
-| [Purple argyle sweater](https://neoneye.github.io/sew-fantasy/?stage=finished&g=argylesweater) | Fine wool knit | `argylesweater` |
-| [Lilac angora cardigan](https://neoneye.github.io/sew-fantasy/?stage=finished&g=angoracardigan) | Angora knit | `angoracardigan` |
-| [Forest-green fleece half-zip](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fleecehoodie) | Polar fleece | `fleecehoodie` |
-| [Mint organza blouse](https://neoneye.github.io/sew-fantasy/?stage=finished&g=organzablouse) | Silk organza (sheer) | `organzablouse` |
-| [Black halter corset with spikes](https://neoneye.github.io/sew-fantasy/?stage=finished&g=spikecorset) | Matt coated stretch | `spikecorset` |
-| [White camisole, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camisole) | Cotton batiste | `camisole` |
-| [White voile chemisette](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chemisette) | Cotton voile (sheer) | `chemisette` |
-| [Grey mohair sweater](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mohairsweater) | Brushed mohair knit | `mohairsweater` |
-| [Olive V-neck sweater](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vnecksweater) | Fine wool knit | `vnecksweater` |
-| [Blue-grey fine cardigan](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluecardigan) | Fine-gauge knit | `bluecardigan` |
-| [Cream tee, brown raglan sleeves](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raglantee) | Cotton jersey | `raglantee` |
-| [Black pointelle cardigan](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pointelletop) | Pointelle knit | `pointelletop` |
-| [Camel hoodie, half zip](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hoodie) | Sweatshirt fleece | `hoodie` |
-| [Glossy crop top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=croptop) | Glossy tricot | `croptop` |
-| [Zip tube top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tubetop) | Wet-look vinyl | `tubetop` |
-| [Leather zip vest](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vesttop) | Faux leather | `vesttop` |
-| [Holographic mock-neck crop top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holotop) | Holographic lycra | `holotop` |
-| [Green exposed-seam crop tee](https://neoneye.github.io/sew-fantasy/?stage=finished&g=seamtee) | Cotton jersey | `seamtee` |
-| [Iridescent mesh T-shirt with bandeau](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshtee) | Iridescent mesh (sheer) | `meshtee` |
-| [Teal mesh top with bandeau](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshtop) | Stretch mesh (sheer) | `meshtop` |
-| [Grey cap-sleeve T-shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=greytee) | Cotton jersey | `greytee` |
-| [Mink cropped cardigan](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cardigan) | Fine rib | `cardigan` |
-| [White wrap-front tee](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wraptee) | Cotton jersey | `wraptee` |
-| [White crossed halter top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosstop) | Viscose crepe | `crosstop` |
-| [White cable-knit halter top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cablehalter) | Cable-textured knit | `cablehalter` |
-| [White gathered halter top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gatherhalter) | Glossy tricot | `gatherhalter` |
-| [White halter top, wide bands](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bandhalter) | Swim tricot | `bandhalter` |
-| [White mesh-strip halter top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderhalter) | Swim tricot | `ladderhalter` |
-| [Brown gathered halter top](https://neoneye.github.io/sew-fantasy/?stage=finished&g=brownhalter) | Cotton jersey | `brownhalter` |
-| [Pink bralette, lace back](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacebralette) | Cotton jersey | `lacebralette` |
-| [Holographic corset with wings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wingcorset) | Crinkled holographic foil | `wingcorset` |
-| [Salmon-pink tie-dye henley](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tiedyehenley) | Cotton jersey | `tiedyehenley` |
+| [Navy and white Breton top](../garment/bretontop.md) | Cotton jersey | `bretontop` |
+| [Purple argyle sweater](../garment/argylesweater.md) | Fine wool knit | `argylesweater` |
+| [Lilac angora cardigan](../garment/angoracardigan.md) | Angora knit | `angoracardigan` |
+| [Forest-green fleece half-zip](../garment/fleecehoodie.md) | Polar fleece | `fleecehoodie` |
+| [Mint organza blouse](../garment/organzablouse.md) | Silk organza (sheer) | `organzablouse` |
+| [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
+| [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
+| [White voile chemisette](../garment/chemisette.md) | Cotton voile (sheer) | `chemisette` |
+| [Grey mohair sweater](../garment/mohairsweater.md) | Brushed mohair knit | `mohairsweater` |
+| [Olive V-neck sweater](../garment/vnecksweater.md) | Fine wool knit | `vnecksweater` |
+| [Blue-grey fine cardigan](../garment/bluecardigan.md) | Fine-gauge knit | `bluecardigan` |
+| [Cream tee, brown raglan sleeves](../garment/raglantee.md) | Cotton jersey | `raglantee` |
+| [Black pointelle cardigan](../garment/pointelletop.md) | Pointelle knit | `pointelletop` |
+| [Camel hoodie, half zip](../garment/hoodie.md) | Sweatshirt fleece | `hoodie` |
+| [Glossy crop top](../garment/croptop.md) | Glossy tricot | `croptop` |
+| [Zip tube top](../garment/tubetop.md) | Wet-look vinyl | `tubetop` |
+| [Leather zip vest](../garment/vesttop.md) | Faux leather | `vesttop` |
+| [Holographic mock-neck crop top](../garment/holotop.md) | Holographic lycra | `holotop` |
+| [Green exposed-seam crop tee](../garment/seamtee.md) | Cotton jersey | `seamtee` |
+| [Iridescent mesh T-shirt with bandeau](../garment/meshtee.md) | Iridescent mesh (sheer) | `meshtee` |
+| [Teal mesh top with bandeau](../garment/meshtop.md) | Stretch mesh (sheer) | `meshtop` |
+| [Grey cap-sleeve T-shirt](../garment/greytee.md) | Cotton jersey | `greytee` |
+| [Mink cropped cardigan](../garment/cardigan.md) | Fine rib | `cardigan` |
+| [White wrap-front tee](../garment/wraptee.md) | Cotton jersey | `wraptee` |
+| [White crossed halter top](../garment/crosstop.md) | Viscose crepe | `crosstop` |
+| [White cable-knit halter top](../garment/cablehalter.md) | Cable-textured knit | `cablehalter` |
+| [White gathered halter top](../garment/gatherhalter.md) | Glossy tricot | `gatherhalter` |
+| [White halter top, wide bands](../garment/bandhalter.md) | Swim tricot | `bandhalter` |
+| [White mesh-strip halter top](../garment/ladderhalter.md) | Swim tricot | `ladderhalter` |
+| [Brown gathered halter top](../garment/brownhalter.md) | Cotton jersey | `brownhalter` |
+| [Pink bralette, lace back](../garment/lacebralette.md) | Cotton jersey | `lacebralette` |
+| [Holographic corset with wings](../garment/wingcorset.md) | Crinkled holographic foil | `wingcorset` |
+| [Salmon-pink tie-dye henley](../garment/tiedyehenley.md) | Cotton jersey | `tiedyehenley` |
 
 ## Shirts
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Chambray work shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chambrayshirt) | Chambray | `chambrayshirt` |
-| [Pale pink oxford shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=oxfordshirt) | Oxford | `oxfordshirt` |
-| [Green buffalo-check flannel shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flannelshirt) | Flannel | `flannelshirt` |
-| [Mint organza blouse](https://neoneye.github.io/sew-fantasy/?stage=finished&g=organzablouse) | Silk organza (sheer) | `organzablouse` |
-| [Hibiscus aloha shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=alohashirt) | Rayon challis | `alohashirt` |
-| [Shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shirt) | Cotton poplin | `shirt` |
-| [Mint satin shirt, painted flowers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=satinshirt) | Glossy satin | `satinshirt` |
-| [Red snap shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snapshirt) | Wet-look vinyl | `snapshirt` |
-| [Gold leopard satin shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldleopard) | Metallic satin (lamé) | `goldleopard` |
-| [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=finished&g=patrol) | Chino twill | `patrol` |
+| [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
+| [Pale pink oxford shirt](../garment/oxfordshirt.md) | Oxford | `oxfordshirt` |
+| [Green buffalo-check flannel shirt](../garment/flannelshirt.md) | Flannel | `flannelshirt` |
+| [Mint organza blouse](../garment/organzablouse.md) | Silk organza (sheer) | `organzablouse` |
+| [Hibiscus aloha shirt](../garment/alohashirt.md) | Rayon challis | `alohashirt` |
+| [Shirt](../garment/shirt.md) | Cotton poplin | `shirt` |
+| [Mint satin shirt, painted flowers](../garment/satinshirt.md) | Glossy satin | `satinshirt` |
+| [Red snap shirt](../garment/snapshirt.md) | Wet-look vinyl | `snapshirt` |
+| [Gold leopard satin shirt](../garment/goldleopard.md) | Metallic satin (lamé) | `goldleopard` |
+| [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
 
 ## Dresses
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Teal damask qipao](https://neoneye.github.io/sew-fantasy/?stage=finished&g=damaskqipao) | Satin | `damaskqipao` |
-| [Black dress held with gold safety pins](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pindress) | Viscose crepe | `pindress` |
-| [Red micro-pleated dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pleatsdress) | Permanently pleated polyester | `pleatsdress` |
-| [Pleated silk column gown](https://neoneye.github.io/sew-fantasy/?stage=finished&g=delphosgown) | Pleated silk | `delphosgown` |
-| [Crystal-covered sheer gown](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crystalgown) | Crystal-set soufflé (sheer) | `crystalgown` |
-| [Black chiffon off-shoulder dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chiffondress) | Chiffon (sheer) | `chiffondress` |
-| [White feather dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=featherdress) | Feather trim on tulle | `featherdress` |
-| [Silver linked-disc mini dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=discdress) | Linked metal discs | `discdress` |
-| [Ivory silk gown, ruffled neck](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silkgown) | Viscose crepe | `silkgown` |
-| [Black velvet dress, dotted yoke](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetdress) | Stretch velvet | `velvetdress` |
-| [Black velvet dress, sheer flounce](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetgown) | Stretch velvet | `velvetgown` |
-| [Red velvet corset dress, black lace](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gothdress) | Stretch velvet | `gothdress` |
-| [Light blue cable-knit dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabledress) | Cable knit | `cabledress` |
-| [Burgundy zip dress, lace yoke](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacezip) | Matt coated stretch | `lacezip` |
-| [Black bare-back knitted dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=barebackknit) | Ribbed wool knit | `barebackknit` |
-| [Dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=dress) | Viscose crepe | `dress` |
-| [Blue dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluedress) | Wet-look vinyl | `bluedress` |
-| [Gold dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=golddress) | Satin | `golddress` |
-| [Gold slip dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldslip) | Foil-coated stretch | `goldslip` |
-| [Iridescent pink dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkslip) | Iridescent foil | `pinkslip` |
-| [Glossy midi dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=glossdress) | Wet-look vinyl | `glossdress` |
-| [Side-strap dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sidedress) | Cotton jersey | `sidedress` |
-| [Long dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=longdress) | Cotton jersey | `longdress` |
-| [Black cherry off-shoulder dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bardotdress) | Viscose crepe | `bardotdress` |
-| [Grey check tiered dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tierdress) | Cotton poplin | `tierdress` |
-| [Gold-brown see-through halter dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sheerhalter) | Shimmering voile (sheer) | `sheerhalter` |
-| [White halter dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterdress) | Linen | `halterdress` |
-| [Black cross-halter dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crossdress) | Cotton jersey | `crossdress` |
-| [Brown plunge halter dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plungedress) | Viscose crepe | `plungedress` |
-| [White draped halter mini](https://neoneye.github.io/sew-fantasy/?stage=finished&g=drapehalter) | Viscose crepe | `drapehalter` |
-| [Black ruched mini, wired keyhole](https://neoneye.github.io/sew-fantasy/?stage=finished&g=keyholemini) | Cotton jersey | `keyholemini` |
-| [Red one-shoulder cut-out dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutdress) | Matt coated stretch | `cutdress` |
-| [Red vinyl halter skater dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=skaterred) | Wet-look vinyl | `skaterred` |
-| [Pink vinyl dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkvinyl) | Wet-look vinyl | `pinkvinyl` |
-| [Black sequin bell-sleeve dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequindress) | Sequin mesh | `sequindress` |
-| [Chainmail dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chaindress) | Metal mesh | `chaindress` |
-| [Harlequin mesh dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=harlequindress) | Metal mesh | `harlequindress` |
-| [White knit dress, mock neck](https://neoneye.github.io/sew-fantasy/?stage=finished&g=knitdress) | Chunky knit (stocking stitch) | `knitdress` |
-| [The Dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=thedress) | Jersey, as the 2015 photo showed it | `thedress` |
-| [Striped prison dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripedress) | Chino twill | `stripedress` |
-| [White belted uniform dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformbelt) | Chino twill | `uniformbelt` |
-| [White officer coat dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformcoat) | Chino twill | `uniformcoat` |
+| [Teal damask qipao](../garment/damaskqipao.md) | Satin | `damaskqipao` |
+| [Black dress held with gold safety pins](../garment/pindress.md) | Viscose crepe | `pindress` |
+| [Red micro-pleated dress](../garment/pleatsdress.md) | Permanently pleated polyester | `pleatsdress` |
+| [Pleated silk column gown](../garment/delphosgown.md) | Pleated silk | `delphosgown` |
+| [Crystal-covered sheer gown](../garment/crystalgown.md) | Crystal-set soufflé (sheer) | `crystalgown` |
+| [Black chiffon off-shoulder dress](../garment/chiffondress.md) | Chiffon (sheer) | `chiffondress` |
+| [White feather dress](../garment/featherdress.md) | Feather trim on tulle | `featherdress` |
+| [Silver linked-disc mini dress](../garment/discdress.md) | Linked metal discs | `discdress` |
+| [Ivory silk gown, ruffled neck](../garment/silkgown.md) | Viscose crepe | `silkgown` |
+| [Black velvet dress, dotted yoke](../garment/velvetdress.md) | Stretch velvet | `velvetdress` |
+| [Black velvet dress, sheer flounce](../garment/velvetgown.md) | Stretch velvet | `velvetgown` |
+| [Red velvet corset dress, black lace](../garment/gothdress.md) | Stretch velvet | `gothdress` |
+| [Light blue cable-knit dress](../garment/cabledress.md) | Cable knit | `cabledress` |
+| [Burgundy zip dress, lace yoke](../garment/lacezip.md) | Matt coated stretch | `lacezip` |
+| [Black bare-back knitted dress](../garment/barebackknit.md) | Ribbed wool knit | `barebackknit` |
+| [Dress](../garment/dress.md) | Viscose crepe | `dress` |
+| [Blue dress](../garment/bluedress.md) | Wet-look vinyl | `bluedress` |
+| [Gold dress](../garment/golddress.md) | Satin | `golddress` |
+| [Gold slip dress](../garment/goldslip.md) | Foil-coated stretch | `goldslip` |
+| [Iridescent pink dress](../garment/pinkslip.md) | Iridescent foil | `pinkslip` |
+| [Glossy midi dress](../garment/glossdress.md) | Wet-look vinyl | `glossdress` |
+| [Side-strap dress](../garment/sidedress.md) | Cotton jersey | `sidedress` |
+| [Long dress](../garment/longdress.md) | Cotton jersey | `longdress` |
+| [Black cherry off-shoulder dress](../garment/bardotdress.md) | Viscose crepe | `bardotdress` |
+| [Grey check tiered dress](../garment/tierdress.md) | Cotton poplin | `tierdress` |
+| [Gold-brown see-through halter dress](../garment/sheerhalter.md) | Shimmering voile (sheer) | `sheerhalter` |
+| [White halter dress](../garment/halterdress.md) | Linen | `halterdress` |
+| [Black cross-halter dress](../garment/crossdress.md) | Cotton jersey | `crossdress` |
+| [Brown plunge halter dress](../garment/plungedress.md) | Viscose crepe | `plungedress` |
+| [White draped halter mini](../garment/drapehalter.md) | Viscose crepe | `drapehalter` |
+| [Black ruched mini, wired keyhole](../garment/keyholemini.md) | Cotton jersey | `keyholemini` |
+| [Red one-shoulder cut-out dress](../garment/cutdress.md) | Matt coated stretch | `cutdress` |
+| [Red vinyl halter skater dress](../garment/skaterred.md) | Wet-look vinyl | `skaterred` |
+| [Pink vinyl dress](../garment/pinkvinyl.md) | Wet-look vinyl | `pinkvinyl` |
+| [Black sequin bell-sleeve dress](../garment/sequindress.md) | Sequin mesh | `sequindress` |
+| [Chainmail dress](../garment/chaindress.md) | Metal mesh | `chaindress` |
+| [Harlequin mesh dress](../garment/harlequindress.md) | Metal mesh | `harlequindress` |
+| [White knit dress, mock neck](../garment/knitdress.md) | Chunky knit (stocking stitch) | `knitdress` |
+| [The Dress](../garment/thedress.md) | Jersey, as the 2015 photo showed it | `thedress` |
+| [Striped prison dress](../garment/stripedress.md) | Chino twill | `stripedress` |
+| [White belted uniform dress](../garment/uniformbelt.md) | Chino twill | `uniformbelt` |
+| [White officer coat dress](../garment/uniformcoat.md) | Chino twill | `uniformcoat` |
 
 ## Skirts
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Purple shot-taffeta skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=taffetaskirt) | Shot silk taffeta | `taffetaskirt` |
-| [Pink bouclé suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bouclesuit) | Bouclé tweed | `bouclesuit` |
-| [Red tartan kilt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=kilt) | Wool gabardine | `kilt` |
-| [Cream corduroy skirt, lace hem](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cordskirt) | Corduroy | `cordskirt` |
-| [Tennis skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tennisskirt) | Swim tricot | `tennisskirt` |
-| [Tiered polka-dot skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=dotskirt) | Viscose crepe | `dotskirt` |
-| [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherskirt) | Faux leather | `leatherskirt` |
-| [Iridescent flared skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkskirt) | Iridescent foil | `pinkskirt` |
-| [Silver flared skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverskirt) | Foil-coated stretch | `silverskirt` |
-| [Clear holographic circle skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holoskirt) | Holographic clear film | `holoskirt` |
-| [Gold mesh skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chainskirt) | Metal mesh | `chainskirt` |
-| [Dusty-pink tulle skirt, frilled hem](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tutu) | Soft tulle | `tutu` |
+| [Purple shot-taffeta skirt](../garment/taffetaskirt.md) | Shot silk taffeta | `taffetaskirt` |
+| [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
+| [Red tartan kilt](../garment/kilt.md) | Wool gabardine | `kilt` |
+| [Cream corduroy skirt, lace hem](../garment/cordskirt.md) | Corduroy | `cordskirt` |
+| [Tennis skirt](../garment/tennisskirt.md) | Swim tricot | `tennisskirt` |
+| [Tiered polka-dot skirt](../garment/dotskirt.md) | Viscose crepe | `dotskirt` |
+| [Pleated leather skirt](../garment/leatherskirt.md) | Faux leather | `leatherskirt` |
+| [Iridescent flared skirt](../garment/pinkskirt.md) | Iridescent foil | `pinkskirt` |
+| [Silver flared skirt](../garment/silverskirt.md) | Foil-coated stretch | `silverskirt` |
+| [Clear holographic circle skirt](../garment/holoskirt.md) | Holographic clear film | `holoskirt` |
+| [Gold mesh skirt](../garment/chainskirt.md) | Metal mesh | `chainskirt` |
+| [Dusty-pink tulle skirt, frilled hem](../garment/tutu.md) | Soft tulle | `tutu` |
 
 ## Shorts
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Black boxers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=boxers) | Cotton jersey | `boxers` |
-| [Shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shorts) | Chino twill | `shorts` |
-| [Jean shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=jeanshorts) | Stretch denim | `jeanshorts` |
-| [Blue stretch-denim micro shorts with a heart](https://neoneye.github.io/sew-fantasy/?stage=finished&g=denimhearts) | Stretch denim | `denimhearts` |
-| [Hot shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hotshorts) | Cotton jersey | `hotshorts` |
-| [Bike shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bikeshorts) | Swim tricot | `bikeshorts` |
-| [Glossy blue shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blueshorts) | Shiny spandex | `blueshorts` |
-| [Rainbow shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=rainbowshorts) | Swim tricot | `rainbowshorts` |
-| [Silver shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=metalshorts) | Foil-coated stretch | `metalshorts` |
-| [Gold shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldshorts) | Foil-coated stretch | `goldshorts` |
-| [Holographic drawstring shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holoshorts) | Holographic lycra | `holoshorts` |
-| [Faux-leather shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leathershorts) | Faux leather | `leathershorts` |
-| [Beige faux-leather shorts, high waist](https://neoneye.github.io/sew-fantasy/?stage=finished&g=creamshorts) | Matt coated stretch | `creamshorts` |
-| [Beige suede shorts, zip pockets](https://neoneye.github.io/sew-fantasy/?stage=finished&g=suedeshorts) | Suede | `suedeshorts` |
-| [Black zip-front shorts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipshorts) | Faux leather | `zipshorts` |
-| [Striped knit shorts, ribbed cuffs](https://neoneye.github.io/sew-fantasy/?stage=finished&g=knitshorts) | Textured wool knit | `knitshorts` |
-| [Black high-waisted brief, mesh panels](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshbrief) | Swim tricot | `meshbrief` |
+| [Black boxers](../garment/boxers.md) | Cotton jersey | `boxers` |
+| [Shorts](../garment/shorts.md) | Chino twill | `shorts` |
+| [Jean shorts](../garment/jeanshorts.md) | Stretch denim | `jeanshorts` |
+| [Blue stretch-denim micro shorts with a heart](../garment/denimhearts.md) | Stretch denim | `denimhearts` |
+| [Hot shorts](../garment/hotshorts.md) | Cotton jersey | `hotshorts` |
+| [Bike shorts](../garment/bikeshorts.md) | Swim tricot | `bikeshorts` |
+| [Glossy blue shorts](../garment/blueshorts.md) | Shiny spandex | `blueshorts` |
+| [Rainbow shorts](../garment/rainbowshorts.md) | Swim tricot | `rainbowshorts` |
+| [Silver shorts](../garment/metalshorts.md) | Foil-coated stretch | `metalshorts` |
+| [Gold shorts](../garment/goldshorts.md) | Foil-coated stretch | `goldshorts` |
+| [Holographic drawstring shorts](../garment/holoshorts.md) | Holographic lycra | `holoshorts` |
+| [Faux-leather shorts](../garment/leathershorts.md) | Faux leather | `leathershorts` |
+| [Beige faux-leather shorts, high waist](../garment/creamshorts.md) | Matt coated stretch | `creamshorts` |
+| [Beige suede shorts, zip pockets](../garment/suedeshorts.md) | Suede | `suedeshorts` |
+| [Black zip-front shorts](../garment/zipshorts.md) | Faux leather | `zipshorts` |
+| [Striped knit shorts, ribbed cuffs](../garment/knitshorts.md) | Textured wool knit | `knitshorts` |
+| [Black high-waisted brief, mesh panels](../garment/meshbrief.md) | Swim tricot | `meshbrief` |
 
 ## Trousers
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Camouflage cargo trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camocargo) | Chino twill | `camocargo` |
-| [Brown duck-canvas overalls](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls) | Cotton duck canvas | `canvasoveralls` |
-| [Blue seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=seersuckersuit) | Seersucker | `seersuckersuit` |
-| [Two-tone tonic suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tonicsuit) | Two-tone mohair suiting (tonic) | `tonicsuit` |
-| [Olive and black hiking trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hikepants) | Wool gabardine | `hikepants` |
-| [Burgundy wide ponte trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pontepants) | Ponte jersey | `pontepants` |
-| [Orange-brown corduroy trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cordpants) | Corduroy | `cordpants` |
-| [Brown quilted winter trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=quiltpants) | Diamond-quilted nylon | `quiltpants` |
-| [Jeans](https://neoneye.github.io/sew-fantasy/?stage=finished&g=jeans) | Denim | `jeans` |
-| [Balloon cargo trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cargopants) | Cotton poplin | `cargopants` |
-| [Flared pants](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flarepants) | Cotton jersey | `flarepants` |
-| [Grey wide-leg sweatpants](https://neoneye.github.io/sew-fantasy/?stage=finished&g=widesweats) | Cotton jersey | `widesweats` |
-| [Black wet-look harem trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=harempants) | Wet-look vinyl | `harempants` |
-| [Red leather bootcut trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherpants) | Smooth nappa leather | `leatherpants` |
-| [Black leather rider trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riderpants) | Smooth nappa leather | `riderpants` |
-| [Crocodile jacket with leather trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crocsuit) | Crocodile-embossed leather | `crocsuit` |
-| [Grey crew jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewgrey) | Chino twill | `crewgrey` |
-| [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=finished&g=patrol) | Chino twill | `patrol` |
-| [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=convictstripe) | Chino twill | `convictstripe` |
-| [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tickstripesuit) | Chino twill | `tickstripesuit` |
-| [Black leather trousers, piped seams](https://neoneye.github.io/sew-fantasy/?stage=finished&g=costumepants) | Smooth nappa leather | `costumepants` |
-| [Black leather jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leathercostume) | Smooth nappa leather | `leathercostume` |
+| [Camouflage cargo trousers](../garment/camocargo.md) | Chino twill | `camocargo` |
+| [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
+| [Blue seersucker suit](../garment/seersuckersuit.md) | Seersucker | `seersuckersuit` |
+| [Two-tone tonic suit](../garment/tonicsuit.md) | Two-tone mohair suiting (tonic) | `tonicsuit` |
+| [Olive and black hiking trousers](../garment/hikepants.md) | Wool gabardine | `hikepants` |
+| [Burgundy wide ponte trousers](../garment/pontepants.md) | Ponte jersey | `pontepants` |
+| [Orange-brown corduroy trousers](../garment/cordpants.md) | Corduroy | `cordpants` |
+| [Brown quilted winter trousers](../garment/quiltpants.md) | Diamond-quilted nylon | `quiltpants` |
+| [Jeans](../garment/jeans.md) | Denim | `jeans` |
+| [Balloon cargo trousers](../garment/cargopants.md) | Cotton poplin | `cargopants` |
+| [Flared pants](../garment/flarepants.md) | Cotton jersey | `flarepants` |
+| [Grey wide-leg sweatpants](../garment/widesweats.md) | Cotton jersey | `widesweats` |
+| [Black wet-look harem trousers](../garment/harempants.md) | Wet-look vinyl | `harempants` |
+| [Red leather bootcut trousers](../garment/leatherpants.md) | Smooth nappa leather | `leatherpants` |
+| [Black leather rider trousers](../garment/riderpants.md) | Smooth nappa leather | `riderpants` |
+| [Crocodile jacket with leather trousers](../garment/crocsuit.md) | Crocodile-embossed leather | `crocsuit` |
+| [Grey crew jacket and trousers](../garment/crewgrey.md) | Chino twill | `crewgrey` |
+| [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
+| [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
+| [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
+| [Black leather trousers, piped seams](../garment/costumepants.md) | Smooth nappa leather | `costumepants` |
+| [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
 
 ## Leggings
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Purple crushed-velvet leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetleggings) | Crushed velvet | `velvetleggings` |
-| [Leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leggings) | Cotton jersey | `leggings` |
-| [Scrunch leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=scrunchleggings) | Cotton jersey | `scrunchleggings` |
-| [Shiny leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shinyleggings) | Glossy tricot | `shinyleggings` |
-| [Speckled silver leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverleggings) | Crackled foil jersey | `silverleggings` |
-| [Holographic leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hololeggings) | Holographic vinyl | `hololeggings` |
-| [Mesh leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshleggings) | Swim tricot | `meshleggings` |
-| [Zebra leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zebraleggings) | Swim tricot | `zebraleggings` |
-| [Dark python foil leggings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakeleggings) | Snake-pressed foil jersey | `snakeleggings` |
+| [Purple crushed-velvet leggings](../garment/velvetleggings.md) | Crushed velvet | `velvetleggings` |
+| [Leggings](../garment/leggings.md) | Cotton jersey | `leggings` |
+| [Scrunch leggings](../garment/scrunchleggings.md) | Cotton jersey | `scrunchleggings` |
+| [Shiny leggings](../garment/shinyleggings.md) | Glossy tricot | `shinyleggings` |
+| [Speckled silver leggings](../garment/silverleggings.md) | Crackled foil jersey | `silverleggings` |
+| [Holographic leggings](../garment/hololeggings.md) | Holographic vinyl | `hololeggings` |
+| [Mesh leggings](../garment/meshleggings.md) | Swim tricot | `meshleggings` |
+| [Zebra leggings](../garment/zebraleggings.md) | Swim tricot | `zebraleggings` |
+| [Dark python foil leggings](../garment/snakeleggings.md) | Snake-pressed foil jersey | `snakeleggings` |
 
 ## Tights and stockings
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Purple lurex tights](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lurextights) | Lurex knit | `lurextights` |
-| [Fishnet tights](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fishnets) | Hosiery net | `fishnets` |
-| [Lace stockings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacestockings) | Hosiery net | `lacestockings` |
+| [Purple lurex tights](../garment/lurextights.md) | Lurex knit | `lurextights` |
+| [Fishnet tights](../garment/fishnets.md) | Hosiery net | `fishnets` |
+| [Lace stockings](../garment/lacestockings.md) | Hosiery net | `lacestockings` |
 
 ## Jackets
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Brown herringbone tweed jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tweedjacket) | Herringbone tweed | `tweedjacket` |
-| [Forest-green fleece half-zip](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fleecehoodie) | Polar fleece | `fleecehoodie` |
-| [Teal ripstop anorak](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ripstopanorak) | Ripstop nylon | `ripstopanorak` |
-| [Velvet smoking jacket, satin shawl collar](https://neoneye.github.io/sew-fantasy/?stage=finished&g=smokingjacket) | Silk velvet | `smokingjacket` |
-| [Pink bouclé suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bouclesuit) | Bouclé tweed | `bouclesuit` |
-| [Sheepskin flying jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flyingjacket) | Suede | `flyingjacket` |
-| [Waxed cotton field jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=waxjacket) | Waxed cotton | `waxjacket` |
-| [Hi-vis bomber jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisjacket) | Fluorescent polyester | `hivisjacket` |
-| [Blue seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=seersuckersuit) | Seersucker | `seersuckersuit` |
-| [Two-tone tonic suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tonicsuit) | Two-tone mohair suiting (tonic) | `tonicsuit` |
-| [Dark taupe belted jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=beltedjacket) | Smooth nappa leather | `beltedjacket` |
-| [Taupe wool jacket, stand collar](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wooljacket) | Double-faced wool | `wooljacket` |
-| [Red band jacket, gold braid](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bandjacket) | Wool gabardine | `bandjacket` |
-| [White fur jacket, hood up](https://neoneye.github.io/sew-fantasy/?stage=finished&g=furjacket) | Long faux fur | `furjacket` |
-| [Camel hoodie, half zip](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hoodie) | Sweatshirt fleece | `hoodie` |
-| [Leather jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherjacket) | Leather | `leatherjacket` |
-| [Black biker jacket, laced sides](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bikerjacket) | Leather | `bikerjacket` |
-| [Brown-black rider jacket, round pocket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riderjacket) | Leather | `riderjacket` |
-| [Red zip jacket, metal-mesh shoulders](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipjacket) | Smooth nappa leather | `zipjacket` |
-| [Snake-skin jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakejacket) | Scale-embossed leather | `snakejacket` |
-| [Red-brown crocodile leather jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crocjacket) | Crocodile-embossed leather | `crocjacket` |
-| [Crocodile jacket with leather trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crocsuit) | Crocodile-embossed leather | `crocsuit` |
-| [Puffer jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pufferjacket) | Quilted nylon | `pufferjacket` |
-| [Teal-violet cropped bomber](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bomber) | Two-colour foil taffeta | `bomber` |
-| [Leather zip vest](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vesttop) | Faux leather | `vesttop` |
-| [Grey crew jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewgrey) | Chino twill | `crewgrey` |
-| [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=convictstripe) | Chino twill | `convictstripe` |
-| [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tickstripesuit) | Chino twill | `tickstripesuit` |
-| [Black leather jacket, collar up over red](https://neoneye.github.io/sew-fantasy/?stage=finished&g=costumejacket) | Smooth nappa leather | `costumejacket` |
-| [Black leather jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leathercostume) | Smooth nappa leather | `leathercostume` |
-| [Gold lamé jacket, rhinestone shawl collar](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldlame) | Metallic satin (lamé) | `goldlame` |
+| [Brown herringbone tweed jacket](../garment/tweedjacket.md) | Herringbone tweed | `tweedjacket` |
+| [Forest-green fleece half-zip](../garment/fleecehoodie.md) | Polar fleece | `fleecehoodie` |
+| [Teal ripstop anorak](../garment/ripstopanorak.md) | Ripstop nylon | `ripstopanorak` |
+| [Velvet smoking jacket, satin shawl collar](../garment/smokingjacket.md) | Silk velvet | `smokingjacket` |
+| [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
+| [Sheepskin flying jacket](../garment/flyingjacket.md) | Suede | `flyingjacket` |
+| [Waxed cotton field jacket](../garment/waxjacket.md) | Waxed cotton | `waxjacket` |
+| [Hi-vis bomber jacket](../garment/hivisjacket.md) | Fluorescent polyester | `hivisjacket` |
+| [Blue seersucker suit](../garment/seersuckersuit.md) | Seersucker | `seersuckersuit` |
+| [Two-tone tonic suit](../garment/tonicsuit.md) | Two-tone mohair suiting (tonic) | `tonicsuit` |
+| [Dark taupe belted jacket](../garment/beltedjacket.md) | Smooth nappa leather | `beltedjacket` |
+| [Taupe wool jacket, stand collar](../garment/wooljacket.md) | Double-faced wool | `wooljacket` |
+| [Red band jacket, gold braid](../garment/bandjacket.md) | Wool gabardine | `bandjacket` |
+| [White fur jacket, hood up](../garment/furjacket.md) | Long faux fur | `furjacket` |
+| [Camel hoodie, half zip](../garment/hoodie.md) | Sweatshirt fleece | `hoodie` |
+| [Leather jacket](../garment/leatherjacket.md) | Leather | `leatherjacket` |
+| [Black biker jacket, laced sides](../garment/bikerjacket.md) | Leather | `bikerjacket` |
+| [Brown-black rider jacket, round pocket](../garment/riderjacket.md) | Leather | `riderjacket` |
+| [Red zip jacket, metal-mesh shoulders](../garment/zipjacket.md) | Smooth nappa leather | `zipjacket` |
+| [Snake-skin jacket](../garment/snakejacket.md) | Scale-embossed leather | `snakejacket` |
+| [Red-brown crocodile leather jacket](../garment/crocjacket.md) | Crocodile-embossed leather | `crocjacket` |
+| [Crocodile jacket with leather trousers](../garment/crocsuit.md) | Crocodile-embossed leather | `crocsuit` |
+| [Puffer jacket](../garment/pufferjacket.md) | Quilted nylon | `pufferjacket` |
+| [Teal-violet cropped bomber](../garment/bomber.md) | Two-colour foil taffeta | `bomber` |
+| [Leather zip vest](../garment/vesttop.md) | Faux leather | `vesttop` |
+| [Grey crew jacket and trousers](../garment/crewgrey.md) | Chino twill | `crewgrey` |
+| [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
+| [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
+| [Black leather jacket, collar up over red](../garment/costumejacket.md) | Smooth nappa leather | `costumejacket` |
+| [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
+| [Gold lamé jacket, rhinestone shawl collar](../garment/goldlame.md) | Metallic satin (lamé) | `goldlame` |
 
 ## Coats
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Brown houndstooth coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=houndstoothcoat) | Wool coating | `houndstoothcoat` |
-| [Teal ripstop anorak](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ripstopanorak) | Ripstop nylon | `ripstopanorak` |
-| [Silver Mylar raincoat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mylarcoat) | Metallised film (Mylar) | `mylarcoat` |
-| [Camel trench coat, storm flap](https://neoneye.github.io/sew-fantasy/?stage=finished&g=trenchcoat) | Wool gabardine | `trenchcoat` |
-| [Grey wool coat, fur collar](https://neoneye.github.io/sew-fantasy/?stage=finished&g=furcollarcoat) | Wool coating | `furcollarcoat` |
-| [Burgundy faux mink coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=minkcoat) | Faux mink | `minkcoat` |
-| [Puffer coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=puffercoat) | Quilted nylon | `puffercoat` |
-| [Long black vinyl coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatvinyl) | Wet-look vinyl | `coatvinyl` |
-| [Long black buttoned coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatbutton) | Viscose crepe | `coatbutton` |
-| [Double-breasted vinyl coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatdouble) | Wet-look vinyl | `coatdouble` |
-| [Clear raincoat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raincoat) | Clear PVC film | `raincoat` |
-| [White officer coat dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformcoat) | Chino twill | `uniformcoat` |
+| [Brown houndstooth coat](../garment/houndstoothcoat.md) | Wool coating | `houndstoothcoat` |
+| [Teal ripstop anorak](../garment/ripstopanorak.md) | Ripstop nylon | `ripstopanorak` |
+| [Silver Mylar raincoat](../garment/mylarcoat.md) | Metallised film (Mylar) | `mylarcoat` |
+| [Camel trench coat, storm flap](../garment/trenchcoat.md) | Wool gabardine | `trenchcoat` |
+| [Grey wool coat, fur collar](../garment/furcollarcoat.md) | Wool coating | `furcollarcoat` |
+| [Burgundy faux mink coat](../garment/minkcoat.md) | Faux mink | `minkcoat` |
+| [Puffer coat](../garment/puffercoat.md) | Quilted nylon | `puffercoat` |
+| [Long black vinyl coat](../garment/coatvinyl.md) | Wet-look vinyl | `coatvinyl` |
+| [Long black buttoned coat](../garment/coatbutton.md) | Viscose crepe | `coatbutton` |
+| [Double-breasted vinyl coat](../garment/coatdouble.md) | Wet-look vinyl | `coatdouble` |
+| [Clear raincoat](../garment/raincoat.md) | Clear PVC film | `raincoat` |
+| [White officer coat dress](../garment/uniformcoat.md) | Chino twill | `uniformcoat` |
 
 ## Uniforms and workwear
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Brown duck-canvas overalls](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls) | Cotton duck canvas | `canvasoveralls` |
-| [Chambray work shirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chambrayshirt) | Chambray | `chambrayshirt` |
-| [Hi-vis bomber jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisjacket) | Fluorescent polyester | `hivisjacket` |
-| [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=finished&g=patrol) | Chino twill | `patrol` |
-| [White belted uniform dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformbelt) | Chino twill | `uniformbelt` |
-| [White officer coat dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformcoat) | Chino twill | `uniformcoat` |
-| [Navy crew suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewnavy) | Cotton jersey | `crewnavy` |
-| [Grey crew jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewgrey) | Chino twill | `crewgrey` |
-| [Orange prison coverall](https://neoneye.github.io/sew-fantasy/?stage=finished&g=prisonorange) | Chino twill | `prisonorange` |
-| [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=convictstripe) | Chino twill | `convictstripe` |
-| [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tickstripesuit) | Chino twill | `tickstripesuit` |
-| [Striped prison dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripedress) | Chino twill | `stripedress` |
-| [Hazmat suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hazmat) | Coated barrier cloth | `hazmat` |
+| [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
+| [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
+| [Hi-vis bomber jacket](../garment/hivisjacket.md) | Fluorescent polyester | `hivisjacket` |
+| [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
+| [White belted uniform dress](../garment/uniformbelt.md) | Chino twill | `uniformbelt` |
+| [White officer coat dress](../garment/uniformcoat.md) | Chino twill | `uniformcoat` |
+| [Navy crew suit](../garment/crewnavy.md) | Cotton jersey | `crewnavy` |
+| [Grey crew jacket and trousers](../garment/crewgrey.md) | Chino twill | `crewgrey` |
+| [Orange prison coverall](../garment/prisonorange.md) | Chino twill | `prisonorange` |
+| [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
+| [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
+| [Striped prison dress](../garment/stripedress.md) | Chino twill | `stripedress` |
+| [Hazmat suit](../garment/hazmat.md) | Coated barrier cloth | `hazmat` |
 
 ## Two-piece sets
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Pink bouclé suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bouclesuit) | Bouclé tweed | `bouclesuit` |
-| [Blue seersucker suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=seersuckersuit) | Seersucker | `seersuckersuit` |
-| [Two-tone tonic suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tonicsuit) | Two-tone mohair suiting (tonic) | `tonicsuit` |
-| [Silver two-piece, high neck](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neckset) | Metallic lycra | `neckset` |
-| [White rib set, lace and hearts](https://neoneye.github.io/sew-fantasy/?stage=finished&g=heartset) | Fine rib | `heartset` |
-| [Crocodile jacket with leather trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crocsuit) | Crocodile-embossed leather | `crocsuit` |
-| [Grey crew jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewgrey) | Chino twill | `crewgrey` |
-| [Navy patrol uniform](https://neoneye.github.io/sew-fantasy/?stage=finished&g=patrol) | Chino twill | `patrol` |
-| [Black-and-white striped jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=convictstripe) | Chino twill | `convictstripe` |
-| [Blue ticking-stripe jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tickstripesuit) | Chino twill | `tickstripesuit` |
-| [Black leather jacket and trousers](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leathercostume) | Smooth nappa leather | `leathercostume` |
+| [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
+| [Blue seersucker suit](../garment/seersuckersuit.md) | Seersucker | `seersuckersuit` |
+| [Two-tone tonic suit](../garment/tonicsuit.md) | Two-tone mohair suiting (tonic) | `tonicsuit` |
+| [Silver two-piece, high neck](../garment/neckset.md) | Metallic lycra | `neckset` |
+| [White rib set, lace and hearts](../garment/heartset.md) | Fine rib | `heartset` |
+| [Crocodile jacket with leather trousers](../garment/crocsuit.md) | Crocodile-embossed leather | `crocsuit` |
+| [Grey crew jacket and trousers](../garment/crewgrey.md) | Chino twill | `crewgrey` |
+| [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
+| [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
+| [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
+| [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |

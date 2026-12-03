@@ -1,0 +1,171 @@
+{
+ "id": "raglantee",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "140 cm off the roll in 2 cloths",
+  "seam": 568.3456302840992,
+  "thread": 98.99133436335424,
+  "sewMin": 33.30993688499304,
+  "cutMin": 69,
+  "level": "Beginner",
+  "weight": 110
+ },
+ "notions": [
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close the sleeves over the shoulder",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the raglan seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem the sleeves",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Raglan part, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Raglan part, back left",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, back right",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Neck band",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#ece3cc",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3555,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#5e3430",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3327,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontRR",
+    "frontRL",
+    "backRL",
+    "backRR",
+    "capL",
+    "capR",
+    "neckBand"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#ece3cc",
+   "ids": [
+    "front",
+    "back"
+   ],
+   "slug": "jersey-solid-ece3cc"
+  },
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#5e3430",
+   "ids": [
+    "frontRR",
+    "frontRL",
+    "backRL",
+    "backRR",
+    "capL",
+    "capR",
+    "neckBand"
+   ],
+   "slug": "jersey-solid-5e3430"
+  }
+ ],
+ "fp": "5d493544"
+}

@@ -1,0 +1,117 @@
+{
+ "id": "silverleggings",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 513.3492627368703,
+  "thread": 88.16110912134485,
+  "sewMin": 28.521585516864064,
+  "cutMin": 42,
+  "level": "Beginner",
+  "weight": 159
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 2.8 cm wide: 65 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crackled foil jersey, solid colour",
+   "cid": "crackfoil",
+   "colour": "#c9ccd2",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 60,
+   "note": "A dark stretch jersey with a silver foil that covers it only in specks: the film is transferred from a patterned roller, or breaks up as the cloth is stretched for the first time. Where light falls full on it the specks run together into one bright patch; elsewhere the dark ground shows.",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7949,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crackfoil",
+   "print": "solid",
+   "colour": "#c9ccd2",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "crackfoil-solid-c9ccd2"
+  }
+ ],
+ "fp": "bea6e8c5"
+}

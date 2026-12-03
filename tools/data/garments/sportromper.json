@@ -1,0 +1,196 @@
+{
+ "id": "sportromper",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 13,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "120 cm of 150 cm wide",
+  "seam": 1013.8745034261872,
+  "thread": 164.48216096646468,
+  "sewMin": 61.28569671707375,
+  "cutMin": 64,
+  "level": "Advanced",
+  "weight": 133
+ },
+ "notions": [
+  "Front zip: one zip about 41 cm long",
+  "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 9",
+  "Sewing thread: about 170 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the centre panels to the outer legs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the crotch gusset",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Outer front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Centre front panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Outer front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Centre front panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  },
+  {
+   "name": "Crotch gusset",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#1b1b1e",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8300,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "panelL",
+    "backL",
+    "frontR",
+    "panelR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "gusset"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#1b1b1e",
+   "ids": [
+    "frontL",
+    "panelL",
+    "backL",
+    "frontR",
+    "panelR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "gusset"
+   ],
+   "slug": "jersey-solid-1b1b1e"
+  }
+ ],
+ "fp": "e89c7c3"
+}

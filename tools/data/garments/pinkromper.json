@@ -1,0 +1,161 @@
+{
+ "id": "pinkromper",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 10,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 758.305459042578,
+  "thread": 132.21205114380794,
+  "sewMin": 48.35972311603198,
+  "cutMin": 55,
+  "level": "Advanced",
+  "weight": 50
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 70 cm, for step 8",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Coverstitch the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Hosiery net, diamond net",
+   "cid": "net",
+   "colour": "#ff2a8d",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8266,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "net",
+   "print": "diamondnet",
+   "colour": "#ff2a8d",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ],
+   "slug": "net-diamondnet-ff2a8d"
+  }
+ ],
+ "fp": "bfdb91a2"
+}

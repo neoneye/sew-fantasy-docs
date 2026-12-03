@@ -1,0 +1,208 @@
+{
+ "id": "cordskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "140 cm off the roll in 2 cloths",
+  "seam": 938.3412284279364,
+  "thread": 63.841813270736054,
+  "sewMin": 57.27453705942254,
+  "cutMin": 81,
+  "level": "Intermediate",
+  "weight": 255
+ },
+ "notions": [
+  "Side zip: one zip about 19 cm long",
+  "Narrow elastic, 6 to 10 mm wide: about 156 cm (nine tenths of the 173 cm of edge it goes on), plus 10 cm to spare",
+  "Iron-on interfacing for waistband, front, waistband, back: about 600 cm²",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Fold and stitch the pleats",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set the zip into the left side",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the top of the band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the belt loops",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the lace on inside",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Skirt, front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, back",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband, front",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband, back",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Lace frill, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace frill, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace frill, back left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace frill, back right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Corduroy, solid colour",
+   "cid": "corduroy",
+   "colour": "#e6d8c3",
+   "kind": "woven",
+   "weight": 320,
+   "stretch": 3,
+   "note": "A cotton velvet whose pile is cut in rows along the cloth, the wales, with the bare ground showing between them. The pile leans one way, so every piece is cut with its top towards the same end of the cloth.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7387,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "skirt1",
+    "skirt2",
+    "bandF",
+    "bandB",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4"
+   ]
+  },
+  {
+   "text": "Hosiery net, fine flowered lace",
+   "cid": "net",
+   "colour": "#f7f5f0",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3184,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "frill1",
+    "frill2",
+    "frill3",
+    "frill4"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "corduroy",
+   "print": "solid",
+   "colour": "#e6d8c3",
+   "ids": [
+    "skirt1",
+    "skirt2",
+    "bandF",
+    "bandB",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4"
+   ],
+   "slug": "corduroy-solid-e6d8c3"
+  },
+  {
+   "cloth": "net",
+   "print": "finelace",
+   "colour": "#f7f5f0",
+   "ids": [
+    "frill1",
+    "frill2",
+    "frill3",
+    "frill4"
+   ],
+   "slug": "net-finelace-f7f5f0"
+  }
+ ],
+ "fp": "67f8df2e"
+}

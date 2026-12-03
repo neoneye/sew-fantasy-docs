@@ -1,0 +1,178 @@
+{
+ "id": "hazmat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 11,
+  "machines": 5,
+  "cloths": 1,
+  "buy": "310 cm of 150 cm wide",
+  "seam": 1311.3960993695591,
+  "thread": 204.27333037336635,
+  "sewMin": 65.27736810602059,
+  "cutMin": 72,
+  "level": "Advanced",
+  "weight": 683
+ },
+ "notions": [
+  "Front zip: one zip about 36 cm long",
+  "Narrow elastic, 6 to 10 mm wide: about 152 cm (nine tenths of the 169 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam with elastic",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the hood",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Elasticate the wrists and the face opening",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hood",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Coated barrier cloth, solid colour",
+   "cid": "coated",
+   "colour": "#f0c31c",
+   "kind": "woven",
+   "weight": 240,
+   "stretch": 0,
+   "note": "A woven or spun-bonded base laminated with a chemical-resistant film (PVC, or polyethylene on lighter suits). It does not breathe at all, which is why such suits are worn for minutes, not hours.",
+   "main": true,
+   "buy": 310,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 28448,
+   "buyText": "310 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "hood"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "coated",
+   "print": "solid",
+   "colour": "#f0c31c",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "hood"
+   ],
+   "slug": "coated-solid-f0c31c"
+  }
+ ],
+ "fp": "8d725cf2"
+}

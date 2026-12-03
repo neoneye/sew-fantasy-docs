@@ -1,0 +1,151 @@
+{
+ "id": "featherdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 1032.7040289381807,
+  "thread": 66.92621022876185,
+  "sewMin": 44.77967686410616,
+  "cutMin": 52,
+  "level": "Intermediate",
+  "weight": 183
+ },
+ "notions": [
+  "Back zip: one zip about 49 cm long",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Finish neckline and armholes",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Waist seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre back seam below the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Feather trim on tulle, solid colour",
+   "cid": "feathers",
+   "colour": "#f3efe6",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 10,
+   "note": "Strips of downy feathers sewn row over row on to a tulle ground, each row hiding the stitching of the one above. The feathers lie down and point to the hem, and move at every breath of air.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8321,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "feathers",
+   "print": "solid",
+   "colour": "#f3efe6",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ],
+   "slug": "feathers-solid-f3efe6"
+  }
+ ],
+ "fp": "235e2e30"
+}

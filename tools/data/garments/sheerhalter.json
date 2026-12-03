@@ -1,0 +1,160 @@
+{
+ "id": "sheerhalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "230 cm of 150 cm wide",
+  "seam": 840.6762083341482,
+  "thread": 24.938933833356145,
+  "sewMin": 45.66906785897838,
+  "cutMin": 67,
+  "level": "Beginner",
+  "weight": 75
+ },
+ "notions": [
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam, up to the keyhole",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind the neckline and the keyhole",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the armholes and the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the cords",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Tie the bow",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Neck cord, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cord end at the back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck cord, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cord end at the back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, left loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, left end",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, right loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, right end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Shimmering voile (sheer), solid colour",
+   "cid": "shimmervoile",
+   "colour": "#b39680",
+   "kind": "woven",
+   "weight": 55,
+   "stretch": 0,
+   "note": "A thin plain weave of fine synthetic yarn, with a metallic thread in it that glints as it moves. It is half see-through, light enough to float, and slips on the table: cut it between layers of tissue.",
+   "main": true,
+   "buy": 230,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13653,
+   "buyText": "230 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "cordL",
+    "tailL",
+    "cordR",
+    "tailR",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "shimmervoile",
+   "print": "solid",
+   "colour": "#b39680",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "cordL",
+    "tailL",
+    "cordR",
+    "tailR",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ],
+   "slug": "shimmervoile-solid-b39680"
+  }
+ ],
+ "fp": "394a2277"
+}

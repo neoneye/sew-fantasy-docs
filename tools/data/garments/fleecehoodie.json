@@ -1,0 +1,264 @@
+{
+ "id": "fleecehoodie",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 13,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "240 cm off the roll in 3 cloths",
+  "seam": 1404.8423674062535,
+  "thread": 147.78248061114277,
+  "sewMin": 71.39578243786684,
+  "cutMin": 107,
+  "level": "Advanced",
+  "weight": 450
+ },
+ "notions": [
+  "Front zip, left half: one zip about 19 cm long",
+  "Front zip, right half: one zip about 19 cm long",
+  "Zip of the sleeve pocket: one zip about 8 cm long",
+  "Sewing thread: about 150 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 300 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Hem the mouths of the kangaroo pocket",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew on the kangaroo pocket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the half zip into the front",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the zip into the sleeve pocket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the pocket on the left sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Make the hood",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the hood",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Thread the cord",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Attach the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the hem band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, right",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed hem band, front",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed hem band, back",
+   "cloth": 1
+  },
+  {
+   "name": "Hood, left",
+   "cloth": 0
+  },
+  {
+   "name": "Hood, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cord of the hood",
+   "cloth": 2
+  },
+  {
+   "name": "Cord of the hood",
+   "cloth": 2
+  },
+  {
+   "name": "Kangaroo pocket",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve pocket",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Polar fleece, solid colour",
+   "cid": "fleece",
+   "colour": "#2f5a34",
+   "kind": "knit",
+   "weight": 280,
+   "stretch": 25,
+   "note": "A polyester knit brushed on both faces and sheared, so it is a soft, light, warm pile that does not fray and needs no hems. It melts under a hot iron, so it is never pressed.",
+   "main": true,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13621,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "cowlL",
+    "cowlR",
+    "pocket",
+    "armPocket"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#2f5a34",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1502,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "bandF",
+    "bandB"
+   ]
+  },
+  {
+   "text": "Polar fleece, solid colour",
+   "cid": "fleece",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 280,
+   "stretch": 25,
+   "note": "A polyester knit brushed on both faces and sheared, so it is a soft, light, warm pile that does not fray and needs no hems. It melts under a hot iron, so it is never pressed.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 191,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "cordL",
+    "cordR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "fleece",
+   "print": "solid",
+   "colour": "#2f5a34",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "cowlL",
+    "cowlR",
+    "pocket",
+    "armPocket"
+   ],
+   "slug": "fleece-solid-2f5a34"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#2f5a34",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "bandF",
+    "bandB"
+   ],
+   "slug": "ribknit-solid-2f5a34"
+  },
+  {
+   "cloth": "fleece",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "cordL",
+    "cordR"
+   ],
+   "slug": "fleece-solid-141416"
+  }
+ ],
+ "fp": "deb3c8b7"
+}

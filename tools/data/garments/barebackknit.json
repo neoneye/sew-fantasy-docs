@@ -1,0 +1,215 @@
+{
+ "id": "barebackknit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "210 cm off the roll in 3 cloths",
+  "seam": 704.4479117558582,
+  "thread": 96.39019553541215,
+  "sewMin": 35.40486600275118,
+  "cutMin": 88,
+  "level": "Intermediate",
+  "weight": 256
+ },
+ "notions": [
+  "Elastic: step 3 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Link the cables to the rib",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Finish the armholes and the back",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hem rib",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the roll collar",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Centre front, rib",
+   "cloth": 0
+  },
+  {
+   "name": "Cable panel, left",
+   "cloth": 1
+  },
+  {
+   "name": "Side front, rib, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cable panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Side front, rib, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 2
+  },
+  {
+   "name": "Ribbed hem, front",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed hem, back",
+   "cloth": 0
+  },
+  {
+   "name": "Roll collar",
+   "cloth": 0
+  },
+  {
+   "name": "Tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Tie, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#2f2f33",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4150,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontC",
+    "frontL",
+    "frontR",
+    "bandF",
+    "bandB",
+    "collar",
+    "tieL",
+    "tieR"
+   ]
+  },
+  {
+   "text": "Cable knit, solid colour",
+   "cid": "cableknit",
+   "colour": "#2f2f33",
+   "kind": "knit",
+   "weight": 480,
+   "stretch": 45,
+   "note": "A wool-mix knit with ropes of stocking stitch, made by crossing one half of each over the other every few rows, between sunk columns of purl. It is knitted to shape or cut from knitted panels.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 942,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "cableL",
+    "cableR"
+   ]
+  },
+  {
+   "text": "Chunky knit (stocking stitch), solid colour",
+   "cid": "stockinette",
+   "colour": "#2f2f33",
+   "kind": "knit",
+   "weight": 380,
+   "stretch": 60,
+   "note": "The plain side of hand-knitting: every loop shows as a V, and the Vs stand in columns. Thick yarn on thick needles makes each one half a centimetre wide.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 964,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "back"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#2f2f33",
+   "ids": [
+    "frontC",
+    "frontL",
+    "frontR",
+    "bandF",
+    "bandB",
+    "collar",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "ribknit-solid-2f2f33"
+  },
+  {
+   "cloth": "cableknit",
+   "print": "solid",
+   "colour": "#2f2f33",
+   "ids": [
+    "cableL",
+    "cableR"
+   ],
+   "slug": "cableknit-solid-2f2f33"
+  },
+  {
+   "cloth": "stockinette",
+   "print": "solid",
+   "colour": "#2f2f33",
+   "ids": [
+    "back"
+   ],
+   "slug": "stockinette-solid-2f2f33"
+  }
+ ],
+ "fp": "b748919a"
+}

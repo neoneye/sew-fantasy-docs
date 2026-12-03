@@ -1,0 +1,98 @@
+{
+ "id": "chainskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 3,
+  "machines": 1,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 186.24609836744213,
+  "thread": 6.964890754288378,
+  "sewMin": 13.742882111446388,
+  "cutMin": 35,
+  "level": "Beginner",
+  "weight": 249
+ },
+ "notions": [
+  "Sewing thread: about 10 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Link the panels to the hip chain",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front panel",
+   "cloth": 0
+  },
+  {
+   "name": "Back panel",
+   "cloth": 0
+  },
+  {
+   "name": "Hip chain",
+   "cloth": 0
+  },
+  {
+   "name": "Back drop chain",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Metal mesh, solid colour",
+   "cid": "chainmail",
+   "colour": "#e0b548",
+   "kind": "woven",
+   "weight": 900,
+   "stretch": 0,
+   "note": "Thousands of small metal plates, each held to its neighbours by four rings. It drapes like heavy cloth but is not sewn through: panels are joined by opening rings with pliers, and cut with snips. The machine steps shown here are where a cloth lining and the straps are sewn.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2763,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "skF",
+    "skB",
+    "chain",
+    "drop"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "chainmail",
+   "print": "solid",
+   "colour": "#e0b548",
+   "ids": [
+    "skF",
+    "skB",
+    "chain",
+    "drop"
+   ],
+   "slug": "chainmail-solid-e0b548"
+  }
+ ],
+ "fp": "b9ec9dbe"
+}

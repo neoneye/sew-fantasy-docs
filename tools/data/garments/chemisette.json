@@ -1,0 +1,228 @@
+{
+ "id": "chemisette",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "240 cm off the roll in 3 cloths",
+  "seam": 514.7866172312374,
+  "thread": 31.186073921015016,
+  "sewMin": 77.53770627056196,
+  "cutMin": 86,
+  "level": "Intermediate",
+  "weight": 24
+ },
+ "notions": [
+  "9 × button, 0.8 cm across",
+  "Iron-on interfacing for collar: about 600 cm²",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the embroidered fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the front edges",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind the open sides",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem, with a tunnel for the tape",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons and tie the tape",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Embroidered front, left",
+   "cloth": 2
+  },
+  {
+   "name": "Embroidered front, right",
+   "cloth": 2
+  },
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 2
+  },
+  {
+   "name": "Tape in the hem",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the tape, left loop",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the tape, left end",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the tape, right loop",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the tape, right end",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton voile (sheer), plain sheer net",
+   "cid": "voile",
+   "colour": "#f4f2ee",
+   "kind": "woven",
+   "weight": 55,
+   "stretch": 0,
+   "note": "A crisp, open plain weave of hard-twisted cotton. It is see-through, so its edges are rolled or bound and its seams are made as narrow as they can be.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2093,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back"
+   ]
+  },
+  {
+   "text": "Cotton batiste, solid colour",
+   "cid": "batiste",
+   "colour": "#f4f2ee",
+   "kind": "woven",
+   "weight": 75,
+   "stretch": 0,
+   "note": "A fine, soft plain weave of combed cotton: the cloth of fine underwear and christening gowns. It is sewn with a fine needle and a short stitch, and the seams are felled or French.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 525,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "tape",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ]
+  },
+  {
+   "text": "Cotton voile (sheer), whitework embroidery",
+   "cid": "voile",
+   "colour": "#f4f2ee",
+   "kind": "woven",
+   "weight": 55,
+   "stretch": 0,
+   "note": "A crisp, open plain weave of hard-twisted cotton. It is see-through, so its edges are rolled or bound and its seams are made as narrow as they can be.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1505,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "midL",
+    "midR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "voile",
+   "print": "whitework",
+   "colour": "#f4f2ee",
+   "ids": [
+    "midL",
+    "midR",
+    "collar"
+   ],
+   "slug": "voile-whitework-f4f2ee"
+  },
+  {
+   "cloth": "voile",
+   "print": "sheernet",
+   "colour": "#f4f2ee",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back"
+   ],
+   "slug": "voile-sheernet-f4f2ee"
+  },
+  {
+   "cloth": "batiste",
+   "print": "solid",
+   "colour": "#f4f2ee",
+   "ids": [
+    "tape",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ],
+   "slug": "batiste-solid-f4f2ee"
+  }
+ ],
+ "fp": "2d9ff77f"
+}

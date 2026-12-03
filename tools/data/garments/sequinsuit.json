@@ -1,0 +1,167 @@
+{
+ "id": "sequinsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 1263.3764812123452,
+  "thread": 205.46392230582524,
+  "sewMin": 63.988218125836156,
+  "cutMin": 61,
+  "level": "Intermediate",
+  "weight": 358
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 7",
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the midriff",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the bust pieces to the midriff",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the keyhole, armholes and back",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Midriff front",
+   "cloth": 0
+  },
+  {
+   "name": "Midriff back",
+   "cloth": 0
+  },
+  {
+   "name": "Bust piece, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bust piece, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, left half",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, right half",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Sequin mesh, solid colour",
+   "cid": "sequin",
+   "colour": "#0e6a4c",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 20,
+   "note": "A stretch mesh with small flat discs sewn on in overlapping rows. Each disc lies at its own slight angle, so they catch the light one at a time. Sequins in the seam allowance are removed before sewing.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 11943,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "bustL",
+    "bustR",
+    "neckL",
+    "neckR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "sequin",
+   "print": "solid",
+   "colour": "#0e6a4c",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "bustL",
+    "bustR",
+    "neckL",
+    "neckR"
+   ],
+   "slug": "sequin-solid-0e6a4c"
+  }
+ ],
+ "fp": "acec06f"
+}

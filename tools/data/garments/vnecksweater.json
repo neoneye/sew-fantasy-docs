@@ -1,0 +1,163 @@
+{
+ "id": "vnecksweater",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 5,
+  "machines": 1,
+  "cloths": 2,
+  "buy": "170 cm off the roll in 2 cloths",
+  "seam": 544.4107867440637,
+  "thread": 92.54983374649083,
+  "sewMin": 28.913922133736623,
+  "cutMin": 73,
+  "level": "Beginner",
+  "weight": 346
+ },
+ "notions": [
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link on the ribs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link on the V neck",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Rib cuff, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Rib cuff, right",
+   "cloth": 1
+  },
+  {
+   "name": "Rib of the V neck",
+   "cloth": 1
+  },
+  {
+   "name": "Rib of the hem, front",
+   "cloth": 1
+  },
+  {
+   "name": "Rib of the hem, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Fine wool knit, solid colour",
+   "cid": "lambswool",
+   "colour": "#47453a",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 35,
+   "note": "A fine stocking stitch in soft, slightly felted wool.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9100,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#47453a",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1739,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "neckBand",
+    "bandF",
+    "bandB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "lambswool",
+   "print": "solid",
+   "colour": "#47453a",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR"
+   ],
+   "slug": "lambswool-solid-47453a"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#47453a",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "neckBand",
+    "bandF",
+    "bandB"
+   ],
+   "slug": "ribknit-solid-47453a"
+  }
+ ],
+ "fp": "c92117ea"
+}

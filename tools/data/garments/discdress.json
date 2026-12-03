@@ -1,0 +1,151 @@
+{
+ "id": "discdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 934.0526024973127,
+  "thread": 57.65347512952097,
+  "sewMin": 42.97073938633052,
+  "cutMin": 50,
+  "level": "Intermediate",
+  "weight": 994
+ },
+ "notions": [
+  "Back zip: one zip about 48 cm long",
+  "Sewing thread: about 60 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Finish neckline and armholes",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Waist seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre back seam below the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Linked metal discs, solid colour",
+   "cid": "discs",
+   "colour": "#d3d6dc",
+   "kind": "woven",
+   "weight": 1400,
+   "stretch": 0,
+   "note": "Small aluminium discs, each pierced near its edge and joined to its neighbours by wire rings: a cloth made with pliers and no needle. It hangs heavily, rattles, and every disc catches the light on its own.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7100,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "discs",
+   "print": "solid",
+   "colour": "#d3d6dc",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ],
+   "slug": "discs-solid-d3d6dc"
+  }
+ ],
+ "fp": "3d45c23e"
+}

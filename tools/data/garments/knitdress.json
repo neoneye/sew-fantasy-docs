@@ -1,0 +1,104 @@
+{
+ "id": "knitdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 486.34329495407655,
+  "thread": 85.68353314372021,
+  "sewMin": 24.898652726746583,
+  "cutMin": 37,
+  "level": "Beginner",
+  "weight": 301
+ },
+ "notions": [
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the mock neck",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Finish the armholes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Mock neck",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Chunky knit (stocking stitch), solid colour",
+   "cid": "stockinette",
+   "colour": "#efecf0",
+   "kind": "knit",
+   "weight": 380,
+   "stretch": 60,
+   "note": "The plain side of hand-knitting: every loop shows as a V, and the Vs stand in columns. Thick yarn on thick needles makes each one half a centimetre wide.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7916,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "stockinette",
+   "print": "solid",
+   "colour": "#efecf0",
+   "ids": [
+    "front",
+    "back",
+    "collar"
+   ],
+   "slug": "stockinette-solid-efecf0"
+  }
+ ],
+ "fp": "6f77f691"
+}

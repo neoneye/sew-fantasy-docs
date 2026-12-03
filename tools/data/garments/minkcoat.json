@@ -1,0 +1,157 @@
+{
+ "id": "minkcoat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 9,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "260 cm of 150 cm wide",
+  "seam": 1100.7823765409657,
+  "thread": 30.82190654314705,
+  "sewMin": 53.89273724513496,
+  "cutMin": 68,
+  "level": "Intermediate",
+  "weight": 2308
+ },
+ "notions": [
+  "Sewing thread: about 40 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 2700 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set pockets into the side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the two halves of each sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the fronts and line the coat",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hems",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Faux mink, solid colour",
+   "cid": "minkfur",
+   "colour": "#4a0b1b",
+   "kind": "knit",
+   "weight": 800,
+   "stretch": 10,
+   "note": "A knitted backing with a dense pile of soft fibres about two and a half centimetres long, and longer guard hairs with paler tips. Where the fur is brushed up or parts over a fold, the deep colour of the underfur shows; where it lies smooth, the pale tips do. Cut from the back with a blade.",
+   "main": true,
+   "buy": 260,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 28853,
+   "buyText": "260 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "minkfur",
+   "print": "solid",
+   "colour": "#4a0b1b",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar"
+   ],
+   "slug": "minkfur-solid-4a0b1b"
+  }
+ ],
+ "fp": "4670289e"
+}

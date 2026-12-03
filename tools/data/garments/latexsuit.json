@@ -1,0 +1,170 @@
+{
+ "id": "latexsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 11,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "160 cm of 150 cm wide",
+  "seam": 1150.7927131419503,
+  "thread": 164.01136849720862,
+  "sewMin": 61.966101702340104,
+  "cutMin": 60,
+  "level": "Advanced",
+  "weight": 397
+ },
+ "notions": [
+  "Through zip: one zip about 119 cm long",
+  "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 8",
+  "Sewing thread: about 170 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Set in the through zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Latex sheet, solid colour",
+   "cid": "latex",
+   "colour": "#0c0c0e",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 90,
+   "note": "Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.",
+   "main": true,
+   "buy": 160,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13238,
+   "buyText": "160 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "latex",
+   "print": "solid",
+   "colour": "#0c0c0e",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ],
+   "slug": "latex-solid-0c0c0e"
+  }
+ ],
+ "fp": "e78f3cf3"
+}

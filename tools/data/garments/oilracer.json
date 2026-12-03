@@ -1,0 +1,139 @@
+{
+ "id": "oilracer",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 1398.1890522562485,
+  "thread": 159.92712612487526,
+  "sewMin": 52.82875987074695,
+  "cutMin": 41,
+  "level": "Beginner",
+  "weight": 75
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 282 cm (nine tenths of the 314 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the straps to the yoke",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Thin-film lycra, oil-film bloom",
+   "cid": "filmlycra",
+   "colour": "#3a2a52",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Swim tricot with a transparent metal film over a dark print. The film is only a few hundred nanometres thick, so, like oil on water, it reflects one colour face on and another at a slant; the print under it shows between the highlights.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3761,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "backL",
+    "backR",
+    "gusset",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "filmlycra",
+   "print": "oilbloom",
+   "colour": "#3a2a52",
+   "ids": [
+    "front",
+    "backL",
+    "backR",
+    "gusset",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "filmlycra-oilbloom-3a2a52"
+  }
+ ],
+ "fp": "f42b5e0"
+}

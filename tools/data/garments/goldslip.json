@@ -1,0 +1,110 @@
+{
+ "id": "goldslip",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 4,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "70 cm of 150 cm wide",
+  "seam": 695.5198046058097,
+  "thread": 91.70968041706014,
+  "sewMin": 28.514286404894943,
+  "cutMin": 37,
+  "level": "Beginner",
+  "weight": 109
+ },
+ "notions": [
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the top edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Foil-coated stretch, solid colour",
+   "cid": "foil",
+   "colour": "#d9ab3c",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 45,
+   "note": "A stretch knit with a thin metallic film bonded to its face (the \"wet look\"). Needle holes do not close again, so it cannot be unpicked or pinned.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5171,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "foil",
+   "print": "solid",
+   "colour": "#d9ab3c",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "foil-solid-d9ab3c"
+  }
+ ],
+ "fp": "fcd54321"
+}

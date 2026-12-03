@@ -1,0 +1,127 @@
+{
+ "id": "crossdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 775.430820168636,
+  "thread": 22.41206296472181,
+  "sewMin": 33.446206789000364,
+  "cutMin": 46,
+  "level": "Beginner",
+  "weight": 137
+ },
+ "notions": [
+  "Back zip: one zip about 27 cm long",
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Gather the bodice halves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the bodice to the skirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#17171a",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8588,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "skF",
+    "skB",
+    "bodL",
+    "tieL",
+    "bodR",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#17171a",
+   "ids": [
+    "skF",
+    "skB",
+    "bodL",
+    "tieL",
+    "bodR",
+    "tieR"
+   ],
+   "slug": "jersey-solid-17171a"
+  }
+ ],
+ "fp": "a187a657"
+}

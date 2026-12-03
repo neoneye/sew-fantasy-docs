@@ -1,0 +1,167 @@
+{
+ "id": "sequinchains",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "130 cm off the roll in 2 cloths",
+  "seam": 1336.1557086926805,
+  "thread": 153.11527752044861,
+  "sewMin": 55.761494441022485,
+  "cutMin": 57,
+  "level": "Intermediate",
+  "weight": 149
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 267 cm (nine tenths of the 297 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 3",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Bartack the chains",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Chain 1",
+   "cloth": 1
+  },
+  {
+   "name": "Chain 2",
+   "cloth": 1
+  },
+  {
+   "name": "Chain 3",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Sequin mesh, solid colour",
+   "cid": "sequin",
+   "colour": "#c9ccd4",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 20,
+   "note": "A stretch mesh with small flat discs sewn on in overlapping rows. Each disc lies at its own slight angle, so they catch the light one at a time. Sequins in the seam allowance are removed before sewing.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4199,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Metal mesh, solid colour",
+   "cid": "chainmail",
+   "colour": "#d9b24a",
+   "kind": "woven",
+   "weight": 900,
+   "stretch": 0,
+   "note": "Thousands of small metal plates, each held to its neighbours by four rings. It drapes like heavy cloth but is not sewn through: panels are joined by opening rings with pliers, and cut with snips. The machine steps shown here are where a cloth lining and the straps are sewn.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 251,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "swag1",
+    "swag2",
+    "swag3"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "sequin",
+   "print": "solid",
+   "colour": "#c9ccd4",
+   "ids": [
+    "front",
+    "back",
+    "gusset"
+   ],
+   "slug": "sequin-solid-c9ccd4"
+  },
+  {
+   "cloth": "chainmail",
+   "print": "solid",
+   "colour": "#d9b24a",
+   "ids": [
+    "swag1",
+    "swag2",
+    "swag3"
+   ],
+   "slug": "chainmail-solid-d9b24a"
+  }
+ ],
+ "fp": "bb0bb879"
+}

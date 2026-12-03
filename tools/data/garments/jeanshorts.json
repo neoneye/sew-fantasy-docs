@@ -1,0 +1,241 @@
+{
+ "id": "jeanshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 15,
+  "machines": 6,
+  "cloths": 1,
+  "buy": "120 cm of 150 cm wide",
+  "seam": 1388.417921680477,
+  "thread": 69.15886303565522,
+  "sewMin": 100.71031562745712,
+  "cutMin": 72,
+  "level": "Advanced",
+  "weight": 244
+ },
+ "notions": [
+  "Fly zip: one zip about 13 cm long",
+  "1 × metal button or ornament, 1.7 cm across",
+  "Iron-on interfacing for turn-up cuff, left, turn-up cuff, right, waistband: about 800 cm²",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Twin-needle feed-off-the-arm chainstitch",
+   "stitch": "2×401"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew on the back pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the pocket corners",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join yokes to back legs",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Seat seam",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set the zip into the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front rise below the fly",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the turn-up cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the cuffs at the seams",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs under the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the belt loops",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonhole in the waistband",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press on the tack button",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back pocket, left",
+   "cloth": 0
+  },
+  {
+   "name": "Turn-up cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Turn-up cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Stretch denim, solid colour",
+   "cid": "stretchdenim",
+   "colour": "#a9c3de",
+   "kind": "woven",
+   "weight": 340,
+   "stretch": 15,
+   "note": "Denim with 1–2 % elastane in the weft.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7162,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "yokeL",
+    "pocketL",
+    "cuffL",
+    "frontR",
+    "backR",
+    "yokeR",
+    "pocketR",
+    "cuffR",
+    "band",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4",
+    "loop5"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "stretchdenim",
+   "print": "solid",
+   "colour": "#a9c3de",
+   "ids": [
+    "frontL",
+    "backL",
+    "yokeL",
+    "pocketL",
+    "cuffL",
+    "frontR",
+    "backR",
+    "yokeR",
+    "pocketR",
+    "cuffR",
+    "band",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4",
+    "loop5"
+   ],
+   "slug": "stretchdenim-solid-a9c3de"
+  }
+ ],
+ "fp": "8a1bbf7c"
+}

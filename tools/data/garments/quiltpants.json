@@ -1,0 +1,166 @@
+{
+ "id": "quiltpants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "330 cm off the roll in 2 cloths",
+  "seam": 839.399707704466,
+  "thread": 94.58805564909049,
+  "sewMin": 38.748677430233556,
+  "cutMin": 72,
+  "level": "Beginner",
+  "weight": 326
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 5.3 cm wide: 91 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow elastic, 6 to 10 mm wide: about 78 cm (nine tenths of the 87 cm of edge it goes on), plus 10 cm to spare",
+  "Iron-on interfacing for elastic waistband: about 600 cm²",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the pocket mouths",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the front pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Elasticate the hems",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front pocket, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Diamond-quilted nylon, solid colour",
+   "cid": "diamondquilt",
+   "colour": "#5c4638",
+   "kind": "woven",
+   "weight": 210,
+   "stretch": 0,
+   "note": "A fine, slightly shiny nylon over a sheet of polyester wadding and a brushed fleece lining, stitched through in diamonds. The three layers are quilted before the pieces are cut.",
+   "main": true,
+   "buy": 210,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 14780,
+   "buyText": "210 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "thighPocketL",
+    "frontR",
+    "backR",
+    "thighPocketR"
+   ]
+  },
+  {
+   "text": "Cotton poplin, solid colour",
+   "cid": "poplin",
+   "colour": "#5c4638",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": false,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1373,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "diamondquilt",
+   "print": "solid",
+   "colour": "#5c4638",
+   "ids": [
+    "frontL",
+    "backL",
+    "thighPocketL",
+    "frontR",
+    "backR",
+    "thighPocketR"
+   ],
+   "slug": "diamondquilt-solid-5c4638"
+  },
+  {
+   "cloth": "poplin",
+   "print": "solid",
+   "colour": "#5c4638",
+   "ids": [
+    "band"
+   ],
+   "slug": "poplin-solid-5c4638"
+  }
+ ],
+ "fp": "d2bbd743"
+}

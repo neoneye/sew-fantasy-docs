@@ -1,0 +1,346 @@
+{
+ "id": "patrol",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 27,
+  "steps": 24,
+  "machines": 6,
+  "cloths": 1,
+  "buy": "260 cm of 150 cm wide",
+  "seam": 2694.4526842362593,
+  "thread": 270.6377808657472,
+  "sewMin": 194.16664254410216,
+  "cutMin": 122,
+  "level": "Advanced",
+  "weight": 609
+ },
+ "notions": [
+  "Fly zip: one zip about 13 cm long",
+  "1 × dark button, 1.5 cm across",
+  "9 × dark button, 1.1 cm across",
+  "2 × metal shank button, 1.2 cm across",
+  "2 × metal shank button, 1.1 cm across",
+  "Iron-on interfacing for waistband, cuff, left, cuff, right, collar, shoulder strap, left, shoulder strap, right: about 1300 cm²",
+  "Sewing thread: about 280 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Stitch the front plackets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the chest pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the pocket flaps",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the yoke to the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Attach the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the shirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the shoulder straps",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Seat seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Set the zip into the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front rise below the fly",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the belt loops",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonhole in the waistband",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the button",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Trouser front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Shirt front, left (buttonholes)",
+   "cloth": 0
+  },
+  {
+   "name": "Shirt front, right (buttons)",
+   "cloth": 0
+  },
+  {
+   "name": "Shirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  },
+  {
+   "name": "Chest pocket, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket flap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Chest pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket flap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Chino twill, solid colour",
+   "cid": "chino",
+   "colour": "#2c3759",
+   "kind": "woven",
+   "weight": 260,
+   "stretch": 0,
+   "note": "A fine, steep cotton twill, dyed after weaving.",
+   "main": true,
+   "buy": 260,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 23407,
+   "buyText": "260 cm of 150 cm wide",
+   "ids": [
+    "legFrontL",
+    "backL",
+    "legFrontR",
+    "backR",
+    "band",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4",
+    "loop5",
+    "loop6",
+    "loop7",
+    "frontL",
+    "frontR",
+    "back",
+    "yoke",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar",
+    "pocketL",
+    "pocketFlapL",
+    "epauletteL",
+    "pocketR",
+    "pocketFlapR",
+    "epauletteR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "chino",
+   "print": "solid",
+   "colour": "#2c3759",
+   "ids": [
+    "legFrontL",
+    "backL",
+    "legFrontR",
+    "backR",
+    "band",
+    "loop1",
+    "loop2",
+    "loop3",
+    "loop4",
+    "loop5",
+    "loop6",
+    "loop7",
+    "frontL",
+    "frontR",
+    "back",
+    "yoke",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar",
+    "pocketL",
+    "pocketFlapL",
+    "epauletteL",
+    "pocketR",
+    "pocketFlapR",
+    "epauletteR"
+   ],
+   "slug": "chino-solid-2c3759"
+  }
+ ],
+ "fp": "c8a75a58"
+}

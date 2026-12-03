@@ -20,13 +20,13 @@ out to the sides of the bust with the belly bare between, and each band becomes 
 a ring in the middle. Strings from the cups tie in a bow behind the neck. One gold chain, fixed only to the two top
 corners of the back, passes round the front over the point of the V.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chainsuit)
+[Its page](../garment/chainsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chainsuit)
 
 ### Red keyhole monokini
 
 Red foil, an oval opening below the bust, a small bow over the join, and chain for the shoulder straps as well.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redmonokini)
+[Its page](../garment/redmonokini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redmonokini)
 
 The next four are the monokini (two front halves, a bottom back, no side seams) with new options:
 
@@ -35,34 +35,34 @@ The next four are the monokini (two front halves, a bottom back, no side seams) 
 Gold foil, the neckline open right down to the waist and laced across with a cream cord tied in a bow; cream neck ties
 and hip ties. The cream binding round every edge of the original is only the colour of the stitching here.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldlace)
+[Its page](../garment/goldlace.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldlace)
 
 ### Olive ring monokini
 
 A narrow strip from under the bust down to the bottom, triangle cups on halter ties, a thin tie round the back, and a
 metal ring at each hip that the hip ties run from. The back is a full bottom, not the original's string.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=olivering)
+[Its page](../garment/olivering.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=olivering)
 
 ### Black two-keyhole monokini
 
 Two openings one above the other down the centre front, a clasp at each join, hip ties and a band across the back.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackcutouts)
+[Its page](../garment/blackcutouts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackcutouts)
 
 ### Black and leopard monokini
 
 One opening under a ring; each front half is one fabric above the ring and the other below it, turn about. The lower
 parts are drawn as a second layer over a full-length half, not as separately cut pieces with a seam.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leopardblock)
+[Its page](../garment/leopardblock.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leopardblock)
 
 ### Two-tone ring monokini
 
 A cream halter top, open to the waist, meeting a brown bottom at a ring; a band ties across the back. The lower fronts
 are a second layer in the other colour, as on the black and leopard one.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ringduo)
+[Its page](../garment/ringduo.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ringduo)
 
 ### Dark snake keyhole monokini
 
@@ -71,7 +71,7 @@ a band across the back. Its scales, and those of the snake-skin jacket's *scale-
 about 900 rounded scales to a 24 cm tile, small ones in slanting rows growing to belts of large ones, each with its
 own size and tone, nearly flat with a thin groove round it. The ruffles on the straps and under the bust are left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=nightsnake)
+[Its page](../garment/nightsnake.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=nightsnake)
 
 ### Gold ring keyhole monokini
 
@@ -80,7 +80,7 @@ in the gap, and a lace knotted to each side of it runs round the body to a bow a
 two at the ring, so the two cups and the two lower fronts can each take their own fabric; front and back narrow to the
 hip and meet there in a side seam a couple of centimetres long.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldkeyhole)
+[Its page](../garment/goldkeyhole.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldkeyhole)
 
 ## Bikinis and two-piece sets
 
@@ -88,7 +88,7 @@ hip and meet there in a side seam a couple of centimetres long.
 
 The **striped bikini** is the bikini in a new pastel rainbow stripe print with string-thin sides.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripebikini)
+[Its page](../garment/stripebikini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripebikini)
 
 ### Ruched blue bikini
 
@@ -96,14 +96,14 @@ The **ruched blue bikini** has underwired half cups on thin shoulder straps (not
 cloth pinching the join between the cups, and a small bottom with string-thin sides. The cups are gathered into folds
 across, and the bottom front into folds lengthwise; both are drawn as ripples in the surface.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluebikini)
+[Its page](../garment/bluebikini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluebikini)
 
 ### White bikini bottom
 
 The **white bikini bottom** is a high-cut bottom on its own, with a gusset lining, in a new **crinkle swim cloth** (a
 knit that puckers like seersucker).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=whitebottom)
+[Its page](../garment/whitebottom.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=whitebottom)
 
 ### White rib set, lace and hearts
 
@@ -111,14 +111,14 @@ Bra and brief in a fine rib (cloth, *finerib*), every edge bound in stretch lace
 down the middle of the bra, bridged by three straps with a metal heart on each. The brief is a panel in front and one
 behind, on two straps over each hip. Only fronts are in the photos: the backs are guesses.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=heartset)
+[Its page](../garment/heartset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=heartset)
 
 ### Silver two-piece, high neck
 
 A short top with a tall neck band and armholes cut away to the neck, and a brief that dips in front and rises over the
 hips, in silver *metallic lycra*. The back of the top is a guess.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neckset)
+[Its page](../garment/neckset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neckset)
 
 ## Colours and cloths the list had few of
 
@@ -129,10 +129,10 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 
 The bikini in swim tricot printed with a green and white gingham check.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ginghambikini)
+[Its page](../garment/ginghambikini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ginghambikini)
 
 ### Zebra monokini
 
 The red keyhole monokini made again in swim tricot with a black and white zebra print; its straps are still chains.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zebramonokini)
+[Its page](../garment/zebramonokini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zebramonokini)

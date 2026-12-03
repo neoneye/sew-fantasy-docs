@@ -1,0 +1,137 @@
+{
+ "id": "holoshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 574.2789422461531,
+  "thread": 93.68185801060689,
+  "sewMin": 33.77268654409764,
+  "cutMin": 45,
+  "level": "Beginner",
+  "weight": 94
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 86 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the drawstring",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Drawstring end",
+   "cloth": 0
+  },
+  {
+   "name": "Drawstring end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Holographic lycra, solid colour",
+   "cid": "hololycra",
+   "colour": "#dfe3ea",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Swim tricot with a holographic foil print: a metallic layer embossed with a microscopic grating that splits reflected light into colours. Unlike plain foil cloth it stretches fully, so it lies smooth on the body and the colours run in broad bands.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4715,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "tieL",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "hololycra",
+   "print": "solid",
+   "colour": "#dfe3ea",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "hololycra-solid-dfe3ea"
+  }
+ ],
+ "fp": "22daf290"
+}

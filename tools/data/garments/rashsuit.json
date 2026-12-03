@@ -1,0 +1,166 @@
+{
+ "id": "rashsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "160 cm off the roll in 2 cloths",
+  "seam": 1151.0029150698772,
+  "thread": 141.4578008484912,
+  "sewMin": 49.42938345653258,
+  "cutMin": 56,
+  "level": "Intermediate",
+  "weight": 124
+ },
+ "notions": [
+  "Front zip: one zip about 35 cm long",
+  "Narrow elastic, 6 to 10 mm wide: about 160 cm (nine tenths of the 178 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 3",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to legs and neck",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f2c81e",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4312,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#d3222b",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2202,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "sleeveL",
+    "sleeveR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f2c81e",
+   "ids": [
+    "front",
+    "back",
+    "gusset"
+   ],
+   "slug": "tricot-solid-f2c81e"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#d3222b",
+   "ids": [
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "tricot-solid-d3222b"
+  }
+ ],
+ "fp": "df509d3c"
+}

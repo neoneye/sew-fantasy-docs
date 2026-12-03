@@ -1,0 +1,242 @@
+{
+ "id": "bluecardigan",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 10,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "140 cm off the roll in 2 cloths, 1 small remnant",
+  "seam": 652.7239946973128,
+  "thread": 93.9684391512599,
+  "sewMin": 72.05068289028316,
+  "cutMin": 82,
+  "level": "Intermediate",
+  "weight": 223
+ },
+ "notions": [
+  "8 × button, 1.2 cm across",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the welt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link on the welt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the front band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Link on the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left (buttons)",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right (buttonholes)",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed welt, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed welt, back",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed welt, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Neck band",
+   "cloth": 2
+  },
+  {
+   "name": "Front band",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, left",
+   "cloth": 2
+  },
+  {
+   "name": "Ribbed cuff, right",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Fine-gauge knit, solid colour",
+   "cid": "fineknit",
+   "colour": "#5c6371",
+   "kind": "knit",
+   "weight": 240,
+   "stretch": 40,
+   "note": "A dense, smooth stocking stitch in fine yarn, as in a thin cardigan.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7404,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "capL",
+    "capR",
+    "frontBand"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#5c6371",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 20,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 804,
+   "buyText": "20 cm of 150 cm wide",
+   "ids": [
+    "weltL",
+    "weltB",
+    "weltR"
+   ]
+  },
+  {
+   "text": "Fine rib, solid colour",
+   "cid": "finerib",
+   "colour": "#5c6371",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 581,
+   "buyText": "A remnant at least 111 cm × 12 cm",
+   "ids": [
+    "neckBand",
+    "cuffL",
+    "cuffR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "fineknit",
+   "print": "solid",
+   "colour": "#5c6371",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "capL",
+    "capR",
+    "frontBand"
+   ],
+   "slug": "fineknit-solid-5c6371"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#5c6371",
+   "ids": [
+    "weltL",
+    "weltB",
+    "weltR"
+   ],
+   "slug": "ribknit-solid-5c6371"
+  },
+  {
+   "cloth": "finerib",
+   "print": "solid",
+   "colour": "#5c6371",
+   "ids": [
+    "neckBand",
+    "cuffL",
+    "cuffR"
+   ],
+   "slug": "finerib-solid-5c6371"
+  }
+ ],
+ "fp": "520d8325"
+}

@@ -1,0 +1,220 @@
+{
+ "id": "neonholo",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 15,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "130 cm off the roll in 2 cloths",
+  "seam": 1458.391562620312,
+  "thread": 182.39570352680306,
+  "sewMin": 54.30154135895838,
+  "cutMin": 84,
+  "level": "Intermediate",
+  "weight": 104
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 238 cm (nine tenths of the 265 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 190 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Bind the edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front neck",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back neck",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front leg left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front leg right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back leg left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back leg right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front arm left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front arm right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back arm left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back arm right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Iridescent foil, solid colour",
+   "cid": "holofoil",
+   "colour": "#d5d9e0",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 45,
+   "note": "Foil-coated stretch cloth with an interference film over the metal layer, so the colour shifts between pink, violet and gold with the angle of the light.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3284,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#d8ff1f",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1690,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "strapR",
+    "bindNF",
+    "bindNB",
+    "bindlegFL",
+    "bindlegFR",
+    "bindlegBL",
+    "bindlegBR",
+    "bindarmFL",
+    "bindarmFR",
+    "bindarmBL",
+    "bindarmBR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holofoil",
+   "print": "solid",
+   "colour": "#d5d9e0",
+   "ids": [
+    "front",
+    "back",
+    "gusset"
+   ],
+   "slug": "holofoil-solid-d5d9e0"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#d8ff1f",
+   "ids": [
+    "strapL",
+    "strapR",
+    "bindNF",
+    "bindNB",
+    "bindlegFL",
+    "bindlegFR",
+    "bindlegBL",
+    "bindlegBR",
+    "bindarmFL",
+    "bindarmFR",
+    "bindarmBL",
+    "bindarmBR"
+   ],
+   "slug": "tricot-solid-d8ff1f"
+  }
+ ],
+ "fp": "a6dc9a13"
+}

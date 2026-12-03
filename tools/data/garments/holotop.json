@@ -1,0 +1,105 @@
+{
+ "id": "holotop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "60 cm of 150 cm wide",
+  "seam": 422.9341526285883,
+  "thread": 74.99613560914975,
+  "sewMin": 22.513457708475723,
+  "cutMin": 32,
+  "level": "Beginner",
+  "weight": 58
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 80 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the mock neck",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Finish the armholes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Mock neck",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Holographic lycra, solid colour",
+   "cid": "hololycra",
+   "colour": "#dfe3ea",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Swim tricot with a holographic foil print: a metallic layer embossed with a microscopic grating that splits reflected light into colours. Unlike plain foil cloth it stretches fully, so it lies smooth on the body and the colours run in broad bands.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2897,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "hololycra",
+   "print": "solid",
+   "colour": "#dfe3ea",
+   "ids": [
+    "front",
+    "back",
+    "collar"
+   ],
+   "slug": "hololycra-solid-dfe3ea"
+  }
+ ],
+ "fp": "b34104eb"
+}

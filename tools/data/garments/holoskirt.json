@@ -1,0 +1,111 @@
+{
+ "id": "holoskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "70 cm of 150 cm wide",
+  "seam": 770.0252176539293,
+  "thread": 136.83395511649587,
+  "sewMin": 31.469756470233403,
+  "cutMin": 36,
+  "level": "Beginner",
+  "weight": 99
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Holographic clear film, solid colour",
+   "cid": "holopvc",
+   "colour": "#f0dcea",
+   "kind": "woven",
+   "weight": 210,
+   "stretch": 0,
+   "note": "A transparent plastic film with a holographic coating: it is see-through, and it throws back bands of pink, green and blue as it moves. It is not woven, does not fray, and keeps every needle hole.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4704,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holopvc",
+   "print": "solid",
+   "colour": "#f0dcea",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ],
+   "slug": "holopvc-solid-f0dcea"
+  }
+ ],
+ "fp": "f58ffa0b"
+}

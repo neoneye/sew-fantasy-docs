@@ -1,0 +1,175 @@
+{
+ "id": "prisonorange",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 11,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "260 cm of 150 cm wide",
+  "seam": 1276.1038346524597,
+  "thread": 183.3248544581545,
+  "sewMin": 67.21368718891006,
+  "cutMin": 69,
+  "level": "Advanced",
+  "weight": 577
+ },
+ "notions": [
+  "Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)",
+  "Front zip: one zip about 50 cm long",
+  "Iron-on interfacing for collar: about 600 cm²",
+  "Sewing thread: about 190 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Chino twill, solid colour",
+   "cid": "chino",
+   "colour": "#f0691c",
+   "kind": "woven",
+   "weight": 260,
+   "stretch": 0,
+   "note": "A fine, steep cotton twill, dyed after weaving.",
+   "main": true,
+   "buy": 260,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 22184,
+   "buyText": "260 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "chino",
+   "print": "solid",
+   "colour": "#f0691c",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ],
+   "slug": "chino-solid-f0691c"
+  }
+ ],
+ "fp": "e885dc8e"
+}

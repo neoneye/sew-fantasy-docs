@@ -1,0 +1,145 @@
+{
+ "id": "drapehalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 397.1209266044035,
+  "thread": 27.099578175147908,
+  "sewMin": 31.190167681929836,
+  "cutMin": 46,
+  "level": "Beginner",
+  "weight": 66
+ },
+ "notions": [
+  "Elastic: step 3 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Turn the edges of the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the scoop of the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Ruche the side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the bodice on to the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#f1efec",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5085,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "bodL",
+    "tieL",
+    "bodR",
+    "tieR",
+    "bodB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#f1efec",
+   "ids": [
+    "bodL",
+    "tieL",
+    "bodR",
+    "tieR",
+    "bodB",
+    "skF",
+    "skB"
+   ],
+   "slug": "crepe-solid-f1efec"
+  }
+ ],
+ "fp": "c4c62b99"
+}

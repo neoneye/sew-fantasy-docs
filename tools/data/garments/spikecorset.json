@@ -1,0 +1,274 @@
+{
+ "id": "spikecorset",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 22,
+  "steps": 9,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "120 cm off the roll in 2 cloths",
+  "seam": 1123.0576364110216,
+  "thread": 36.0956138195086,
+  "sewMin": 360.19255037901496,
+  "cutMin": 103,
+  "level": "Intermediate",
+  "weight": 92
+ },
+ "notions": [
+  "8 × press stud, 0.6 cm across",
+  "12 × metal ring, 0.8 cm across",
+  "20 × screw-on spike, 0.8 cm across",
+  "86 × screw-on spike, 1 cm across",
+  "30 × screw-on spike, 0.9 cm across",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the cups to the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the panels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Stitch the bone channels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind the edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the halter straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the hooks into the front",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the spikes",
+   "machine": "Button press"
+  },
+  {
+   "name": "Set the eyelets",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Lace up the back",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front edge with hooks, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front edge with hooks, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cup and strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cup and strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Halter strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Halter strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, left",
+   "cloth": 1
+  },
+  {
+   "name": "Loop of the lace, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, right",
+   "cloth": 1
+  },
+  {
+   "name": "Loop of the lace, right",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the lace, left loop",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the lace, left end",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the lace, right loop",
+   "cloth": 1
+  },
+  {
+   "name": "Bow of the lace, right end",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Matt coated stretch, solid colour",
+   "cid": "mattcoat",
+   "colour": "#17171a",
+   "kind": "knit",
+   "weight": 290,
+   "stretch": 35,
+   "note": "A stretch knit with a thin, smooth, matt polyurethane film on its face. It has the broad, soft sheen of leather gloves and none of the glare of wet-look vinyl. Needle holes stay, so it is clipped, not pinned.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2836,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "buskL",
+    "buskR",
+    "lowL",
+    "lowR",
+    "cupL",
+    "cupR",
+    "sideL",
+    "sideR",
+    "backSL",
+    "backSR",
+    "backL",
+    "backR",
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#141416",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 896,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "laceL",
+    "loopL",
+    "laceR",
+    "loopR",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "mattcoat",
+   "print": "solid",
+   "colour": "#17171a",
+   "ids": [
+    "buskL",
+    "buskR",
+    "lowL",
+    "lowR",
+    "cupL",
+    "cupR",
+    "sideL",
+    "sideR",
+    "backSL",
+    "backSR",
+    "backL",
+    "backR",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "mattcoat-solid-17171a"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "laceL",
+    "loopL",
+    "laceR",
+    "loopR",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ],
+   "slug": "satin-solid-141416"
+  }
+ ],
+ "fp": "bb8d447f"
+}

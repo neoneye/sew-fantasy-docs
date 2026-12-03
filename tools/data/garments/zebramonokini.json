@@ -1,0 +1,184 @@
+{
+ "id": "zebramonokini",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "160 cm off the roll in 2 cloths",
+  "seam": 1265.2023809341708,
+  "thread": 137.57382741417234,
+  "sewMin": 51.74956059079186,
+  "cutMin": 64,
+  "level": "Intermediate",
+  "weight": 91
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 258 cm (nine tenths of the 287 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip chains",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hip chain, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip chain, right",
+   "cloth": 1
+  },
+  {
+   "name": "Bow",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, zebra",
+   "cid": "tricot",
+   "colour": "#f1ede4",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2083,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset",
+    "bow"
+   ]
+  },
+  {
+   "text": "Metal mesh, solid colour",
+   "cid": "chainmail",
+   "colour": "#c9ccd2",
+   "kind": "woven",
+   "weight": 900,
+   "stretch": 0,
+   "note": "Thousands of small metal plates, each held to its neighbours by four rings. It drapes like heavy cloth but is not sewn through: panels are joined by opening rings with pliers, and cut with snips. The machine steps shown here are where a cloth lining and the straps are sewn.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 573,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "zebra",
+   "colour": "#f1ede4",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset",
+    "bow"
+   ],
+   "slug": "tricot-zebra-f1ede4"
+  },
+  {
+   "cloth": "chainmail",
+   "print": "solid",
+   "colour": "#c9ccd2",
+   "ids": [
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR"
+   ],
+   "slug": "chainmail-solid-c9ccd2"
+  }
+ ],
+ "fp": "efa0f780"
+}

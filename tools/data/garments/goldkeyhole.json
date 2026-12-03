@@ -1,0 +1,174 @@
+{
+ "id": "goldkeyhole",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "60 cm of 150 cm wide",
+  "seam": 1574.5437504944769,
+  "thread": 171.55087510745713,
+  "sewMin": 57.32334135030507,
+  "cutMin": 55,
+  "level": "Beginner",
+  "weight": 58
+ },
+ "notions": [
+  "1 × metal ring, 3 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 327 cm (nine tenths of the 363 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the cups to the lower fronts",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Lower front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Lower front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cup, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cup, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, left",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bow of the lace",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#c9a04a",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2910,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "cupL",
+    "cupR",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR",
+    "bridgeL",
+    "bridgeR",
+    "tiebow"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#c9a04a",
+   "ids": [
+    "frontL",
+    "frontR",
+    "cupL",
+    "cupR",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR",
+    "bridgeL",
+    "bridgeR",
+    "tiebow"
+   ],
+   "slug": "gloss-solid-c9a04a"
+  }
+ ],
+ "fp": "1d6f0e78"
+}

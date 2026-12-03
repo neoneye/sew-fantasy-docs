@@ -1,0 +1,143 @@
+{
+ "id": "neckset",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 1227.2868908004652,
+  "thread": 152.76880486447607,
+  "sewMin": 48.87499443415554,
+  "cutMin": 41,
+  "level": "Intermediate",
+  "weight": 66
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 361 cm (nine tenths of the 401 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the top",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Elastic into the armholes and the hem",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Top front",
+   "cloth": 0
+  },
+  {
+   "name": "Top back",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Metallic lycra, solid colour",
+   "cid": "metallycra",
+   "colour": "#dde1e8",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 65,
+   "note": "Swim tricot printed all over with fine aluminium flake, so its colour is that of the metal. The flakes lie a little askew, which spreads the reflections into a soft sheen: bright where the light falls, dark grey where it does not. Chlorine and rubbing wear the flakes off.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3143,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "topF",
+    "topB",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "metallycra",
+   "print": "solid",
+   "colour": "#dde1e8",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "topF",
+    "topB",
+    "collar"
+   ],
+   "slug": "metallycra-solid-dde1e8"
+  }
+ ],
+ "fp": "6846d62f"
+}

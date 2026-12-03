@@ -1,0 +1,182 @@
+{
+ "id": "knitshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "100 cm off the roll in 2 cloths",
+  "seam": 463.1723187719773,
+  "thread": 60.11190521132963,
+  "sewMin": 30.51546442766132,
+  "cutMin": 70,
+  "level": "Beginner",
+  "weight": 266
+ },
+ "notions": [
+  "Wide elastic for the ribbed waistband, 7.9 cm wide: 71 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link the pocket on",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Link on the ribbed waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the cuffs into tubes",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Link the cuffs to the legs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, left",
+   "cloth": 1
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed cuff, right",
+   "cloth": 1
+  },
+  {
+   "name": "Patch pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Ribbed pocket mouth",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed pocket rim",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed waistband",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Textured wool knit, shell-stitch stripes",
+   "cid": "crochet",
+   "colour": "#d07a44",
+   "kind": "knit",
+   "weight": 480,
+   "stretch": 45,
+   "note": "A thick knit in which each row is drawn up into little shells over the row below, like crochet. The rows interlock, so a colour change comes out as a row of beads and not as a straight line.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2733,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "pocketR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, mélange (heather)",
+   "cid": "ribknit",
+   "colour": "#9c8577",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3209,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "pocketTopR",
+    "pocketRimR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crochet",
+   "print": "crochetstripe",
+   "colour": "#d07a44",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "pocketR"
+   ],
+   "slug": "crochet-crochetstripe-d07a44"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "melange",
+   "colour": "#9c8577",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "pocketTopR",
+    "pocketRimR",
+    "band"
+   ],
+   "slug": "ribknit-melange-9c8577"
+  }
+ ],
+ "fp": "58bc522f"
+}

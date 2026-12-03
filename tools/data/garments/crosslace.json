@@ -1,0 +1,231 @@
+{
+ "id": "crosslace",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "80 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 940.9129641112654,
+  "thread": 81.35929373447597,
+  "sewMin": 66.21539655244996,
+  "cutMin": 74,
+  "level": "Intermediate",
+  "weight": 109
+ },
+ "notions": [
+  "2 × metal ring, 1.5 cm across",
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front and centre back seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Make the loops and the strap points",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Thread the lacing",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Lacing cord, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cord end, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cord tip, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lacing cord, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cord end, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cord tip, right",
+   "cloth": 1
+  },
+  {
+   "name": "Cross-back strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cross-back strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Strap end, left",
+   "cloth": 0
+  },
+  {
+   "name": "Strap end, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bow",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f7f7f5",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5709,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "gusset",
+    "laceL",
+    "endL",
+    "laceR",
+    "endR",
+    "strapL",
+    "strapR",
+    "tieL",
+    "tieR",
+    "bow"
+   ]
+  },
+  {
+   "text": "Foil-coated stretch, solid colour",
+   "cid": "foil",
+   "colour": "#6d655c",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 45,
+   "note": "A stretch knit with a thin metallic film bonded to its face (the \"wet look\"). Needle holes do not close again, so it cannot be unpicked or pinned.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 25,
+   "buyText": "A remnant at least 7.4 cm × 7.2 cm",
+   "ids": [
+    "tipL",
+    "tipR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f7f7f5",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "gusset",
+    "laceL",
+    "endL",
+    "laceR",
+    "endR",
+    "strapL",
+    "strapR",
+    "tieL",
+    "tieR",
+    "bow"
+   ],
+   "slug": "tricot-solid-f7f7f5"
+  },
+  {
+   "cloth": "foil",
+   "print": "solid",
+   "colour": "#6d655c",
+   "ids": [
+    "tipL",
+    "tipR"
+   ],
+   "slug": "foil-solid-6d655c"
+  }
+ ],
+ "fp": "68c82f85"
+}

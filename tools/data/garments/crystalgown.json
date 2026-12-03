@@ -1,0 +1,151 @@
+{
+ "id": "crystalgown",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "140 cm of 150 cm wide",
+  "seam": 1479.877325655999,
+  "thread": 116.8485618163441,
+  "sewMin": 53.50088689806751,
+  "cutMin": 57,
+  "level": "Intermediate",
+  "weight": 158
+ },
+ "notions": [
+  "Back zip: one zip about 48 cm long",
+  "Sewing thread: about 120 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Finish neckline and armholes",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Waist seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre back seam below the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crystal-set soufflé (sheer), solid colour",
+   "cid": "crystalnet",
+   "colour": "#d8bfa6",
+   "kind": "knit",
+   "weight": 120,
+   "stretch": 15,
+   "note": "A gossamer silk net in the colour of skin, set by hand with thousands of small crystals. Under bright light it looks as if the wearer had nothing on but the stones. The dress is sewn on to the wearer, as it has no opening.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13172,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crystalnet",
+   "print": "solid",
+   "colour": "#d8bfa6",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ],
+   "slug": "crystalnet-solid-d8bfa6"
+  }
+ ],
+ "fp": "c6aede7c"
+}

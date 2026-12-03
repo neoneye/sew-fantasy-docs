@@ -1,0 +1,159 @@
+{
+ "id": "bandhalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 7,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "50 cm of 150 cm wide",
+  "seam": 445.85505285687134,
+  "thread": 16.547057713099434,
+  "sewMin": 37.01046098829153,
+  "cutMin": 51,
+  "level": "Beginner",
+  "weight": 33
+ },
+ "notions": [
+  "Elastic: step 6 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 20 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the fronts",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Mitre the neck band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the neck band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the armhole bands",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Finish the edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck straps and the clasp",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Neck band, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, right",
+   "cloth": 0
+  },
+  {
+   "name": "Armhole band, left",
+   "cloth": 0
+  },
+  {
+   "name": "Armhole band, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back band",
+   "cloth": 0
+  },
+  {
+   "name": "Loop over the clasp",
+   "cloth": 0
+  },
+  {
+   "name": "Neck strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#f9f9f8",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1762,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "neckbL",
+    "neckbR",
+    "armbL",
+    "armbR",
+    "frontL",
+    "frontR",
+    "backBand",
+    "loop",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#f9f9f8",
+   "ids": [
+    "neckbL",
+    "neckbR",
+    "armbL",
+    "armbR",
+    "frontL",
+    "frontR",
+    "backBand",
+    "loop",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "tricot-solid-f9f9f8"
+  }
+ ],
+ "fp": "d8769156"
+}

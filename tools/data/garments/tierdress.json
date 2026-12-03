@@ -1,0 +1,381 @@
+{
+ "id": "tierdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 33,
+  "steps": 19,
+  "machines": 5,
+  "cloths": 2,
+  "buy": "350 cm off the roll in 2 cloths",
+  "seam": 4065.973267323092,
+  "thread": 307.9398663825632,
+  "sewMin": 138.76975165474596,
+  "cutMin": 152,
+  "level": "Advanced",
+  "weight": 259
+ },
+ "notions": [
+  "Shirring elastic (elastic thread) for the bobbin: about 9 m, so one 20 m reel",
+  "Narrow elastic, 6 to 10 mm wide: about 119 cm (nine tenths of the 133 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 310 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam, up to the slit",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the slit and the neckline",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the bodice and the waist",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Close the sleeves",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Gather the sleeves into the armholes",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Elastic into the tops and the ends of the sleeves",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shirr the waist",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Roll the free edges of the headings",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Gather the headings and baste them to the band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the bodice on to the waist",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the strips of the tiers into rings",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Gather the second tier on to the first",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the third tier on to the second",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the fourth tier on to the third",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the fifth tier on to the fourth",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the ladder lace over the seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the skirt on to the waist",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Tie the bow",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "First tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "First tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Second tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Second tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Third tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Third tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Fourth tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Fourth tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Fifth tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Fifth tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Ladder lace 1, front",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 1, back",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 2, front",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 2, back",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 3, front",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 3, back",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 4, front",
+   "cloth": 1
+  },
+  {
+   "name": "Ladder lace 4, back",
+   "cloth": 1
+  },
+  {
+   "name": "Shirred waist, front",
+   "cloth": 0
+  },
+  {
+   "name": "Shirred waist, back",
+   "cloth": 0
+  },
+  {
+   "name": "Heading above the waist, front",
+   "cloth": 0
+  },
+  {
+   "name": "Heading above the waist, back",
+   "cloth": 0
+  },
+  {
+   "name": "Heading below the waist, front",
+   "cloth": 0
+  },
+  {
+   "name": "Heading below the waist, back",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Puff sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Puff sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, left loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, left end",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, right loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, right end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton poplin, small plaid",
+   "cid": "poplin",
+   "colour": "#8a8380",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": true,
+   "buy": 230,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 19231,
+   "buyText": "230 cm of 150 cm wide",
+   "ids": [
+    "tier11",
+    "tier12",
+    "tier21",
+    "tier22",
+    "tier31",
+    "tier32",
+    "tier41",
+    "tier42",
+    "tier51",
+    "tier52",
+    "waistF",
+    "waistB",
+    "frillU1",
+    "frillU2",
+    "frillD1",
+    "frillD2",
+    "bodL",
+    "bodR",
+    "bodB",
+    "puffL",
+    "puffR",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ]
+  },
+  {
+   "text": "Cotton poplin, ladder lace",
+   "cid": "poplin",
+   "colour": "#6a6472",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": false,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3266,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "lace11",
+    "lace12",
+    "lace21",
+    "lace22",
+    "lace31",
+    "lace32",
+    "lace41",
+    "lace42"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "poplin",
+   "print": "greycheck",
+   "colour": "#8a8380",
+   "ids": [
+    "tier11",
+    "tier12",
+    "tier21",
+    "tier22",
+    "tier31",
+    "tier32",
+    "tier41",
+    "tier42",
+    "tier51",
+    "tier52",
+    "waistF",
+    "waistB",
+    "frillU1",
+    "frillU2",
+    "frillD1",
+    "frillD2",
+    "bodL",
+    "bodR",
+    "bodB",
+    "puffL",
+    "puffR",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ],
+   "slug": "poplin-greycheck-8a8380"
+  },
+  {
+   "cloth": "poplin",
+   "print": "ladderlace",
+   "colour": "#6a6472",
+   "ids": [
+    "lace11",
+    "lace12",
+    "lace21",
+    "lace22",
+    "lace31",
+    "lace32",
+    "lace41",
+    "lace42"
+   ],
+   "slug": "poplin-ladderlace-6a6472"
+  }
+ ],
+ "fp": "7c9a6899"
+}

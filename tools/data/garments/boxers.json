@@ -1,0 +1,154 @@
+{
+ "id": "boxers",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "160 cm off the roll in 2 cloths",
+  "seam": 505.55526702066715,
+  "thread": 88.95352351091472,
+  "sewMin": 27.381642266775618,
+  "cutMin": 56,
+  "level": "Beginner",
+  "weight": 78
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 3.1 cm wide: 72 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the front panel",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 1
+  },
+  {
+   "name": "Front panel",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#252529",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3368,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "pouch"
+   ]
+  },
+  {
+   "text": "Ponte jersey, solid colour",
+   "cid": "ponte",
+   "colour": "#333338",
+   "kind": "knit",
+   "weight": 330,
+   "stretch": 25,
+   "note": "A firm, smooth double knit with some stretch both ways. It does not curl, hardly creases and hangs like a woven cloth, so trousers are made of it.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 740,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#252529",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "pouch"
+   ],
+   "slug": "jersey-solid-252529"
+  },
+  {
+   "cloth": "ponte",
+   "print": "solid",
+   "colour": "#333338",
+   "ids": [
+    "band"
+   ],
+   "slug": "ponte-solid-333338"
+  }
+ ],
+ "fp": "703a0db4"
+}

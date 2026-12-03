@@ -1,0 +1,114 @@
+{
+ "id": "delphosgown",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "190 cm of 150 cm wide",
+  "seam": 1063.243695772196,
+  "thread": 81.56652460842977,
+  "sewMin": 36.81528510123403,
+  "cutMin": 49,
+  "level": "Beginner",
+  "weight": 97
+ },
+ "notions": [
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Pleated silk, solid colour",
+   "cid": "delphos",
+   "colour": "#c9b38a",
+   "kind": "woven",
+   "weight": 60,
+   "stretch": 25,
+   "note": "A fine silk satin pleated by hand into tiny uneven pleats while wet and set with heat. It clings and hangs straight, opens over the curves of the body and closes again, and has to be stored twisted into a coil, or the pleats fall out.",
+   "main": true,
+   "buy": 190,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 16172,
+   "buyText": "190 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "delphos",
+   "print": "solid",
+   "colour": "#c9b38a",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "delphos-solid-c9b38a"
+  }
+ ],
+ "fp": "96422a4e"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "crosstop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 4,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "50 cm of 150 cm wide",
+  "seam": 315.87356994019046,
+  "thread": 55.37093537540818,
+  "sewMin": 17.340692779083188,
+  "cutMin": 40,
+  "level": "Beginner",
+  "weight": 31
+ },
+ "notions": [
+  "Elastic: step 2 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Iron-on interfacing for front band: about 300 cm²",
+  "Sewing thread: about 60 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Cross the fronts and baste them to the band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams, ruched",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join the neck bands at the nape",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Crossing front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Crossing front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front band",
+   "cloth": 0
+  },
+  {
+   "name": "Back band",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, from the left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, from the right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#f3efe4",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2356,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "crossL",
+    "crossR",
+    "frontBand",
+    "back",
+    "neckL",
+    "neckR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#f3efe4",
+   "ids": [
+    "crossL",
+    "crossR",
+    "frontBand",
+    "back",
+    "neckL",
+    "neckR"
+   ],
+   "slug": "crepe-solid-f3efe4"
+  }
+ ],
+ "fp": "6d6b088d"
+}

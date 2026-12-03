@@ -1,0 +1,117 @@
+{
+ "id": "harempants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 681.3781550497998,
+  "thread": 117.85682118632926,
+  "sewMin": 32.81658930164122,
+  "cutMin": 49,
+  "level": "Beginner",
+  "weight": 364
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 85 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 120 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Wet-look vinyl, solid colour",
+   "cid": "vinyl",
+   "colour": "#0c0c0e",
+   "kind": "knit",
+   "weight": 260,
+   "stretch": 40,
+   "note": "A stretch knit with a thick, mirror-smooth polyurethane or PVC coating, made to look like latex. Real latex garments are not sewn at all: the sheet is cut and the seams are glued.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13995,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "vinyl",
+   "print": "solid",
+   "colour": "#0c0c0e",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "vinyl-solid-0c0c0e"
+  }
+ ],
+ "fp": "ec0a1f49"
+}

@@ -1,0 +1,204 @@
+{
+ "id": "meshbrief",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 13,
+  "steps": 7,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "50 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 382.2786374268036,
+  "thread": 66.21800946676036,
+  "sewMin": 31.040678535125522,
+  "cutMin": 64,
+  "level": "Intermediate",
+  "weight": 47
+ },
+ "notions": [
+  "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the mesh panels to the front",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the hip panels to the mesh",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Flatten the panel seams",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the legs and the waist",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Mesh panel, left",
+   "cloth": 1
+  },
+  {
+   "name": "Mesh panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Hip panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Leg binding, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Leg binding, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Leg binding, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Leg binding, back right",
+   "cloth": 0
+  },
+  {
+   "name": "Waist binding, front",
+   "cloth": 0
+  },
+  {
+   "name": "Waist binding, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2332,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "hipL",
+    "hipR",
+    "back",
+    "gusset",
+    "bindFL",
+    "bindBL",
+    "bindFR",
+    "bindBR",
+    "bindWF",
+    "bindWB"
+   ]
+  },
+  {
+   "text": "Stretch mesh (sheer), solid colour",
+   "cid": "tulle",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 353,
+   "buyText": "A remnant at least 28 cm × 25 cm",
+   "ids": [
+    "meshL",
+    "meshR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "front",
+    "hipL",
+    "hipR",
+    "back",
+    "gusset",
+    "bindFL",
+    "bindBL",
+    "bindFR",
+    "bindBR",
+    "bindWF",
+    "bindWB"
+   ],
+   "slug": "tricot-solid-141416"
+  },
+  {
+   "cloth": "tulle",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "meshL",
+    "meshR"
+   ],
+   "slug": "tulle-solid-141416"
+  }
+ ],
+ "fp": "a0e85203"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "lacehalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "140 cm off the roll in 2 cloths",
+  "seam": 1107.9738443690892,
+  "thread": 126.0851447129934,
+  "sewMin": 46.555548917247876,
+  "cutMin": 61,
+  "level": "Intermediate",
+  "weight": 34
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 241 cm (nine tenths of the 268 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 1
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hip tie, left",
+   "cloth": 1
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip tie, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Hosiery net, heart lace",
+   "cid": "net",
+   "colour": "#17171a",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 958,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#d81e2c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1471,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "back",
+    "gusset",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "net",
+   "print": "heartlace",
+   "colour": "#17171a",
+   "ids": [
+    "frontL",
+    "frontR"
+   ],
+   "slug": "net-heartlace-17171a"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#d81e2c",
+   "ids": [
+    "back",
+    "gusset",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR"
+   ],
+   "slug": "tricot-solid-d81e2c"
+  }
+ ],
+ "fp": "cc339906"
+}

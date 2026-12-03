@@ -1,0 +1,166 @@
+{
+ "id": "meshtop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "220 cm off the roll in 2 cloths",
+  "seam": 731.1617711713901,
+  "thread": 63.66010400124601,
+  "sewMin": 36.73024987379179,
+  "cutMin": 60,
+  "level": "Advanced",
+  "weight": 74
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 2",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the mock neck",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the bandeau",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Mock neck",
+   "cloth": 0
+  },
+  {
+   "name": "Bandeau",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Stretch mesh (sheer), solid colour",
+   "cid": "tulle",
+   "colour": "#128a96",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6617,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#0f7f8c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1108,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "bandeau"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tulle",
+   "print": "solid",
+   "colour": "#128a96",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ],
+   "slug": "tulle-solid-128a96"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#0f7f8c",
+   "ids": [
+    "bandeau"
+   ],
+   "slug": "tricot-solid-0f7f8c"
+  }
+ ],
+ "fp": "93352a9e"
+}

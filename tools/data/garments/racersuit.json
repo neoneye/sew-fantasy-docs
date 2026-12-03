@@ -1,0 +1,362 @@
+{
+ "id": "racersuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 23,
+  "steps": 17,
+  "machines": 4,
+  "cloths": 4,
+  "buy": "260 cm off the roll in 4 cloths",
+  "seam": 1799.236491375203,
+  "thread": 244.70296464195476,
+  "sewMin": 94.19203363456847,
+  "cutMin": 137,
+  "level": "Advanced",
+  "weight": 98
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 276 cm (nine tenths of the 306 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 250 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the sides to the centre front",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the blue tape over the front seams",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join the hips to the front",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Centre back seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew tape over the centre back seams",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join the parts of the back",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the hips",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the straps at the shoulder",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the straps to the front",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the straps to the yoke",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge, in grey",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge, in black",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch, in grey",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch, in black",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Centre front",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hip, front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip, front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Crotch, back",
+   "cloth": 0
+  },
+  {
+   "name": "Seat, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hip, back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 1
+  },
+  {
+   "name": "Yoke, left",
+   "cloth": 0
+  },
+  {
+   "name": "Seat, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip, back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 1
+  },
+  {
+   "name": "Yoke, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Front strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Back strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Back strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Blue tape, left",
+   "cloth": 2
+  },
+  {
+   "name": "Blue tape, right",
+   "cloth": 2
+  },
+  {
+   "name": "Black tape, seat",
+   "cloth": 3
+  },
+  {
+   "name": "Blue tape, yoke",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#16171b",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2285,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "hipFL",
+    "hipFR",
+    "crotch",
+    "hipBL",
+    "yokeL",
+    "hipBR",
+    "yokeR",
+    "gusset",
+    "strapBL",
+    "strapBR"
+   ]
+  },
+  {
+   "text": "Metallic lycra, solid colour",
+   "cid": "metallycra",
+   "colour": "#b9bcc2",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 65,
+   "note": "Swim tricot printed all over with fine aluminium flake, so its colour is that of the metal. The flakes lie a little askew, which spreads the reflections into a soft sheen: bright where the light falls, dark grey where it does not. Chlorine and rubbing wear the flakes off.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2117,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "sideFL",
+    "sideFR",
+    "seatL",
+    "sideBL",
+    "seatR",
+    "sideBR",
+    "strapFL",
+    "strapFR"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#2b46d6",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 320,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "lineL",
+    "lineR",
+    "lineY"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#17181c",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 68,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "lineS"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#16171b",
+   "ids": [
+    "front",
+    "hipFL",
+    "hipFR",
+    "crotch",
+    "hipBL",
+    "yokeL",
+    "hipBR",
+    "yokeR",
+    "gusset",
+    "strapBL",
+    "strapBR"
+   ],
+   "slug": "gloss-solid-16171b"
+  },
+  {
+   "cloth": "metallycra",
+   "print": "solid",
+   "colour": "#b9bcc2",
+   "ids": [
+    "sideFL",
+    "sideFR",
+    "seatL",
+    "sideBL",
+    "seatR",
+    "sideBR",
+    "strapFL",
+    "strapFR"
+   ],
+   "slug": "metallycra-solid-b9bcc2"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#2b46d6",
+   "ids": [
+    "lineL",
+    "lineR",
+    "lineY"
+   ],
+   "slug": "tricot-solid-2b46d6"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#17181c",
+   "ids": [
+    "lineS"
+   ],
+   "slug": "tricot-solid-17181c"
+  }
+ ],
+ "fp": "5ea1dc53"
+}

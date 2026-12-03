@@ -1,0 +1,164 @@
+{
+ "id": "flarepants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "280 cm off the roll in 2 cloths",
+  "seam": 749.4224864135427,
+  "thread": 122.96564840929236,
+  "sewMin": 41.06268664296523,
+  "cutMin": 66,
+  "level": "Beginner",
+  "weight": 166
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.6 cm wide: 66 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the drawstring",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 1
+  },
+  {
+   "name": "Drawstring end",
+   "cloth": 0
+  },
+  {
+   "name": "Drawstring end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, paisley stripes",
+   "cid": "jersey",
+   "colour": "#2fa6a0",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 190,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9469,
+   "buyText": "190 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "tieL",
+    "tieR"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#f1efe9",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 888,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "boho",
+   "colour": "#2fa6a0",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "jersey-boho-2fa6a0"
+  },
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#f1efe9",
+   "ids": [
+    "band"
+   ],
+   "slug": "jersey-solid-f1efe9"
+  }
+ ],
+ "fp": "35fe35bc"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "fishnets",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 4,
+  "machines": 1,
+  "cloths": 2,
+  "buy": "180 cm off the roll in 2 cloths",
+  "seam": 289.752458339951,
+  "thread": 49.257917917791666,
+  "sewMin": 18.515921619738627,
+  "cutMin": 51,
+  "level": "Beginner",
+  "weight": 40
+ },
+ "notions": [
+  "Wide elastic for the waist elastic, 1.2 cm wide: 58 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 50 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close each leg",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the toes",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the legs through the crotch",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the waist elastic",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waist elastic",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Hosiery net, fishnet, medium",
+   "cid": "net",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6369,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "legL",
+    "legR"
+   ]
+  },
+  {
+   "text": "Hosiery net, solid colour",
+   "cid": "net",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 349,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "net",
+   "print": "fishnet2",
+   "colour": "#141416",
+   "ids": [
+    "legL",
+    "legR"
+   ],
+   "slug": "net-fishnet2-141416"
+  },
+  {
+   "cloth": "net",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "band"
+   ],
+   "slug": "net-solid-141416"
+  }
+ ],
+ "fp": "d9b2ca29"
+}

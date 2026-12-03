@@ -1,0 +1,209 @@
+{
+ "id": "ladderjersey",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 15,
+  "steps": 12,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "160 cm of 150 cm wide",
+  "seam": 1076.2559435829662,
+  "thread": 159.74682819541385,
+  "sewMin": 63.05213435257059,
+  "cutMin": 77,
+  "level": "Intermediate",
+  "weight": 201
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 2",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the opening and the neckline",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew in the straps of the ladder",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back side, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back strap 1",
+   "cloth": 0
+  },
+  {
+   "name": "Back strap 2",
+   "cloth": 0
+  },
+  {
+   "name": "Back strap 3",
+   "cloth": 0
+  },
+  {
+   "name": "Back strap 4",
+   "cloth": 0
+  },
+  {
+   "name": "Back strap 5",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#131315",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 160,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 12548,
+   "buyText": "160 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "bodFL",
+    "bodFR",
+    "bodBL",
+    "bodBR",
+    "sleeveL",
+    "sleeveR",
+    "rung1",
+    "rung2",
+    "rung3",
+    "rung4",
+    "rung5"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#131315",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "bodFL",
+    "bodFR",
+    "bodBL",
+    "bodBR",
+    "sleeveL",
+    "sleeveR",
+    "rung1",
+    "rung2",
+    "rung3",
+    "rung4",
+    "rung5"
+   ],
+   "slug": "jersey-solid-131315"
+  }
+ ],
+ "fp": "c65c1080"
+}

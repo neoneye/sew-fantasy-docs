@@ -1,0 +1,201 @@
+{
+ "id": "leopardblock",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "150 cm off the roll in 2 cloths",
+  "seam": 1523.6629329177067,
+  "thread": 147.056244820862,
+  "sewMin": 59.5952791296593,
+  "cutMin": 71,
+  "level": "Beginner",
+  "weight": 76
+ },
+ "notions": [
+  "1 × metal ring, 3 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 258 cm (nine tenths of the 287 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the upper and lower fronts",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 1
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Front, lower left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Hip tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, lower right",
+   "cloth": 1
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hip tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back band",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3069,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontR",
+    "back",
+    "gusset",
+    "lowL",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband"
+   ]
+  },
+  {
+   "text": "Swim tricot, leopard",
+   "cid": "tricot",
+   "colour": "#e7c9b8",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 913,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "lowR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "leopard",
+   "colour": "#e7c9b8",
+   "ids": [
+    "frontL",
+    "lowR"
+   ],
+   "slug": "tricot-leopard-e7c9b8"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "frontR",
+    "back",
+    "gusset",
+    "lowL",
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband"
+   ],
+   "slug": "tricot-solid-141416"
+  }
+ ],
+ "fp": "495b4a04"
+}

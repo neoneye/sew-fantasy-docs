@@ -1,0 +1,130 @@
+{
+ "id": "lacestockings",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 3,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "130 cm off the roll in 2 cloths",
+  "seam": 236.56829921712958,
+  "thread": 30.37821417764114,
+  "sewMin": 14.50351280362769,
+  "cutMin": 51,
+  "level": "Beginner",
+  "weight": 31
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 77 cm (nine tenths of the 85 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close each leg",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the toes",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the lace tops",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Lace top, left",
+   "cloth": 1
+  },
+  {
+   "name": "Leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace top, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Hosiery net, floral lace net",
+   "cid": "net",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3739,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "legL",
+    "legR"
+   ]
+  },
+  {
+   "text": "Hosiery net, lace",
+   "cid": "net",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1484,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "weltL",
+    "weltR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "net",
+   "print": "floralnet",
+   "colour": "#141416",
+   "ids": [
+    "legL",
+    "legR"
+   ],
+   "slug": "net-floralnet-141416"
+  },
+  {
+   "cloth": "net",
+   "print": "lace",
+   "colour": "#141416",
+   "ids": [
+    "weltL",
+    "weltR"
+   ],
+   "slug": "net-lace-141416"
+  }
+ ],
+ "fp": "9ca32ca1"
+}

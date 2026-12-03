@@ -1,0 +1,131 @@
+{
+ "id": "gatherhalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 5,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "60 cm of 150 cm wide",
+  "seam": 524.7915871601335,
+  "thread": 57.462084950788686,
+  "sewMin": 26.288672822864832,
+  "cutMin": 40,
+  "level": "Beginner",
+  "weight": 59
+ },
+ "notions": [
+  "Elastic: step 4 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 60 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Gather the cups",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the cups to the front band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Cup, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cup, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front band",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#f6f4ee",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2953,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "cupL",
+    "cupR",
+    "frontBand",
+    "back",
+    "tieL",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#f6f4ee",
+   "ids": [
+    "cupL",
+    "cupR",
+    "frontBand",
+    "back",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "gloss-solid-f6f4ee"
+  }
+ ],
+ "fp": "8da0b76e"
+}

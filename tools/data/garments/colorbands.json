@@ -1,0 +1,141 @@
+{
+ "id": "colorbands",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "90 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1145.1805691787895,
+  "thread": 140.60143267859712,
+  "sewMin": 41.32476331901976,
+  "cutMin": 36,
+  "level": "Beginner",
+  "weight": 82
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 252 cm (nine tenths of the 280 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 3",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 1
+  },
+  {
+   "name": "Back",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#16171e",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 153,
+   "buyText": "A remnant at least 14 cm × 21 cm",
+   "ids": [
+    "gusset"
+   ]
+  },
+  {
+   "text": "Glossy tricot, slanting colour bands (placement print)",
+   "cid": "gloss",
+   "colour": "#16171e",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3969,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "slantbands",
+   "colour": "#16171e",
+   "ids": [
+    "front",
+    "back"
+   ],
+   "slug": "gloss-slantbands-16171e"
+  },
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#16171e",
+   "ids": [
+    "gusset"
+   ],
+   "slug": "gloss-solid-16171e"
+  }
+ ],
+ "fp": "40b8330a"
+}

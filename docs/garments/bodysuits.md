@@ -12,7 +12,7 @@ Every garment, with a link that opens it, is in [the list](index.md).
 
 The **zip bodysuit** is the long-sleeved swimsuit in red vinyl with a stand collar and a front zip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipbody)
+[Its page](../garment/zipbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipbody)
 
 ### Halter bodysuit
 
@@ -20,35 +20,35 @@ The **halter bodysuit** (black wet-look vinyl) is a high-cut brief joined by a w
 halves meet at a point on the centre front, plunge open above it, and each ends in a long tie; the ties knot in a bow
 at the nape. The back is bare above a low back panel.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterbody)
+[Its page](../garment/halterbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterbody)
 
 ### Black zip keyhole bodysuit
 
 Black vinyl, high neck, no sleeves. It is the cut-out swimsuit with one oval opening over the belly instead of three,
 and a zip from the neck down to the top of the opening.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipkeyhole)
+[Its page](../garment/zipkeyhole.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipkeyhole)
 
 ### Sequin bustier bodysuit
 
 The monokini in sequin mesh with black trim: black straps, hip ties, a tie across the back, a narrow black belt right
 round the waist, and a sheer black net back. The cups' black binding and boning lines are not drawn.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinbody)
+[Its page](../garment/sequinbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinbody)
 
 ### Red foil and mesh bodysuit
 
 Red foil with a red binding round every edge and a sheer red net back. The front's sheer insets are a placement print
 (*mesh insets*) on the foil, so they are not really see-through, and the strap harness over the bust is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redfoilbody)
+[Its page](../garment/redfoilbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redfoilbody)
 
 ### Heart-lace halter teddy
 
 Black net with embroidered red hearts (a new *heart lace* print), open to the waist, on red halter ties, with red hip
 ties and a red back. The scalloped lace edge and the small diamond opening below the waist are left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacehalter)
+[Its page](../garment/lacehalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacehalter)
 
 ### Black open-back bodysuit
 
@@ -57,7 +57,7 @@ from the collar to above the waist; the collar bridges its top and closes with o
 opening's width and how far down it goes. The back is two halves with a seam below the opening, which the photos do
 not clearly show. The creases in the cloth are not modelled.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=openback)
+[Its page](../garment/openback.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=openback)
 
 ### Purple zip bodysuit with mesh
 
@@ -67,7 +67,7 @@ to the underarms, with black elastic showing inside the back ones; legs and unde
 crotch is lined in black. The zip is concealed, from the collar to below the hip. The armhole bands are separate from
 the panels, so each kind of panel can take its own fabric.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshzip)
+[Its page](../garment/meshzip.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshzip)
 
 ### Black bodysuit with a sheer V
 
@@ -80,7 +80,7 @@ each side of the V, 7 mm outside its seam. The gusset lining is cut short so tha
 The other sleeveless suits built on the long-sleeve swimsuit (two-cats, colour-band, hourglass, sequin with chains,
 iridescent high-neck, pink racer, waistcoat) have the same armhole and neck opening.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sheervbody)
+[Its page](../garment/sheervbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sheervbody)
 
 ### Bronze shimmer long-sleeve bodysuit
 
@@ -89,7 +89,7 @@ with the print *holographic foil dots*. Thousands of tiny gold foil dots on a da
 square that repeats edge to edge: nested chevrons of small facets (`SF.holoFacet`), each tilted its own way and the
 same in every repeat, so columns of bright Vs light up where the cloth faces the light.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bronzebody)
+[Its page](../garment/bronzebody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bronzebody)
 
 ## Rompers and unitards
 
@@ -98,7 +98,7 @@ same in every repeat, so columns of bright Vs light up where the cloth faces the
 The catsuit cut short in the leg, in hosiery net with a new *diamond net* print. It has the catsuit's high neck, not
 the original's scoop, and one net all over, where the original has rows of round holes across the chest.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkromper)
+[Its page](../garment/pinkromper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkromper)
 
 ### Floral sequin romper
 
@@ -108,7 +108,7 @@ halves, from the waist to the top of the choker. The edges of the opening and th
 Cloth *sequin mesh, in rows* and print *embroidered flowers*: poppies, cream flowers and swallow-tailed teal leaves in
 satin stitch, which cover the cloth's own texture. The belt is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flowerromper)
+[Its page](../garment/flowerromper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flowerromper)
 
 ### Black zip sports romper
 
@@ -116,7 +116,7 @@ Catsuit with short legs and short sleeves, a front zip from the collar to the wa
 front leg is cut as a centre panel and an outer panel along one bowed curve from the side seam, a hand's width under
 the waist, in and down to the crotch, so the four panels can each take their own fabric.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sportromper)
+[Its page](../garment/sportromper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sportromper)
 
 ### Red vinyl unitard, navy and yellow swim unitard
 
@@ -148,7 +148,7 @@ stiff gold shell over each shoulder, after the owner's design sheet: a ribbed do
 over the top of the arm, across the chest and the back and up beside the collar, so the arm comes out from under it. Its ribs
 are plates that lap over one another and twist across it.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldsuit)
+[Its page](../garment/goldsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldsuit)
 
 ### Black catsuit, ladder back
 
@@ -156,14 +156,14 @@ Black jersey, long sleeves and a scoop neck. The back is open from the neck to t
 (sliders for how many, how wide, and how wide the opening is). Sleeves and legs are cut long and lie in folds at
 wrists and ankles.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderjersey)
+[Its page](../garment/ladderjersey.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderjersey)
 
 ### Wet-look catsuit, ladder back
 
 Wide shoulder straps, a low neck, a seam down the front; two straps across the shoulder blades and three below, and a
 short concealed zip under the opening. Its check is "unverified", because no opening is drafted for the zip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderwet)
+[Its page](../garment/ladderwet.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderwet)
 
 Bodice and legs of the catsuits are cut apart and joined at the waist; the photos show no seam there, so it is not
 drawn, and neither is the centre front seam of the jersey one. Close-cut full-length legs have about two mesh rows to
@@ -177,7 +177,7 @@ The **tailored jumpsuit** (camel chino twill) is a fitted long-sleeved bodice wi
 legs, joined at the waist under a belt, with a zip from the neckline to the hip. Its legs reuse the simple two-panel
 trouser block, so it has no pockets, darts or pressed creases.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tailoredsuit)
+[Its page](../garment/tailoredsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tailoredsuit)
 
 ### Sequin jumpsuit
 
@@ -185,14 +185,14 @@ The **sequin jumpsuit** (green) has flared legs to a high waist, a midriff band,
 opposite side of the neck, leaving a keyhole between them; a neck band closes at the nape and the back is bare. It
 comes with the cloth **sequin mesh**: discs in offset rows, each tilted its own way so they glint separately.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinsuit)
+[Its page](../garment/sequinsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinsuit)
 
 ### Blue denim overalls
 
 The jeans with wide legs, without waistband or fly, a front band, a bib with a pocket and a back in two halves that
 part between the shoulder blades (`wideStrap` for the straps). The buckles are drawn as plain rings.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=overalls)
+[Its page](../garment/overalls.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=overalls)
 
 ## Hazmat suit
 
@@ -200,7 +200,7 @@ A loose one-piece coverall in yellow coated cloth: bodice and legs joined at an 
 hood worn up that is open only round the face. The notes explain that the stitched seams of a real suit are then
 sealed with welded tape.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hazmat)
+[Its page](../garment/hazmat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hazmat)
 
 ## White lace brief with tulle drapes
 
@@ -208,7 +208,7 @@ The **lace brief with drapes** is a brief in fine flowered lace with scalloped l
 hips. From its top two lengths of gathered tulle run over the breasts and round the neck, where they end in a large bow
 at the nape. The back is bare. It is in the group Lingerie and corsets.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tulleteddy)
+[Its page](../garment/tulleteddy.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tulleteddy)
 
 ## White combinations, cotton lace
 
@@ -216,7 +216,7 @@ The **combinations** are a bodice and knee-length drawers in one, as worn around
 lace round the neck, the armholes and the knees, tied with tapes, and buttons down the front. Simplified: the bodice and
 the drawers are joined by a narrow band, and the buttons below it lie on the seam.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=combinations)
+[Its page](../garment/combinations.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=combinations)
 
 ## Vinyl lace-up halter on a mesh body
 
@@ -226,7 +226,7 @@ it is joined to a body of sheer black mesh cut very high at the hips, and a band
 A long panel of the mesh hangs in front and one behind, open at the sides, the front one with lace down its middle.
 Sliders set the leg cut, the back depth, the panels' length and their width.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshlace)
+[Its page](../garment/meshlace.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshlace)
 
 ## Famous outfits in cloths of their own
 
@@ -238,14 +238,14 @@ it.
 The catsuit in a new cloth: a sheet of rubber with no weave, polished to a mirror, so it reflects the room in broad,
 unbroken highlights. The notes say how latex is really made up: the sheet is cut and the seams are glued, not sewn.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=latexsuit)
+[Its page](../garment/latexsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=latexsuit)
 
 ### Black neoprene wetsuit
 
 The catsuit in neoprene: a closed-cell foam laminated with jersey on both faces, which gives a soft matt surface with a
 fine knit relief. It is plain black.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wetsuit)
+[Its page](../garment/wetsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wetsuit)
 
 ## Colours and cloths the list had few of
 
@@ -256,10 +256,10 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 
 The sports romper in terry towelling: a cotton with little uncut loops on its face, which show in the relief.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=terryromper)
+[Its page](../garment/terryromper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=terryromper)
 
 ### Brown duck-canvas overalls
 
 The denim overalls in heavy brown cotton duck, a coarse plain weave, stitched in gold thread.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls)
+[Its page](../garment/canvasoveralls.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls)

@@ -1,0 +1,245 @@
+{
+ "id": "lacebralette",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 4,
+  "buy": "150 cm off the roll in 3 cloths, 1 small remnant",
+  "seam": 283.9037458547972,
+  "thread": 38.99222785937288,
+  "sewMin": 28.270435983561747,
+  "cutMin": 85,
+  "level": "Intermediate",
+  "weight": 27
+ },
+ "notions": [
+  "1 × button, 1.2 cm across",
+  "Elastic: steps 4, 5, 6 call for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the fronts",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the lace to the back band",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the neck and the armholes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew on the lace edging",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hooks and eyes, and the button at the nape",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace back, left",
+   "cloth": 2
+  },
+  {
+   "name": "Lace back, right",
+   "cloth": 2
+  },
+  {
+   "name": "Back band, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back band, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hook-and-eye tape",
+   "cloth": 3
+  },
+  {
+   "name": "Lace edging, front",
+   "cloth": 1
+  },
+  {
+   "name": "Lace edging, back left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace edging, back right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, mélange (heather)",
+   "cid": "jersey",
+   "colour": "#f0a9b4",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1220,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "hookL",
+    "hookR"
+   ]
+  },
+  {
+   "text": "Hosiery net, picot loops",
+   "cid": "net",
+   "colour": "#f0a9b4",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 269,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "edgeF",
+    "edgeL",
+    "edgeR"
+   ]
+  },
+  {
+   "text": "Hosiery net, guipure flowers",
+   "cid": "net",
+   "colour": "#f0a9b4",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 890,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "laceL",
+    "laceR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#f0a9b4",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 23,
+   "buyText": "A remnant at least 6.3 cm × 8.2 cm",
+   "ids": [
+    "closure"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "melange",
+   "colour": "#f0a9b4",
+   "ids": [
+    "frontL",
+    "frontR",
+    "hookL",
+    "hookR"
+   ],
+   "slug": "jersey-melange-f0a9b4"
+  },
+  {
+   "cloth": "net",
+   "print": "guipure",
+   "colour": "#f0a9b4",
+   "ids": [
+    "laceL",
+    "laceR"
+   ],
+   "slug": "net-guipure-f0a9b4"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#f0a9b4",
+   "ids": [
+    "closure"
+   ],
+   "slug": "satin-solid-f0a9b4"
+  },
+  {
+   "cloth": "net",
+   "print": "picot",
+   "colour": "#f0a9b4",
+   "ids": [
+    "edgeF",
+    "edgeL",
+    "edgeR"
+   ],
+   "slug": "net-picot-f0a9b4"
+  }
+ ],
+ "fp": "fb40d98c"
+}

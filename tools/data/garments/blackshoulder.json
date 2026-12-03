@@ -1,0 +1,152 @@
+{
+ "id": "blackshoulder",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 1427.0787203390244,
+  "thread": 191.72010089428673,
+  "sewMin": 52.62970173836024,
+  "cutMin": 46,
+  "level": "Beginner",
+  "weight": 70
+ },
+ "notions": [
+  "2 × metal button or ornament, 3 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 170 cm (nine tenths of the 189 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the bottom",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to waist and legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elasticate and hem the panels of the top",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join top and bottom",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Bandeau front",
+   "cloth": 0
+  },
+  {
+   "name": "Bandeau back",
+   "cloth": 0
+  },
+  {
+   "name": "Draped panel",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap",
+   "cloth": 0
+  },
+  {
+   "name": "Slanting strap",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crinkle swim cloth, solid colour",
+   "cid": "crinkle",
+   "colour": "#151517",
+   "kind": "knit",
+   "weight": 230,
+   "stretch": 90,
+   "note": "A knit with elastic yarns laid in at intervals. When it relaxes they pull the cloth up into small puckers, like seersucker. It stretches so far that one size fits a wide range of bodies.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3048,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "topF",
+    "topB",
+    "drape",
+    "strap",
+    "slant"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crinkle",
+   "print": "solid",
+   "colour": "#151517",
+   "ids": [
+    "botF",
+    "botB",
+    "gusset",
+    "topF",
+    "topB",
+    "drape",
+    "strap",
+    "slant"
+   ],
+   "slug": "crinkle-solid-151517"
+  }
+ ],
+ "fp": "e7d8fe25"
+}

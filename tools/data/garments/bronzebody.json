@@ -1,0 +1,130 @@
+{
+ "id": "bronzebody",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 7,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 1123.365654320605,
+  "thread": 145.40531568894392,
+  "sewMin": 46.24286568822903,
+  "cutMin": 41,
+  "level": "Intermediate",
+  "weight": 131
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 180 cm (nine tenths of the 200 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 3",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to legs and neck",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Holographic dot lycra, holographic foil dots",
+   "cid": "holodot",
+   "colour": "#b98a3e",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 70,
+   "note": "Dark swim tricot printed with thousands of separate dots of holographic foil. The foil was embossed with one small square stamp, repeated over and over, so the same little pattern of chevrons lights up in column after column as the cloth turns. Because each dot is separate the print stretches with the knit.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6254,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "sleeveL",
+    "sleeveR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holodot",
+   "print": "holodots",
+   "colour": "#b98a3e",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "holodot-holodots-b98a3e"
+  }
+ ],
+ "fp": "c5b2c705"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "snakesuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 1131.4974322585608,
+  "thread": 133.9054076231187,
+  "sewMin": 48.73391834719755,
+  "cutMin": 40,
+  "level": "Intermediate",
+  "weight": 94
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 194 cm (nine tenths of the 215 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 10 cm, for step 3",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeve",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to legs and neck",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Bartack the shoulder strap",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, snake skin",
+   "cid": "tricot",
+   "colour": "#f4a3bd",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4966,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "sleeveR",
+    "strapL"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "pinksnake",
+   "colour": "#f4a3bd",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "sleeveR",
+    "strapL"
+   ],
+   "slug": "tricot-pinksnake-f4a3bd"
+  }
+ ],
+ "fp": "b1324c6f"
+}

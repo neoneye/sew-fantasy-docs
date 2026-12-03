@@ -1,0 +1,187 @@
+{
+ "id": "suedeshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 10,
+  "machines": 1,
+  "cloths": 2,
+  "buy": "0.56 m² of leather, 1 small remnant",
+  "seam": 459.1663108862382,
+  "thread": 13.206656704814666,
+  "sewMin": 36.60667438131483,
+  "cutMin": 53,
+  "level": "Intermediate",
+  "weight": 182
+ },
+ "notions": [
+  "Pocket zip, left: one zip about 10 cm long",
+  "Pocket zip, right: one zip about 10 cm long",
+  "Side zip: one zip about 16 cm long",
+  "Wide elastic for the waistband, 4.4 cm wide: 82 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 20 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the darts in the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the zip pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the front panels and leave the pockets open",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Stitch the pocket mouths",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre front and centre back seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the concealed zip into the left side",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Zip pocket frame, left",
+   "cloth": 1
+  },
+  {
+   "name": "Zip pocket frame, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Suede, solid colour",
+   "cid": "suede",
+   "colour": "#d2af85",
+   "kind": "leather",
+   "weight": 420,
+   "stretch": 0,
+   "note": "The flesh side of a hide, buffed to a short, soft nap (or a microfibre cloth finished to look like it). The nap lies one way and is darker against it, so handling leaves light and dark patches, and every piece has to be cut the same way round.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.5563055343871348,
+   "area": 4279,
+   "buyText": "0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 42 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "sideL",
+    "backL",
+    "frontR",
+    "sideR",
+    "backR",
+    "band"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#dcc3a0",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 225,
+   "buyText": "A remnant at least 28 cm × 8.8 cm",
+   "ids": [
+    "weltL",
+    "weltR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "suede",
+   "print": "solid",
+   "colour": "#d2af85",
+   "ids": [
+    "frontL",
+    "sideL",
+    "backL",
+    "frontR",
+    "sideR",
+    "backR",
+    "band"
+   ],
+   "slug": "suede-solid-d2af85"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#dcc3a0",
+   "ids": [
+    "weltL",
+    "weltR"
+   ],
+   "slug": "satin-solid-dcc3a0"
+  }
+ ],
+ "fp": "9f1ae651"
+}

@@ -1,0 +1,217 @@
+{
+ "id": "sequinbody",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "220 cm off the roll in 3 cloths",
+  "seam": 1490.2162236538238,
+  "thread": 141.13912458313933,
+  "sewMin": 54.26311609161723,
+  "cutMin": 82,
+  "level": "Intermediate",
+  "weight": 70
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 250 cm (nine tenths of the 278 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 2
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 2
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hip tie, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip tie, right",
+   "cloth": 1
+  },
+  {
+   "name": "Back tie",
+   "cloth": 1
+  },
+  {
+   "name": "Waist belt",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Sequin mesh, solid colour",
+   "cid": "sequin",
+   "colour": "#c9ccd4",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 20,
+   "note": "A stretch mesh with small flat discs sewn on in overlapping rows. Each disc lies at its own slight angle, so they catch the light one at a time. Sequins in the seam allowance are removed before sewing.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1150,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1549,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband",
+    "wbelt"
+   ]
+  },
+  {
+   "text": "Hosiery net, fishnet, micro",
+   "cid": "net",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 977,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "back",
+    "gusset"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "sequin",
+   "print": "solid",
+   "colour": "#c9ccd4",
+   "ids": [
+    "frontL",
+    "frontR"
+   ],
+   "slug": "sequin-solid-c9ccd4"
+  },
+  {
+   "cloth": "net",
+   "print": "fishnet4",
+   "colour": "#141416",
+   "ids": [
+    "back",
+    "gusset"
+   ],
+   "slug": "net-fishnet4-141416"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "bband",
+    "wbelt"
+   ],
+   "slug": "tricot-solid-141416"
+  }
+ ],
+ "fp": "e315799a"
+}

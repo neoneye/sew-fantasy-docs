@@ -1,0 +1,279 @@
+{
+ "id": "goldsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 20,
+  "steps": 14,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "290 cm off the roll in 2 cloths",
+  "seam": 1924.935493879858,
+  "thread": 198.9978077910282,
+  "sewMin": 84.57411157383254,
+  "cutMin": 114,
+  "level": "Advanced",
+  "weight": 372
+ },
+ "notions": [
+  "Front zip: one zip about 55 cm long",
+  "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 8",
+  "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the crotch gusset",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Topstitch the gold panels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder pieces",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Gold cuff, left",
+   "cloth": 1
+  },
+  {
+   "name": "Gold bust panel, left",
+   "cloth": 1
+  },
+  {
+   "name": "Gold strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder piece, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gold cuff, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gold bust panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gold strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder piece, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gold under-bust band",
+   "cloth": 1
+  },
+  {
+   "name": "Gold belt",
+   "cloth": 1
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 1
+  },
+  {
+   "name": "Crotch gusset",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Satin lycra, solid colour",
+   "cid": "satinlycra",
+   "colour": "#16171b",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 70,
+   "note": "Warp-knitted nylon and elastane whose long, bright floats all lie one way on the face, so it has the broad, soft shine of satin and still stretches both ways.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13390,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Smooth foil lycra, solid colour",
+   "cid": "smoothfoil",
+   "colour": "#d9ab3c",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 60,
+   "note": "Swim tricot with a whole metallic film bonded to its face and stretched smooth over the body, so that it shines in broad patches and not in creases. The film is brittle: overstretched, it crazes.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4131,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "goldL",
+    "strapL",
+    "pauldronL",
+    "cuffR",
+    "goldR",
+    "strapR",
+    "pauldronR",
+    "goldBand",
+    "belt",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "satinlycra",
+   "print": "solid",
+   "colour": "#16171b",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "gusset"
+   ],
+   "slug": "satinlycra-solid-16171b"
+  },
+  {
+   "cloth": "smoothfoil",
+   "print": "solid",
+   "colour": "#d9ab3c",
+   "ids": [
+    "cuffL",
+    "goldL",
+    "strapL",
+    "pauldronL",
+    "cuffR",
+    "goldR",
+    "strapR",
+    "pauldronR",
+    "goldBand",
+    "belt",
+    "collar"
+   ],
+   "slug": "smoothfoil-solid-d9ab3c"
+  }
+ ],
+ "fp": "f6e23115"
+}

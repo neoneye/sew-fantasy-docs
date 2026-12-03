@@ -32,14 +32,14 @@ ends. The lapel is cut in one with the front (`lapelFront`): on the figure it is
 fold, on the flat piece it is folded out again. The facings have no piece of their own. In the photos the collar is
 turned up behind; here it lies down.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bikerjacket)
+[Its page](../garment/bikerjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bikerjacket)
 
 ### Brown-black rider jacket, round pocket
 
 The same jacket with shorter lapels whose edge carries the zip, edges that meet to one side, a D-shaped panel with a
 round pocket, a seam across the back above the belt and brown leather zip pulls.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riderjacket)
+[Its page](../garment/riderjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riderjacket)
 
 ### Red zip jacket, metal-mesh shoulders
 
@@ -47,7 +47,7 @@ In the cloth *ring mesh*, whose holes are real. a tall stand collar with a zip r
 four in the hem band, zips round the armholes, and sleeves cut much too long that elastic draws up into folds along
 their outer seam. The sleeves are not shown zipped off.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipjacket)
+[Its page](../garment/zipjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipjacket)
 
 Sliders' tabs can point any way along the cloth (`dir` on a trim), and there are two new kinds of trim, a press stud
 and a buckle. Zips and buttons that need more than one column beside the cloth on the cutting table get one. The audit
@@ -88,7 +88,7 @@ rows of rhinestones. Below the button the front edges are studded in gold, and t
 pockets and the breast pocket, and turned-back rhinestone cuffs. Sliders set the length, the sleeves, the width of the
 shawl and the ease.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldlame)
+[Its page](../garment/goldlame.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldlame)
 
 ## Quilted winter jackets
 
@@ -107,7 +107,7 @@ coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=puffercoat)
 A stand collar, a zip, and shirred elastic at the hem and wrists, in *two-colour foil taffeta* (cloth, teal seen
 square on and violet at a slant).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bomber)
+[Its page](../garment/bomber.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bomber)
 
 ## Coats
 
@@ -120,26 +120,26 @@ Ankle length and flared, a stand collar, a zip from the neck down past the hip. 
 coat. One has two stitched panels on the chest, a longer zip and a fuller skirt: the *Chest*, *End of the zip* and
 *Flare* settings make it.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatvinyl)
+[Its page](../garment/coatvinyl.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatvinyl)
 
 ### Long black buttoned coat
 
 Matte, nearly floor length, a closed stand collar and thirteen small buttons from the neck to the hip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatbutton)
+[Its page](../garment/coatbutton.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatbutton)
 
 ### Double-breasted vinyl coat
 
 Mid-thigh, two columns of four metal buttons.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatdouble)
+[Its page](../garment/coatdouble.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=coatdouble)
 
 ### Clear raincoat
 
 Knee length in a new see-through cloth, *Clear PVC film*, with a hood worn up, two columns of dark buttons and a dark
 belt.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raincoat)
+[Its page](../garment/raincoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raincoat)
 
 Not made: lapels and fold-down collars (every coat has the stand collar or the hood), the front opening below the zip
 or the buttons (the front is one piece), princess seams, pocket flaps, cuffs straps, the dark piping along the
@@ -152,7 +152,7 @@ The **band jacket** is short, close and worn open, with a stand collar and front
 brass buttons on each front have gold braid from the button to the edge, and three gold bands go round each sleeve. The
 seams of the back run over the shoulder blades.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bandjacket)
+[Its page](../garment/bandjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bandjacket)
 
 ## Faux fur
 
@@ -164,14 +164,14 @@ hairs are combed downwards and lie together in locks. Both coats are worn open.
 The **mink coat** hangs from the chest to below the knee, with wide lapels, a broad collar and roomy sleeves of two
 parts. The tips of the hairs are paler than the underfur.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=minkcoat)
+[Its page](../garment/minkcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=minkcoat)
 
 ### White fur jacket, hood up
 
 The **white fur jacket** ends at the hip. Its hood is worn up, of two halves with the edge rolled in so that the fur
 stands out round the face; a facing of fur runs down the fronts and round the hood. The sleeves are very full.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=furjacket)
+[Its page](../garment/furjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=furjacket)
 
 ## Wool, and a belted leather jacket
 
@@ -182,7 +182,7 @@ hem into the armholes; the sleeves have two parts, and the middle of the back is
 above three buttons, two upright welt pockets lie at the hips, and the wide collar is long faux fur in burgundy, black
 or beige.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=furcollarcoat)
+[Its page](../garment/furcollarcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=furcollarcoat)
 
 ### Taupe wool jacket, stand collar
 
@@ -190,7 +190,7 @@ The **wool jacket** is a straight, boxy jacket in double-faced wool, with a smal
 four buttons and two slanting pockets. The back is cut longer than the front, and the side seam stops where the front
 ends.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wooljacket)
+[Its page](../garment/wooljacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wooljacket)
 
 ### Dark taupe belted jacket
 
@@ -199,7 +199,7 @@ the turned edges of the fronts; there are slanting pockets, a short zip at each 
 sleeve. A belt with a square buckle and eyelets draws the hem in. Simplified: the dropped shoulder is left out, and so
 is the tab that closes the collar under the chin.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=beltedjacket)
+[Its page](../garment/beltedjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=beltedjacket)
 
 ## Camel trench coat, storm flap
 
@@ -208,7 +208,7 @@ the back that ends in a point above the belt, epaulettes, buckled wrist straps, 
 and a vent behind. Simplified: each sleeve is drawn as three parts whose joins at the armhole do not show, and the
 corduroy under the collar is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=trenchcoat)
+[Its page](../garment/trenchcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=trenchcoat)
 
 ## Famous outfits in cloths of their own
 
@@ -220,7 +220,7 @@ it.
 A belted raincoat with a hood and two columns of steel buttons, in metallised polyester film. The film has no relief of
 its own, so it is drawn with the crumpled shine of foil; the belt is silver vinyl.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mylarcoat)
+[Its page](../garment/mylarcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mylarcoat)
 
 ### Seersucker and tonic suits
 
@@ -239,7 +239,7 @@ suit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tonicsuit)
 The bomber in fluorescent yellow polyester that glows a little even in shade, with two bands of silver reflective tape
 round the body.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisjacket)
+[Its page](../garment/hivisjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisjacket)
 
 ### Velvet smoking jacket
 
@@ -248,7 +248,7 @@ with black silk satin in place of rhinestones, there are no studs on the front e
 button. The notes say how velvet is cut and pressed: the pile runs down every piece, and seams are pressed on a needle
 board.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=smokingjacket)
+[Its page](../garment/smokingjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=smokingjacket)
 
 ### Pink bouclé suit
 
@@ -256,21 +256,21 @@ A short collarless jacket with a shallow V neck and four gold buttons, over a st
 band, both in a loose bouclé tweed: fancy yarns spun with loops, in pink flecked with cream and other colours. Sliders
 set the length of the jacket, the neckline, the sleeves, the ease and the skirt length.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bouclesuit)
+[Its page](../garment/bouclesuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bouclesuit)
 
 ### Sheepskin flying jacket
 
 A hip-length jacket in brown suede with a broad collar of sheepskin, worn with the wool outside, three buttons and welt
 pockets. Its hem stays below the pockets.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flyingjacket)
+[Its page](../garment/flyingjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flyingjacket)
 
 ### Waxed cotton field jacket
 
 A jacket in olive cotton twill dressed with wax, which gives it a dull, uneven sheen and pale lines where it has been
 folded, with a brown corduroy collar and four buttons. The notes warn against pressing it: the iron melts the wax.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=waxjacket)
+[Its page](../garment/waxjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=waxjacket)
 
 ## Colours and cloths the list had few of
 
@@ -282,18 +282,18 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 The long wool coat with its collar in its own cloth, woven in a brown and cream houndstooth: a twill with four dark and
 four light threads in turn both ways, which breaks the checks into little four-pointed teeth.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=houndstoothcoat)
+[Its page](../garment/houndstoothcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=houndstoothcoat)
 
 ### Brown herringbone tweed jacket
 
 A hip-length jacket with notched lapels and three buttons, in a woollen tweed whose twill turns back every eight
 millimetres, so it runs in narrow zigzag stripes.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tweedjacket)
+[Its page](../garment/tweedjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tweedjacket)
 
 ### Teal ripstop anorak
 
 A hip-length jacket with a hood and a front zip, in coated ripstop nylon: a thin nylon with a thicker thread every few
 millimetres both ways, so that a tear stops at the next one.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ripstopanorak)
+[Its page](../garment/ripstopanorak.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ripstopanorak)

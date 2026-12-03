@@ -1,0 +1,351 @@
+{
+ "id": "heartset",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 38,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "110 cm off the roll in 2 cloths",
+  "seam": 933.9830665047284,
+  "thread": 45.45820228297627,
+  "sewMin": 73.23872422703705,
+  "cutMin": 151,
+  "level": "Beginner",
+  "weight": 63
+ },
+ "notions": [
+  "3 × trim, 1.8 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 258 cm (nine tenths of the 287 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 50 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the bra",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste in the crotch lining",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam of the brief",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the lace round every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the straps across the middle",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps and the hip straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bra front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bra front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bra back",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, middle left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, top left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, armhole left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, hem left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, middle right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, top right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, armhole right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, hem right",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, hem at the back",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, top of the back",
+   "cloth": 1
+  },
+  {
+   "name": "Strap across the middle, low, left",
+   "cloth": 1
+  },
+  {
+   "name": "Strap across the middle, low, right",
+   "cloth": 1
+  },
+  {
+   "name": "Strap across the middle, middle, left",
+   "cloth": 1
+  },
+  {
+   "name": "Strap across the middle, middle, right",
+   "cloth": 1
+  },
+  {
+   "name": "Strap across the middle, top, left",
+   "cloth": 1
+  },
+  {
+   "name": "Strap across the middle, top, right",
+   "cloth": 1
+  },
+  {
+   "name": "Brief front",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, leg front left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, side front left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, leg front right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, side front right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, waist front",
+   "cloth": 1
+  },
+  {
+   "name": "Brief back",
+   "cloth": 0
+  },
+  {
+   "name": "Lace, leg back left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, side back left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, leg back right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, side back right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace, waist back",
+   "cloth": 1
+  },
+  {
+   "name": "Upper hip strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lower hip strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Upper hip strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Lower hip strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Fine rib, solid colour",
+   "cid": "finerib",
+   "colour": "#f7f7f5",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.",
+   "main": true,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1388,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "cupL",
+    "cupR",
+    "braB",
+    "briefF",
+    "briefB",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Swim tricot, edging lace",
+   "cid": "tricot",
+   "colour": "#f27fb4",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1850,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "laceIL",
+    "laceTL",
+    "laceAL",
+    "laceBL",
+    "strapL",
+    "laceIR",
+    "laceTR",
+    "laceAR",
+    "laceBR",
+    "strapR",
+    "laceBB",
+    "laceBT",
+    "link1L",
+    "link1R",
+    "link2L",
+    "link2R",
+    "link3L",
+    "link3R",
+    "laceLFL",
+    "laceHFL",
+    "laceLFR",
+    "laceHFR",
+    "laceWF",
+    "laceLBL",
+    "laceHBL",
+    "laceLBR",
+    "laceHBR",
+    "laceWB",
+    "hipUL",
+    "hipDL",
+    "hipUR",
+    "hipDR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "finerib",
+   "print": "solid",
+   "colour": "#f7f7f5",
+   "ids": [
+    "cupL",
+    "cupR",
+    "braB",
+    "briefF",
+    "briefB",
+    "gusset"
+   ],
+   "slug": "finerib-solid-f7f7f5"
+  },
+  {
+   "cloth": "tricot",
+   "print": "edgelace",
+   "colour": "#f27fb4",
+   "ids": [
+    "laceIL",
+    "laceTL",
+    "laceAL",
+    "laceBL",
+    "strapL",
+    "laceIR",
+    "laceTR",
+    "laceAR",
+    "laceBR",
+    "strapR",
+    "laceBB",
+    "laceBT",
+    "link1L",
+    "link1R",
+    "link2L",
+    "link2R",
+    "link3L",
+    "link3R",
+    "laceLFL",
+    "laceHFL",
+    "laceLFR",
+    "laceHFR",
+    "laceWF",
+    "laceLBL",
+    "laceHBL",
+    "laceLBR",
+    "laceHBR",
+    "laceWB",
+    "hipUL",
+    "hipDL",
+    "hipUR",
+    "hipDR"
+   ],
+   "slug": "tricot-edgelace-f27fb4"
+  }
+ ],
+ "fp": "c793db7b"
+}

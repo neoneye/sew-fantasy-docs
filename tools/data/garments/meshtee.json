@@ -1,0 +1,193 @@
+{
+ "id": "meshtee",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "310 cm off the roll in 3 cloths",
+  "seam": 869.3889068049033,
+  "thread": 81.78817080136072,
+  "sewMin": 39.508193962386805,
+  "cutMin": 79,
+  "level": "Advanced",
+  "weight": 96
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 2",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck rib",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the bandeau",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck rib",
+   "cloth": 1
+  },
+  {
+   "name": "Bandeau",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Iridescent mesh (sheer), solid colour",
+   "cid": "holomesh",
+   "colour": "#3d1d96",
+   "kind": "knit",
+   "weight": 70,
+   "stretch": 60,
+   "note": "A fine net knitted from a flat iridescent yarn. It is half see-through, and the colour slides from violet to blue as the cloth moves.",
+   "main": true,
+   "buy": 130,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9009,
+   "buyText": "130 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#141418",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 415,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "collar"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#141418",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1396,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "bandeau"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holomesh",
+   "print": "solid",
+   "colour": "#3d1d96",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "holomesh-solid-3d1d96"
+  },
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#141418",
+   "ids": [
+    "collar"
+   ],
+   "slug": "jersey-solid-141418"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#141418",
+   "ids": [
+    "bandeau"
+   ],
+   "slug": "tricot-solid-141418"
+  }
+ ],
+ "fp": "1e2616f3"
+}

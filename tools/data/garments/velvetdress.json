@@ -1,0 +1,242 @@
+{
+ "id": "velvetdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 17,
+  "steps": 11,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "230 cm off the roll in 2 cloths",
+  "seam": 1116.4266627425018,
+  "thread": 115.63262569877212,
+  "sewMin": 59.08370972195672,
+  "cutMin": 102,
+  "level": "Intermediate",
+  "weight": 301
+ },
+ "notions": [
+  "Back zip: one zip about 56 cm long",
+  "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 120 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 1300 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the yokes to the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the sleeves into the armholes",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the sleeves into the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the frill on to the neck band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Front yoke",
+   "cloth": 1
+  },
+  {
+   "name": "Bodice back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, left",
+   "cloth": 1
+  },
+  {
+   "name": "Bodice back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, right",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band",
+   "cloth": 0
+  },
+  {
+   "name": "Neck frill, front",
+   "cloth": 0
+  },
+  {
+   "name": "Neck frill, back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, back right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Stretch velvet, solid colour",
+   "cid": "velvet",
+   "colour": "#0f0f11",
+   "kind": "knit",
+   "weight": 260,
+   "stretch": 45,
+   "note": "A knit with a short, dense pile of cut threads standing on its face. Seen from above the pile swallows the light; where the cloth turns away its sides show, so velvet is dark in the middle of a fold and bright along its edges. The pile leans one way, and every piece is cut with it leaning down. It is pressed from the back over a needle board, never from the face.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 10515,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "cuffL",
+    "cuffR",
+    "neckBand",
+    "frill1",
+    "frill2",
+    "skirt1",
+    "skirt2",
+    "skirt3",
+    "skirt4"
+   ]
+  },
+  {
+   "text": "Fine net (sheer), flocked dots on net",
+   "cid": "flocknet",
+   "colour": "#0f0f11",
+   "kind": "knit",
+   "weight": 45,
+   "stretch": 20,
+   "note": "A fine, soft net that is half see-through. Dots of velvety flock may be glued to it.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6128,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeBL",
+    "yokeBR",
+    "capL",
+    "capR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "velvet",
+   "print": "solid",
+   "colour": "#0f0f11",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "cuffL",
+    "cuffR",
+    "neckBand",
+    "frill1",
+    "frill2",
+    "skirt1",
+    "skirt2",
+    "skirt3",
+    "skirt4"
+   ],
+   "slug": "velvet-solid-0f0f11"
+  },
+  {
+   "cloth": "flocknet",
+   "print": "flockdots",
+   "colour": "#0f0f11",
+   "ids": [
+    "yokeF",
+    "yokeBL",
+    "yokeBR",
+    "capL",
+    "capR"
+   ],
+   "slug": "flocknet-flockdots-0f0f11"
+  }
+ ],
+ "fp": "8b5013d5"
+}

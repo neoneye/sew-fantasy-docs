@@ -1,0 +1,131 @@
+{
+ "id": "dotskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 982.7955071497884,
+  "thread": 112.97712987836289,
+  "sewMin": 25.672214967647793,
+  "cutMin": 44,
+  "level": "Beginner",
+  "weight": 77
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 129 cm (nine tenths of the 144 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 120 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shirr the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the tiers",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the upper tier on to the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the lower tier on under the upper",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem both tiers",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Shirred waistband, front",
+   "cloth": 0
+  },
+  {
+   "name": "Shirred waistband, back",
+   "cloth": 0
+  },
+  {
+   "name": "Lower tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Lower tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Upper tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Upper tier, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, polka dots",
+   "cid": "crepe",
+   "colour": "#e3222b",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5927,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "lowF",
+    "lowB",
+    "upF",
+    "upB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "dots",
+   "colour": "#e3222b",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "lowF",
+    "lowB",
+    "upF",
+    "upB"
+   ],
+   "slug": "crepe-dots-e3222b"
+  }
+ ],
+ "fp": "f7ff0df8"
+}

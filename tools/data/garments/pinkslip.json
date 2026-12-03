@@ -1,0 +1,110 @@
+{
+ "id": "pinkslip",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 4,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "70 cm of 150 cm wide",
+  "seam": 693.4644963436065,
+  "thread": 91.3788338256345,
+  "sewMin": 28.409943292228157,
+  "cutMin": 37,
+  "level": "Beginner",
+  "weight": 109
+ },
+ "notions": [
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the top edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Iridescent foil, solid colour",
+   "cid": "holofoil",
+   "colour": "#c63a97",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 45,
+   "note": "Foil-coated stretch cloth with an interference film over the metal layer, so the colour shifts between pink, violet and gold with the angle of the light.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4977,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "holofoil",
+   "print": "solid",
+   "colour": "#c63a97",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "holofoil-solid-c63a97"
+  }
+ ],
+ "fp": "524502c8"
+}

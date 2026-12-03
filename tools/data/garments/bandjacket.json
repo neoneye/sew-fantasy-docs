@@ -1,0 +1,340 @@
+{
+ "id": "bandjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 29,
+  "steps": 11,
+  "machines": 2,
+  "cloths": 3,
+  "buy": "180 cm off the roll in 2 cloths, 1 small remnant",
+  "seam": 1332.1863611979345,
+  "thread": 37.301218113542156,
+  "sewMin": 86.28535494016384,
+  "cutMin": 133,
+  "level": "Advanced",
+  "weight": 311
+ },
+ "notions": [
+  "12 × press stud, 1.9 cm across",
+  "Iron-on interfacing for stand collar: about 200 cm²",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the panels of the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the panels of the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the braid",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the gold bands round the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the fronts and line the jacket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hems",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Gold band of the sleeve, left",
+   "cloth": 2
+  },
+  {
+   "name": "Gold band of the sleeve, left",
+   "cloth": 2
+  },
+  {
+   "name": "Gold band of the sleeve, left",
+   "cloth": 2
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Gold band of the sleeve, right",
+   "cloth": 2
+  },
+  {
+   "name": "Gold band of the sleeve, right",
+   "cloth": 2
+  },
+  {
+   "name": "Gold band of the sleeve, right",
+   "cloth": 2
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  },
+  {
+   "name": "Braid of the front",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Wool gabardine, solid colour",
+   "cid": "gabardine",
+   "colour": "#8f1228",
+   "kind": "woven",
+   "weight": 270,
+   "stretch": 4,
+   "note": "A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 10841,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "frontCL",
+    "frontSL",
+    "backCL",
+    "backSL",
+    "frontCR",
+    "frontSR",
+    "backCR",
+    "backSR",
+    "capL",
+    "capR",
+    "collar"
+   ]
+  },
+  {
+   "text": "Wool gabardine, gold braid",
+   "cid": "gabardine",
+   "colour": "#8f1228",
+   "kind": "woven",
+   "weight": 270,
+   "stretch": 4,
+   "note": "A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 467,
+   "buyText": "A remnant at least 52 cm × 13 cm",
+   "ids": [
+    "braidL1",
+    "braidL2",
+    "braidL3",
+    "braidL4",
+    "braidL5",
+    "braidL6",
+    "braidR1",
+    "braidR2",
+    "braidR3",
+    "braidR4",
+    "braidR5",
+    "braidR6"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#cfa75a",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 488,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "goldL1",
+    "goldL2",
+    "goldL3",
+    "goldR1",
+    "goldR2",
+    "goldR3"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gabardine",
+   "print": "solid",
+   "colour": "#8f1228",
+   "ids": [
+    "frontCL",
+    "frontSL",
+    "backCL",
+    "backSL",
+    "frontCR",
+    "frontSR",
+    "backCR",
+    "backSR",
+    "capL",
+    "capR",
+    "collar"
+   ],
+   "slug": "gabardine-solid-8f1228"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#cfa75a",
+   "ids": [
+    "goldL1",
+    "goldL2",
+    "goldL3",
+    "goldR1",
+    "goldR2",
+    "goldR3"
+   ],
+   "slug": "satin-solid-cfa75a"
+  },
+  {
+   "cloth": "gabardine",
+   "print": "goldbraid",
+   "colour": "#8f1228",
+   "ids": [
+    "braidL1",
+    "braidL2",
+    "braidL3",
+    "braidL4",
+    "braidL5",
+    "braidL6",
+    "braidR1",
+    "braidR2",
+    "braidR3",
+    "braidR4",
+    "braidR5",
+    "braidR6"
+   ],
+   "slug": "gabardine-goldbraid-8f1228"
+  }
+ ],
+ "fp": "c570362d"
+}

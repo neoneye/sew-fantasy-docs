@@ -13,14 +13,14 @@ Every garment, with a link that opens it, is in [the list](index.md).
 The **blue dress** is the dress block cut close in wet-look vinyl, with thin red straps, a red panel on the outer half
 of each cup and a red binding round the hem.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluedress)
+[Its page](../garment/bluedress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluedress)
 
 ### Gold dress
 
 The **gold dress** is a qipao: one front and one back from hem to neck, short set-in sleeves, a mandarin collar with a
 knot button, and a side zip, in gold satin with a red brocade print.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=golddress)
+[Its page](../garment/golddress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=golddress)
 
 ### Long dress
 
@@ -29,7 +29,7 @@ centre back, a black panel down each side, and a black band at the neck. The cen
 underarm to the neck, and a black band along that edge carries on over the shoulder as the strap, so each armhole is a
 rounded opening. Each side panel has a tall narrow slit up from the hem (a slider sets its height; 0 closes it).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=longdress)
+[Its page](../garment/longdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=longdress)
 
 ### Slip dresses
 
@@ -47,27 +47,27 @@ dress](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sidedress)
 The **glossy midi dress** is the qipao block as a plain black vinyl sheath: a V neck, long close sleeves, no collar, a
 side zip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=glossdress)
+[Its page](../garment/glossdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=glossdress)
 
 ### Chainmail dress
 
 The **chainmail dress** is the dress block cut short and straight with thin straps, in a metal mesh of small plates
 that glint separately. Real metal mesh is joined by opening rings with pliers, not sewn; the cloth's note says so.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chaindress)
+[Its page](../garment/chaindress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chaindress)
 
 ### Harlequin mesh dress
 
 The **harlequin mesh dress** is the slip dress in gold metal mesh with a new black-diamond print, crossed chain straps
 and a hem cut in points. The fringe that hangs below the points on the real dress is not modelled.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=harlequindress)
+[Its page](../garment/harlequindress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=harlequindress)
 
 ### Pink vinyl dress
 
 The **pink vinyl dress** is the tight mini dress in pink wet-look vinyl with wide straps and a scoop neck.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkvinyl)
+[Its page](../garment/pinkvinyl.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkvinyl)
 
 ### The Dress
 
@@ -80,35 +80,35 @@ readings at once. Pick cotton jersey on Customize to see the dress as it was mad
 camera and from how the eye discounts the light, not from the cloth. Simplified: the narrow overlapping tiers between
 the bands are a print on plain panels, and the sheer yoke over the shoulders is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=thedress)
+[Its page](../garment/thedress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=thedress)
 
 ### White knit dress, mock neck
 
 A close dress in a chunky *stocking stitch*, sleeveless with the armholes cut well in, straight down from the hip. The
 picture ends at the waist: the skirt and its length are a guess (slider).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=knitdress)
+[Its page](../garment/knitdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=knitdress)
 
 ### Black sequin bell-sleeve dress
 
 The long-sleeved sheath in black sequin mesh, with a wide shallow neck, a back scooped out almost to the waist, and
 sleeves that flare from the elbow to the wrist.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequindress)
+[Its page](../garment/sequindress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequindress)
 
 ### Red one-shoulder cut-out dress
 
 Cut away over the belly, the left side and the back, so top and skirt meet only at the right side; an opening over the
 chest with a band and a slide, and a string round the waist.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutdress)
+[Its page](../garment/cutdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutdress)
 
 ### Black ruched mini, wired keyhole
 
 Strapless, ruched down both side seams and along a keyhole that plunges nearly to the waist; a wire in its edge ends
 in a metal ball at each point.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=keyholemini)
+[Its page](../garment/keyholemini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=keyholemini)
 
 ## Halter dresses
 
@@ -119,7 +119,7 @@ trim runs up each slanting edge of the bib and on round the neck, and that band 
 is bare to the waist and edged with the same trim. Below is a long A-line skirt with two bands of eyelet. A new
 **eyelet** print draws the punched holes; the skirt bands are laid on top, not let in, so they are not see-through.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterdress)
+[Its page](../garment/halterdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterdress)
 
 ### Brown plunge halter dress
 
@@ -128,34 +128,34 @@ part into a deep V and narrow into ties knotted in a bow behind the neck, with t
 The gathers are drawn as fine folds fanning up from the seam. Simplified: the back zip is laid on a one-piece skirt
 back.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plungedress)
+[Its page](../garment/plungedress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plungedress)
 
 ### Black cross-halter dress
 
 Plunge halter dress. Each bodice half crosses over the chest to the other side of the neck, leaving an opening below
 the crossing.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crossdress)
+[Its page](../garment/crossdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crossdress)
 
 ### Red vinyl halter skater dress
 
 Two gathered halves that part into a V, a smooth midriff, and a flared skirt from a dropped waist; the back is bare.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=skaterred)
+[Its page](../garment/skaterred.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=skaterred)
 
 ### White draped halter mini
 
 Two fronts that lap below the waist and part in a deep V up to a band round the neck, a low scooped back, and a bodice
 that blouses over a hip seam above a close, ruched skirt.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=drapehalter)
+[Its page](../garment/drapehalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=drapehalter)
 
 ### Gold-brown see-through halter dress
 
 In the cloth *shimmering voile*. close at its edges, hanging in folds from the bust; a keyhole and a bow (`tapeBow`),
 cords round the neck and down the back. The bikini under it in the photos is left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sheerhalter)
+[Its page](../garment/sheerhalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sheerhalter)
 
 ## Full skirts and flounces
 
@@ -165,7 +165,7 @@ With a prints *small plaid* and *ladder lace*. five gathered tiers, a shirred wa
 sleeves (`puffSleeve`) whose upper edge is the side of the neckline. A piece gathered on both sides is drawn flat by
 its own rule (`flatPart`).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tierdress)
+[Its page](../garment/tierdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tierdress)
 
 ### Black cherry off-shoulder dress
 
@@ -173,7 +173,7 @@ In the cloth *chiffon*, print *dark cherries, scattered*. close to the knee, the
 ruffles follow the outline of the body and both upper arms (`armsHull`); with an arm lifted the cloth lies round its
 root.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bardotdress)
+[Its page](../garment/bardotdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bardotdress)
 
 The belted uniform dress, the officer coat dress and the striped prison dress are under [Uniforms](uniforms.md).
 
@@ -185,7 +185,7 @@ The **black velvet dress** has a velvet bodice with a sweetheart edge, and above
 that goes on over the shoulders and back. The sleeves are of the same net, full, and gathered into velvet cuffs; a
 velvet neck band carries a frill. A circle skirt hangs from the waist, and a hidden zip closes the back.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetdress)
+[Its page](../garment/velvetdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetdress)
 
 ### Black velvet dress, sheer flounce
 
@@ -193,7 +193,7 @@ The **long velvet dress** is close to the thighs, where a seam that arches over 
 of sheer net down to the calf. The yoke and the long sleeves are sheer too, with a narrow velvet band round the neck.
 The folds of the net show because a sheer net hides more where it is seen at a slant.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetgown)
+[Its page](../garment/velvetgown.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetgown)
 
 ### Red velvet corset dress, black lace
 
@@ -202,14 +202,14 @@ the front and a lace frill along the neckline. The skirt is a red slip, a longer
 fine lace and a short heading of it. The shoulder straps are satin ribbon, tied in bows whose ends fall over the arms;
 smaller bows sit at the neckline and the hips.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gothdress)
+[Its page](../garment/gothdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gothdress)
 
 ### Light blue cable-knit dress
 
 The **cable-knit dress** has a top and sleeves in a knit of ropes and ribs, a deep ribbed waist, a roll collar folded
 over once, and long ribbed cuffs that widen over the hand. The skirt is gathered from a fine, slightly felted knit.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabledress)
+[Its page](../garment/cabledress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabledress)
 
 ### Burgundy zip dress, lace yoke
 
@@ -217,14 +217,14 @@ The **zip dress** is eight panels of soft, matt faux leather from the armhole to
 waist. A yoke and sleeves of flowered lace lie on it with scalloped edges. A metal zip runs from the stand collar to the
 hem; a slider sets how far up it is closed, and above that the two sides part.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacezip)
+[Its page](../garment/lacezip.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacezip)
 
 ### Black bare-back knitted dress
 
 The **bare-back dress** is a chunky rib with a cable panel on each side in front. Its armholes are cut in to the neck,
 where a wide roll collar stands; the plain back begins only at the seat. Two knitted ties hang from the nape.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=barebackknit)
+[Its page](../garment/barebackknit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=barebackknit)
 
 ### Ivory silk gown, ruffled neck
 
@@ -232,7 +232,7 @@ The **silk gown** has a bodice gathered into a high waist, full sleeves with nar
 A gathered ruffle runs in a V from the shoulders to the middle of the chest below a shaped neckline, with a small bow on
 each side of the neck and a tie behind.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silkgown)
+[Its page](../garment/silkgown.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silkgown)
 
 ## Famous dresses in cloths of their own
 
@@ -243,39 +243,39 @@ Dresses known for what they are made of, each with a cloth made for it. The name
 A long-sleeved sheath with a boat neck in polyester that was pressed into fine permanent pleats after it was sewn, so
 the pleats run down the dress and spring back when stretched.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pleatsdress)
+[Its page](../garment/pleatsdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pleatsdress)
 
 ### Pleated silk column gown
 
 The same sheath, long and with short sleeves, in silk pleated by hand into tiny uneven pleats that catch the light like
 satin.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=delphosgown)
+[Its page](../garment/delphosgown.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=delphosgown)
 
 ### Crystal-covered sheer gown
 
 A close gown on thin straps in a net the colour of skin, set all over with crystals in claws that sparkle as it turns.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crystalgown)
+[Its page](../garment/crystalgown.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crystalgown)
 
 ### Black chiffon off-shoulder dress
 
 The off-shoulder dress with its yoke and ruffles in black chiffon as well, in place of lace and printed cherries.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chiffondress)
+[Its page](../garment/chiffondress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chiffondress)
 
 ### White feather dress
 
 A flared dress on thin straps covered in downy white feathers, sewn on tulle row over row so each row hides the
 stitching of the one above.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=featherdress)
+[Its page](../garment/featherdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=featherdress)
 
 ### Silver linked-disc mini dress
 
 A mini dress in small polished metal discs linked by rings, with gaps between them where the skin shows.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=discdress)
+[Its page](../garment/discdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=discdress)
 
 ### Black dress held with gold safety pins
 
@@ -283,7 +283,7 @@ A slip dress in black crepe, open down one side from the underarm to the hem, he
 gold safety pins, so the skin shows between them. The pins are a new trim: two wires, a coil at one end and a clasp at
 the other.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pindress)
+[Its page](../garment/pindress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pindress)
 
 ## Colours and cloths the list had few of
 
@@ -294,4 +294,4 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 
 The qipao in teal satin woven with a damask: rosettes, rings and leaves in a lighter shine on the same colour.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=damaskqipao)
+[Its page](../garment/damaskqipao.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=damaskqipao)

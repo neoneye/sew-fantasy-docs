@@ -1,0 +1,230 @@
+{
+ "id": "thedress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "210 cm off the roll in 2 cloths",
+  "seam": 2488.7957764960047,
+  "thread": 113.0584339194957,
+  "sewMin": 73.01396891296139,
+  "cutMin": 93,
+  "level": "Intermediate",
+  "weight": 277
+ },
+ "notions": [
+  "Back zip: one zip about 48 cm long",
+  "Sewing thread: about 120 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Finish neckline and armholes",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Waist seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre back seam below the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Stitch on the lace bands",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace band 1",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 2",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 3",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 4",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 5",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 6",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 7",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band 8",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Jersey, as the 2015 photo showed it, narrow tiers",
+   "cid": "thedress",
+   "colour": "#2b40bf",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 40,
+   "note": "Not a real fibre, a demonstration. The dress in the 2015 photo is royal blue with black lace. The photo was overexposed in warm light, which left the blue as a pale blue-white and the black as a golden brown, and people then disagreed about which light to discount. Here the side the lamp falls on shows those photographed colours and the shaded side the true ones. Pick cotton jersey to see the dress as it was made.",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7846,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "skF",
+    "skBL",
+    "skBR"
+   ]
+  },
+  {
+   "text": "Jersey, as the 2015 photo showed it, lace",
+   "cid": "thedress",
+   "colour": "#15161b",
+   "kind": "knit",
+   "weight": 220,
+   "stretch": 40,
+   "note": "Not a real fibre, a demonstration. The dress in the 2015 photo is royal blue with black lace. The photo was overexposed in warm light, which left the blue as a pale blue-white and the black as a golden brown, and people then disagreed about which light to discount. Here the side the lamp falls on shows those photographed colours and the shaded side the true ones. Pick cotton jersey to see the dress as it was made.",
+   "main": false,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4736,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "strapR",
+    "lace1",
+    "lace2",
+    "lace3",
+    "lace4",
+    "lace5",
+    "lace6",
+    "lace7",
+    "lace8"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "thedress",
+   "print": "tiers",
+   "colour": "#2b40bf",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "skF",
+    "skBL",
+    "skBR"
+   ],
+   "slug": "thedress-tiers-2b40bf"
+  },
+  {
+   "cloth": "thedress",
+   "print": "lace",
+   "colour": "#15161b",
+   "ids": [
+    "strapL",
+    "strapR",
+    "lace1",
+    "lace2",
+    "lace3",
+    "lace4",
+    "lace5",
+    "lace6",
+    "lace7",
+    "lace8"
+   ],
+   "slug": "thedress-lace-15161b"
+  }
+ ],
+ "fp": "9d5f5e61"
+}

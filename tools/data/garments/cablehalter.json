@@ -1,0 +1,184 @@
+{
+ "id": "cablehalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 5,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "60 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 517.855389297397,
+  "thread": 67.86041230476819,
+  "sewMin": 29.870175605629726,
+  "cutMin": 58,
+  "level": "Beginner",
+  "weight": 68
+ },
+ "notions": [
+  "Elastic: step 3 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the cups to the front band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the neck, the armholes and the back",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Cup, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cup, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front band",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck binding, left",
+   "cloth": 1
+  },
+  {
+   "name": "Armhole binding, left",
+   "cloth": 1
+  },
+  {
+   "name": "Neck binding, right",
+   "cloth": 1
+  },
+  {
+   "name": "Armhole binding, right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, top of the back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cable-textured knit, solid colour",
+   "cid": "cable",
+   "colour": "#f4f2ec",
+   "kind": "knit",
+   "weight": 240,
+   "stretch": 60,
+   "note": "A stretch jacquard knit: some of its loops are held back for several rows, which pushes the face up into wavy ridges and thin twisted cables between flat ribs. The texture hides seams, and it stretches mostly sideways.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2242,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "cupL",
+    "cupR",
+    "frontBand",
+    "back",
+    "tieL",
+    "tieR"
+   ]
+  },
+  {
+   "text": "Crinkle swim cloth, solid colour",
+   "cid": "crinkle",
+   "colour": "#f4f2ec",
+   "kind": "knit",
+   "weight": 230,
+   "stretch": 90,
+   "note": "A knit with elastic yarns laid in at intervals. When it relaxes they pull the cloth up into small puckers, like seersucker. It stretches so far that one size fits a wide range of bodies.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 597,
+   "buyText": "A remnant at least 150 cm × 12 cm",
+   "ids": [
+    "bindVL",
+    "bindAL",
+    "bindVR",
+    "bindAR",
+    "bindB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "cable",
+   "print": "solid",
+   "colour": "#f4f2ec",
+   "ids": [
+    "cupL",
+    "cupR",
+    "frontBand",
+    "back",
+    "tieL",
+    "tieR"
+   ],
+   "slug": "cable-solid-f4f2ec"
+  },
+  {
+   "cloth": "crinkle",
+   "print": "solid",
+   "colour": "#f4f2ec",
+   "ids": [
+    "bindVL",
+    "bindAL",
+    "bindVR",
+    "bindAR",
+    "bindB"
+   ],
+   "slug": "crinkle-solid-f4f2ec"
+  }
+ ],
+ "fp": "1025979e"
+}

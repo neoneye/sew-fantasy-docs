@@ -1,0 +1,117 @@
+{
+ "id": "snakeleggings",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "170 cm of 150 cm wide",
+  "seam": 505.607041691502,
+  "thread": 86.86853825967648,
+  "sewMin": 28.186229669789135,
+  "cutMin": 43,
+  "level": "Beginner",
+  "weight": 226
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 9.2 cm wide: 67 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Snake-pressed foil jersey, dark python, gold edges",
+   "cid": "snakefoil",
+   "colour": "#4a2c17",
+   "kind": "knit",
+   "weight": 260,
+   "stretch": 45,
+   "note": "A dark stretch jersey printed with a snake pattern, covered with a clear glossy film and pressed between rollers that leave a relief of fine scales. Every scale catches the light a little differently. The film cannot be ironed, and needle holes stay.",
+   "main": true,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8709,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "snakefoil",
+   "print": "foilsnake",
+   "colour": "#4a2c17",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "snakefoil-foilsnake-4a2c17"
+  }
+ ],
+ "fp": "1766a726"
+}

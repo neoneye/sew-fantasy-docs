@@ -1,0 +1,127 @@
+{
+ "id": "plungedress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 723.9892946084046,
+  "thread": 20.971700249035326,
+  "sewMin": 30.690746441673124,
+  "cutMin": 43,
+  "level": "Beginner",
+  "weight": 80
+ },
+ "notions": [
+  "Back zip: one zip about 27 cm long",
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Gather the bodice halves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the bodice to the skirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#6a3d2c",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6124,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "skF",
+    "skB",
+    "bodL",
+    "tieL",
+    "bodR",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#6a3d2c",
+   "ids": [
+    "skF",
+    "skB",
+    "bodL",
+    "tieL",
+    "bodR",
+    "tieR"
+   ],
+   "slug": "crepe-solid-6a3d2c"
+  }
+ ],
+ "fp": "26e126d9"
+}

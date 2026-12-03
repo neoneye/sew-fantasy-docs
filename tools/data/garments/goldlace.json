@@ -1,0 +1,184 @@
+{
+ "id": "goldlace",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 7,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "150 cm off the roll in 2 cloths",
+  "seam": 1275.6799661183552,
+  "thread": 135.69729381573106,
+  "sewMin": 50.45658276312782,
+  "cutMin": 64,
+  "level": "Intermediate",
+  "weight": 57
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 254 cm (nine tenths of the 282 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hip ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the neck ties",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Neck tie, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hip tie, left",
+   "cloth": 1
+  },
+  {
+   "name": "Neck tie, right",
+   "cloth": 1
+  },
+  {
+   "name": "Hip tie, right",
+   "cloth": 1
+  },
+  {
+   "name": "Front lacing",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Foil-coated stretch, solid colour",
+   "cid": "foil",
+   "colour": "#d9ab3c",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 45,
+   "note": "A stretch knit with a thin metallic film bonded to its face (the \"wet look\"). Needle holes do not close again, so it cannot be unpicked or pinned.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2000,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset"
+   ]
+  },
+  {
+   "text": "Swim tricot, solid colour",
+   "cid": "tricot",
+   "colour": "#efe6d2",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 776,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "lace"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "foil",
+   "print": "solid",
+   "colour": "#d9ab3c",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset"
+   ],
+   "slug": "foil-solid-d9ab3c"
+  },
+  {
+   "cloth": "tricot",
+   "print": "solid",
+   "colour": "#efe6d2",
+   "ids": [
+    "strapL",
+    "chainL",
+    "strapR",
+    "chainR",
+    "lace"
+   ],
+   "slug": "tricot-solid-efe6d2"
+  }
+ ],
+ "fp": "e88e74e4"
+}

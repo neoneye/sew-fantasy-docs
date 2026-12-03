@@ -1,0 +1,347 @@
+{
+ "id": "crocsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 22,
+  "steps": 22,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "2.89 m² of leather",
+  "seam": 2236.9780608413766,
+  "thread": 68.63538570355853,
+  "sewMin": 135.73530618454322,
+  "cutMin": 136,
+  "level": "Advanced",
+  "weight": 1377
+ },
+ "notions": [
+  "Trouser fly zip: one zip about 12 cm long",
+  "1 × dark button, 1.5 cm across",
+  "3 × trim, 1.9 cm across",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Seat seam (trousers)",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the zip into the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front rise below the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams (trousers)",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonhole in the waistband",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the button (trousers)",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Join the back panels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the back opening",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the front panels",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the jacket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the cuffs and turn them back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Lap the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Trouser front leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Trouser back leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Trouser front leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Trouser back leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Trouser waistband",
+   "cloth": 1
+  },
+  {
+   "name": "Front side panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front centre panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front centre panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back centre panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back centre panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Turned-back cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Turned-back cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  },
+  {
+   "name": "Front overlap",
+   "cloth": 0
+  },
+  {
+   "name": "Back opening underlay",
+   "cloth": 2
+  },
+  {
+   "name": "Arrowhead patch, upper",
+   "cloth": 0
+  },
+  {
+   "name": "Arrowhead patch, lower",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Crocodile-embossed leather, solid colour",
+   "cid": "croc",
+   "colour": "#a82f43",
+   "kind": "leather",
+   "weight": 720,
+   "stretch": 0,
+   "note": "Cowhide pressed between heated plates that carry a crocodile skin: rows of large, nearly square tiles from the belly, shrinking to small rounded scales towards the flanks. The plate is taken from a real hide, so no two rows are alike. The tops of the scales take a glaze and rub paler with wear; the grooves stay dark.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 1.3871827960856087,
+   "area": 10671,
+   "buyText": "1.39 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontRo",
+    "frontRi",
+    "frontLo",
+    "frontLi",
+    "backLo",
+    "backLi",
+    "backRo",
+    "backRi",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar",
+    "placket",
+    "slitTop",
+    "slitBot"
+   ]
+  },
+  {
+   "text": "Smooth nappa leather, solid colour",
+   "cid": "nappa",
+   "colour": "#701a2b",
+   "kind": "leather",
+   "weight": 520,
+   "stretch": 0,
+   "note": "A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 1.4657953134507316,
+   "area": 11275,
+   "buyText": "1.47 m² of skin (about 16 sq ft), in skins with a clear area of at least 43 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  },
+  {
+   "text": "Crocodile-embossed leather, solid colour",
+   "cid": "croc",
+   "colour": "#571a1d",
+   "kind": "leather",
+   "weight": 720,
+   "stretch": 0,
+   "note": "Cowhide pressed between heated plates that carry a crocodile skin: rows of large, nearly square tiles from the belly, shrinking to small rounded scales towards the flanks. The plate is taken from a real hide, so no two rows are alike. The tops of the scales take a glaze and rub paler with wear; the grooves stay dark.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.03971905711125509,
+   "area": 306,
+   "buyText": "0.04 m² of skin (about 1 sq ft), in skins with a clear area of at least 16 cm × 25 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "slitUnder"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "nappa",
+   "print": "solid",
+   "colour": "#701a2b",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "nappa-solid-701a2b"
+  },
+  {
+   "cloth": "croc",
+   "print": "solid",
+   "colour": "#a82f43",
+   "ids": [
+    "frontRo",
+    "frontRi",
+    "frontLo",
+    "frontLi",
+    "backLo",
+    "backLi",
+    "backRo",
+    "backRi",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar",
+    "placket",
+    "slitTop",
+    "slitBot"
+   ],
+   "slug": "croc-solid-a82f43"
+  },
+  {
+   "cloth": "croc",
+   "print": "solid",
+   "colour": "#571a1d",
+   "ids": [
+    "slitUnder"
+   ],
+   "slug": "croc-solid-571a1d"
+  }
+ ],
+ "fp": "1a782c87"
+}

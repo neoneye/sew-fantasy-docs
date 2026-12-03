@@ -1,0 +1,138 @@
+{
+ "id": "sidedress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 5,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "80 cm of 150 cm wide",
+  "seam": 888.3119023016046,
+  "thread": 120.57836731615045,
+  "sewMin": 48.02884897675939,
+  "cutMin": 49,
+  "level": "Beginner",
+  "weight": 82
+ },
+ "notions": [
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the top edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the side straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side strap 1",
+   "cloth": 0
+  },
+  {
+   "name": "Side strap 2",
+   "cloth": 0
+  },
+  {
+   "name": "Side strap 3",
+   "cloth": 0
+  },
+  {
+   "name": "Side strap 4",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#8e1f2b",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5136,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR",
+    "tie1",
+    "tie2",
+    "tie3",
+    "tie4"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#8e1f2b",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR",
+    "tie1",
+    "tie2",
+    "tie3",
+    "tie4"
+   ],
+   "slug": "jersey-solid-8e1f2b"
+  }
+ ],
+ "fp": "271d4bc3"
+}

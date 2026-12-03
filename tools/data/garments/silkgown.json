@@ -1,0 +1,273 @@
+{
+ "id": "silkgown",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 23,
+  "steps": 10,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "250 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1216.025401028013,
+  "thread": 34.74871122878436,
+  "sewMin": 88.36982005332437,
+  "cutMin": 114,
+  "level": "Intermediate",
+  "weight": 293
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 38 cm (nine tenths of the 43 cm of edge it goes on), plus 10 cm to spare",
+  "Iron-on interfacing for cuff, left, cuff, right: about 200 cm²",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Finish the neckline",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the ruffle",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the sleeves into the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the bodice on to the skirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the ties and the bows",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Ruffle, left",
+   "cloth": 0
+  },
+  {
+   "name": "Ruffle, right",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, back",
+   "cloth": 0
+  },
+  {
+   "name": "Tie at the back of the waist",
+   "cloth": 0
+  },
+  {
+   "name": "Bow at the back, left loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow at the back, left end",
+   "cloth": 0
+  },
+  {
+   "name": "Bow at the back, right loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow at the back, right end",
+   "cloth": 0
+  },
+  {
+   "name": "Small bow at the neck, left, left loop",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, left, left end",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, left, right loop",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, left, right end",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, right, left loop",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, right, left end",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, right, right loop",
+   "cloth": 1
+  },
+  {
+   "name": "Small bow at the neck, right, right end",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#f1ebe2",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 250,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 22330,
+   "buyText": "250 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "cuffL",
+    "capR",
+    "cuffR",
+    "ruffleL",
+    "ruffleR",
+    "skirt1",
+    "skirt2",
+    "tie",
+    "tieBowLoopL",
+    "tieBowEndL",
+    "tieBowLoopR",
+    "tieBowEndR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#f1ebe2",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 202,
+   "buyText": "A remnant at least 31 cm × 11 cm",
+   "ids": [
+    "neckBowLLoopL",
+    "neckBowLEndL",
+    "neckBowLLoopR",
+    "neckBowLEndR",
+    "neckBowRLoopL",
+    "neckBowREndL",
+    "neckBowRLoopR",
+    "neckBowREndR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#f1ebe2",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "cuffL",
+    "capR",
+    "cuffR",
+    "ruffleL",
+    "ruffleR",
+    "skirt1",
+    "skirt2",
+    "tie",
+    "tieBowLoopL",
+    "tieBowEndL",
+    "tieBowLoopR",
+    "tieBowEndR"
+   ],
+   "slug": "crepe-solid-f1ebe2"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#f1ebe2",
+   "ids": [
+    "neckBowLLoopL",
+    "neckBowLEndL",
+    "neckBowLLoopR",
+    "neckBowLEndR",
+    "neckBowRLoopL",
+    "neckBowREndL",
+    "neckBowRLoopR",
+    "neckBowREndR"
+   ],
+   "slug": "satin-solid-f1ebe2"
+  }
+ ],
+ "fp": "c99702b"
+}

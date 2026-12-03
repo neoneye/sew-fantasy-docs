@@ -1,0 +1,252 @@
+{
+ "id": "pythongold",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 21,
+  "steps": 6,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "120 cm off the roll in 2 cloths",
+  "seam": 696.2517934735041,
+  "thread": 91.12028599515573,
+  "sewMin": 42.48046787398891,
+  "cutMin": 101,
+  "level": "Intermediate",
+  "weight": 87
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre back seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind every edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Binding, front leg left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back leg left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front armhole left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back armhole left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front leg right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back leg right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front armhole right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back armhole right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, front neck",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back neck left",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, back neck right",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, strap left 1",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, strap left 2",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, strap right 1",
+   "cloth": 1
+  },
+  {
+   "name": "Binding, strap right 2",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Swim tricot, python",
+   "cid": "tricot",
+   "colour": "#b48d7b",
+   "kind": "knit",
+   "weight": 190,
+   "stretch": 80,
+   "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3448,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "backL",
+    "backR",
+    "front",
+    "gusset",
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Foil-coated stretch, solid colour",
+   "cid": "foil",
+   "colour": "#c9983a",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 45,
+   "note": "A stretch knit with a thin metallic film bonded to its face (the \"wet look\"). Needle holes do not close again, so it cannot be unpicked or pinned.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1032,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "bindLFL",
+    "bindLBL",
+    "bindAFL",
+    "bindABL",
+    "bindLFR",
+    "bindLBR",
+    "bindAFR",
+    "bindABR",
+    "bindNF",
+    "bindNBL",
+    "bindNBR",
+    "bindSL1",
+    "bindSL2",
+    "bindSR1",
+    "bindSR2"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tricot",
+   "print": "python",
+   "colour": "#b48d7b",
+   "ids": [
+    "backL",
+    "backR",
+    "front",
+    "gusset",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "tricot-python-b48d7b"
+  },
+  {
+   "cloth": "foil",
+   "print": "solid",
+   "colour": "#c9983a",
+   "ids": [
+    "bindLFL",
+    "bindLBL",
+    "bindAFL",
+    "bindABL",
+    "bindLFR",
+    "bindLBR",
+    "bindAFR",
+    "bindABR",
+    "bindNF",
+    "bindNBL",
+    "bindNBR",
+    "bindSL1",
+    "bindSL2",
+    "bindSR1",
+    "bindSR2"
+   ],
+   "slug": "foil-solid-c9983a"
+  }
+ ],
+ "fp": "6b0fdfa0"
+}

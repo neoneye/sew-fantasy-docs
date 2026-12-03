@@ -1,0 +1,304 @@
+{
+ "id": "bikerjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 22,
+  "steps": 17,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "2.12 m² of leather",
+  "seam": 1707.0719109648662,
+  "thread": 47.79801350701626,
+  "sewMin": 167.975642073734,
+  "cutMin": 112,
+  "level": "Advanced",
+  "weight": 1060
+ },
+ "notions": [
+  "Front zip, left half: one zip about 29 cm long",
+  "Front zip, right half: one zip about 42 cm long",
+  "Breast pocket zip: one zip about 14 cm long",
+  "Hand pocket zip: one zip about 15 cm long",
+  "Sleeve zip: one zip about 13 cm long",
+  "Sleeve zip: one zip about 13 cm long",
+  "9 × press stud, 1.2 cm across",
+  "1 × belt buckle, to take a belt 3.6 cm wide",
+  "4 × metal ring, 0.8 cm across",
+  "20 × metal ring, 1 cm across",
+  "Sewing thread: about 50 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 2200 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Set the pocket zips",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the pocket flap",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the right half of the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre back seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the yoke to the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the sleeve parts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the sleeve zips",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the side and sleeve seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the left half of the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face and finish the front edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up and stitch the hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the belt and its loops",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the eyelets and thread the laces",
+   "machine": "Button press"
+  },
+  {
+   "name": "Press on the snaps",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket flap",
+   "cloth": 0
+  },
+  {
+   "name": "Belt",
+   "cloth": 0
+  },
+  {
+   "name": "Belt end with the buckle",
+   "cloth": 0
+  },
+  {
+   "name": "Belt end with holes",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Belt loop",
+   "cloth": 0
+  },
+  {
+   "name": "Side lace",
+   "cloth": 1
+  },
+  {
+   "name": "Side lace",
+   "cloth": 1
+  },
+  {
+   "name": "Side lace",
+   "cloth": 1
+  },
+  {
+   "name": "Side lace",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Leather, solid colour",
+   "cid": "leather",
+   "colour": "#19191b",
+   "kind": "leather",
+   "weight": 650,
+   "stretch": 0,
+   "note": "Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 2.0595530931875237,
+   "area": 15843,
+   "buyText": "2.06 m² of skin (about 23 sq ft), in skins with a clear area of at least 37 cm × 89 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "yoke",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar",
+    "pocketFlap",
+    "belt",
+    "beltEndL",
+    "beltEndR",
+    "loopL",
+    "loopR",
+    "loopFL",
+    "loopFR"
+   ]
+  },
+  {
+   "text": "Leather, solid colour",
+   "cid": "leather",
+   "colour": "#0b0b0c",
+   "kind": "leather",
+   "weight": 650,
+   "stretch": 0,
+   "note": "Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.060882856196544446,
+   "area": 468,
+   "buyText": "0.06 m² of skin (about 1 sq ft), in skins with a clear area of at least 2.4 cm × 42 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "laceL1",
+    "laceL2",
+    "laceR1",
+    "laceR2"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "leather",
+   "print": "solid",
+   "colour": "#19191b",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "yoke",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "collar",
+    "pocketFlap",
+    "belt",
+    "beltEndL",
+    "beltEndR",
+    "loopL",
+    "loopR",
+    "loopFL",
+    "loopFR"
+   ],
+   "slug": "leather-solid-19191b"
+  },
+  {
+   "cloth": "leather",
+   "print": "solid",
+   "colour": "#0b0b0c",
+   "ids": [
+    "laceL1",
+    "laceL2",
+    "laceR1",
+    "laceR2"
+   ],
+   "slug": "leather-solid-0b0b0c"
+  }
+ ],
+ "fp": "f14d96c3"
+}

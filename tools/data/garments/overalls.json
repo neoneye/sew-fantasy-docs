@@ -1,0 +1,259 @@
+{
+ "id": "overalls",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 19,
+  "machines": 6,
+  "cloths": 1,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 2622.432757522642,
+  "thread": 155.6711604238694,
+  "sewMin": 149.39947961891207,
+  "cutMin": 82,
+  "level": "Advanced",
+  "weight": 653
+ },
+ "notions": [
+  "2 × metal shank button, 2 cm across",
+  "2 × belt buckle, to take a belt 19 cm wide",
+  "6 × metal shank button, 1.7 cm across",
+  "Iron-on interfacing for front band, bib facing: about 300 cm²",
+  "Sewing thread: about 160 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 2400 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Twin-needle feed-off-the-arm chainstitch",
+   "stitch": "2×401"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew on the back pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bartack the pocket corners",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join yokes to back legs",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Seat seam",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front rise seam",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Topstitch the mock fly and the pocket openings",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the halves of the back",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the back to the legs",
+   "machine": "Twin-needle feed-off-the-arm chainstitch (stitch 2×401, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the bib pocket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the top of the bib",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the sides of the bib and the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the bib and the legs to the front band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the straps to the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Thread the buckles",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes at the sides",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press on the buttons",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back pocket, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back yoke, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front band",
+   "cloth": 0
+  },
+  {
+   "name": "Bib",
+   "cloth": 0
+  },
+  {
+   "name": "Bib facing",
+   "cloth": 0
+  },
+  {
+   "name": "Bib pocket",
+   "cloth": 0
+  },
+  {
+   "name": "Back panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back panel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Denim, solid colour",
+   "cid": "denim",
+   "colour": "#41659a",
+   "kind": "woven",
+   "weight": 400,
+   "stretch": 0,
+   "note": "3/1 twill: indigo warp over white weft, which is why the inside is pale.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 16319,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "yokeL",
+    "pocketL",
+    "frontR",
+    "backR",
+    "yokeR",
+    "pocketR",
+    "bandF",
+    "bib",
+    "bibBand",
+    "bibPocket",
+    "upBL",
+    "upBR",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "denim",
+   "print": "solid",
+   "colour": "#41659a",
+   "ids": [
+    "frontL",
+    "backL",
+    "yokeL",
+    "pocketL",
+    "frontR",
+    "backR",
+    "yokeR",
+    "pocketR",
+    "bandF",
+    "bib",
+    "bibBand",
+    "bibPocket",
+    "upBL",
+    "upBR",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "denim-solid-41659a"
+  }
+ ],
+ "fp": "3f20078"
+}

@@ -89,7 +89,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Front zip: one zip about 52 cm long
 - 1 × belt buckle, to take a belt 3.5 cm wide
 - 2 × metal button or ornament, 1.2 cm across
-- Iron-on interfacing for collar, belt, plaid, turned-back cuff, left, turned-back cuff, right: about 1200 cm²
+- Iron-on interfacing for collar, belt, plaid, turned-back cuff, left, turned-back cuff, right: about 1100 cm²
 - Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 1200 cm²
 

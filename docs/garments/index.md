@@ -1,12 +1,12 @@
 ---
-description: "All 255 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 256 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 255 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 256 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -109,6 +109,7 @@ All 255 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black catsuit, ladder back](../garment/ladderjersey.md) | Cotton jersey | `ladderjersey` |
 | [Wet-look catsuit, ladder back](../garment/ladderwet.md) | Glossy tricot | `ladderwet` |
 | [Emerald sequin cross-halter jumpsuit](../garment/emeraldsequinsuit.md) | Sequin mesh | `emeraldsequinsuit` |
+| [Copper sequin plunge jumpsuit](../garment/discosuit.md) | Sequin mesh | `discosuit` |
 | [Camel twill belted jumpsuit, pointed collar](../garment/cameljumpsuit.md) | Chino twill | `cameljumpsuit` |
 | [Rust corduroy jumpsuit, plaid cuffs and belt](../garment/cordjumpsuit.md) | Corduroy | `cordjumpsuit` |
 | [Navy crew suit](../garment/crewnavy.md) | Cotton jersey | `crewnavy` |

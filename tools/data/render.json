@@ -254,7 +254,8 @@
   "zipsilver": "1:16f12372",
   "cordjumpsuit": "1:33b27083",
   "plaidshirtdress": "1:3b2f9e78",
-  "cordshirtdress": "1:57e74240"
+  "cordshirtdress": "1:57e74240",
+  "discosuit": "1:1ca69cc2"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -620,6 +621,8 @@
   "finerib-solid-b9a3d6": "57317273",
   "satin-damask-1f6b6e": "35cec6f9",
   "corduroy-solid-8a3f3a": "9c846e93",
-  "flannel-plaid70-c4b58d": "e88ffa6c"
+  "flannel-plaid70-c4b58d": "e88ffa6c",
+  "sequin-solid-e8892c": "23ea6c97",
+  "rhinestone-solid-d6d8dc": "348778c"
  }
 }

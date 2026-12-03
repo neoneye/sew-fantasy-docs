@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "360 cm off the roll in 2 cloths",
-  "seam": 1672.5149660938291,
-  "thread": 118.78563080596675,
-  "sewMin": 123.62571257167626,
+  "seam": 1672.3887459813925,
+  "thread": 118.78209664281853,
+  "sewMin": 123.62403642262342,
   "cutMin": 97,
   "level": "Advanced",
   "weight": 710
@@ -171,7 +171,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21697,
+   "area": 21702,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -242,5 +242,5 @@
    "slug": "flannel-plaid70-c4b58d"
   }
  ],
- "fp": "57e74240"
+ "fp": "ddebaea2"
 }

@@ -8,19 +8,19 @@ Every garment, with a link that opens it, is in [the list](index.md).
 
 ## Bodysuits
 
-### Zip bodysuit
+### Red vinyl long-sleeve zip bodysuit
 
 The **zip bodysuit** is the long-sleeved swimsuit in red vinyl with a stand collar and a front zip.
 
-[Its page](../garment/zipbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipbody)
+[Its page](../garment/redvinylbodysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redvinylbodysuit)
 
-### Halter bodysuit
+### Black vinyl plunge halter bodysuit
 
 The **halter bodysuit** (black wet-look vinyl) is a high-cut brief joined by a waist seam to two bodice halves. The
 halves meet at a point on the centre front, plunge open above it, and each ends in a long tie; the ties knot in a bow
 at the nape. The back is bare above a low back panel.
 
-[Its page](../garment/halterbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=halterbody)
+[Its page](../garment/plungehalterbody.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plungehalterbody)
 
 ### Black zip keyhole bodysuit
 
@@ -135,8 +135,8 @@ waist seam, with a stand collar, in a mirror-smooth wet-look vinyl. The Zip opti
 back on the red one and at the front on the beige one. It is a through zip: from the collar down the centre, through
 the crotch and up the other side to the waist, so the whole suit opens.
 
-Open: [Red catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catsuitred) · [Beige
-catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=catsuitbeige)
+Open: [Red vinyl zip-front catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redvinylcatsuit) · [Beige vinyl zip-front
+catsuit](https://neoneye.github.io/sew-fantasy/?stage=finished&g=beigevinylcatsuit)
 
 ### Gold-shoulder suit
 
@@ -171,21 +171,21 @@ a centimetre, or the cloth gapes where the legs part.
 
 ## Jumpsuits and overalls
 
-### Tailored jumpsuit
+### Camel twill belted jumpsuit, pointed collar
 
 The **tailored jumpsuit** (camel chino twill) is a fitted long-sleeved bodice with a pointed collar and wide straight
 legs, joined at the waist under a belt, with a zip from the neckline to the hip. Its legs reuse the simple two-panel
 trouser block, so it has no pockets, darts or pressed creases.
 
-[Its page](../garment/tailoredsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tailoredsuit)
+[Its page](../garment/cameljumpsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cameljumpsuit)
 
-### Sequin jumpsuit
+### Emerald sequin cross-halter jumpsuit
 
 The **sequin jumpsuit** (green) has flared legs to a high waist, a midriff band, and two bust pieces that cross to the
 opposite side of the neck, leaving a keyhole between them; a neck band closes at the nape and the back is bare. It
 comes with the cloth **sequin mesh**: discs in offset rows, each tilted its own way so they glint separately.
 
-[Its page](../garment/sequinsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinsuit)
+[Its page](../garment/emeraldsequinsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=emeraldsequinsuit)
 
 ### Blue denim overalls
 

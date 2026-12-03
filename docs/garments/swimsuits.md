@@ -185,12 +185,12 @@ between them. The mesh is a net of diamonds; the original's cells are six-sided.
 
 ## Cut away
 
-### Cut-out swimsuit
+### White teardrop cut-out swimsuit
 
 The **cut-out swimsuit** has a high neck and a front made of two halves that meet only at two rings, leaving three
 teardrop openings down the centre (a slider sets their size); below the lowest opening the halves are seamed together.
 
-[Its page](../garment/cutoutsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cutoutsuit)
+[Its page](../garment/whitecutoutsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=whitecutoutsuit)
 
 ### Blue cross-wrap swimsuit
 

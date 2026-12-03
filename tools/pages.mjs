@@ -1,17 +1,19 @@
 // Writes a page for every garment, docs/garment/<id>.md, from what tools/render.mjs saved (the app's report of the
 // garment, its picture and the loops of its fabrics) and three hand-written files in tools/data: prices.json,
-// wikipedia.json and search.json. It also links the group pages (Dresses, Swimsuits…) to the garment pages.
-// No Chrome and no network.
+// wikipedia.json and search.json. It also links the group pages (Dresses, Swimsuits…) to the garment pages, removes the
+// page of a garment that is gone, and leaves a page at each old address of a renamed garment that sends the reader on
+// (the app's MERGED: old id → new id, which also keeps old ?g= links working). No Chrome and no network.
 //
 //   node tools/pages.mjs [path to sew-fantasy, default ../sew-fantasy]
-import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
 const here = resolve(fileURLToPath(import.meta.url), "../..");
 const repo = resolve(process.argv[2] || join(here, "../sew-fantasy"));
 const { assemble } = await import(pathToFileURL(join(repo, "assemble.mjs")));
-const SF = new Function(assemble().match(/<script id="shared-code">([\s\S]*?)<\/script>/)[1] + ";return SF")();
+const page = assemble(), SF = new Function(page.match(/<script id="shared-code">([\s\S]*?)<\/script>/)[1] + ";return SF")();
+const MERGED = new Function("return " + page.match(/const MERGED = (\{[^}]*\});/)[1])();
 const data = f => JSON.parse(readFileSync(join(here, "tools/data", f), "utf8"));
 const P = data("prices.json"), W = data("wikipedia.json"), Q = data("search.json").garments;
 const APP = "https://neoneye.github.io/sew-fantasy/";
@@ -113,4 +115,19 @@ for (const [id, G] of Object.entries(SF.GARMENTS)) {
   writeFileSync(join(here, "docs/garment", id + ".md"), L.join("\n"));
   n++;
 }
-console.log(`${n} garment pages`);
+// Pages of garments that are gone; for an old id, a page at its old address that sends the reader to the new one.
+const dir = join(here, "docs/garment");
+for (const f of readdirSync(dir)) {
+  const id = f.replace(/\.md$/, "");
+  if (f.endsWith(".md") && !SF.GARMENTS[id]) { rmSync(join(dir, f)); console.log(`removed ${f}`); }
+  if (!f.includes(".") && !SF.GARMENTS[MERGED[id]]) rmSync(join(dir, f), { recursive: true });
+}
+let moved = 0;
+for (const [old, id] of Object.entries(MERGED)) {
+  if (!SF.GARMENTS[id] || SF.GARMENTS[old] || !existsSync(join(dir, id + ".md"))) continue;
+  const to = `https://neoneye.github.io/sew-fantasy/documentation/garment/${id}/`, name = SF.GARMENTS[id].name.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  mkdirSync(join(dir, old), { recursive: true });
+  writeFileSync(join(dir, old, "index.html"), `<!DOCTYPE html>\n<!-- Written by tools/pages.mjs: the garment "${old}" is now "${id}". -->\n<html lang="en"><head><meta charset="utf-8"><title>${name}</title><meta name="robots" content="noindex"><link rel="canonical" href="${to}"><meta http-equiv="refresh" content="0; url=../${id}/"></head>\n<body><p>This page has moved: <a href="../${id}/">${name}</a>.</p></body></html>\n`);
+  moved++;
+}
+console.log(`${n} garment pages, ${moved} old addresses sent on`);

@@ -8,28 +8,28 @@ Every garment, with a link that opens it, is in [the list](index.md).
 
 ## Sheaths and slip dresses
 
-### Blue dress
+### Blue vinyl strap dress, red panels
 
 The **blue dress** is the dress block cut close in wet-look vinyl, with thin red straps, a red panel on the outer half
 of each cup and a red binding round the hem.
 
-[Its page](../garment/bluedress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluedress)
+[Its page](../garment/bluevinyldress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluevinyldress)
 
-### Gold dress
+### Gold dragon-brocade qipao
 
 The **gold dress** is a qipao: one front and one back from hem to neck, short set-in sleeves, a mandarin collar with a
 knot button, and a side zip, in gold satin with a red brocade print.
 
-[Its page](../garment/golddress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=golddress)
+[Its page](../garment/dragonqipao.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=dragonqipao)
 
-### Long dress
+### Beige and black colour-block maxi dress
 
 The **long dress** is a close sleeveless sheath from neck to calf in four lengthwise panels: beige centre front and
 centre back, a black panel down each side, and a black band at the neck. The centre panels narrow in a curve from the
 underarm to the neck, and a black band along that edge carries on over the shoulder as the strap, so each armhole is a
 rounded opening. Each side panel has a tall narrow slit up from the hem (a slider sets its height; 0 closes it).
 
-[Its page](../garment/longdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=longdress)
+[Its page](../garment/colourblockmaxi.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=colourblockmaxi)
 
 ### Slip dresses
 

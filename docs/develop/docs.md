@@ -27,7 +27,7 @@ node tools/tables.mjs
 
 ## The garment pages
 
-Every garment has a page of its own, `docs/garment/<id>.md` (for example [Jeans](../garment/jeans.md)): its picture
+Every garment has a page of its own, `docs/garment/<id>.md` (for example [Mid-blue straight-leg jeans](../garment/straightlegjeans.md)): its picture
 worn on the mannequin, a short loop of each of its fabrics turning in the light, what the cloth costs, Wikipedia links,
 searches in shops, and how it is made. They are not in the menu; the garment list and the group pages link to them. Two
 scripts write them, after `tools/tables.mjs`:
@@ -55,6 +55,11 @@ only those garments, `--no-loops` skips the loops. All of it takes about an hour
 - `wikipedia.json`: the articles for each cloth, print and group of garments. After changing it, check the titles with
   `node tools/wikipedia-check.mjs`: each must exist and not be a disambiguation page.
 - `search.json`: a better shop search for garments whose names search badly.
+
+To rename a garment, change its key in `SF.GARMENTS` and everywhere it is named, and add `old: 'new'` to `MERGED` in
+`parts/ui-02-scene.js`: old links and saved settings then open the new one, and `tools/pages.mjs` leaves a page at the old
+address that sends the reader on. Rename its picture and report here too, and its key in `tools/data/render.json`, or it
+is drawn again.
 
 The shop searches carry no affiliate or tracking parameters, and must not.
 

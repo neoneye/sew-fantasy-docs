@@ -1,0 +1,133 @@
+{
+ "id": "whitecutoutsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 8,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 1247.0825640462333,
+  "thread": 174.4154521102359,
+  "sewMin": 44.006604888072886,
+  "cutMin": 36,
+  "level": "Beginner",
+  "weight": 79
+ },
+ "notions": [
+  "2 × metal ring, 2.5 cm across",
+  "Narrow elastic, 6 to 10 mm wide: about 345 cm (nine tenths of the 384 cm of edge it goes on), plus 10 cm to spare",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 4",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam below the cut-outs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Apply elastic to every edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Bartack the rings between the cut-outs",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#f1f2f4",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3950,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#f1f2f4",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "gusset"
+   ],
+   "slug": "gloss-solid-f1f2f4"
+  }
+ ],
+ "fp": "ab2cd0fb"
+}

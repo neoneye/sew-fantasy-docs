@@ -1,0 +1,117 @@
+{
+ "id": "jerseyhotshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 447.35955154167897,
+  "thread": 78.59230097950905,
+  "sewMin": 23.503360998537723,
+  "cutMin": 38,
+  "level": "Beginner",
+  "weight": 60
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.6 cm wide: 67 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 80 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#b9cde8",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3743,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#b9cde8",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "jersey-solid-b9cde8"
+  }
+ ],
+ "fp": "b3d2a7ae"
+}

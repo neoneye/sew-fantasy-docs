@@ -1,0 +1,164 @@
+{
+ "id": "blackleatherjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 10,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "1.41 m² of skin (about 16 sq ft), in skins with a clear area of at least 59 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 1089.8710526625725,
+  "thread": 30.516389474552028,
+  "sewMin": 61.42219922372454,
+  "cutMin": 56,
+  "level": "Advanced",
+  "weight": 707
+ },
+ "notions": [
+  "Front zip: one zip about 47 cm long",
+  "Pocket zip: one zip about 12 cm long",
+  "Pocket zip: one zip about 12 cm long",
+  "2 × metal button or ornament, 1.1 cm across",
+  "Sewing thread: about 40 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Set the pocket zips",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the yoke to the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up and stitch the hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press on the cuff snaps",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Leather, solid colour",
+   "cid": "leather",
+   "colour": "#1c1c1f",
+   "kind": "leather",
+   "weight": 650,
+   "stretch": 0,
+   "note": "Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 1.4133045192367615,
+   "area": 10872,
+   "buyText": "1.41 m² of skin (about 16 sq ft), in skins with a clear area of at least 59 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "yoke",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "leather",
+   "print": "solid",
+   "colour": "#1c1c1f",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "yoke",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar"
+   ],
+   "slug": "leather-solid-1c1c1f"
+  }
+ ],
+ "fp": "b0731d15"
+}

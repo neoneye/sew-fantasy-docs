@@ -1,0 +1,113 @@
+{
+ "id": "pinkracercroptop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 4,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "90 cm of 150 cm wide",
+  "seam": 591.2298835628571,
+  "thread": 106.07242542288478,
+  "sewMin": 31.55960319861332,
+  "cutMin": 37,
+  "level": "Beginner",
+  "weight": 54
+ },
+ "notions": [
+  "Elastic: step 4 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the straps to the racer back",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the neck and armholes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the hem band",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Racer back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hem band",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#f3a9c9",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2722,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#f3a9c9",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR",
+    "band"
+   ],
+   "slug": "gloss-solid-f3a9c9"
+  }
+ ],
+ "fp": "d8b9e7df"
+}

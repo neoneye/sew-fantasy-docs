@@ -21,8 +21,8 @@ skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverskirt)
 The skirt is pressed into knife pleats that open towards the hem (30 wide pleats in faux leather, 56 narrow ones in
 white tricot).
 
-Open: [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherskirt) · [Tennis
-skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tennisskirt)
+Open: [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherskirt) · [White pleated tennis
+skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pleatedtennisskirt)
 
 ### Tiered polka-dot skirt
 

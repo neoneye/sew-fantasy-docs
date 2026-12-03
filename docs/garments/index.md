@@ -13,7 +13,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Black neoprene wetsuit](../garment/wetsuit.md) | Neoprene | `wetsuit` |
-| [Swimsuit](../garment/swimsuit.md) | Swim tricot | `swimsuit` |
+| [Red scoop-neck tank swimsuit](../garment/redtankswimsuit.md) | Swim tricot | `redtankswimsuit` |
 | [Racer-back swimsuit](../garment/racersuit.md) | Glossy tricot | `racersuit` |
 | [Long-sleeve swimsuit](../garment/rashsuit.md) | Swim tricot | `rashsuit` |
 | [Pearl racer swimsuit](../garment/metalsuit.md) | Pearl-finish tricot | `metalsuit` |
@@ -32,7 +32,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Sequin swimsuit with chains](../garment/sequinchains.md) | Sequin mesh | `sequinchains` |
 | [Plaid boy-leg swimsuit](../garment/plaidromper.md) | Swim tricot | `plaidromper` |
 | [Laser-cut swimsuit](../garment/lasersuit.md) | Swim tricot | `lasersuit` |
-| [Cut-out swimsuit](../garment/cutoutsuit.md) | Glossy tricot | `cutoutsuit` |
+| [White teardrop cut-out swimsuit](../garment/whitecutoutsuit.md) | Glossy tricot | `whitecutoutsuit` |
 | [White swimsuit with mesh insets](../garment/meshinset.md) | Swim tricot | `meshinset` |
 | [White lace-up swimsuit, crossed straps](../garment/crosslace.md) | Swim tricot | `crosslace` |
 | [Blue cross-wrap swimsuit](../garment/bluewrap.md) | Swim tricot | `bluewrap` |
@@ -61,7 +61,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Green gingham bikini](../garment/ginghambikini.md) | Swim tricot | `ginghambikini` |
-| [Bikini](../garment/bikini.md) | Swim tricot | `bikini` |
+| [Yellow polka-dot halter bikini](../garment/polkadotbikini.md) | Swim tricot | `polkadotbikini` |
 | [Striped bikini](../garment/stripebikini.md) | Swim tricot | `stripebikini` |
 | [Ruched blue bikini](../garment/bluebikini.md) | Swim tricot | `bluebikini` |
 | [White bikini bottom](../garment/whitebottom.md) | Crinkle swim cloth | `whitebottom` |
@@ -72,8 +72,8 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Zip bodysuit](../garment/zipbody.md) | Wet-look vinyl | `zipbody` |
-| [Halter bodysuit](../garment/halterbody.md) | Wet-look vinyl | `halterbody` |
+| [Red vinyl long-sleeve zip bodysuit](../garment/redvinylbodysuit.md) | Wet-look vinyl | `redvinylbodysuit` |
+| [Black vinyl plunge halter bodysuit](../garment/plungehalterbody.md) | Wet-look vinyl | `plungehalterbody` |
 | [Black zip keyhole bodysuit](../garment/zipkeyhole.md) | Wet-look vinyl | `zipkeyhole` |
 | [Purple zip bodysuit with mesh](../garment/meshzip.md) | Dot-foil lycra | `meshzip` |
 | [Black open-back bodysuit](../garment/openback.md) | Matt coated stretch | `openback` |
@@ -103,13 +103,13 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Black latex catsuit](../garment/latexsuit.md) | Latex sheet | `latexsuit` |
 | [Black neoprene wetsuit](../garment/wetsuit.md) | Neoprene | `wetsuit` |
-| [Red catsuit](../garment/catsuitred.md) | Wet-look vinyl | `catsuitred` |
-| [Beige catsuit](../garment/catsuitbeige.md) | Wet-look vinyl | `catsuitbeige` |
+| [Red vinyl zip-front catsuit](../garment/redvinylcatsuit.md) | Wet-look vinyl | `redvinylcatsuit` |
+| [Beige vinyl zip-front catsuit](../garment/beigevinylcatsuit.md) | Wet-look vinyl | `beigevinylcatsuit` |
 | [Gold-shoulder suit](../garment/goldsuit.md) | Satin lycra | `goldsuit` |
 | [Black catsuit, ladder back](../garment/ladderjersey.md) | Cotton jersey | `ladderjersey` |
 | [Wet-look catsuit, ladder back](../garment/ladderwet.md) | Glossy tricot | `ladderwet` |
-| [Sequin jumpsuit](../garment/sequinsuit.md) | Sequin mesh | `sequinsuit` |
-| [Tailored jumpsuit](../garment/tailoredsuit.md) | Chino twill | `tailoredsuit` |
+| [Emerald sequin cross-halter jumpsuit](../garment/emeraldsequinsuit.md) | Sequin mesh | `emeraldsequinsuit` |
+| [Camel twill belted jumpsuit, pointed collar](../garment/cameljumpsuit.md) | Chino twill | `cameljumpsuit` |
 | [Navy crew suit](../garment/crewnavy.md) | Cotton jersey | `crewnavy` |
 | [Orange prison coverall](../garment/prisonorange.md) | Chino twill | `prisonorange` |
 | [Blue denim overalls](../garment/overalls.md) | Denim | `overalls` |
@@ -153,7 +153,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Cream tee, brown raglan sleeves](../garment/raglantee.md) | Cotton jersey | `raglantee` |
 | [Black pointelle cardigan](../garment/pointelletop.md) | Pointelle knit | `pointelletop` |
 | [Camel hoodie, half zip](../garment/hoodie.md) | Sweatshirt fleece | `hoodie` |
-| [Glossy crop top](../garment/croptop.md) | Glossy tricot | `croptop` |
+| [Pink glossy racer-back crop top](../garment/pinkracercroptop.md) | Glossy tricot | `pinkracercroptop` |
 | [Zip tube top](../garment/tubetop.md) | Wet-look vinyl | `tubetop` |
 | [Leather zip vest](../garment/vesttop.md) | Faux leather | `vesttop` |
 | [Holographic mock-neck crop top](../garment/holotop.md) | Holographic lycra | `holotop` |
@@ -182,7 +182,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Green buffalo-check flannel shirt](../garment/flannelshirt.md) | Flannel | `flannelshirt` |
 | [Mint organza blouse](../garment/organzablouse.md) | Silk organza (sheer) | `organzablouse` |
 | [Hibiscus aloha shirt](../garment/alohashirt.md) | Rayon challis | `alohashirt` |
-| [Shirt](../garment/shirt.md) | Cotton poplin | `shirt` |
+| [White striped poplin shirt](../garment/stripedshirt.md) | Cotton poplin | `stripedshirt` |
 | [Mint satin shirt, painted flowers](../garment/satinshirt.md) | Glossy satin | `satinshirt` |
 | [Red snap shirt](../garment/snapshirt.md) | Wet-look vinyl | `snapshirt` |
 | [Gold leopard satin shirt](../garment/goldleopard.md) | Metallic satin (lamé) | `goldleopard` |
@@ -207,14 +207,14 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Light blue cable-knit dress](../garment/cabledress.md) | Cable knit | `cabledress` |
 | [Burgundy zip dress, lace yoke](../garment/lacezip.md) | Matt coated stretch | `lacezip` |
 | [Black bare-back knitted dress](../garment/barebackknit.md) | Ribbed wool knit | `barebackknit` |
-| [Dress](../garment/dress.md) | Viscose crepe | `dress` |
-| [Blue dress](../garment/bluedress.md) | Wet-look vinyl | `bluedress` |
-| [Gold dress](../garment/golddress.md) | Satin | `golddress` |
+| [Navy floral sundress](../garment/floralsundress.md) | Viscose crepe | `floralsundress` |
+| [Blue vinyl strap dress, red panels](../garment/bluevinyldress.md) | Wet-look vinyl | `bluevinyldress` |
+| [Gold dragon-brocade qipao](../garment/dragonqipao.md) | Satin | `dragonqipao` |
 | [Gold slip dress](../garment/goldslip.md) | Foil-coated stretch | `goldslip` |
 | [Iridescent pink dress](../garment/pinkslip.md) | Iridescent foil | `pinkslip` |
 | [Glossy midi dress](../garment/glossdress.md) | Wet-look vinyl | `glossdress` |
 | [Side-strap dress](../garment/sidedress.md) | Cotton jersey | `sidedress` |
-| [Long dress](../garment/longdress.md) | Cotton jersey | `longdress` |
+| [Beige and black colour-block maxi dress](../garment/colourblockmaxi.md) | Cotton jersey | `colourblockmaxi` |
 | [Black cherry off-shoulder dress](../garment/bardotdress.md) | Viscose crepe | `bardotdress` |
 | [Grey check tiered dress](../garment/tierdress.md) | Cotton poplin | `tierdress` |
 | [Gold-brown see-through halter dress](../garment/sheerhalter.md) | Shimmering voile (sheer) | `sheerhalter` |
@@ -243,7 +243,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
 | [Red tartan kilt](../garment/kilt.md) | Wool gabardine | `kilt` |
 | [Cream corduroy skirt, lace hem](../garment/cordskirt.md) | Corduroy | `cordskirt` |
-| [Tennis skirt](../garment/tennisskirt.md) | Swim tricot | `tennisskirt` |
+| [White pleated tennis skirt](../garment/pleatedtennisskirt.md) | Swim tricot | `pleatedtennisskirt` |
 | [Tiered polka-dot skirt](../garment/dotskirt.md) | Viscose crepe | `dotskirt` |
 | [Pleated leather skirt](../garment/leatherskirt.md) | Faux leather | `leatherskirt` |
 | [Iridescent flared skirt](../garment/pinkskirt.md) | Iridescent foil | `pinkskirt` |
@@ -257,15 +257,15 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Black boxers](../garment/boxers.md) | Cotton jersey | `boxers` |
-| [Shorts](../garment/shorts.md) | Chino twill | `shorts` |
-| [Jean shorts](../garment/jeanshorts.md) | Stretch denim | `jeanshorts` |
+| [Khaki chino shorts](../garment/chinoshorts.md) | Chino twill | `chinoshorts` |
+| [Light-wash denim shorts with turn-ups](../garment/cuffeddenimshorts.md) | Stretch denim | `cuffeddenimshorts` |
 | [Blue stretch-denim micro shorts with a heart](../garment/denimhearts.md) | Stretch denim | `denimhearts` |
-| [Hot shorts](../garment/hotshorts.md) | Cotton jersey | `hotshorts` |
-| [Bike shorts](../garment/bikeshorts.md) | Swim tricot | `bikeshorts` |
+| [Pale blue jersey hot shorts](../garment/jerseyhotshorts.md) | Cotton jersey | `jerseyhotshorts` |
+| [Pink leopard bike shorts](../garment/leopardbikeshorts.md) | Swim tricot | `leopardbikeshorts` |
 | [Glossy blue shorts](../garment/blueshorts.md) | Shiny spandex | `blueshorts` |
-| [Rainbow shorts](../garment/rainbowshorts.md) | Swim tricot | `rainbowshorts` |
-| [Silver shorts](../garment/metalshorts.md) | Foil-coated stretch | `metalshorts` |
-| [Gold shorts](../garment/goldshorts.md) | Foil-coated stretch | `goldshorts` |
+| [Rainbow tie-dye shorts](../garment/tiedyeshorts.md) | Swim tricot | `tiedyeshorts` |
+| [Silver foil high-waisted shorts](../garment/silverfoilshorts.md) | Foil-coated stretch | `silverfoilshorts` |
+| [Gold foil high-waisted shorts](../garment/goldfoilshorts.md) | Foil-coated stretch | `goldfoilshorts` |
 | [Holographic drawstring shorts](../garment/holoshorts.md) | Holographic lycra | `holoshorts` |
 | [Faux-leather shorts](../garment/leathershorts.md) | Faux leather | `leathershorts` |
 | [Beige faux-leather shorts, high waist](../garment/creamshorts.md) | Matt coated stretch | `creamshorts` |
@@ -286,9 +286,9 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Burgundy wide ponte trousers](../garment/pontepants.md) | Ponte jersey | `pontepants` |
 | [Orange-brown corduroy trousers](../garment/cordpants.md) | Corduroy | `cordpants` |
 | [Brown quilted winter trousers](../garment/quiltpants.md) | Diamond-quilted nylon | `quiltpants` |
-| [Jeans](../garment/jeans.md) | Denim | `jeans` |
+| [Mid-blue straight-leg jeans](../garment/straightlegjeans.md) | Denim | `straightlegjeans` |
 | [Balloon cargo trousers](../garment/cargopants.md) | Cotton poplin | `cargopants` |
-| [Flared pants](../garment/flarepants.md) | Cotton jersey | `flarepants` |
+| [Teal paisley-stripe flared trousers](../garment/paisleyflares.md) | Cotton jersey | `paisleyflares` |
 | [Grey wide-leg sweatpants](../garment/widesweats.md) | Cotton jersey | `widesweats` |
 | [Black wet-look harem trousers](../garment/harempants.md) | Wet-look vinyl | `harempants` |
 | [Red leather bootcut trousers](../garment/leatherpants.md) | Smooth nappa leather | `leatherpants` |
@@ -306,7 +306,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Purple crushed-velvet leggings](../garment/velvetleggings.md) | Crushed velvet | `velvetleggings` |
-| [Leggings](../garment/leggings.md) | Cotton jersey | `leggings` |
+| [Heather-blue jersey leggings](../garment/heatherleggings.md) | Cotton jersey | `heatherleggings` |
 | [Scrunch leggings](../garment/scrunchleggings.md) | Cotton jersey | `scrunchleggings` |
 | [Shiny leggings](../garment/shinyleggings.md) | Glossy tricot | `shinyleggings` |
 | [Speckled silver leggings](../garment/silverleggings.md) | Crackled foil jersey | `silverleggings` |
@@ -342,14 +342,14 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Red band jacket, gold braid](../garment/bandjacket.md) | Wool gabardine | `bandjacket` |
 | [White fur jacket, hood up](../garment/furjacket.md) | Long faux fur | `furjacket` |
 | [Camel hoodie, half zip](../garment/hoodie.md) | Sweatshirt fleece | `hoodie` |
-| [Leather jacket](../garment/leatherjacket.md) | Leather | `leatherjacket` |
+| [Black leather zip jacket](../garment/blackleatherjacket.md) | Leather | `blackleatherjacket` |
 | [Black biker jacket, laced sides](../garment/bikerjacket.md) | Leather | `bikerjacket` |
 | [Brown-black rider jacket, round pocket](../garment/riderjacket.md) | Leather | `riderjacket` |
 | [Red zip jacket, metal-mesh shoulders](../garment/zipjacket.md) | Smooth nappa leather | `zipjacket` |
 | [Snake-skin jacket](../garment/snakejacket.md) | Scale-embossed leather | `snakejacket` |
 | [Red-brown crocodile leather jacket](../garment/crocjacket.md) | Crocodile-embossed leather | `crocjacket` |
 | [Crocodile jacket with leather trousers](../garment/crocsuit.md) | Crocodile-embossed leather | `crocsuit` |
-| [Puffer jacket](../garment/pufferjacket.md) | Quilted nylon | `pufferjacket` |
+| [Grey quilted puffer jacket with hood](../garment/greypufferjacket.md) | Quilted nylon | `greypufferjacket` |
 | [Teal-violet cropped bomber](../garment/bomber.md) | Two-colour foil taffeta | `bomber` |
 | [Leather zip vest](../garment/vesttop.md) | Faux leather | `vesttop` |
 | [Grey crew jacket and trousers](../garment/crewgrey.md) | Chino twill | `crewgrey` |
@@ -369,7 +369,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Camel trench coat, storm flap](../garment/trenchcoat.md) | Wool gabardine | `trenchcoat` |
 | [Grey wool coat, fur collar](../garment/furcollarcoat.md) | Wool coating | `furcollarcoat` |
 | [Burgundy faux mink coat](../garment/minkcoat.md) | Faux mink | `minkcoat` |
-| [Puffer coat](../garment/puffercoat.md) | Quilted nylon | `puffercoat` |
+| [Red quilted puffer coat with hood](../garment/redpuffercoat.md) | Quilted nylon | `redpuffercoat` |
 | [Long black vinyl coat](../garment/coatvinyl.md) | Wet-look vinyl | `coatvinyl` |
 | [Long black buttoned coat](../garment/coatbutton.md) | Viscose crepe | `coatbutton` |
 | [Double-breasted vinyl coat](../garment/coatdouble.md) | Wet-look vinyl | `coatdouble` |

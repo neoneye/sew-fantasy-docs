@@ -15,7 +15,7 @@ plain black leather with a pebbled grain; the snake-skin jacket is glossy leathe
 changes: wedge-point needle, roller foot, long stitches, tape instead of pins, seams glued and hammered open, no
 overlock. Grain and scales are relief on the surface, built from the same pattern as the colour.
 
-Open: [Leather jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherjacket) · [Snake-skin
+Open: [Black leather zip jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blackleatherjacket) · [Snake-skin
 jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakejacket)
 
 ## Biker, rider and zip jackets
@@ -97,8 +97,8 @@ are the jacket block in a quilted nylon cloth whose channels are relief on the s
 is shown worn down, hanging behind the shoulders. The line starts with a quilting operation, and the notes describe
 sewing through wadding (walking foot, wadding trimmed out of the seam allowances, bound edges).
 
-Open: [Puffer jacket](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pufferjacket) · [Puffer
-coat](https://neoneye.github.io/sew-fantasy/?stage=finished&g=puffercoat)
+Open: [Grey quilted puffer jacket with hood](https://neoneye.github.io/sew-fantasy/?stage=finished&g=greypufferjacket) · [Red quilted puffer coat with
+hood](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redpuffercoat)
 
 ## Bomber
 

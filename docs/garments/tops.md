@@ -31,12 +31,12 @@ the snaps are shown at the button station.
 
 ## Crop tops and T-shirts
 
-### Glossy crop top
+### Pink glossy racer-back crop top
 
 The **glossy crop top** is separate: a scoop-necked front, a racer back that narrows to a tongue between the shoulder
 blades, wide straps over the shoulders to the top of the tongue, and an elastic band round the hem.
 
-[Its page](../garment/croptop.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=croptop)
+[Its page](../garment/pinkracercroptop.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkracercroptop)
 
 ### Grey cap-sleeve T-shirt
 

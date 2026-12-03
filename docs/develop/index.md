@@ -113,3 +113,4 @@ preview: Home at 1200 × 630, rendered in headless Chrome from
 
 `sitemap.xml` beside `index.html` is the sitemap submitted to Google Search Console. It lists two others:
 `sitemap-page.xml`, with the page's one address, and the documentation's own, which its build writes.
+`BingSiteAuth.xml` shows Bing Webmaster Tools that the site is ours; it has to stay.

@@ -22,7 +22,8 @@ the house button left of the steps comes back. Go through the steps in any order
 ## Moving around
 
 Drag to orbit, scroll to zoom, right-drag to pan. **F** fills the screen with the 3D view alone, without the header and
-the panel; **Esc** (or F again) brings them back.
+the panel; **Esc** (or F again) brings them back. The number keys **1** to **6** go straight to the step of that number in
+the header, from the top row or the number pad, unless the cursor is in a text field.
 
 Switching tabs keeps the camera. The tabs that show the figure (Model, Pose, Accessories, Lab, Finished) share one view, so an
 orbit or zoom set on one carries over to the others. The preview on Customize is that same view. The cutting table has

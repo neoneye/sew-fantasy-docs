@@ -24,6 +24,10 @@ It is all drawn by a shader, not from pictures. Three colours (cloth, mottle, li
 The print is on the wall and ends before the floor, and the paint's blotches show through it. **New pattern** makes another
 mottling of the same kind.
 
+**Randomize** makes a backdrop of its own: one from the list, its colours turned round the colour wheel together and made
+lighter or darker together, every slider moved a little, and sometimes a print or folds added. Each backdrop of the list
+comes before any comes again. The left and right arrow keys step through the backdrops, wrapping round at the ends.
+
 The pool of light stays behind the figure as the view goes round. The backdrop stands on every page that shows the figure
 in the studio (not at the cutting table or on the sewing line) and is in the saved image. On a backdrop the figure stands on
 the cloth, without the black disc.

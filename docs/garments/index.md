@@ -1,12 +1,12 @@
 ---
-description: "All 252 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 255 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 252 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 255 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -110,6 +110,7 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Wet-look catsuit, ladder back](../garment/ladderwet.md) | Glossy tricot | `ladderwet` |
 | [Emerald sequin cross-halter jumpsuit](../garment/emeraldsequinsuit.md) | Sequin mesh | `emeraldsequinsuit` |
 | [Camel twill belted jumpsuit, pointed collar](../garment/cameljumpsuit.md) | Chino twill | `cameljumpsuit` |
+| [Rust corduroy jumpsuit, plaid cuffs and belt](../garment/cordjumpsuit.md) | Corduroy | `cordjumpsuit` |
 | [Navy crew suit](../garment/crewnavy.md) | Cotton jersey | `crewnavy` |
 | [Orange prison coverall](../garment/prisonorange.md) | Chino twill | `prisonorange` |
 | [Blue denim overalls](../garment/overalls.md) | Denim | `overalls` |
@@ -192,6 +193,8 @@ All 252 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Plaid shirtwaist dress, corduroy yoke](../garment/plaidshirtdress.md) | Flannel | `plaidshirtdress` |
+| [Rust corduroy shirtwaist dress, plaid belt](../garment/cordshirtdress.md) | Corduroy | `cordshirtdress` |
 | [Teal damask qipao](../garment/damaskqipao.md) | Satin | `damaskqipao` |
 | [Black dress held with gold safety pins](../garment/pindress.md) | Viscose crepe | `pindress` |
 | [Red micro-pleated dress](../garment/pleatsdress.md) | Permanently pleated polyester | `pleatsdress` |

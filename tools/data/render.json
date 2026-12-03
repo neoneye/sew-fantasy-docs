@@ -251,7 +251,10 @@
   "zipjacket": "1:9cb0d5c5",
   "zipkeyhole": "1:bc84fa2e",
   "zipshorts": "1:44c70a52",
-  "zipsilver": "1:16f12372"
+  "zipsilver": "1:16f12372",
+  "cordjumpsuit": "1:33b27083",
+  "plaidshirtdress": "1:3b2f9e78",
+  "cordshirtdress": "1:57e74240"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -615,6 +618,8 @@
   "angora-solid-b9a3d6": "d0e16377",
   "ribknit-solid-b9a3d6": "1717077",
   "finerib-solid-b9a3d6": "57317273",
-  "satin-damask-1f6b6e": "35cec6f9"
+  "satin-damask-1f6b6e": "35cec6f9",
+  "corduroy-solid-8a3f3a": "9c846e93",
+  "flannel-plaid70-c4b58d": "e88ffa6c"
  }
 }

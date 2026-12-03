@@ -7,18 +7,18 @@
   "machines": 5,
   "cloths": 2,
   "buy": "380 cm off the roll in 2 cloths",
-  "seam": 1809.3541006962548,
-  "thread": 214.2942089733921,
-  "sewMin": 99.53072190301182,
+  "seam": 1806.2617645635364,
+  "thread": 214.20762356167597,
+  "sewMin": 99.47574703843016,
   "cutMin": 112,
   "level": "Advanced",
-  "weight": 792
+  "weight": 788
  },
  "notions": [
   "Front zip: one zip about 52 cm long",
   "1 × belt buckle, to take a belt 3.5 cm wide",
   "2 × metal button or ornament, 1.2 cm across",
-  "Iron-on interfacing for collar, belt, plaid, turned-back cuff, left, turned-back cuff, right: about 1300 cm²",
+  "Iron-on interfacing for collar, belt, plaid, turned-back cuff, left, turned-back cuff, right: about 1200 cm²",
   "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 1200 cm²"
  ],
@@ -199,7 +199,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 24139,
+   "area": 24010,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -278,5 +278,5 @@
    "slug": "flannel-plaid70-c4b58d"
   }
  ],
- "fp": "904a86ac"
+ "fp": "cf500a38"
 }

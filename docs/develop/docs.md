@@ -1,5 +1,5 @@
 ---
-description: "How this documentation is built with Zensical, published below the page, and how its garment and cloth lists are kept up to date."
+description: "How this documentation is built with Zensical, published below the page, how its garment and cloth lists are kept up to date, and how the page of each garment is rendered and written."
 ---
 
 # This documentation
@@ -24,6 +24,39 @@ both repositories side by side, this writes them anew:
 ```bash
 node tools/tables.mjs
 ```
+
+## The garment pages
+
+Every garment has a page of its own, `docs/garment/<id>.md` (for example [Jeans](../garment/jeans.md)): its picture
+worn on the mannequin, a short loop of each of its fabrics turning in the light, what the cloth costs, Wikipedia links,
+searches in shops, and how it is made. They are not in the menu; the garment list and the group pages link to them. Two
+scripts write them, after `tools/tables.mjs`:
+
+```bash
+node tools/render.mjs
+node tools/pages.mjs
+```
+
+`tools/render.mjs` runs on a Mac with Chrome and `ffmpeg` (Homebrew), and draws with the real graphics card, since
+software WebGL draws false shadows. It serves the page joined from its parts, opens each garment as a still on the slate
+backdrop, saves the app's clean export (`docs/media/garments/<id>.jpg`, 900 × 1200) and the app's own report of it
+(`tools/data/garments/<id>.json`: pieces, steps, machines, how much of each cloth to buy). For every fabric in use (a
+cloth with its print and colour) it draws 72 frames of a square of it hanging in folds (`__sf.swatchURL`, in
+`parts/ui-09e-swatch.js`) and encodes them as a 3-second MP4 and a poster, `docs/media/fabrics/`. A fingerprint of each in
+`tools/data/render.json` means only what is new or has changed is drawn again; `--all` draws everything, `--only=id,id`
+only those garments, `--no-loops` skips the loops. All of it takes about an hour; commit what it writes.
+
+`tools/pages.mjs` needs no Chrome and no network. Beside the saved reports it reads three files written by hand in
+`tools/data`:
+
+- `prices.json`: a typical shop price per cloth, in USD per metre at 150 cm wide (leather and other skins per square
+  metre), with the date and the rate for EUR. A length costs its metres times the price, scaled by its width; a remnant
+  its area; a skin its area.
+- `wikipedia.json`: the articles for each cloth, print and group of garments. After changing it, check the titles with
+  `node tools/wikipedia-check.mjs`: each must exist and not be a disambiguation page.
+- `search.json`: a better shop search for garments whose names search badly.
+
+The shop searches carry no affiliate or tracking parameters, and must not.
 
 ## How it is published
 

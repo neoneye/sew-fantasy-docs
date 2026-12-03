@@ -1,0 +1,571 @@
+{
+ "_about": "English Wikipedia articles for each cloth, print and group of garments (Cloth → Categories). Written by hand; tools/wikipedia-check.mjs confirms each exists.",
+ "cloths": {
+  "denim": [
+   "Denim"
+  ],
+  "stretchdenim": [
+   "Denim",
+   "Spandex"
+  ],
+  "chino": [
+   "Chino cloth"
+  ],
+  "poplin": [
+   "Poplin"
+  ],
+  "oxford": [
+   "Oxford (cloth)"
+  ],
+  "linen": [
+   "Linen"
+  ],
+  "flannel": [
+   "Flannel"
+  ],
+  "satin": [
+   "Satin"
+  ],
+  "crepe": [
+   "Crêpe (textile)",
+   "Viscose"
+  ],
+  "jersey": [
+   "Jersey (fabric)",
+   "Cotton"
+  ],
+  "ribknit": [
+   "Ribbing (knitting)",
+   "Wool"
+  ],
+  "finerib": [
+   "Ribbing (knitting)"
+  ],
+  "stockinette": [
+   "Stockinette stitch"
+  ],
+  "cable": [
+   "Knitting"
+  ],
+  "crochet": [
+   "Knitting",
+   "Wool"
+  ],
+  "foil": [
+   "Spandex"
+  ],
+  "quilt": [
+   "Quilting",
+   "Nylon"
+  ],
+  "leather": [
+   "Leather"
+  ],
+  "croc": [
+   "Leather"
+  ],
+  "snakeskin": [
+   "Snakeskin",
+   "Leather"
+  ],
+  "suede": [
+   "Suede"
+  ],
+  "nappa": [
+   "Nappa leather"
+  ],
+  "pu": [
+   "Artificial leather",
+   "Polyurethane"
+  ],
+  "mattcoat": [
+   "Polyurethane",
+   "Spandex"
+  ],
+  "dotfoil": [
+   "Spandex"
+  ],
+  "smoothfoil": [
+   "Spandex"
+  ],
+  "satinlycra": [
+   "Spandex",
+   "Warp knitting"
+  ],
+  "metallycra": [
+   "Spandex"
+  ],
+  "crackfoil": [
+   "Spandex"
+  ],
+  "champfoil": [
+   "Spandex"
+  ],
+  "filmlycra": [
+   "Spandex"
+  ],
+  "holodot": [
+   "Holography",
+   "Spandex"
+  ],
+  "sequinrows": [
+   "Sequin"
+  ],
+  "sequin": [
+   "Sequin"
+  ],
+  "chainmail": [
+   "Mail (armour)"
+  ],
+  "ringmesh": [
+   "Mail (armour)"
+  ],
+  "coated": [
+   "Personal protective equipment"
+  ],
+  "vinyl": [
+   "PVC clothing"
+  ],
+  "holo": [
+   "PVC clothing",
+   "Iridescence"
+  ],
+  "holofoil": [
+   "Iridescence"
+  ],
+  "pearl": [
+   "Mica"
+  ],
+  "thedress": [
+   "The dress"
+  ],
+  "crinkle": [
+   "Spandex"
+  ],
+  "holosnake": [
+   "Iridescence",
+   "Spandex"
+  ],
+  "hololycra": [
+   "Holography",
+   "Spandex"
+  ],
+  "gloss": [
+   "Spandex"
+  ],
+  "net": [
+   "Hosiery",
+   "Nylon"
+  ],
+  "holopvc": [
+   "Polyvinyl chloride",
+   "Iridescence"
+  ],
+  "clearpvc": [
+   "Polyvinyl chloride"
+  ],
+  "rhinestone": [
+   "Rhinestone",
+   "Satin"
+  ],
+  "lame": [
+   "Lamé (fabric)"
+  ],
+  "holomesh": [
+   "Mesh",
+   "Iridescence"
+  ],
+  "shimmervoile": [
+   "Voile"
+  ],
+  "chiffon": [
+   "Chiffon (fabric)"
+  ],
+  "tulle": [
+   "Tulle (netting)"
+  ],
+  "shinyribbon": [
+   "Elastic (notion)"
+  ],
+  "softtulle": [
+   "Tulle (netting)"
+  ],
+  "snakefoil": [
+   "Spandex"
+  ],
+  "rainbowfoil": [
+   "Holography"
+  ],
+  "duofoil": [
+   "Taffeta",
+   "Iridescence"
+  ],
+  "silksatin": [
+   "Satin"
+  ],
+  "spandex": [
+   "Spandex"
+  ],
+  "velvet": [
+   "Velvet"
+  ],
+  "corduroy": [
+   "Corduroy"
+  ],
+  "foxfur": [
+   "Fake fur"
+  ],
+  "minkfur": [
+   "Fake fur"
+  ],
+  "diamondquilt": [
+   "Quilting"
+  ],
+  "sweat": [
+   "Sweatshirt"
+  ],
+  "gabardine": [
+   "Gabardine",
+   "Wool"
+  ],
+  "cableknit": [
+   "Cable knitting"
+  ],
+  "melton": [
+   "Wool"
+  ],
+  "doublewool": [
+   "Wool"
+  ],
+  "mohair": [
+   "Mohair"
+  ],
+  "fineknit": [
+   "Knitting"
+  ],
+  "ponte": [
+   "Double knitting"
+  ],
+  "pointelleknit": [
+   "Knitting"
+  ],
+  "batiste": [
+   "Batiste"
+  ],
+  "voile": [
+   "Voile"
+  ],
+  "lambswool": [
+   "Wool"
+  ],
+  "flocknet": [
+   "Flocking (texture)"
+  ],
+  "latex": [
+   "Latex clothing"
+  ],
+  "neoprene": [
+   "Neoprene"
+  ],
+  "mylar": [
+   "BoPET"
+  ],
+  "seersucker": [
+   "Seersucker"
+  ],
+  "tonic": [
+   "Mohair",
+   "Worsted"
+  ],
+  "rayon": [
+   "Rayon",
+   "Challis (fabric)"
+  ],
+  "hivis": [
+   "High-visibility clothing"
+  ],
+  "micropleat": [
+   "Pleat"
+  ],
+  "delphos": [
+   "Delphos gown"
+  ],
+  "crystalnet": [
+   "Rhinestone"
+  ],
+  "discs": [
+   "Mail (armour)"
+  ],
+  "boucle": [
+   "Bouclé"
+  ],
+  "silkvelvet": [
+   "Velvet",
+   "Silk"
+  ],
+  "waxcotton": [
+   "Waxed cotton"
+  ],
+  "shearling": [
+   "Shearling"
+  ],
+  "feathers": [
+   "Feather"
+  ],
+  "terry": [
+   "Terrycloth"
+  ],
+  "fleece": [
+   "Polar fleece"
+  ],
+  "ripstop": [
+   "Ripstop"
+  ],
+  "canvas": [
+   "Cotton duck"
+  ],
+  "chambray": [
+   "Chambray"
+  ],
+  "taffeta": [
+   "Taffeta",
+   "Silk"
+  ],
+  "organza": [
+   "Organza"
+  ],
+  "angora": [
+   "Angora wool"
+  ],
+  "lurex": [
+   "Lurex"
+  ],
+  "crushedvelvet": [
+   "Velvet"
+  ],
+  "herringbone": [
+   "Herringbone (cloth)"
+  ],
+  "tricot": [
+   "Warp knitting",
+   "Spandex"
+  ]
+ },
+ "prints": {
+  "zebra": [
+   "Animal print"
+  ],
+  "leopard": [
+   "Animal print"
+  ],
+  "pinkleopard": [
+   "Animal print"
+  ],
+  "rainbow": [
+   "Tie-dye"
+  ],
+  "tiedye": [
+   "Tie-dye"
+  ],
+  "zebragrey": [
+   "Animal print"
+  ],
+  "boho": [
+   "Paisley (design)"
+  ],
+  "dragon": [
+   "Brocade"
+  ],
+  "melange": [
+   "Heather (fabric)"
+  ],
+  "heather": [
+   "Heather (fabric)"
+  ],
+  "greycheck": [
+   "Tartan"
+  ],
+  "ladderlace": [
+   "Lace"
+  ],
+  "mesh": [
+   "Mesh"
+  ],
+  "dots": [
+   "Polka dot"
+  ],
+  "harlequin": [
+   "Harlequin"
+  ],
+  "eyelet": [
+   "Broderie anglaise"
+  ],
+  "heartlace": [
+   "Lace"
+  ],
+  "windowplaid": [
+   "Tartan"
+  ],
+  "pinksnake": [
+   "Snakeskin"
+  ],
+  "python": [
+   "Snakeskin"
+  ],
+  "foilsnake": [
+   "Snakeskin"
+  ],
+  "oilbloom": [
+   "Thin-film interference"
+  ],
+  "holodots": [
+   "Holography"
+  ],
+  "lasercut": [
+   "Laser cutting"
+  ],
+  "fishnet1": [
+   "Fishnet"
+  ],
+  "fishnet2": [
+   "Fishnet"
+  ],
+  "fishnet3": [
+   "Fishnet"
+  ],
+  "fishnet4": [
+   "Fishnet"
+  ],
+  "guipure": [
+   "Guipure"
+  ],
+  "edgelace": [
+   "Lace"
+  ],
+  "picot": [
+   "Picot"
+  ],
+  "floralnet": [
+   "Lace"
+  ],
+  "rosenet": [
+   "Lace"
+  ],
+  "flockdots": [
+   "Flocking (texture)"
+  ],
+  "whitework": [
+   "Whitework"
+  ],
+  "finelace": [
+   "Lace"
+  ],
+  "lace": [
+   "Lace"
+  ],
+  "goldbraid": [
+   "Passementerie"
+  ],
+  "gingham": [
+   "Gingham"
+  ],
+  "embroidery": [
+   "Embroidery"
+  ],
+  "camo": [
+   "Camouflage"
+  ],
+  "seerstripe": [
+   "Seersucker"
+  ],
+  "tartan": [
+   "Tartan"
+  ],
+  "hibiscus": [
+   "Aloha shirt"
+  ],
+  "tweedmix": [
+   "Tweed (cloth)"
+  ],
+  "houndstooth": [
+   "Houndstooth"
+  ],
+  "buffalo": [
+   "Buffalo check"
+  ],
+  "breton": [
+   "Breton shirt"
+  ],
+  "argyle": [
+   "Argyle (pattern)"
+  ],
+  "damask": [
+   "Damask"
+  ],
+  "chambray": [
+   "Chambray"
+  ]
+ },
+ "groups": {
+  "Swimsuits": [
+   "Swimsuit"
+  ],
+  "Monokinis": [
+   "Monokini"
+  ],
+  "Bikinis": [
+   "Bikini"
+  ],
+  "Bodysuits": [
+   "Bodysuit"
+  ],
+  "Rompers and unitards": [
+   "Romper suit",
+   "Unitard"
+  ],
+  "Catsuits and jumpsuits": [
+   "Catsuit",
+   "Jumpsuit"
+  ],
+  "Lingerie and corsets": [
+   "Lingerie",
+   "Corset"
+  ],
+  "Tops": [
+   "Top (clothing)"
+  ],
+  "Shirts": [
+   "Shirt"
+  ],
+  "Dresses": [
+   "Dress"
+  ],
+  "Skirts": [
+   "Skirt"
+  ],
+  "Shorts": [
+   "Shorts"
+  ],
+  "Trousers": [
+   "Trousers"
+  ],
+  "Leggings": [
+   "Leggings"
+  ],
+  "Tights and stockings": [
+   "Tights",
+   "Stocking"
+  ],
+  "Jackets": [
+   "Jacket"
+  ],
+  "Coats": [
+   "Coat"
+  ],
+  "Uniforms and workwear": [
+   "Uniform",
+   "Workwear"
+  ],
+  "Two-piece sets": []
+ }
+}

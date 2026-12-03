@@ -81,6 +81,9 @@ plugins:
 extra_javascript:
   - javascripts/analytics.js
 
+extra_css:
+  - stylesheets/garment.css
+
 markdown_extensions:
   - admonition
   - attr_list

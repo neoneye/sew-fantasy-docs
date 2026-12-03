@@ -1,3 +1,7 @@
+---
+description: "Mannequins built from people's published measurements, and what is known and what is guessed about each figure."
+---
+
 # Figures after people's measurements
 
 The Model page has a second row of figures, **After a person's measurements**, under Woman or Man. Each is built from

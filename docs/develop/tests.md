@@ -1,3 +1,7 @@
+---
+description: "Sew Fantasy's tests: how to run them, and what they check."
+---
+
 # Tests
 
 ```bash

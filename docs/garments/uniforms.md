@@ -1,3 +1,7 @@
+---
+description: "Uniforms and workwear in Sew Fantasy, after reference photos: how each one is cut, its pattern pieces and its cloth."
+---
+
 # Uniforms and workwear
 
 Every garment, with a link that opens it, is in [the list](index.md).
@@ -13,7 +17,7 @@ The catsuit in matte navy jersey with a stand collar. Its zip is on the back onl
 below the waist, and the crotch is closed with a small diamond gusset. The reference's chest wing and sleeve badge are
 left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=crewnavy)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewnavy)
 
 ### Grey crew jacket and trousers
 
@@ -21,27 +25,27 @@ The first two-piece outfit. A hip-length jacket with a stand collar, a dark coll
 hidden placket, two stitched chest panels and shoulder pads (a slider sets their thickness), over slim pull-on
 trousers (the leggings pattern with more ease, not tailored trousers).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=crewgrey)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewgrey)
 
 ### White belted uniform dress
 
 A short sheath with a front zip, wide dark shoulder straps, two name tapes and a separate belt with a buckle.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=uniformbelt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformbelt)
 
 ### White officer coat dress
 
 A flared skirt (a slider sets the flare), a buttoned placket with four dark buttons, epaulettes, one name tape and a
 red sleeve badge.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=uniformcoat)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformcoat)
 
 ### Navy patrol uniform
 
 A uniform shirt with flapped chest pockets and shoulder straps, tucked into straight trousers with belt loops; no
 badge, belt or shoes.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=patrol)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=patrol)
 
 Not made: boots, gloves, holsters and the knee guards (shoes and props are not garments here), raglan seams on the
 navy suit, and the lettering on tapes and badges.
@@ -55,25 +59,25 @@ After reference photos, with two prints: *Broad bands, across* and *Ticking stri
 The tailored jumpsuit without its belt, cut loose, with a collar and a front zip. The references close with buttons or
 snaps and some have short sleeves.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=prisonorange)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=prisonorange)
 
 ### Black-and-white striped jacket and trousers
 
 A loose buttoned jacket over loose pull-on trousers, both in broad bands across.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=convictstripe)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=convictstripe)
 
 ### Blue ticking-stripe jacket and trousers
 
 The same two pieces in blue and white stripes running lengthwise. The reference is a museum piece with a number patch
 on the chest; the patch is not made.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tickstripesuit)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tickstripesuit)
 
 ### Striped prison dress
 
 Calf length with long sleeves and nine buttons down the front, in broad bands, after a 1920s photograph.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=stripedress)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripedress)
 
 The jackets and the dress have the stand collar, not the fold-down collars of the references, and no pockets.

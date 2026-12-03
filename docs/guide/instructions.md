@@ -1,3 +1,7 @@
+---
+description: "Sewing instructions for any garment in Sew Fantasy, with its pattern pieces and every step, to print or save as HTML, Markdown or JSON."
+---
+
 # Sewing instructions
 
 ![The instructions for a dress](../images/export.jpg)

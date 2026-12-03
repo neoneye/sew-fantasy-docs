@@ -1,3 +1,7 @@
+---
+description: "What Sew Fantasy simplifies or leaves out compared with real patterns and factories: no darts, linings or cloth physics, and more."
+---
+
 # What is simplified
 
 A set-in sleeve's pattern piece ends at the armhole seam. At rest that seam lies round the root of the arm, and the arm

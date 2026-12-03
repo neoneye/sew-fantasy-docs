@@ -1,3 +1,7 @@
+---
+description: "How Sew Fantasy builds the mannequin's body from its measurements: the torso sections, shoulders, neck, legs and arms."
+---
+
 # The figure's body
 
 ## The shoulders

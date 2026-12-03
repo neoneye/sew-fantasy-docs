@@ -1,7 +1,12 @@
+---
+description: "A tour of Sew Fantasy's pages, from Home and Studio to Model, Pose, Accessories, Cloth and Finished, and what each one is for."
+---
+
 # The tour
 
 The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose**, **4 Accessories**, **5 Cloth** and
-**6 Finished**. It opens on Studio. Go through them in any order; nothing is lost on the way.
+**6 Finished**. It opens on Home, which says what Sew Fantasy is, beside the figure; **Start** goes on to Studio, and
+the house button left of the steps comes back. Go through the steps in any order; nothing is lost on the way.
 
 | Page | What it is for |
 |---|---|

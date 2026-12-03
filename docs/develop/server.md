@@ -1,3 +1,7 @@
+---
+description: "The local Flask server for Sew Fantasy, which serves the page and sends the mannequin to an image model through OpenRouter."
+---
+
 # The local server
 
 ```bash

@@ -1,3 +1,7 @@
+---
+description: "Generated pictures: send views of the dressed mannequin to an image model through OpenRouter and get a picture of somebody wearing the outfit."
+---
+
 # Generated pictures
 
 **Finished → Picture** makes a picture of somebody wearing what the mannequin wears. It sends one to five views of the

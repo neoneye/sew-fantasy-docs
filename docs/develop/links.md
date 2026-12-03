@@ -1,15 +1,19 @@
+---
+description: "The parameters of a Sew Fantasy link: the page, garment, figure, pose, hair, shoes, cloth and colour it opens with."
+---
+
 # Links
 
 Everything after the `?` in the page's address picks what it opens with. For example:
 
-<https://neoneye.github.io/sew-fantasy/?stage=6&g=bardotdress&hair=waves&backdrop=teal>
+<https://neoneye.github.io/sew-fantasy/?stage=finished&g=bardotdress&hair=waves&backdrop=teal>
 
 ## What to show
 
 | Parameter | Values |
 |---|---|
-| `stage` | 1 Studio, 2 Model, 3 Pose, 4 Accessories, 5 Cloth, 6 Finished |
-| `tab` | with `stage=5`: `categories`, `customize`; with `stage=6`: `sew`, `export`, `picture` (with the local server) |
+| `stage` | `studio`, `model`, `pose`, `accessories`, `cloth`, `finished`; without it, or with anything else, the page opens on Home |
+| `tab` | with `stage=cloth`: `categories`, `customize`; with `stage=finished`: `sew`, `export`, `picture` (with the local server) |
 | `g` | the garment's id, from [the list](../garments/index.md) |
 | `form` | `w`, `m` (medium woman, man), `wl`, `ml` (large), `monroe`, `currin`, `campbell`, `arnold`, `dabe`, `wadlow` |
 | `shoe` | from [the list of shoes](../guide/shoes.md) |

@@ -1,3 +1,7 @@
+---
+description: "The Cloth page: draw a garment at random in the Lab, browse them all by category, and change cloth, print and fit on the cutting table."
+---
+
 # Cloth
 
 Three subtabs: **Lab** draws a garment at random, **Categories** lists them all, and **Customize** is the cutting table.

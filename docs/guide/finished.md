@@ -1,3 +1,7 @@
+---
+description: "The Finished page: the garment on the full figure or a dress form, sewn step by step on factory machines, and saved as an image."
+---
+
 # Finished
 
 The garment on the mannequin. **Full figure** shows it with head, arms and legs; **Dress form on a stand** on a tailor's dress

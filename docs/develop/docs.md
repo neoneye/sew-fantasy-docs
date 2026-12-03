@@ -1,3 +1,7 @@
+---
+description: "How this documentation is built with Zensical, published below the page, and how its garment and cloth lists are kept up to date."
+---
+
 # This documentation
 
 It lives in its own repository, [neoneye/sew-fantasy-docs](https://github.com/neoneye/sew-fantasy-docs), and is published

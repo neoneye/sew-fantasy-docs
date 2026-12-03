@@ -1,3 +1,7 @@
+---
+description: "The Accessories page: ready-made hats, face covers, glasses and shoes that stay on the mannequin while you try garments."
+---
+
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)

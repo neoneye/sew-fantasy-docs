@@ -1,3 +1,7 @@
+---
+description: "How Sew Fantasy makes pattern pieces: each is a region of a surface round the body, worn in 3D and unrolled flat for cutting."
+---
+
 # How the pieces are made
 
 Nothing is drawn by hand. Each garment is a set of surfaces round the body (the body plus ease, or a hanging or flared

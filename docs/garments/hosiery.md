@@ -1,3 +1,7 @@
+---
+description: "Fishnet tights, lace stockings and other hosiery in Sew Fantasy: how each is cut from net or knit and worn skin-tight."
+---
+
 # Tights and stockings
 
 Every garment, with a link that opens it, is in [the list](index.md).
@@ -12,8 +16,8 @@ sheer tights are knitted as seamless tubes; net and lace are made flat and seame
 with the seam down the inside of the leg (often it is at the back). The lace top's scalloped edge and its silicone
 grip are only described in the step's note.
 
-Open: [Fishnet tights](https://neoneye.github.io/sew-fantasy/?stage=6&g=fishnets) · [Lace
-stockings](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacestockings)
+Open: [Fishnet tights](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fishnets) · [Lace
+stockings](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacestockings)
 
 ## Colours and cloths the list had few of
 
@@ -24,4 +28,4 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 
 Opaque tights in a fine stretch knit with a metallic yarn running through it, so they glitter in tiny points.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=lurextights)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lurextights)

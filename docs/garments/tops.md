@@ -1,3 +1,7 @@
+---
+description: "Tops and shirts in Sew Fantasy: how each one is cut, its pattern pieces and what it is made of."
+---
+
 # Tops and shirts
 
 Every garment, with a link that opens it, is in [the list](index.md).
@@ -10,20 +14,20 @@ Three tops open down the centre front and share one block of two fronts and a ba
 
 Black vinyl. A strapless band with an exposed zip and a hem that dips to a point. Elastic in both edges holds it up.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tubetop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tubetop)
 
 ### Leather zip vest
 
 Faux leather. Sleeveless, with shoulder seams, a stand collar and a zip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=vesttop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vesttop)
 
 ### Red snap shirt
 
 Vinyl. The same body cut to the hip, with a fold-over collar and six snap fasteners. The line has no snap press, so
 the snaps are shown at the button station.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=snapshirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snapshirt)
 
 ## Crop tops and T-shirts
 
@@ -32,7 +36,7 @@ the snaps are shown at the button station.
 The **glossy crop top** is separate: a scoop-necked front, a racer back that narrows to a tongue between the shoulder
 blades, wide straps over the shoulders to the top of the tongue, and an elastic band round the hem.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=croptop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=croptop)
 
 ### Grey cap-sleeve T-shirt
 
@@ -43,14 +47,14 @@ is drawn in round the root of the arm. The piece ids are `capL` and `capR`, not 
 stays as it is with bare arms. Print *fine heather*. On the large woman, with the arms forward, a small opening is
 left at the front of the armhole.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=greytee)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=greytee)
 
 ### White wrap-front tee
 
 Short sleeves, a yoke that comes over the shoulder to the front, and a wide, deep neckline whose right side crosses
 over the left under the bust. The photo ends there; the length is a guess (slider).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=wraptee)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wraptee)
 
 ### Green exposed-seam crop tee
 
@@ -60,14 +64,14 @@ down the centre and one curving from each shoulder to the hem, front and back. F
 panels along those seams, so all eight can take their own cloth. The rippled lettuce edges are drawn plain. The cloth
 is plain jersey; the rib texture is not drawn.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=seamtee)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=seamtee)
 
 ### Holographic mock-neck crop top
 
 The sleeveless vest made to pull on: a one-piece front, a closed mock neck and no zip, sewn on the overlock and
 coverstitch, in silver holographic lycra;
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=holotop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holotop)
 
 ### Iridescent mesh T-shirt with bandeau
 
@@ -75,7 +79,7 @@ A loose, hip-length tee in a new sheer cloth whose colour slides from violet to 
 flat black rib round the neck. A black bandeau is worn under it (the photo shows a triangle top; the page has no
 triangle top that goes under another garment);
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=meshtee)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshtee)
 
 ### Teal mesh top with bandeau
 
@@ -85,7 +89,7 @@ worn under the top show through it. The bandeau is a separate tube, not sewn to 
 edge at hem and cuffs (drawn plain), and the neck chain. Where the sleeve heads overlap the body of the top, the
 double layer of sheer cloth shows as a darker patch at each shoulder.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=meshtop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=meshtop)
 
 ## Halter tops and bralette
 
@@ -95,28 +99,28 @@ Two cups that meet in the middle of a fitted band, with a puckered, elasticated 
 and the back. The seam under the cups dips under each breast. The cloth is a new one, a knit with wavy ridges and thin
 cables (*cable*).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cablehalter)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cablehalter)
 
 ### White gathered halter top
 
 The same cut in a smooth glossy knit, with a V right down to the band and the cups gathered at top and bottom. On
 both, a slider takes the neckline from a V to a scoop. The photos show only the front; the backs are a guess.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=gatherhalter)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gatherhalter)
 
 ### White crossed halter top
 
 Each half crosses over the chest to the other side of the neck and carries on as a band behind it. A keyhole stays
 open below the crossing, and the band under it is ruched at the sides.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=crosstop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crosstop)
 
 ### White halter top, wide bands
 
 A wide band round the neck opening, mitred in the middle, and one along each armhole, which end together in the strap
 behind the neck. The back is a guess.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bandhalter)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bandhalter)
 
 Two more use the **halter top** builder (a front narrowing from the side seams up to the base of the neck, a band or
 tie round the back, ties knotted at the nape):
@@ -127,20 +131,20 @@ White, with one strip of open mesh down the centre front; a slider sets the stri
 to a racer back; here they tie at the nape. (The *ladder* print of lines of small slots that it first used is still in
 the print list.)
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=ladderhalter)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ladderhalter)
 
 ### Brown gathered halter top
 
 Gathered into the neck, with only a thin tie round the back.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=brownhalter)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=brownhalter)
 
 ### Pink bralette, lace back
 
 A plain front, cut in at the armholes; the back is two panels of flower lace (a print, *guipure*) with a tall opening
 between them, a button at the nape and a hook-and-eye band.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=lacebralette)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacebralette)
 
 The neck ties lie on the surface between shoulder and neck and turn with it. Where gathers end in a seam the folds are
 drawn only on the panel, not on the tie that takes them up. The fronts of the wide-band halter and the bralette are
@@ -152,14 +156,14 @@ drafted in two halves; that seam is not in the photos and is not drawn.
 
 The shirt in the cloth metallic satin (lamé), with the leopard print on a gold ground;
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=goldleopard)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=goldleopard)
 
 ### Mint satin shirt, painted flowers
 
 Glossy satin, printed to shape front and back, with sheer sleeves and a dense flower print on collar and cuffs. The
 flowers are drawn in code, after the photos' lilies, roses and carnations.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=satinshirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=satinshirt)
 
 ### Mink cropped cardigan
 
@@ -167,7 +171,7 @@ The T-shirt's neckline and armholes in fine rib, with the close sleeve carried o
 `capSleeve`), a button band, a ribbed neck band and a deep ribbed welt in three pieces. It is drawn buttoned to the
 neck.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cardigan)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cardigan)
 
 ## Corset
 
@@ -176,7 +180,7 @@ neck.
 Ten boned panels, a zip in front and lacing down an open back, in *crinkled holographic foil*. Two wired wings stand
 out from each hip and two rise from each shoulder. The hip wings do not know about the arms.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=wingcorset)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wingcorset)
 
 ## Camel hoodie, half zip
 
@@ -185,7 +189,7 @@ back. A short black zip with an orange cord on its slider is drawn open; two bla
 pocket lies on the front and a zipped pocket on the left sleeve, which is too long and lies in folds over its ribbed
 cuff.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hoodie)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hoodie)
 
 ## Knits
 
@@ -194,7 +198,7 @@ cuff.
 The **fine cardigan** is a smooth, thin knit that hangs straight to the hip, with a round neck, eight dark buttons, a
 rib at the hem and deep ribbed cuffs. It is drawn buttoned.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bluecardigan)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluecardigan)
 
 ### Grey mohair sweater
 
@@ -202,7 +206,7 @@ The **mohair sweater** is wide and fuzzy, with a round neck, dropped shoulders, 
 of hairs is drawn as very short fur. Simplified: the part of the body that lies on the upper arm is a piece of its own
 on the flat pattern; its seam at the armhole is not drawn.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=mohairsweater)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mohairsweater)
 
 ### Olive V-neck sweater
 
@@ -211,21 +215,21 @@ narrow rib, set-in sleeves that blouse a little over deep rib cuffs, and a deep 
 straight strip whose two ends meet in a mitre at the point of the V. The depth of the V, the widths of the ribs and the
 fullness above the cuffs can be set.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=vnecksweater)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vnecksweater)
 
 ### Cream tee, brown raglan sleeves
 
 The **raglan tee** is close, with long brown sleeves that run up to the neck, a brown neck band, and a hem that is
 higher at the sides. Simplified: each sleeve is drawn as three parts whose seams do not show.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=raglantee)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raglantee)
 
 ### Black pointelle cardigan
 
 The **pointelle cardigan** is an open knit with columns of holes: a short, fitted cardigan with a deep V, seven small
 buttons, narrow frilled edges and long sleeves. The skin shows through the holes.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pointelletop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pointelletop)
 
 ## Old linen
 
@@ -235,7 +239,7 @@ The **camisole** is fine white cotton with a deep round yoke of lace, a ribbon r
 lace edges at the neck and the armholes. Five small buttons, groups of tucks below the yoke and above the waist, and a
 peplum that is longer behind.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=camisole)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camisole)
 
 ### White voile chemisette
 
@@ -243,7 +247,7 @@ The **chemisette** is a false front and back in see-through voile, worn under a 
 embroidered, scalloped collar, embroidered fronts with nine buttons, and a tape in its hem that goes round under the
 arms and is tied in front. The embroidery is white on white.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=chemisette)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chemisette)
 
 ## Halter corset with spikes
 
@@ -253,7 +257,7 @@ laced with satin ribbon that ends in long loops. Screw-on metal spikes stand alo
 the sides of the cups; one slider sets their length, and a choice halves their number. The choker and the brief in the
 photos are not part of it.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=spikecorset)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=spikecorset)
 
 ## Salmon-pink tie-dye henley
 
@@ -264,7 +268,7 @@ runs down the front, the top ones worn undone so that the neck opens into a V, a
 points lies flat round it. Sliders set its length, the
 depth of the placket, how many buttons are left open, the sleeves and the ease.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tiedyehenley)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tiedyehenley)
 
 ## Famous outfits in cloths of their own
 
@@ -276,7 +280,7 @@ it.
 The shirt cut loose with short sleeves, in rayon challis printed with large hibiscus flowers and palm leaves on deep
 blue. The print repeats over two tiles, so the same flower does not come round too often.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=alohashirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=alohashirt)
 
 ## Colours and cloths the list had few of
 
@@ -288,32 +292,32 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 The shirt made four more ways: in chambray (a blue warp and a white weft, so it is a soft faded blue), in pale pink
 oxford, in green and black buffalo-check flannel cut a little looser, and in mint silk organza, sheer and crisp.
 
-Open: [Chambray](https://neoneye.github.io/sew-fantasy/?stage=6&g=chambrayshirt) ·
-[Oxford](https://neoneye.github.io/sew-fantasy/?stage=6&g=oxfordshirt) ·
-[Flannel](https://neoneye.github.io/sew-fantasy/?stage=6&g=flannelshirt) ·
-[Organza](https://neoneye.github.io/sew-fantasy/?stage=6&g=organzablouse)
+Open: [Chambray](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chambrayshirt) ·
+[Oxford](https://neoneye.github.io/sew-fantasy/?stage=finished&g=oxfordshirt) ·
+[Flannel](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flannelshirt) ·
+[Organza](https://neoneye.github.io/sew-fantasy/?stage=finished&g=organzablouse)
 
 ### Navy and white Breton top
 
 A long-sleeved jersey top with a wide boat neck, in navy stripes across white, cut as the pleated dress is but at the
 hip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=bretontop)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bretontop)
 
 ### Purple argyle sweater
 
 The V-neck sweater knitted in purple and green argyle diamonds crossed by thin cream lines; its ribs are plain purple.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=argylesweater)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=argylesweater)
 
 ### Forest-green fleece half-zip
 
 The half-zip hoodie in polar fleece: a soft brushed pile that needs no hems and is never pressed.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=fleecehoodie)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fleecehoodie)
 
 ### Lilac angora cardigan
 
 The cropped cardigan in an angora knit, with a short soft haze standing out of it.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=angoracardigan)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=angoracardigan)

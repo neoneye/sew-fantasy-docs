@@ -1,6 +1,6 @@
 # Read by Zensical, and by MkDocs with Material, which it succeeds.
 site_name: Sew Fantasy
-site_description: A mannequin, 176 garments and a lot of sliders.
+site_description: How to use Sew Fantasy, a 3D mannequin in your browser with over 250 garments, each a real pattern that is cut and sewn step by step.
 site_url: https://neoneye.github.io/sew-fantasy/documentation/
 repo_url: https://github.com/neoneye/sew-fantasy
 repo_name: neoneye/sew-fantasy
@@ -47,6 +47,9 @@ nav:
 
 theme:
   name: material
+  custom_dir: overrides   # adds the iPhone icon and the link-preview tags to every page
+  favicon: images/favicon.svg
+  logo: images/favicon.svg
   font: false   # the reader's own fonts; nothing is fetched from Google
   palette:
     - media: "(prefers-color-scheme: dark)"

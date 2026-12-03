@@ -1,3 +1,7 @@
+---
+description: "The 108 cloths and 82 prints in Sew Fantasy, with the weight, stretch and character of each cloth."
+---
+
 # Cloths and prints
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->

@@ -1,3 +1,7 @@
+---
+description: "The Model page: set the mannequin's height, chest, waist, hip, shoulders, legs and arms, and give it a head, hair, bust and a skin finish."
+---
+
 # Model
 
 ![The Model page: the mannequin with measuring tapes and its sliders](../images/model.jpg)

@@ -1,3 +1,7 @@
+---
+description: "The Pose page: preset poses and sliders for the mannequin's arms, elbows, feet and head. The cut pieces never change with the pose."
+---
+
 # Pose
 
 ![The Pose page](../images/pose.jpg)

@@ -1,3 +1,7 @@
+---
+description: "The sewing machines in Sew Fantasy: which machine sews each step of a garment, and how each one forms its stitch."
+---
+
 # Machines
 
 Each step of a garment goes to the machine a factory would use. **Finished → Sew** shows it forming its stitch, thread by thread.

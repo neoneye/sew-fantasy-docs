@@ -1,3 +1,7 @@
+---
+description: "Working on Sew Fantasy's code: the page is kept as part files joined by Jekyll; how to see and test a change."
+---
+
 # Working on the page
 
 The code is in [neoneye/sew-fantasy](https://github.com/neoneye/sew-fantasy); this documentation is in
@@ -96,3 +100,13 @@ top of `index.html`, the documentation from `docs/javascripts/analytics.js`. Bot
 `neoneye.github.io` and the browser is not driven by a test or a script, so it stays off on localhost, with the local
 server, in a page opened from disk, and in a copy published under another account. A custom domain would have to be
 added to both checks.
+
+## Search engines and link previews
+
+Without `stage=` in the address the page opens on Home, whose text is part of `parts/body.html`, so search engines and
+link previews read it without running the page. The head of `index.html` has the description, the canonical address
+and the tags for a link preview (`og:` and `twitter:`). Beside it are `favicon.svg` (a dress form), `apple-touch-icon.png`
+(the same at 180 px on a square background, made with `rsvg-convert`) and `og-image.jpg`, the picture in a link
+preview: Home at 1200 × 630, rendered in headless Chrome from
+`?still&g=bardotdress&hair=waves&backdrop=teal`. The documentation uses the same icons (`docs/images/`) and picture;
+`overrides/main.html` adds the preview tags to its pages, and each page's `description:` comes from its front matter.

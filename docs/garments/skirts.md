@@ -1,3 +1,7 @@
+---
+description: "Skirts in Sew Fantasy: how each one is cut, from a fitted yoke band to the flare below it, and what it is made of."
+---
+
 # Skirts
 
 Every garment, with a link that opens it, is in [the list](index.md).
@@ -9,22 +13,22 @@ The flare is extra cloth, which cannot hang flat, so each skirt deals with it di
 
 The hem falls into soft waves. Both yokes dip to a V at the centre front.
 
-Open: [Iridescent flared skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=pinkskirt) · [Silver flared
-skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=silverskirt)
+Open: [Iridescent flared skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkskirt) · [Silver flared
+skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverskirt)
 
 ### Pleated leather skirt and tennis skirt
 
 The skirt is pressed into knife pleats that open towards the hem (30 wide pleats in faux leather, 56 narrow ones in
 white tricot).
 
-Open: [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=leatherskirt) · [Tennis
-skirt](https://neoneye.github.io/sew-fantasy/?stage=6&g=tennisskirt)
+Open: [Pleated leather skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leatherskirt) · [Tennis
+skirt](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tennisskirt)
 
 ### Tiered polka-dot skirt
 
 Two gathered ruffles, the upper overlapping the lower, under a shirred waistband.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=dotskirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=dotskirt)
 
 ### Gold mesh skirt
 
@@ -32,7 +36,7 @@ No yoke. A straight panel of metal mesh hangs low from a chain that rests on the
 two top corners of the front, and a short chain drops from its middle to the centre of the back. The top edge is
 highest at those three points and sags between them, deepest over each hip.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=chainskirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chainskirt)
 
 The pleats and gathers are drawn as folds in the surface. The flat pattern is unrolled from that surface, so it shows
 roughly how much wider the skirt piece is than the yoke, but not the true depth of a pressed pleat (a real
@@ -45,13 +49,13 @@ with two more rows that hold it out. Every tier and frill is a straight strip, g
 Sliders for the length, and for how far the skirt stands out. It does not know about the arms: hung straight down,
 they go through it.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=tutu)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tutu)
 
 ### Clear holographic circle skirt
 
 The flared skirt on a narrow waistband, in a cloth: a see-through film with a holographic sheen;
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=holoskirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holoskirt)
 
 ### Cream corduroy skirt, lace hem
 
@@ -60,7 +64,7 @@ are stitched shut for seven centimetres and then open towards the hem. Each half
 run down every panel. A gathered frill of fine lace, scalloped along its edge, shows below the hem. A hidden zip closes
 the left side.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordskirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cordskirt)
 
 ## Famous outfits in cloths of their own
 
@@ -72,7 +76,7 @@ it.
 The skirt with forty knife pleats on a six-centimetre band, in a twill tartan: the stripes of the warp and the weft
 cross, and where they meet the colours mix in the diagonal steps of the twill.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=kilt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=kilt)
 
 ## Colours and cloths the list had few of
 
@@ -84,4 +88,4 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 A full skirt to the knee on a narrow yoke, in silk taffeta woven with a purple warp and a green weft, so it is purple
 face on and turns green where it falls away.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=taffetaskirt)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=taffetaskirt)

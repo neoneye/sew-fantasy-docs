@@ -1,3 +1,7 @@
+---
+description: "Shorts, leggings and trousers in Sew Fantasy: the trouser block they share, how each one is cut and what it is made of."
+---
+
 # Shorts, leggings and trousers
 
 Every garment, with a link that opens it, is in [the list](index.md).
@@ -28,28 +32,28 @@ buttock. The looser jeans and chino shorts span across instead.
 
 The **faux-leather shorts** are the knit shorts in a polyurethane-coated stretch cloth.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=leathershorts)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leathershorts)
 
 ### Glossy blue shorts
 
 The **glossy blue shorts** are the knit hot shorts in *shiny spandex*: a soft shine in the cloth's own colour, which turns
 deeper where the cloth turns away, and fine creases across the body.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=blueshorts)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blueshorts)
 
 ### Blue stretch-denim micro shorts with a heart
 
 Low-rise jean shorts with two tack buttons, leg hems bound in light blue rib, and an iron-on rhinestone heart on the
 right back pocket. The brand lettering and the silver tab on the photo's waistband are left out.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=denimhearts)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=denimhearts)
 
 ### Holographic drawstring shorts
 
 Loose shorts in the same lycra, with an elastic waistband, a drawstring and a hem that rises at the side. The notch in
 the photo's side hem is not cut.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=holoshorts)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holoshorts)
 
 ## Leggings and flared pants
 
@@ -74,20 +78,20 @@ High-waisted, with a wide plain waistband, in *snake-pressed foil jersey* (a rel
 and belts of large rounded ones under a glossy film) and the print *dark python, gold edges*: brown patches on black,
 with thin bronze lines, triangles and eyes drawn by hand after the photo.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=snakeleggings)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=snakeleggings)
 
 ### Speckled silver leggings
 
 A dark jersey with a silver foil broken into specks (*crackfoil*), a narrow elastic casing at the top and folds
 round the ankles.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=silverleggings)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverleggings)
 
 ### Holographic leggings
 
 The **holographic leggings** are the high-waisted leggings in holographic vinyl.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hololeggings)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hololeggings)
 
 ## Trousers
 
@@ -99,41 +103,41 @@ Olive poplin, very wide from the crotch down and drawn in again at the hem, with
 on the outside of each thigh. Simplified: the back pocket and the fly are left out, and the hem's elastic is not a
 separate piece.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cargopants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cargopants)
 
 ### Grey wide-leg sweatpants
 
 Grey mélange jersey, opening out from the crotch to a wide straight leg that reaches the floor.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=widesweats)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=widesweats)
 
 ### Black wet-look harem trousers
 
 The balloon trousers without their pockets and drawstring, in black vinyl, with an elastic waistband on the natural
 waist and the legs drawn in at the ankle;
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=harempants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=harempants)
 
 ### Black leather rider trousers
 
 The jeans in smooth leather, slim, each leg in three lengths with slanting seams across the thigh and below the knee,
 and an ankle zip in each side seam. The zips are drawn closed.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=riderpants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riderpants)
 
 ### Orange-brown corduroy trousers
 
 The **corduroy trousers** are straight, with a fly, belt loops, slanting front pockets and two pointed patch pockets
 behind. Corduroy is a velvet cut in ribs: it is darker face on and paler along its edges.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=cordpants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cordpants)
 
 ### Brown quilted winter trousers
 
 The **quilted trousers** are cut wide in nylon quilted in diamonds over wadding, on a gathered elastic waist, and drawn
 in above the ankle by an elastic in the hem. A long patch pocket lies on the front of each thigh.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=quiltpants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=quiltpants)
 
 ### Olive and black hiking trousers
 
@@ -141,21 +145,21 @@ The **hiking trousers** are in two cloths: olive at the hips, on the inside of t
 dark one (black or brown) for the seat, the legs and the big thigh pockets. The pockets close with a slanting zip, and a
 longer one behind them opens a vent. Belt loops, a fly, and brass snaps at the back of the hem.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=hikepants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hikepants)
 
 ### Burgundy wide ponte trousers
 
 The **ponte trousers** are wide and straight in a firm jersey, with a narrow elastic waist and no fly. A raised tuck is
 stitched down the front of each leg.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=pontepants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pontepants)
 
 ### Black boxers
 
 The **boxers** are short, close legs under a wide elastic waistband, with a second, shaped panel sewn over the front
 with flat seams; a slider gives it more or less room.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=boxers)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=boxers)
 
 ## Black leather trousers, piped seams
 
@@ -163,7 +167,7 @@ Cut like jeans in smooth black leather, without back pockets: a piped seam down 
 and a seam across the front of the knee. They come with the short black leather jacket as a costume, which is also one
 garment; see [Jackets](jackets.md#black-leather-costume).
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=costumepants)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=costumepants)
 
 ## Colours and cloths the list had few of
 
@@ -175,10 +179,10 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 The leggings in a stretch velvet whose pile was crushed every which way, so it lies in patches that catch the light
 differently.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=velvetleggings)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=velvetleggings)
 
 ### Camouflage cargo trousers
 
 The balloon cargo trousers in cotton twill printed with green, brown and black camouflage.
 
-[Open it](https://neoneye.github.io/sew-fantasy/?stage=6&g=camocargo)
+[Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camocargo)

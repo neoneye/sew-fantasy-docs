@@ -2,20 +2,20 @@
  "id": "cordjumpsuit",
  "figure": "Woman M",
  "glance": {
-  "pieces": 18,
-  "steps": 16,
+  "pieces": 20,
+  "steps": 17,
   "machines": 5,
   "cloths": 2,
   "buy": "380 cm off the roll in 2 cloths",
-  "seam": 1791.7715028014286,
-  "thread": 213.80189623233696,
-  "sewMin": 99.21814234674947,
-  "cutMin": 112,
+  "seam": 1722.3425012121047,
+  "thread": 211.72609178157396,
+  "sewMin": 100.84485083999499,
+  "cutMin": 118,
   "level": "Advanced",
-  "weight": 775
+  "weight": 743
  },
  "notions": [
-  "Front zip: one zip about 52 cm long",
+  "Front zip: one zip about 37 cm long",
   "1 × belt buckle, to take a belt 3.5 cm wide",
   "2 × metal button or ornament, 1.2 cm across",
   "Iron-on interfacing for collar, belt, plaid, turned-back cuff, left, turned-back cuff, right: about 1100 cm²",
@@ -80,6 +80,10 @@
   {
    "name": "Waist seam",
    "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Face the V and turn back the revers",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
   },
   {
    "name": "Attach the collar",
@@ -148,6 +152,14 @@
    "cloth": 0
   },
   {
+   "name": "Rever, left",
+   "cloth": 0
+  },
+  {
+   "name": "Rever, right",
+   "cloth": 0
+  },
+  {
    "name": "Belt, plaid",
    "cloth": 1
   },
@@ -199,7 +211,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23610,
+   "area": 22594,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -211,6 +223,8 @@
     "sleeveL",
     "sleeveR",
     "collar",
+    "reverL",
+    "reverR",
     "pocketL",
     "pocketFlapL",
     "pocketR",
@@ -257,6 +271,8 @@
     "sleeveL",
     "sleeveR",
     "collar",
+    "reverL",
+    "reverR",
     "pocketL",
     "pocketFlapL",
     "pocketR",
@@ -278,5 +294,5 @@
    "slug": "flannel-plaid70-c4b58d"
   }
  ],
- "fp": "8c7142e7"
+ "fp": "ef5c4472"
 }

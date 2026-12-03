@@ -1,5 +1,5 @@
 ---
-description: "Rust corduroy jumpsuit, plaid cuffs and belt: brown corduroy and beige flannel (seventies plaid). 18 pattern pieces, about USD 63 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Rust corduroy jumpsuit, plaid cuffs and belt: brown corduroy and beige flannel (seventies plaid). 20 pattern pieces, about USD 63 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/cordjumpsuit.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/cordjumpsuit.jpg
 
 ![Rust corduroy jumpsuit, plaid cuffs and belt, worn on the Sew Fantasy mannequin](../media/garments/cordjumpsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits in Sew Fantasy, made of brown corduroy and beige flannel (seventies plaid). It is cut as 18 pattern pieces and sewn in 16 steps on 5 kinds of machine; the sewing is for the advanced level.
+One of the catsuits and jumpsuits in Sew Fantasy, made of brown corduroy and beige flannel (seventies plaid). It is cut as 20 pattern pieces and sewn in 17 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cordjumpsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=cordjumpsuit){ .md-button }
 
@@ -63,7 +63,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 ## How it is made
 
-**The pieces:** Front leg, Back leg, Bodice front, Bodice back, Sleeve, Collar, Belt, plaid, Chest pocket, Pocket flap, Turned-back cuff, Piped welt.
+**The pieces:** Front leg, Back leg, Bodice front, Bodice back, Sleeve, Collar, Rever, Belt, plaid, Chest pocket, Pocket flap, Turned-back cuff, Piped welt.
 
 **The steps:**
 
@@ -76,17 +76,18 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 7. Coverstitch the leg hems (coverstitch)
 8. Make the piped welt pockets (single-needle lockstitch)
 9. Waist seam (five-thread safety stitch)
-10. Attach the collar (single-needle lockstitch)
-11. Sew on the chest pockets (single-needle lockstitch)
-12. Sew on the pocket flaps (single-needle lockstitch)
-13. Press on the pocket snaps (button press)
-14. Set in the front zip (single-needle lockstitch)
-15. Make the cuffs and turn them back (single-needle lockstitch)
-16. Make and thread the belt (single-needle lockstitch)
+10. Face the V and turn back the revers (single-needle lockstitch)
+11. Attach the collar (single-needle lockstitch)
+12. Sew on the chest pockets (single-needle lockstitch)
+13. Sew on the pocket flaps (single-needle lockstitch)
+14. Press on the pocket snaps (button press)
+15. Set in the front zip (single-needle lockstitch)
+16. Make the cuffs and turn them back (single-needle lockstitch)
+17. Make and thread the belt (single-needle lockstitch)
 
 **Also needed:**
 
-- Front zip: one zip about 52 cm long
+- Front zip: one zip about 37 cm long
 - 1 × belt buckle, to take a belt 3.5 cm wide
 - 2 × metal button or ornament, 1.2 cm across
 - Iron-on interfacing for collar, belt, plaid, turned-back cuff, left, turned-back cuff, right: about 1100 cm²

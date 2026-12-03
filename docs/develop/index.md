@@ -110,3 +110,6 @@ and the tags for a link preview (`og:` and `twitter:`). Beside it are `favicon.s
 preview: Home at 1200 × 630, rendered in headless Chrome from
 `?still&g=bardotdress&hair=waves&backdrop=teal`. The documentation uses the same icons (`docs/images/`) and picture;
 `overrides/main.html` adds the preview tags to its pages, and each page's `description:` comes from its front matter.
+
+`sitemap.xml` beside `index.html` is the sitemap submitted to Google Search Console. It lists two others:
+`sitemap-page.xml`, with the page's one address, and the documentation's own, which its build writes.

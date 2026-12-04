@@ -1,12 +1,12 @@
 ---
-description: "The 108 cloths and 83 prints in Sew Fantasy, with the weight, stretch and character of each cloth."
+description: "The 110 cloths and 83 prints in Sew Fantasy, with the weight, stretch and character of each cloth."
 ---
 
 # Cloths and prints
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-The 108 cloths and 83 prints that **Cloth → Customize** offers. The weight is that of a square metre. A cloth changes how a garment looks, the needles and the care in its instructions, and how much a seam may ease; it does not change how the garment is cut.
+The 110 cloths and 83 prints that **Cloth → Customize** offers. The weight is that of a square metre. A cloth changes how a garment looks, the needles and the care in its instructions, and how much a seam may ease; it does not change how the garment is cut.
 
 ## Knits
 
@@ -95,6 +95,7 @@ The 108 cloths and 83 prints that **Cloth → Customize** offers. The weight is 
 | Two-colour foil taffeta | 110 g | 0 % | A thin taffeta with a metallic film whose colour depends on the angle: turned towards the eye it is one colour, and at a slant another (here violet). The film is built like the wing of a beetle, from layers thin enough to interfere with light. | `duofoil` |
 | Glossy satin | 120 g | 8 % | A close satin of fine, bright filament with a little elastane: its long floats all lie one way and throw back light like a still pool, in broad soft streaks. | `silksatin` |
 | Corduroy | 320 g | 3 % | A cotton velvet whose pile is cut in rows along the cloth, the wales, with the bare ground showing between them. The pile leans one way, so every piece is cut with its top towards the same end of the cloth. | `corduroy` |
+| Channel-quilted nylon | 230 g | 0 % | A shiny nylon taffeta, a sheet of polyester wadding and a nylon lining, stitched through together in straight channels about 8 cm apart. The stitching pulls the layers in, so each channel stands up as a soft ridge. | `channelquilt` |
 | Diamond-quilted nylon | 210 g | 0 % | A fine, slightly shiny nylon over a sheet of polyester wadding and a brushed fleece lining, stitched through in diamonds. The three layers are quilted before the pieces are cut. | `diamondquilt` |
 | Wool gabardine | 270 g | 4 % | A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays. | `gabardine` |
 | Wool coating | 480 g | 2 % | A heavy woollen twill, fulled and brushed until the weave is closed, as in coats. It does not fray, can be steamed into shape, and is pressed with a cloth over it, or it turns shiny. | `melton` |
@@ -113,6 +114,7 @@ The 108 cloths and 83 prints that **Cloth → Customize** offers. The weight is 
 | Silk velvet | 300 g | 0 % | A woven velvet with a short silk pile. Like all velvet it is dark face on and bright where it turns away, and it is cut with the pile running up, so it looks rich and deep. It cannot be pressed flat: it is steamed from the back over a bed of needles. | `silkvelvet` |
 | Waxed cotton | 320 g | 0 % | A close cotton twill soaked in paraffin wax, so it keeps out rain and wind. It is stiff and a little greasy, darker and shinier where it is creased, and is rewaxed every year or two. | `waxcotton` |
 | Terry towelling | 380 g | 4 % | A cotton woven with an extra warp that is left in little uncut loops on the face, so it drinks up water. The loops snag, and a cut edge sheds them, so every edge is overlocked at once. | `terry` |
+| Nylon taffeta | 65 g | 0 % | A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle. | `nylontaffeta` |
 | Ripstop nylon | 70 g | 0 % | A thin, close nylon with a thicker thread woven in every few millimetres both ways, so that a tear stops at the next one. It is coated to keep the rain out, and its seams are taped inside. | `ripstop` |
 | Cotton duck canvas | 400 g | 0 % | A heavy, close plain weave of thick cotton yarns, as in workwear and sails. It wears in pale at the edges and folds, and is sewn with a jeans needle and heavy thread. | `canvas` |
 | Chambray | 140 g | 0 % | A light plain weave with a coloured warp and a white weft, so the two show together as a soft, faded blue, like denim without its twill. | `chambray` |

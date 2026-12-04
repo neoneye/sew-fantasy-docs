@@ -1,0 +1,363 @@
+{
+ "id": "plumwindbreaker",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 25,
+  "steps": 13,
+  "machines": 4,
+  "cloths": 4,
+  "buy": "190 cm off the roll in 3 cloths, 1 small remnant",
+  "seam": 1076.429643352977,
+  "thread": 75.07832118834395,
+  "sewMin": 70.76565162966938,
+  "cutMin": 140,
+  "level": "Advanced",
+  "weight": 133
+ },
+ "notions": [
+  "Front zip: one zip about 60 cm long",
+  "Pocket zip, left: one zip about 13 cm long",
+  "Pocket zip, right: one zip about 13 cm long",
+  "2 × metal ring, 0.8 cm across",
+  "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
+  "Sewing thread: about 80 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 4000 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the yoke to the fronts and the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the zipped pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bar-tack the ends of the pockets",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the silver head to each sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the sleeves over the shoulder",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the raglan seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Make the hood",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the hood",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the front zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the eyelets and thread the cord",
+   "machine": "Button press"
+  },
+  {
+   "name": "Attach the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, back left",
+   "cloth": 1
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, back right",
+   "cloth": 1
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke, back",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke over the sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed cuff, left",
+   "cloth": 2
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke over the sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed cuff, right",
+   "cloth": 2
+  },
+  {
+   "name": "Rib waistband, front left",
+   "cloth": 2
+  },
+  {
+   "name": "Rib waistband, front right",
+   "cloth": 2
+  },
+  {
+   "name": "Rib waistband, back",
+   "cloth": 2
+  },
+  {
+   "name": "Hood, left",
+   "cloth": 0
+  },
+  {
+   "name": "Hood, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cord of the hood",
+   "cloth": 3
+  },
+  {
+   "name": "Cord of the hood",
+   "cloth": 3
+  },
+  {
+   "name": "Pocket welt, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Nylon taffeta, solid colour",
+   "cid": "nylontaffeta",
+   "colour": "#3b2433",
+   "kind": "woven",
+   "weight": 65,
+   "stretch": 0,
+   "note": "A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8108,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "capL",
+    "capR",
+    "cowlL",
+    "cowlR",
+    "pocketWL",
+    "pocketWR"
+   ]
+  },
+  {
+   "text": "Nylon taffeta, solid colour",
+   "cid": "nylontaffeta",
+   "colour": "#a8a9a8",
+   "kind": "woven",
+   "weight": 65,
+   "stretch": 0,
+   "note": "A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3030,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "yokeFL",
+    "frontRL",
+    "backRL",
+    "yokeFR",
+    "frontRR",
+    "backRR",
+    "yokeB",
+    "yokeSL",
+    "yokeSR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#3b2433",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1428,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "bandFL",
+    "bandFR",
+    "bandB"
+   ]
+  },
+  {
+   "text": "Nylon taffeta, solid colour",
+   "cid": "nylontaffeta",
+   "colour": "#2a1822",
+   "kind": "woven",
+   "weight": 65,
+   "stretch": 0,
+   "note": "A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 159,
+   "buyText": "A remnant at least 7.4 cm × 27 cm",
+   "ids": [
+    "cordL",
+    "cordR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "nylontaffeta",
+   "print": "solid",
+   "colour": "#3b2433",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "capL",
+    "capR",
+    "cowlL",
+    "cowlR",
+    "pocketWL",
+    "pocketWR"
+   ],
+   "slug": "nylontaffeta-solid-3b2433"
+  },
+  {
+   "cloth": "nylontaffeta",
+   "print": "solid",
+   "colour": "#a8a9a8",
+   "ids": [
+    "yokeFL",
+    "frontRL",
+    "backRL",
+    "yokeFR",
+    "frontRR",
+    "backRR",
+    "yokeB",
+    "yokeSL",
+    "yokeSR"
+   ],
+   "slug": "nylontaffeta-solid-a8a9a8"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#3b2433",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "bandFL",
+    "bandFR",
+    "bandB"
+   ],
+   "slug": "ribknit-solid-3b2433"
+  },
+  {
+   "cloth": "nylontaffeta",
+   "print": "solid",
+   "colour": "#2a1822",
+   "ids": [
+    "cordL",
+    "cordR"
+   ],
+   "slug": "nylontaffeta-solid-2a1822"
+  }
+ ],
+ "fp": "b50b90a8"
+}

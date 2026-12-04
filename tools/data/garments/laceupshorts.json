@@ -1,0 +1,309 @@
+{
+ "id": "laceupshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 19,
+  "steps": 9,
+  "machines": 4,
+  "cloths": 4,
+  "buy": "160 cm off the roll in 2 cloths, 2 small remnants",
+  "seam": 910.3980636527667,
+  "thread": 87.38286565359425,
+  "sewMin": 163.16138072008283,
+  "cutMin": 100,
+  "level": "Advanced",
+  "weight": 110
+ },
+ "notions": [
+  "Back zip: one zip about 10 cm long",
+  "44 × metal ring, 0.7 cm across",
+  "4 × press stud, 0.6 cm across",
+  "Wide elastic for the elastic waistband, 2.3 cm wide: 67 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the velvet strips along the openings",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the eyelets",
+   "machine": "Button press"
+  },
+  {
+   "name": "Centre front and centre back seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set the zip into the back seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Lace the back",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side, left",
+   "cloth": 0
+  },
+  {
+   "name": "Velvet eyelet strip, inner, left",
+   "cloth": 1
+  },
+  {
+   "name": "Velvet eyelet strip, outer, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lacing cord, left",
+   "cloth": 2
+  },
+  {
+   "name": "Lacing cord, left",
+   "cloth": 2
+  },
+  {
+   "name": "Tab",
+   "cloth": 3
+  },
+  {
+   "name": "Tab",
+   "cloth": 3
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back side, right",
+   "cloth": 0
+  },
+  {
+   "name": "Velvet eyelet strip, inner, right",
+   "cloth": 1
+  },
+  {
+   "name": "Velvet eyelet strip, outer, right",
+   "cloth": 1
+  },
+  {
+   "name": "Lacing cord, right",
+   "cloth": 2
+  },
+  {
+   "name": "Lacing cord, right",
+   "cloth": 2
+  },
+  {
+   "name": "Tab",
+   "cloth": 3
+  },
+  {
+   "name": "Tab",
+   "cloth": 3
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Faux leather, solid colour",
+   "cid": "pu",
+   "colour": "#161618",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 25,
+   "note": "A stretch knit coated with polyurethane and embossed with a leather grain. Like the foil cloth, every needle hole stays, so it is clipped, not pinned, and sewn with a longer stitch.",
+   "main": true,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2859,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "band",
+    "backL",
+    "hipL",
+    "backR",
+    "hipR"
+   ]
+  },
+  {
+   "text": "Stretch velvet, solid colour",
+   "cid": "velvet",
+   "colour": "#0d0d0f",
+   "kind": "knit",
+   "weight": 260,
+   "stretch": 45,
+   "note": "A knit with a short, dense pile of cut threads standing on its face. Seen from above the pile swallows the light; where the cloth turns away its sides show, so velvet is dark in the middle of a fold and bright along its edges. The pile leans one way, and every piece is cut with it leaning down. It is pressed from the back over a needle board, never from the face.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 360,
+   "buyText": "A remnant at least 30 cm × 26 cm",
+   "ids": [
+    "stripInL",
+    "stripOutL",
+    "stripInR",
+    "stripOutR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#0a0a0b",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 587,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "cordL1",
+    "cordL2",
+    "cordR1",
+    "cordR2"
+   ]
+  },
+  {
+   "text": "Faux leather, solid colour",
+   "cid": "pu",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 25,
+   "note": "A stretch knit coated with polyurethane and embossed with a leather grain. Like the foil cloth, every needle hole stays, so it is clipped, not pinned, and sewn with a longer stitch.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 72,
+   "buyText": "A remnant at least 18 cm × 7.1 cm",
+   "ids": [
+    "tabLi",
+    "tabLo",
+    "tabRi",
+    "tabRo"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "pu",
+   "print": "solid",
+   "colour": "#161618",
+   "ids": [
+    "frontL",
+    "frontR",
+    "band",
+    "backL",
+    "hipL",
+    "backR",
+    "hipR"
+   ],
+   "slug": "pu-solid-161618"
+  },
+  {
+   "cloth": "velvet",
+   "print": "solid",
+   "colour": "#0d0d0f",
+   "ids": [
+    "stripInL",
+    "stripOutL",
+    "stripInR",
+    "stripOutR"
+   ],
+   "slug": "velvet-solid-0d0d0f"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#0a0a0b",
+   "ids": [
+    "cordL1",
+    "cordL2",
+    "cordR1",
+    "cordR2"
+   ],
+   "slug": "satin-solid-0a0a0b"
+  },
+  {
+   "cloth": "pu",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "tabLi",
+    "tabLo",
+    "tabRi",
+    "tabRo"
+   ],
+   "slug": "pu-solid-141416"
+  }
+ ],
+ "fp": "9b334627"
+}

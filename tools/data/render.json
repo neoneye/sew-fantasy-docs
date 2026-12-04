@@ -255,7 +255,12 @@
   "cordjumpsuit": "1:ef5c4472",
   "plaidshirtdress": "1:3194c81d",
   "cordshirtdress": "1:c33e5dc2",
-  "discosuit": "1:1ca69cc2"
+  "discosuit": "1:1ca69cc2",
+  "laceupshorts": "1:9b334627",
+  "greytrackjacket": "1:b9875446",
+  "plumwindbreaker": "1:b50b90a8",
+  "redanorak": "1:735f2807",
+  "navyworkvest": "1:cc5b0e0b"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -623,6 +628,25 @@
   "corduroy-solid-8a3f3a": "9c846e93",
   "flannel-plaid70-c4b58d": "e88ffa6c",
   "sequin-solid-e8892c": "23ea6c97",
-  "rhinestone-solid-d6d8dc": "348778c"
+  "rhinestone-solid-d6d8dc": "348778c",
+  "pu-solid-161618": "6b740561",
+  "velvet-solid-0d0d0f": "71c7a53",
+  "satin-solid-0a0a0b": "da1e407b",
+  "satinlycra-solid-6d6f78": "6eeb3b34",
+  "satinlycra-solid-a8aebd": "79deef28",
+  "satinlycra-solid-2f63c8": "61603805",
+  "ribknit-solid-959cb0": "efacaadc",
+  "satinlycra-solid-53555e": "3009e669",
+  "nylontaffeta-solid-3b2433": "313abc6b",
+  "nylontaffeta-solid-a8a9a8": "ea646a06",
+  "ribknit-solid-3b2433": "a80e2505",
+  "nylontaffeta-solid-2a1822": "2daaabd0",
+  "nylontaffeta-solid-c8222e": "a2df210e",
+  "nylontaffeta-solid-56708c": "592f330b",
+  "nylontaffeta-solid-e9dca0": "1d875186",
+  "nylontaffeta-solid-f1efe8": "e19fd555",
+  "channelquilt-solid-1f2a44": "82c23d0f",
+  "satin-solid-1f2a44": "403344fb",
+  "ribknit-solid-4a4c52": "71d78471"
  }
 }

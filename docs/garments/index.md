@@ -1,12 +1,12 @@
 ---
-description: "All 256 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 261 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 256 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 261 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -273,6 +273,7 @@ All 256 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Holographic drawstring shorts](../garment/holoshorts.md) | Holographic lycra | `holoshorts` |
 | [Faux-leather shorts](../garment/leathershorts.md) | Faux leather | `leathershorts` |
 | [Beige faux-leather shorts, high waist](../garment/creamshorts.md) | Matt coated stretch | `creamshorts` |
+| [Black wet-look shorts, laced back](../garment/laceupshorts.md) | Faux leather | `laceupshorts` |
 | [Beige suede shorts, zip pockets](../garment/suedeshorts.md) | Suede | `suedeshorts` |
 | [Black zip-front shorts](../garment/zipshorts.md) | Faux leather | `zipshorts` |
 | [Striped knit shorts, ribbed cuffs](../garment/knitshorts.md) | Textured wool knit | `knitshorts` |
@@ -331,7 +332,11 @@ All 256 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
+| [Plum windbreaker, silver chevron yoke](../garment/plumwindbreaker.md) | Nylon taffeta | `plumwindbreaker` |
+| [Red half-zip anorak, striped chest band](../garment/redanorak.md) | Nylon taffeta | `redanorak` |
 | [Brown herringbone tweed jacket](../garment/tweedjacket.md) | Herringbone tweed | `tweedjacket` |
+| [Grey track jacket, blue sleeve bands](../garment/greytrackjacket.md) | Satin lycra | `greytrackjacket` |
 | [Forest-green fleece half-zip](../garment/fleecehoodie.md) | Polar fleece | `fleecehoodie` |
 | [Teal ripstop anorak](../garment/ripstopanorak.md) | Ripstop nylon | `ripstopanorak` |
 | [Velvet smoking jacket, satin shawl collar](../garment/smokingjacket.md) | Silk velvet | `smokingjacket` |
@@ -384,6 +389,7 @@ All 256 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
 | [Hi-vis bomber jacket](../garment/hivisjacket.md) | Fluorescent polyester | `hivisjacket` |

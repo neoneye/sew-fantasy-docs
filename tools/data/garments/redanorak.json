@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 4,
   "buy": "240 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 2210.184309630219,
-  "thread": 85.74525955829975,
-  "sewMin": 98.57045845077799,
+  "seam": 2212.612480788056,
+  "thread": 85.81324835071916,
+  "sewMin": 98.59770627809598,
   "cutMin": 158,
   "level": "Advanced",
   "weight": 110
@@ -18,7 +18,8 @@
   "Pocket zip: one zip about 19 cm long",
   "Front zip, left half: one zip about 21 cm long",
   "Front zip, right half: one zip about 21 cm long",
-  "1 × button, 1.2 cm across",
+  "2 × cord end cap, 0.4 cm across",
+  "1 × cord stopper, 1.8 cm across",
   "Narrow elastic, 6 to 10 mm wide: about 168 cm (nine tenths of the 187 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for chest band, front, chest band, back, chest band, left sleeve, chest band, right sleeve: about 1800 cm²",
   "Sewing thread: about 90 m in all, so one 200 m reel"
@@ -319,7 +320,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 219,
+   "area": 223,
    "buyText": "A remnant at least 14 cm × 28 cm",
    "ids": [
     "cordL",
@@ -393,5 +394,5 @@
    "slug": "nylontaffeta-solid-f1efe8"
   }
  ],
- "fp": "735f2807"
+ "fp": "18fed134"
 }

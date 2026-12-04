@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 5,
   "buy": "290 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 976.4961440094751,
-  "thread": 136.8841330043311,
-  "sewMin": 62.53505228805705,
+  "seam": 973.5101592788118,
+  "thread": 136.35166625014276,
+  "sewMin": 62.43341305412467,
   "cutMin": 196,
   "level": "Advanced",
-  "weight": 293
+  "weight": 294
  },
  "notions": [
   "Front zip: one zip about 62 cm long",
@@ -246,7 +246,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8253,
+   "area": 8255,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -279,7 +279,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1999,
+   "area": 2004,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontRL",
@@ -306,7 +306,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 968,
+   "area": 964,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "slvBlueL",
@@ -357,7 +357,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 172,
+   "area": 171,
    "buyText": "A remnant at least 13 cm × 20 cm",
    "ids": [
     "pipe1L",
@@ -448,5 +448,5 @@
    "slug": "satinlycra-solid-53555e"
   }
  ],
- "fp": "b9875446"
+ "fp": "c8cffe95"
 }

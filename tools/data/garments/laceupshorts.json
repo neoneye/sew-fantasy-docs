@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 4,
   "buy": "160 cm off the roll in 2 cloths, 2 small remnants",
-  "seam": 910.3980636527667,
-  "thread": 87.38286565359425,
-  "sewMin": 163.16138072008283,
+  "seam": 906.884737879891,
+  "thread": 87.20604546416402,
+  "sewMin": 163.09217147746475,
   "cutMin": 100,
   "level": "Advanced",
-  "weight": 110
+  "weight": 109
  },
  "notions": [
   "Back zip: one zip about 10 cm long",
@@ -170,7 +170,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2859,
+   "area": 2855,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -185,7 +185,7 @@
   {
    "text": "Stretch velvet, solid colour",
    "cid": "velvet",
-   "colour": "#0d0d0f",
+   "colour": "#383234",
    "kind": "knit",
    "weight": 260,
    "stretch": 45,
@@ -196,7 +196,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 360,
+   "area": 353,
    "buyText": "A remnant at least 30 cm × 26 cm",
    "ids": [
     "stripInL",
@@ -271,14 +271,14 @@
   {
    "cloth": "velvet",
    "print": "solid",
-   "colour": "#0d0d0f",
+   "colour": "#383234",
    "ids": [
     "stripInL",
     "stripOutL",
     "stripInR",
     "stripOutR"
    ],
-   "slug": "velvet-solid-0d0d0f"
+   "slug": "velvet-solid-383234"
   },
   {
    "cloth": "satin",
@@ -305,5 +305,5 @@
    "slug": "pu-solid-141416"
   }
  ],
- "fp": "9b334627"
+ "fp": "8a3a5bb3"
 }

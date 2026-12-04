@@ -82,7 +82,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - 1 × button, 1.5 cm across
 - 2 × button, 2.3 cm across
 - Iron-on interfacing for waistband, collar: about 1200 cm²
-- Sewing thread: about 240 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 22200 cm²
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=seersuckersuit), made by the app for any figure.

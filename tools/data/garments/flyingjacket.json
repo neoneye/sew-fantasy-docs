@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "2.18 m² of leather",
-  "seam": 1102.1103920586488,
-  "thread": 35.35909097764216,
-  "sewMin": 76.07294935847439,
+  "seam": 1096.5791239465088,
+  "thread": 35.204215470502234,
+  "sewMin": 75.97461570314746,
   "cutMin": 92,
   "level": "Advanced",
   "weight": 934
@@ -237,5 +237,5 @@
    "slug": "shearling-solid-d9c6a2"
   }
  ],
- "fp": "d4fa9ef"
+ "fp": "f1d25ddd"
 }

@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "320 cm of 150 cm wide",
-  "seam": 2792.900968633468,
-  "thread": 229.68849187204597,
-  "sewMin": 167.25042971899077,
+  "seam": 2795.0970343485415,
+  "thread": 229.749981712068,
+  "sewMin": 167.28947088725874,
   "cutMin": 124,
   "level": "Advanced",
   "weight": 746
@@ -341,5 +341,5 @@
    "slug": "tonic-solid-2b3550"
   }
  ],
- "fp": "27f22343"
+ "fp": "a9e1371"
 }

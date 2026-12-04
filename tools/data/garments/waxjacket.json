@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "240 cm off the roll in 2 cloths",
-  "seam": 1135.658237692812,
-  "thread": 37.79843065539873,
-  "sewMin": 81.02253573983208,
+  "seam": 1135.6898348618672,
+  "thread": 37.79931537613228,
+  "sewMin": 81.02309746728194,
   "cutMin": 92,
   "level": "Advanced",
   "weight": 561
@@ -238,5 +238,5 @@
    "slug": "corduroy-solid-5a3a22"
   }
  ],
- "fp": "8210449f"
+ "fp": "77873de7"
 }

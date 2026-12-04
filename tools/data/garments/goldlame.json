@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "330 cm off the roll in 3 cloths",
-  "seam": 1350.256889744673,
-  "thread": 39.307192912850844,
-  "sewMin": 62.43081204734236,
+  "seam": 1350.2593614544542,
+  "thread": 39.307262120724715,
+  "sewMin": 62.43085598503502,
   "cutMin": 117,
   "level": "Advanced",
   "weight": 366
@@ -279,5 +279,5 @@
    "slug": "rhinestone-solid-d6ad45"
   }
  ],
- "fp": "48a4b43e"
+ "fp": "6a1076ca"
 }

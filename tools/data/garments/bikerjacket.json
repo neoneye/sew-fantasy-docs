@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "2.12 m² of leather",
-  "seam": 1707.0719109648662,
-  "thread": 47.79801350701626,
-  "sewMin": 167.975642073734,
+  "seam": 1707.063273153074,
+  "thread": 47.79777164828607,
+  "sewMin": 167.97548851263548,
   "cutMin": 112,
   "level": "Advanced",
   "weight": 1060
@@ -300,5 +300,5 @@
    "slug": "leather-solid-0b0b0c"
   }
  ],
- "fp": "f14d96c3"
+ "fp": "35539778"
 }

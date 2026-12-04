@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "310 cm of 150 cm wide",
-  "seam": 1311.3960993695591,
-  "thread": 204.27333037336635,
-  "sewMin": 65.27736810602059,
+  "seam": 1309.1117413120337,
+  "thread": 204.20936834775566,
+  "sewMin": 65.23675729610903,
   "cutMin": 72,
   "level": "Advanced",
   "weight": 683

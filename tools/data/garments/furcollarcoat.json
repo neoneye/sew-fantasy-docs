@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "430 cm off the roll in 2 cloths",
-  "seam": 1813.586750866177,
-  "thread": 55.28042902425295,
-  "sewMin": 98.08921268559226,
+  "seam": 1818.4792211374854,
+  "thread": 55.4174181918496,
+  "sewMin": 98.17618993485996,
   "cutMin": 105,
   "level": "Advanced",
   "weight": 1698
@@ -238,5 +238,5 @@
    "slug": "foxfur-solid-3a0c18"
   }
  ],
- "fp": "8405d511"
+ "fp": "937100bb"
 }

@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "260 cm of 150 cm wide",
-  "seam": 1100.7823765409657,
-  "thread": 30.82190654314705,
-  "sewMin": 53.89273724513496,
+  "seam": 1100.7859938909153,
+  "thread": 30.822007828945633,
+  "sewMin": 53.89280129896957,
   "cutMin": 68,
   "level": "Intermediate",
   "weight": 2308
@@ -153,5 +153,5 @@
    "slug": "minkfur-solid-4a0b1b"
   }
  ],
- "fp": "4670289e"
+ "fp": "470f3d0e"
 }

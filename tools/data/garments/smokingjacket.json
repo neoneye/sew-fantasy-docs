@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "280 cm off the roll in 2 cloths",
-  "seam": 1174.8252940186171,
-  "thread": 34.395108232521274,
-  "sewMin": 59.25639205518345,
+  "seam": 1157.3733420633966,
+  "thread": 33.9064535777751,
+  "sewMin": 58.948062516175014,
   "cutMin": 96,
   "level": "Intermediate",
   "weight": 482
@@ -240,5 +240,5 @@
    "slug": "silksatin-solid-141416"
   }
  ],
- "fp": "76969315"
+ "fp": "992ce8da"
 }

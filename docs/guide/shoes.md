@@ -87,3 +87,8 @@ and right arrow keys step through the shoes, wrapping round at the ends.
 | Purple suede ankle boots | a block heel, a zip up the inside | `purpleboots` |
 | Silver glitter platform pumps | a high heel on a platform, a strap round the ankle | `glitterheels` |
 | Chunky boots | platform boots | `chunky` |
+| Black patent thigh-high boots | glossy and slim to high on the thigh, an almond toe, a stiletto heel, soft folds at the ankle and a zip up the inside | `thighboots` |
+| Black ruched penny loafers | soft black leather gathered in small puckers round a raised moccasin seam, a strap with a slot across the instep, a low heel | `ruchedloafers` |
+| White Edwardian lace-ups, Louis heel | white canvas, a pointed toe, a curved waisted heel, six pairs of small eyelets with flat white laces tied in a soft bow | `edwardian` |
+| Burgundy and white spectator brogues | white leather with a burgundy wingtip, heel cap and lace pieces, punched edges, a low block heel | `spectators` |
+| Silver and gold Victorian lace-up boots | silver leather with gold scrolls and leaves, black silk with embroidered flowers on the shaft, a gold toe cap with a leafy edge, gold ribbon laces with a tassel, a stacked brown heel | `victorian` |

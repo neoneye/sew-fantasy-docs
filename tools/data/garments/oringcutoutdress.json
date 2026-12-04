@@ -1,0 +1,155 @@
+{
+ "id": "oringcutoutdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "110 cm off the roll in 2 cloths",
+  "seam": 952.2928992544073,
+  "thread": 170.43461005697986,
+  "sewMin": 40.53865678907843,
+  "cutMin": 52,
+  "level": "Beginner",
+  "weight": 87
+ },
+ "notions": [
+  "2 × metal ring, 3.5 cm across",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams of the top",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the top",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the neck and the armholes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Turn the lower edge of the top",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the top edge of the skirt",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem the skirt",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join the top and the skirt through the rings",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Top, front",
+   "cloth": 1
+  },
+  {
+   "name": "Top, back",
+   "cloth": 1
+  },
+  {
+   "name": "Skirt, front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, mottled dye",
+   "cid": "jersey",
+   "colour": "#2d57b6",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2970,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "skirtF",
+    "skirtB"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#f3f3f0",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2445,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "topF",
+    "topB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#f3f3f0",
+   "ids": [
+    "topF",
+    "topB"
+   ],
+   "slug": "jersey-solid-f3f3f0"
+  },
+  {
+   "cloth": "jersey",
+   "print": "mottle",
+   "colour": "#2d57b6",
+   "ids": [
+    "skirtF",
+    "skirtB"
+   ],
+   "slug": "jersey-mottle-2d57b6"
+  }
+ ],
+ "fp": "f2ef26cd"
+}

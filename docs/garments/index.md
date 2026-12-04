@@ -1,12 +1,12 @@
 ---
-description: "All 261 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 262 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 261 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 262 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -227,6 +227,7 @@ All 261 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown plunge halter dress](../garment/plungedress.md) | Viscose crepe | `plungedress` |
 | [White draped halter mini](../garment/drapehalter.md) | Viscose crepe | `drapehalter` |
 | [Black ruched mini, wired keyhole](../garment/keyholemini.md) | Cotton jersey | `keyholemini` |
+| [White and blue cut-out mini dress, O-ring](../garment/oringcutoutdress.md) | Cotton jersey | `oringcutoutdress` |
 | [Red one-shoulder cut-out dress](../garment/cutdress.md) | Matt coated stretch | `cutdress` |
 | [Red vinyl halter skater dress](../garment/skaterred.md) | Wet-look vinyl | `skaterred` |
 | [Pink vinyl dress](../garment/pinkvinyl.md) | Wet-look vinyl | `pinkvinyl` |

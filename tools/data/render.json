@@ -260,7 +260,8 @@
   "greytrackjacket": "1:c8cffe95",
   "plumwindbreaker": "1:b50b90a8",
   "redanorak": "1:18fed134",
-  "navyworkvest": "1:a0e6ceeb"
+  "navyworkvest": "1:a0e6ceeb",
+  "oringcutoutdress": "1:f2ef26cd"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -647,6 +648,8 @@
   "nylontaffeta-solid-f1efe8": "e19fd555",
   "channelquilt-solid-1f2a44": "82c23d0f",
   "satin-solid-1f2a44": "403344fb",
-  "ribknit-solid-4a4c52": "71d78471"
+  "ribknit-solid-4a4c52": "71d78471",
+  "jersey-solid-f3f3f0": "8847ee91",
+  "jersey-mottle-2d57b6": "84e297cd"
  }
 }

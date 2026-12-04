@@ -13,6 +13,23 @@ jumping to it. The figure and the garment are rebuilt for every in-between pose 
 about 130 ms for the swimwear), so the move is timed by the clock and shows fewer steps on a slow machine. Touching a
 slider stops it.
 
+## Taking hold of the figure
+
+An arm, a leg or the head can be dragged with the pointer to pose it; a drag anywhere else turns the view as before. The pointer
+shows a hand over what can be taken hold of. Dragging only sets the sliders above, to the values that bring the point taken hold
+of nearest to the pointer, so a pose made by hand is saved and shared like any other.
+
+- **An arm** taken by the upper arm swings from the shoulder. Taken by the forearm or the hand, it also bends at the elbow, so a
+  hand can be drawn in to the chest or raised overhead. A wrist or hand is easy to miss, so a press within a few pixels of an
+  arm takes hold of it too.
+- **A leg** or a shoe swings out from the hip (foot out).
+- **The head** turns and nods about the top of the neck. It moves less than the point under the pointer would, so a small drag
+  gives a small turn.
+
+With **Left and right separately** off, the other side follows, as it does with the sliders. A garment that takes long to
+draft (more than about 150 ms, as many coats and jackets do) is left off while dragging and drawn again in the new pose when the
+figure is let go; the others follow the drag.
+
 ## Left and right separately
 
 Poses are symmetric by default. **Left and right separately** gives each side its own sliders: arm out, arm forwards, elbow

@@ -19,8 +19,8 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `shoe` | from [the list of shoes](../guide/shoes.md) |
 | `hat` | a hat or face cover, from [the list of headwear](../guide/shoes.md#headwear) |
 | `glasses` | from [the list of glasses](../guide/shoes.md#glasses) |
-| `hair` | `none`, `twotone`, `curls`, `waves`, `slick` |
-| `haircut` | `loose`, `slick` |
+| `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |
+| `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |
 | `backdrop` | `charcoal`, `greybrown`, `cloud`, `slate`, `teal`, `midnight`, `blush` |
 | `dress` | `0` takes the garment off on the Model page |

@@ -37,7 +37,9 @@ The sliders are in three groups.
 The figure stands on the lowest point of its feet. With one knee bent it stands on the straight leg; with both bent it comes
 down onto its feet, so thighs forwards 60°, knees 90° and the ankles −30° make a crouch with the feet flat on the floor. With
 the knees bent far back and the thighs straight down it rests on its knees and kneels, rather than going through the floor.
-Randomize keeps the figure standing: thigh forwards from −10° to 40°, knee bend up to 50°, the ankle from −15° to 30°.
+A long skirt that comes down with the figure lies on the floor instead of going through it. Randomize keeps the figure
+standing: the thigh comes forwards at most 16°, the knee bends about twice as far, so the foot stays under the hip, and the
+ankle keeps the foot nearly flat.
 
 The robot's hand and the bones the x-ray shows bend and curl with the hand.
 

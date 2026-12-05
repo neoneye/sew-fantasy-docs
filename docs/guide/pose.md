@@ -1,18 +1,20 @@
 ---
-description: "The Pose page: preset poses, handles at the joints, and sliders for the mannequin's arms, hands, feet and head. The cut pieces never change with the pose."
+description: "The Pose page: preset poses, handles at the joints, and sliders for the mannequin's arms, hands, legs and head. The cut pieces never change with the pose."
 ---
 
 # Pose
 
 ![The Pose page](../images/pose.jpg)
 
-Preset poses, handles at the joints, and sliders for the arms, hands, feet and head. The cut pieces never change with the pose.
+Preset poses, handles at the joints, and sliders for the arms, hands, legs and head. The cut pieces never change with the pose.
 
 ## Presets
 
 Relaxed, Arms down, T-pose, Arms forward, Elbows bent, **Arms folded** (the forearms crossed in front of the chest, the left
 one a little higher and further out, so they pass each other) and **Hands on knees** (standing, the palms resting on the front
-of the thighs). A preset sets every slider, so Relaxed also undoes a twist, a turned forearm or curled fingers.
+of the thighs) and **Knee bent** (standing on the right leg, the left knee bent forwards and that foot resting on its toes a
+little in front, the heel up). A preset sets every slider, so Relaxed also undoes a twist, a turned forearm, curled fingers or
+a bent knee.
 
 ## Sliders
 
@@ -27,7 +29,15 @@ The sliders are in three groups.
   100 %) and **thumb and finger together**, which brings the tips of the thumb and the index finger together, as in a hand
   held in meditation. With the forearm turned palm up this makes the zen hand. The two finger sliders move in steps of 10 %;
   a hand in a new curl takes about a third of a second to build the first time.
-- **Legs**: feet apart.
+- **Legs**: feet apart, **thigh forwards** (from −30°, the leg back, to 90°, the thigh level), **knee bend** (0° to 140°, the
+  shin back) and **ankle, toes pointed** (from −30°, the toes up, to 50°). Each turns at its joint, spread over a few
+  centimetres round it, so trouser legs and leggings bend with the knee, and skirts, dresses and coats go round a bent knee
+  or over a raised thigh. Shoes and boots follow the foot: a knee boot bends at the knee, a heel tips with a pointed foot.
+
+The figure stands on the lowest point of its feet. With one knee bent it stands on the straight leg; with both bent it comes
+down onto its feet, so thighs forwards 60°, knees 90° and the ankles −30° make a crouch with the feet flat on the floor. With
+the knees bent far back and the thighs straight down it rests on its knees and kneels, rather than going through the floor.
+Randomize keeps the figure standing: thigh forwards from −10° to 40°, knee bend up to 50°, the ankle from −15° to 30°.
 
 The robot's hand and the bones the x-ray shows bend and curl with the hand.
 
@@ -39,7 +49,9 @@ garment. Pointing at a handle lights it and its limb; dragging it poses that par
 - the **elbow** swings the upper arm from the shoulder;
 - the **wrist** moves the whole arm, with the twist and the elbow bend, so a hand can be drawn in across the chest;
 - the **knuckles** bend the wrist and leave the arm where it is;
-- the **knee** or the **ankle** swings the leg out;
+- the **knee** swings the thigh from the hip, out to the side and forwards;
+- the **ankle** also bends the knee, so the foot can be lifted behind or in front;
+- the handle at the **ball of the foot** points the toes;
 - the handle **above the head** turns and nods it.
 
 The shoulders, the hips and the neck are drawn but not dragged: they are where a limb turns. The handles are never in a saved
@@ -60,7 +72,8 @@ of nearest to the pointer, so a pose made by hand is saved and shared like any o
   elbow and twists, so a hand can be drawn in to the chest, folded across it or raised overhead. Taken from the middle of the
   palm out to the fingertips, only the wrist bends. A wrist or hand is easy to miss, so a press within a few pixels of an
   arm takes hold of it too.
-- **A leg** or a shoe swings out from the hip (foot out).
+- **A leg** taken by the thigh swings from the hip, out to the side and forwards. Taken by the shin, the ankle or a boot's
+  shaft, the knee bends too; taken by the foot or a shoe, the ankle bends. A bent leg is taken hold of where it is drawn.
 - **The head** turns and nods about the top of the neck. It moves less than the point under the pointer would, so a small drag
   gives a small turn.
 
@@ -74,7 +87,9 @@ worked out again, so a coat follows a new pose in about a fifth of a second (bef
 ## Left and right separately
 
 Poses are symmetric by default. **Left and right separately** gives each side its own sliders: arm out, arm forwards, arm
-twist, elbow bend, forearm turn, both wrist bends, the two finger sliders and feet apart. Left and right are the figure's own.
+twist, elbow bend, forearm turn, both wrist bends, the two finger sliders, feet apart, thigh forwards, knee bend and the
+ankle. Left and right are the figure's own.
 With the legs swung out by different amounts the figure stands on the lower foot and the other is lifted. Randomize then draws
-each side on its own; Reset and the presets set both sides alike, except Arms folded, which poses each arm on its own.
+each side on its own; Reset and the presets set both sides alike, except Arms folded and Knee bent, which pose each side on
+its own.
 Turning it off makes the right side mirror the left again.

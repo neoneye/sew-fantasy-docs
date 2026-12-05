@@ -3,13 +3,13 @@
  "figure": "Woman M",
  "glance": {
   "pieces": 16,
-  "steps": 14,
+  "steps": 13,
   "machines": 7,
   "cloths": 2,
   "buy": "110 cm off the roll in 1 cloth, 1 small remnant",
   "seam": 1386.3090487414006,
   "thread": 129.08459466875186,
-  "sewMin": 99.80708897325866,
+  "sewMin": 97.30708897325866,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 156
@@ -18,7 +18,6 @@
   "Fly zip: one zip about 10 cm long",
   "1 × metal button or ornament, 1.7 cm across",
   "1 × metal button or ornament, 1.6 cm across",
-  "1 × iron-on rhinestone heart, 4.6 cm across",
   "Iron-on interfacing for waistband: about 400 cm²",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
@@ -103,10 +102,6 @@
   },
   {
    "name": "Press on the tack buttons",
-   "machine": "Button press"
-  },
-  {
-   "name": "Heat-press the rhinestone heart",
    "machine": "Button press"
   }
  ],

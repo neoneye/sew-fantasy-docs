@@ -1,17 +1,17 @@
 ---
-description: "Blue stretch-denim micro shorts with a heart: grey stretch denim and silver cotton jersey. 16 pattern pieces, about USD 18 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Blue stretch-denim micro shorts: grey stretch denim and silver cotton jersey. 16 pattern pieces, about USD 18 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/denimhearts.jpg
 ---
 
 <!-- Written by tools/pages.mjs. Do not edit by hand. -->
 
-# Blue stretch-denim micro shorts with a heart
+# Blue stretch-denim micro shorts
 
 <div class="sf-garment" markdown>
 
-![Blue stretch-denim micro shorts with a heart, worn on the Sew Fantasy mannequin](../media/garments/denimhearts.jpg){ .sf-pic width="450" height="600" }
+![Blue stretch-denim micro shorts, worn on the Sew Fantasy mannequin](../media/garments/denimhearts.jpg){ .sf-pic width="450" height="600" }
 
-One of the shorts in Sew Fantasy, made of grey stretch denim and silver cotton jersey. It is cut as 16 pattern pieces and sewn in 14 steps on 7 kinds of machine; the sewing is for the advanced level.
+One of the shorts in Sew Fantasy, made of grey stretch denim and silver cotton jersey. It is cut as 16 pattern pieces and sewn in 13 steps on 7 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=denimhearts){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=denimhearts){ .md-button }
 
@@ -57,7 +57,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 | Look for | Search in |
 |---|---|
-| Something like it | [Amazon](https://www.amazon.com/s?k=Blue+stretch-denim+micro+shorts+with+a+heart) · [Etsy](https://www.etsy.com/search?q=Blue+stretch-denim+micro+shorts+with+a+heart) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Blue+stretch-denim+micro+shorts+with+a+heart) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Blue+stretch-denim+micro+shorts+with+a+heart) |
+| Something like it | [Amazon](https://www.amazon.com/s?k=Blue+stretch-denim+micro+shorts) · [Etsy](https://www.etsy.com/search?q=Blue+stretch-denim+micro+shorts) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Blue+stretch-denim+micro+shorts) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Blue+stretch-denim+micro+shorts) |
 | The cloth: stretch denim | [Amazon](https://www.amazon.com/s?k=grey+stretch+denim+fabric) · [Etsy](https://www.etsy.com/search?q=grey+stretch+denim+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=grey+stretch+denim+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=grey+stretch+denim+fabric) |
 | The cloth: cotton jersey | [Amazon](https://www.amazon.com/s?k=silver+cotton+jersey+fabric) · [Etsy](https://www.etsy.com/search?q=silver+cotton+jersey+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+cotton+jersey+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+cotton+jersey+fabric) |
 
@@ -80,14 +80,12 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 11. Bartack the belt loops (bartacker)
 12. Buttonhole in the waistband (buttonhole machine)
 13. Press on the tack buttons (button press)
-14. Heat-press the rhinestone heart (button press)
 
 **Also needed:**
 
 - Fly zip: one zip about 10 cm long
 - 1 × metal button or ornament, 1.7 cm across
 - 1 × metal button or ornament, 1.6 cm across
-- 1 × iron-on rhinestone heart, 4.6 cm across
 - Iron-on interfacing for waistband: about 400 cm²
 - Sewing thread: about 130 m in all, so one 200 m reel
 

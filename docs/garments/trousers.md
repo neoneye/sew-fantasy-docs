@@ -41,10 +41,10 @@ deeper where the cloth turns away, and fine creases across the body.
 
 [Its page](../garment/blueshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=blueshorts)
 
-### Blue stretch-denim micro shorts with a heart
+### Blue stretch-denim micro shorts
 
-Low-rise jean shorts with two tack buttons, leg hems bound in light blue rib, and an iron-on rhinestone heart on the
-right back pocket. The brand lettering and the silver tab on the photo's waistband are left out.
+Low-rise jean shorts with two tack buttons and leg hems bound in light blue rib. The brand lettering and the silver tab
+on the photo's waistband are left out.
 
 [Its page](../garment/denimhearts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=denimhearts)
 

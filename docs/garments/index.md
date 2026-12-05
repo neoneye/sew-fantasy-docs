@@ -264,7 +264,7 @@ All 262 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black boxers](../garment/boxers.md) | Cotton jersey | `boxers` |
 | [Khaki chino shorts](../garment/chinoshorts.md) | Chino twill | `chinoshorts` |
 | [Light-wash denim shorts with turn-ups](../garment/cuffeddenimshorts.md) | Stretch denim | `cuffeddenimshorts` |
-| [Blue stretch-denim micro shorts with a heart](../garment/denimhearts.md) | Stretch denim | `denimhearts` |
+| [Blue stretch-denim micro shorts](../garment/denimhearts.md) | Stretch denim | `denimhearts` |
 | [Pale blue jersey hot shorts](../garment/jerseyhotshorts.md) | Cotton jersey | `jerseyhotshorts` |
 | [Pink leopard bike shorts](../garment/leopardbikeshorts.md) | Swim tricot | `leopardbikeshorts` |
 | [Glossy blue shorts](../garment/blueshorts.md) | Shiny spandex | `blueshorts` |

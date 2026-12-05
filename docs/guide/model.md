@@ -53,8 +53,11 @@ not cut or sewn.
 
 ## Legs and bust
 
-The Legs card sets the buttocks, the gap between the thighs (as a share of the hip width) and the thigh, knee, calf and
-ankle girths. Seven more sliders shape the bust: projection, spacing, height, width, fullness above and below, and the rib
+The Legs card shapes the buttocks with seven sliders: how far they stand out, how far apart their fullest points are (as a
+share of the hip width), their height, the width of each cheek, how far the fullness reaches up towards the waist and down
+to the fold under them, and the depth of the cleft. They take their room from the rest of the hips, so the hip girth stays
+as measured. It also sets the gap between the thighs (as a share of the hip width) and the thigh, knee, calf and ankle
+girths. Seven more sliders shape the bust: projection, spacing, height, width, fullness above and below, and the rib
 cage under the bust as a share of the bust girth.
 
 ## Skin

@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 1,
   "buy": "310 cm of 150 cm wide",
-  "seam": 1309.1117413120337,
-  "thread": 204.20936834775566,
-  "sewMin": 65.23675729610903,
+  "seam": 1309.2108746779836,
+  "thread": 204.22650467209658,
+  "sewMin": 65.22621236301076,
   "cutMin": 72,
   "level": "Advanced",
-  "weight": 683
+  "weight": 682
  },
  "notions": [
   "Front zip: one zip about 36 cm long",
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28448,
+   "area": 28434,
    "buyText": "310 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -174,5 +174,5 @@
    "slug": "coated-solid-f0c31c"
   }
  ],
- "fp": "8d725cf2"
+ "fp": "d14d2a94"
 }

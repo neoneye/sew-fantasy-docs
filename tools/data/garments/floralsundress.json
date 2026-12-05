@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 1316.1257809807705,
-  "thread": 91.42456369018367,
-  "sewMin": 50.07177551120952,
+  "seam": 1314.6520304642831,
+  "thread": 91.36578187792234,
+  "sewMin": 50.04721921338587,
   "cutMin": 57,
   "level": "Intermediate",
   "weight": 172
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13257,
+   "area": 13235,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "crepe-floral-27324f"
   }
  ],
- "fp": "1d050397"
+ "fp": "b0d94a25"
 }

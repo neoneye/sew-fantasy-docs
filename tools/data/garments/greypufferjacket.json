@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 2117.097215835714,
-  "thread": 59.27872204339999,
-  "sewMin": 92.60051979681351,
+  "seam": 2116.990675435397,
+  "thread": 59.2757389121911,
+  "sewMin": 92.59790705856642,
   "cutMin": 62,
   "level": "Advanced",
   "weight": 398
@@ -125,7 +125,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 20938,
+   "area": 20936,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -159,5 +159,5 @@
    "slug": "quilt-solid-9b9da4"
   }
  ],
- "fp": "ae652be2"
+ "fp": "3c432657"
 }

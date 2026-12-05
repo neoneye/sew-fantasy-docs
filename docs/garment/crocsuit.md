@@ -42,7 +42,7 @@ Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 **Smooth nappa leather, solid colour**, burgundy  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 1.47 m² of skin (about 16 sq ft), in skins with a clear area of at least 43 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;139 / EUR&nbsp;120**.  
+To buy: 1.46 m² of skin (about 16 sq ft), in skins with a clear area of at least 42 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;139 / EUR&nbsp;120**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>

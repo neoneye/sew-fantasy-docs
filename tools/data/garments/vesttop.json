@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 1,
   "buy": "60 cm of 150 cm wide",
-  "seam": 395.42861505806457,
-  "thread": 11.072001221625808,
-  "sewMin": 25.028263341094576,
+  "seam": 395.4142656908406,
+  "thread": 11.071599439343533,
+  "sewMin": 25.027963064701925,
   "cutMin": 36,
   "level": "Intermediate",
   "weight": 152
@@ -107,5 +107,5 @@
    "slug": "pu-solid-151517"
   }
  ],
- "fp": "1db9cda4"
+ "fp": "383da12"
 }

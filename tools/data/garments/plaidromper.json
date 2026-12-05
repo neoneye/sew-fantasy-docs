@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1149.0189938138342,
-  "thread": 127.03039244551405,
-  "sewMin": 46.08928757428003,
+  "seam": 1148.992586847216,
+  "thread": 127.04713874624571,
+  "sewMin": 46.08635505694805,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 84
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 208 cm (nine tenths of the 232 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 209 cm (nine tenths of the 232 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4407,
+   "area": 4406,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -125,5 +125,5 @@
    "slug": "tricot-windowplaid-f1e9da"
   }
  ],
- "fp": "721262f4"
+ "fp": "4974d521"
 }

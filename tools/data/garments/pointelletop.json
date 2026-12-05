@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "170 cm off the roll in 2 cloths",
-  "seam": 477.5628874268587,
-  "thread": 85.69288950503969,
-  "sewMin": 57.76427340634237,
+  "seam": 477.4376920796141,
+  "thread": 85.67179134313746,
+  "sewMin": 57.76051258069367,
   "cutMin": 77,
   "level": "Beginner",
   "weight": 154
@@ -199,5 +199,5 @@
    "slug": "ribknit-solid-17171a"
   }
  ],
- "fp": "18f2ab5a"
+ "fp": "39db1b4a"
 }

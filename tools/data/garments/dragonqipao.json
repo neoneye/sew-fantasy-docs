@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 705.7586358339173,
-  "thread": 42.84796659732626,
-  "sewMin": 36.606080899827894,
+  "seam": 705.6133274871233,
+  "thread": 42.85145263799866,
+  "sewMin": 36.606219170974754,
   "cutMin": 43,
   "level": "Intermediate",
   "weight": 90
@@ -105,7 +105,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8189,
+   "area": 8184,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "front",
@@ -131,5 +131,5 @@
    "slug": "satin-dragon-e3b94e"
   }
  ],
- "fp": "e4e8fe7e"
+ "fp": "a3b25b58"
 }

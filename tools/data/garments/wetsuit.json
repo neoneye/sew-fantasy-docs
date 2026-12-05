@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "240 cm of 150 cm wide",
-  "seam": 1192.5150749783295,
-  "thread": 171.30482335743991,
-  "sewMin": 63.23334269670035,
+  "seam": 1190.7606919262857,
+  "thread": 171.23275688286003,
+  "sewMin": 63.17924936985481,
   "cutMin": 61,
   "level": "Advanced",
   "weight": 894
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14426,
+   "area": 14412,
    "buyText": "240 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -166,5 +166,5 @@
    "slug": "neoprene-solid-17181b"
   }
  ],
- "fp": "f716bb3a"
+ "fp": "9734be6"
 }

@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 591.2298835628571,
-  "thread": 106.07242542288478,
-  "sewMin": 31.55960319861332,
+  "seam": 591.2317139391871,
+  "thread": 106.07275604714002,
+  "sewMin": 31.559644237476277,
   "cutMin": 37,
   "level": "Beginner",
   "weight": 54
@@ -109,5 +109,5 @@
    "slug": "gloss-solid-f3a9c9"
   }
  ],
- "fp": "d8b9e7df"
+ "fp": "b570734c"
 }

@@ -1,5 +1,5 @@
 ---
-description: "Purple crushed-velvet leggings: purple crushed velvet. 5 pattern pieces, about USD 27 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Purple crushed-velvet leggings: purple crushed velvet. 5 pattern pieces, about USD 16 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/velvetleggings.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the leggings in Sew Fantasy, made of purple crushed velvet. It is cut as 
 
 **Crushed velvet, solid colour**, purple  
 A knit, about 250 g/m², stretches 45 %. A stretch velvet whose pile was twisted and pressed every which way while wet, so it lies in irregular patches that catch the light differently. The pile goes no one way, so the pieces can be cut either way up.  
-To buy: 170 cm of 150 cm wide, about **USD&nbsp;27 / EUR&nbsp;23**.  
+To buy: 100 cm of 150 cm wide, about **USD&nbsp;16 / EUR&nbsp;14**.  
 Wikipedia: [Velvet](https://en.wikipedia.org/wiki/Velvet)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;27 / EUR&nbsp;23**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;16 / EUR&nbsp;14**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

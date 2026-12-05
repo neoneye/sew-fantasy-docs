@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "70 cm of 150 cm wide",
-  "seam": 695.5198046058097,
-  "thread": 91.70968041706014,
-  "sewMin": 28.514286404894943,
+  "seam": 695.3089417408834,
+  "thread": 91.67267714845272,
+  "sewMin": 28.509671085958423,
   "cutMin": 37,
   "level": "Beginner",
   "weight": 109
@@ -82,7 +82,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5171,
+   "area": 5168,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "front",
@@ -106,5 +106,5 @@
    "slug": "foil-solid-d9ab3c"
   }
  ],
- "fp": "fcd54321"
+ "fp": "2619291e"
 }

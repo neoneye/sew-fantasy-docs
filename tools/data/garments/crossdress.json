@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 775.430820168636,
-  "thread": 22.41206296472181,
-  "sewMin": 33.446206789000364,
+  "seam": 774.8842840578528,
+  "thread": 22.396759953619878,
+  "sewMin": 33.439899061948324,
   "cutMin": 46,
   "level": "Beginner",
   "weight": 137
@@ -95,7 +95,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8588,
+   "area": 8582,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "skF",
@@ -123,5 +123,5 @@
    "slug": "jersey-solid-17171a"
   }
  ],
- "fp": "a187a657"
+ "fp": "6b122061"
 }

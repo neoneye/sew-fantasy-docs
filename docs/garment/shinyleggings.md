@@ -1,5 +1,5 @@
 ---
-description: "Shiny leggings: orange glossy tricot. 5 pattern pieces, about USD 27 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Shiny leggings: orange glossy tricot. 5 pattern pieces, about USD 16 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/shinyleggings.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the leggings in Sew Fantasy, made of orange glossy tricot. It is cut as 5
 
 **Glossy tricot, solid colour**, orange  
 A knit, about 200 g/m², stretches 75 %. Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.  
-To buy: 170 cm of 150 cm wide, about **USD&nbsp;27 / EUR&nbsp;23**.  
+To buy: 100 cm of 150 cm wide, about **USD&nbsp;16 / EUR&nbsp;14**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;27 / EUR&nbsp;23**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;16 / EUR&nbsp;14**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

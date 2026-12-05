@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 612.7457410867034,
-  "thread": 42.829344783082504,
-  "sewMin": 37.31409271321246,
+  "seam": 612.7881795785896,
+  "thread": 42.83175800807618,
+  "sewMin": 37.31494274316785,
   "cutMin": 51,
   "level": "Advanced",
   "weight": 86
@@ -153,5 +153,5 @@
    "slug": "duofoil-solid-35c4c8"
   }
  ],
- "fp": "8f0416c0"
+ "fp": "2dab36ea"
 }

@@ -6,17 +6,17 @@
   "steps": 10,
   "machines": 1,
   "cloths": 2,
-  "buy": "0.56 m² of leather, 1 small remnant",
-  "seam": 459.1663108862382,
-  "thread": 13.206656704814666,
-  "sewMin": 36.60667438131483,
+  "buy": "0.55 m² of leather, 1 small remnant",
+  "seam": 457.7349926949584,
+  "thread": 13.166579795458835,
+  "sewMin": 36.56224622282076,
   "cutMin": 53,
   "level": "Intermediate",
   "weight": 182
  },
  "notions": [
-  "Pocket zip, left: one zip about 10 cm long",
-  "Pocket zip, right: one zip about 10 cm long",
+  "Pocket zip, left: one zip about 11 cm long",
+  "Pocket zip, right: one zip about 11 cm long",
   "Side zip: one zip about 16 cm long",
   "Wide elastic for the waistband, 4.4 cm wide: 82 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Sewing thread: about 20 m in all, so one 200 m reel"
@@ -121,9 +121,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.5563055343871348,
-   "area": 4279,
-   "buyText": "0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 42 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 0.554582286061368,
+   "area": 4266,
+   "buyText": "0.55 m² of skin (about 6 sq ft), in skins with a clear area of at least 41 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "sideL",
@@ -148,8 +148,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 225,
-   "buyText": "A remnant at least 28 cm × 8.8 cm",
+   "area": 228,
+   "buyText": "A remnant at least 29 cm × 8.8 cm",
    "ids": [
     "weltL",
     "weltR"
@@ -183,5 +183,5 @@
    "slug": "satin-solid-dcc3a0"
   }
  ],
- "fp": "9f1ae651"
+ "fp": "92a2c68e"
 }

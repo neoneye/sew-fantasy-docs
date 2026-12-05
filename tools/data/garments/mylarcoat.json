@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "380 cm off the roll in 2 cloths",
-  "seam": 1486.6166630419427,
-  "thread": 79.90619656540885,
-  "sewMin": 70.25730744942497,
+  "seam": 1486.341187465695,
+  "thread": 79.8998527086521,
+  "sewMin": 70.25473687149399,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 145
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21034,
+   "area": 21023,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "front",
@@ -178,5 +178,5 @@
    "slug": "vinyl-solid-c9ccd2"
   }
  ],
- "fp": "f2d6b649"
+ "fp": "ee435525"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "140 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 652.7239946973128,
-  "thread": 93.9684391512599,
-  "sewMin": 72.05068289028316,
+  "seam": 652.6391149507871,
+  "thread": 93.95401025745578,
+  "sewMin": 72.04754826575916,
   "cutMin": 82,
   "level": "Intermediate",
   "weight": 223
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 804,
+   "area": 803,
    "buyText": "20 cm of 150 cm wide",
    "ids": [
     "weltL",
@@ -238,5 +238,5 @@
    "slug": "finerib-solid-5c6371"
   }
  ],
- "fp": "520d8325"
+ "fp": "57e4f7d"
 }

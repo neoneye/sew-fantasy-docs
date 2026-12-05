@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "1.40 m² of leather",
-  "seam": 1316.3928687031405,
-  "thread": 41.35900032368794,
-  "sewMin": 82.35854280435196,
+  "seam": 1315.8958303209695,
+  "thread": 41.34508324898714,
+  "sewMin": 82.35129383243424,
   "cutMin": 95,
   "level": "Advanced",
   "weight": 773
@@ -170,8 +170,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.3561247560856087,
-   "area": 10432,
+   "skin": 1.355525732686223,
+   "area": 10427,
    "buyText": "1.36 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontRo",
@@ -205,7 +205,7 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.03971905711125509,
+   "skin": 0.039719057236829065,
    "area": 306,
    "buyText": "0.04 m² of skin (about 1 sq ft), in skins with a clear area of at least 16 cm × 25 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
@@ -248,5 +248,5 @@
    "slug": "croc-solid-571a1d"
   }
  ],
- "fp": "d5112061"
+ "fp": "5fcd026d"
 }

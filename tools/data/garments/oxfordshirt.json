@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 982.6738418854671,
-  "thread": 82.45799145473103,
-  "sewMin": 83.90408242006217,
+  "seam": 982.7856626966601,
+  "thread": 82.45540068245941,
+  "sewMin": 83.90719556002469,
   "cutMin": 61,
   "level": "Advanced",
   "weight": 192
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12825,
+   "area": 12824,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -176,5 +176,5 @@
    "slug": "oxford-solid-ecbcc4"
   }
  ],
- "fp": "52681705"
+ "fp": "6d6549b0"
 }

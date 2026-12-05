@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1206.4333612586638,
-  "thread": 156.19945728754385,
-  "sewMin": 44.46825694424396,
+  "seam": 1205.061579974816,
+  "thread": 156.01477308426053,
+  "sewMin": 44.44309627431134,
   "cutMin": 42,
   "level": "Beginner",
   "weight": 38
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 246 cm (nine tenths of the 273 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 245 cm (nine tenths of the 272 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 160 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1996,
+   "area": 2000,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -145,5 +145,5 @@
    "slug": "tricot-pastel-f6efe6"
   }
  ],
- "fp": "6d1894d4"
+ "fp": "2dc3336d"
 }

@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 510.63301122543976,
-  "thread": 89.70700703292783,
-  "sewMin": 29.19074204339475,
+  "seam": 509.9195861682424,
+  "thread": 89.57910338357942,
+  "sewMin": 29.174971007076586,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 74
@@ -91,7 +91,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4624,
+   "area": 4622,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -117,5 +117,5 @@
    "slug": "jersey-heather-cdd1df"
   }
  ],
- "fp": "82019392"
+ "fp": "73b0f00e"
 }

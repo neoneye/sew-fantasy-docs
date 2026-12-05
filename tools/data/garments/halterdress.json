@@ -7,16 +7,16 @@
   "machines": 2,
   "cloths": 2,
   "buy": "360 cm off the roll in 2 cloths",
-  "seam": 1980.465688372307,
-  "thread": 101.44767280489978,
-  "sewMin": 64.29869722963703,
+  "seam": 1977.9543074678286,
+  "thread": 101.35347292528475,
+  "sewMin": 64.25528347595397,
   "cutMin": 87,
   "level": "Intermediate",
-  "weight": 353
+  "weight": 352
  },
  "notions": [
   "Side zip: one zip about 29 cm long",
-  "Iron-on interfacing for eyelet band, skirt, front, eyelet band, skirt, back, eyelet band, hem, front, eyelet band, hem, back: about 1300 cm²",
+  "Iron-on interfacing for eyelet band, skirt, front, eyelet band, skirt, back, eyelet band, hem, front, eyelet band, hem, back: about 1200 cm²",
   "Sewing thread: about 110 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16319,
+   "area": 16282,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "bib",
@@ -143,7 +143,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3293,
+   "area": 3287,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "trimL",
@@ -185,5 +185,5 @@
    "slug": "linen-eyelet-f3f0e8"
   }
  ],
- "fp": "50c11bc5"
+ "fp": "72b44e5c"
 }

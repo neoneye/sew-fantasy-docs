@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 1863.5972692830378,
-  "thread": 114.46950091247591,
-  "sewMin": 115.81628735868242,
+  "seam": 1863.0431592883078,
+  "thread": 114.42951762204657,
+  "sewMin": 115.80755761673075,
   "cutMin": 105,
   "level": "Advanced",
-  "weight": 411
+  "weight": 410
  },
  "notions": [
   "7 × button, 1.1 cm across",
@@ -194,7 +194,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17819,
+   "area": 17796,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -221,7 +221,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3375,
+   "area": 3374,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "yoke",
@@ -271,5 +271,5 @@
    "slug": "corduroy-solid-8a3f3a"
   }
  ],
- "fp": "3194c81d"
+ "fp": "3652336b"
 }

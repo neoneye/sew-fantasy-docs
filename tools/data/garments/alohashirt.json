@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 894.4355271847716,
-  "thread": 68.55981099115328,
-  "sewMin": 76.27833621435259,
+  "seam": 894.3495437605793,
+  "thread": 68.55988667365034,
+  "sewMin": 76.27741919911323,
   "cutMin": 53,
   "level": "Advanced",
   "weight": 128
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10647,
+   "area": 10645,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -164,5 +164,5 @@
    "slug": "rayon-hibiscus-1f3f6e"
   }
  ],
- "fp": "6d4e7ff0"
+ "fp": "c2a0e6cd"
 }

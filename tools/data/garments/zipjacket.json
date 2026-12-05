@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "1.81 m² of leather, 1 small remnant",
-  "seam": 1829.043317429174,
-  "thread": 51.21321288801687,
-  "sewMin": 106.3885645186229,
+  "seam": 1829.1686265586459,
+  "thread": 51.21672154364207,
+  "sewMin": 106.38922259297091,
   "cutMin": 81,
   "level": "Advanced",
   "weight": 752
@@ -208,8 +208,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.8072549089988115,
-   "area": 13902,
+   "skin": 1.8069417979125446,
+   "area": 13900,
    "buyText": "1.81 m² of skin (about 20 sq ft), in skins with a clear area of at least 27 cm × 108 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -284,5 +284,5 @@
    "slug": "ringmesh-solid-c4c7cd"
   }
  ],
- "fp": "9cb0d5c5"
+ "fp": "eb05e47c"
 }

@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "210 cm of 150 cm wide",
-  "seam": 2496.3231031218015,
-  "thread": 218.85021255404112,
-  "sewMin": 120.62308378749877,
+  "seam": 2493.491987963924,
+  "thread": 218.74913522128924,
+  "sewMin": 120.56791399593592,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 445
@@ -178,7 +178,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13918,
+   "area": 13904,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -222,5 +222,5 @@
    "slug": "corduroy-solid-ad7a38"
   }
  ],
- "fp": "86d0065f"
+ "fp": "db5b3a29"
 }

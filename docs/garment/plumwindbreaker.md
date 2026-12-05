@@ -109,7 +109,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Front zip: one zip about 60 cm long
+- Front zip: one zip about 61 cm long
 - Pocket zip, left: one zip about 13 cm long
 - Pocket zip, right: one zip about 13 cm long
 - 2 × metal ring, 0.8 cm across

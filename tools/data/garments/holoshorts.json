@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 574.2789422461531,
-  "thread": 93.68185801060689,
-  "sewMin": 33.77268654409764,
+  "seam": 571.2042236848256,
+  "thread": 93.13212083442582,
+  "sewMin": 33.69512093753171,
   "cutMin": 45,
   "level": "Beginner",
   "weight": 94
  },
  "notions": [
-  "Wide elastic for the elastic waistband, 4.9 cm wide: 86 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 85 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Sewing thread: about 100 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -103,7 +103,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4715,
+   "area": 4699,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -133,5 +133,5 @@
    "slug": "hololycra-solid-dfe3ea"
   }
  ],
- "fp": "22daf290"
+ "fp": "bebcec2e"
 }

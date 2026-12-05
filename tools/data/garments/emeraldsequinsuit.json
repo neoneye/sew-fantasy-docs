@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1263.3764812123452,
-  "thread": 205.46392230582524,
-  "sewMin": 63.988218125836156,
+  "seam": 1263.294317386402,
+  "thread": 205.45061487812484,
+  "sewMin": 63.965785884732796,
   "cutMin": 61,
   "level": "Intermediate",
   "weight": 358
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11943,
+   "area": 11930,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -163,5 +163,5 @@
    "slug": "sequin-solid-0e6a4c"
   }
  ],
- "fp": "acec06f"
+ "fp": "44558c06"
 }

@@ -78,7 +78,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Side zip: one zip about 29 cm long
-- Iron-on interfacing for eyelet band, skirt, front, eyelet band, skirt, back, eyelet band, hem, front, eyelet band, hem, back: about 1300 cm²
+- Iron-on interfacing for eyelet band, skirt, front, eyelet band, skirt, back, eyelet band, hem, front, eyelet band, hem, back: about 1200 cm²
 - Sewing thread: about 110 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=halterdress), made by the app for any figure.

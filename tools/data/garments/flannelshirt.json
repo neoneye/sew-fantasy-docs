@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 1000.2458577043609,
-  "thread": 83.06493004149317,
-  "sewMin": 84.36609854021677,
+  "seam": 1000.3385346813593,
+  "thread": 83.06185516753271,
+  "sewMin": 84.36860050389545,
   "cutMin": 62,
   "level": "Advanced",
   "weight": 226
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13319,
+   "area": 13317,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -176,5 +176,5 @@
    "slug": "flannel-buffalo-2f6b3a"
   }
  ],
- "fp": "1e05631c"
+ "fp": "801b480c"
 }

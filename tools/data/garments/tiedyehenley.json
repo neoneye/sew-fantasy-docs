@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 674.828217053336,
-  "thread": 115.88243504713253,
-  "sewMin": 52.866556824403474,
+  "seam": 674.8352021495168,
+  "thread": 115.88400986791837,
+  "sewMin": 52.86887811830134,
   "cutMin": 53,
   "level": "Intermediate",
   "weight": 141
@@ -123,7 +123,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8831,
+   "area": 8830,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "front",
@@ -155,5 +155,5 @@
    "slug": "jersey-tiedye-eda39b"
   }
  ],
- "fp": "ae76ec97"
+ "fp": "a082b1d8"
 }

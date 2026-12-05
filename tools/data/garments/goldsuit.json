@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "290 cm off the roll in 2 cloths",
-  "seam": 1924.935493879858,
-  "thread": 198.9978077910282,
-  "sewMin": 84.57411157383254,
+  "seam": 1923.9612647997378,
+  "thread": 198.83122546237294,
+  "sewMin": 84.53616850167825,
   "cutMin": 114,
   "level": "Advanced",
   "weight": 372
@@ -192,7 +192,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13390,
+   "area": 13374,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -275,5 +275,5 @@
    "slug": "smoothfoil-solid-d9ab3c"
   }
  ],
- "fp": "f6e23115"
+ "fp": "b25f0f09"
 }

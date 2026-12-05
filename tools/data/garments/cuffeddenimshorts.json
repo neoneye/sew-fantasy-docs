@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 1388.417921680477,
-  "thread": 69.15886303565522,
-  "sewMin": 100.71031562745712,
+  "seam": 1382.198543199299,
+  "thread": 68.96892059157413,
+  "sewMin": 100.57320144330107,
   "cutMin": 72,
   "level": "Advanced",
-  "weight": 244
+  "weight": 243
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7162,
+   "area": 7133,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -237,5 +237,5 @@
    "slug": "stretchdenim-solid-a9c3de"
   }
  ],
- "fp": "8a1bbf7c"
+ "fp": "1eb991bb"
 }

@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 515.7136154460619,
-  "thread": 88.6002930876051,
-  "sewMin": 28.555616812281777,
+  "seam": 515.540696527931,
+  "thread": 88.57091759477152,
+  "sewMin": 28.532022725366033,
   "cutMin": 43,
   "level": "Beginner",
   "weight": 156
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8223,
+   "area": 8210,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "tricot-zebragrey-b4b7be"
   }
  ],
- "fp": "47f48c79"
+ "fp": "23988415"
 }

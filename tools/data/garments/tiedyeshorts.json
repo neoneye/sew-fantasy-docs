@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 438.0780246514721,
-  "thread": 76.886596055484,
-  "sewMin": 23.35165119996546,
+  "seam": 435.1628946662222,
+  "thread": 76.36379480203257,
+  "sewMin": 23.275661596436738,
   "cutMin": 38,
   "level": "Beginner",
-  "weight": 72
+  "weight": 71
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.6 cm wide: 65 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3774,
+   "area": 3762,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "tricot-rainbow-ff7fb6"
   }
  ],
- "fp": "d9a41e63"
+ "fp": "4e279955"
 }

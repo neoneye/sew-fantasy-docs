@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 5,
   "buy": "290 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 973.5101592788118,
-  "thread": 136.35166625014276,
-  "sewMin": 62.43341305412467,
+  "seam": 973.0362376068279,
+  "thread": 136.2842083915891,
+  "sewMin": 62.42005199125434,
   "cutMin": 196,
   "level": "Advanced",
-  "weight": 294
+  "weight": 293
  },
  "notions": [
   "Front zip: one zip about 62 cm long",
@@ -246,7 +246,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8255,
+   "area": 8252,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -333,7 +333,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1292,
+   "area": 1289,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -448,5 +448,5 @@
    "slug": "satinlycra-solid-53555e"
   }
  ],
- "fp": "c8cffe95"
+ "fp": "493496dd"
 }

@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "130 cm of 150 cm wide",
-  "seam": 1092.717439676342,
-  "thread": 178.29431248655501,
-  "sewMin": 63.543186261619695,
+  "seam": 1092.028727215415,
+  "thread": 178.18005615377058,
+  "sewMin": 63.505136999109425,
   "cutMin": 65,
   "level": "Advanced",
-  "weight": 362
+  "weight": 361
  },
  "notions": [
   "Front zip: one zip about 41 cm long",
@@ -153,7 +153,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9525,
+   "area": 9510,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -193,5 +193,5 @@
    "slug": "terry-solid-2f8f8a"
   }
  ],
- "fp": "b5b8dcf4"
+ "fp": "3c7d7110"
 }

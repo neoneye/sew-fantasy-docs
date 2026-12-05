@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "160 cm of 150 cm wide",
-  "seam": 1246.406308473925,
-  "thread": 40.8993766372699,
-  "sewMin": 73.2002209348573,
+  "seam": 1246.2365029825148,
+  "thread": 40.894622083510406,
+  "sewMin": 73.19673643429327,
   "cutMin": 59,
   "level": "Intermediate",
   "weight": 703
@@ -125,7 +125,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12551,
+   "area": 12548,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -159,5 +159,5 @@
    "slug": "doublewool-melange-8e8178"
   }
  ],
- "fp": "51a6778a"
+ "fp": "78c1c0d2"
 }

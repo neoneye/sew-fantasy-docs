@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "370 cm off the roll in 2 cloths",
-  "seam": 1450.8246937305412,
-  "thread": 76.99298746609462,
-  "sewMin": 69.59169910370532,
+  "seam": 1450.549598038082,
+  "thread": 76.98643592540272,
+  "sewMin": 69.58911773489119,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 491
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 20350,
+   "area": 20340,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "front",
@@ -177,5 +177,5 @@
    "slug": "pu-solid-17171a"
   }
  ],
- "fp": "c7602291"
+ "fp": "32bd16ce"
 }

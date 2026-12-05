@@ -60,7 +60,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Wide elastic for the elastic waistband, 4.9 cm wide: 86 cm (nine tenths of the band, plus 2 cm to overlap)
+- Wide elastic for the elastic waistband, 4.9 cm wide: 85 cm (nine tenths of the band, plus 2 cm to overlap)
 - Sewing thread: about 100 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=holoshorts), made by the app for any figure.

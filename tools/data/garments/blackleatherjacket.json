@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "1.41 m² of skin (about 16 sq ft), in skins with a clear area of at least 59 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
-  "seam": 1089.8710526625725,
-  "thread": 30.516389474552028,
-  "sewMin": 61.42219922372454,
+  "seam": 1089.3834313444963,
+  "thread": 30.502736077645896,
+  "sewMin": 61.412649262036524,
   "cutMin": 56,
   "level": "Advanced",
   "weight": 707
@@ -125,8 +125,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.4133045192367615,
-   "area": 10872,
+   "skin": 1.4131565275948619,
+   "area": 10870,
    "buyText": "1.41 m² of skin (about 16 sq ft), in skins with a clear area of at least 59 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -160,5 +160,5 @@
    "slug": "leather-solid-1c1c1f"
   }
  ],
- "fp": "65f8c692"
+ "fp": "5348b23e"
 }

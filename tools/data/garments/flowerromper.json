@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "150 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 878.2472371751994,
-  "thread": 140.0837291479509,
-  "sewMin": 59.87141422140932,
+  "seam": 877.754258447141,
+  "thread": 139.9965785293787,
+  "sewMin": 59.84033331500064,
   "cutMin": 77,
   "level": "Advanced",
   "weight": 237
@@ -17,7 +17,7 @@
  "notions": [
   "Back zip: one zip about 43 cm long",
   "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 9",
-  "Sewing thread: about 150 m in all, so one 200 m reel"
+  "Sewing thread: about 140 m in all, so one 200 m reel"
  ],
  "machines": [
   {
@@ -164,7 +164,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8922,
+   "area": 8910,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -237,5 +237,5 @@
    "slug": "satinlycra-solid-f6cfc2"
   }
  ],
- "fp": "21554212"
+ "fp": "bfd8f5e7"
 }

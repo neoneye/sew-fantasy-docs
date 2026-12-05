@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "2.18 m² of leather",
-  "seam": 1096.5791239465088,
-  "thread": 35.204215470502234,
-  "sewMin": 75.97461570314746,
+  "seam": 1103.9674169831537,
+  "thread": 35.4110876755283,
+  "sewMin": 76.1090137937882,
   "cutMin": 92,
   "level": "Advanced",
   "weight": 934
@@ -163,8 +163,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.8435759563481555,
-   "area": 14181,
+   "skin": 1.8427372328820737,
+   "area": 14175,
    "buyText": "1.84 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -196,8 +196,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.3388359953621647,
-   "area": 2606,
+   "skin": 0.33885697185677943,
+   "area": 2607,
    "buyText": "0.34 m² of skin (about 4 sq ft), in skins with a clear area of at least 18 cm × 75 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "collar"
@@ -237,5 +237,5 @@
    "slug": "shearling-solid-d9c6a2"
   }
  ],
- "fp": "f1d25ddd"
+ "fp": "1354ce72"
 }

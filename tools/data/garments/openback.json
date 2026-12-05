@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "150 cm of 150 cm wide",
-  "seam": 970.2915988745729,
-  "thread": 140.13261628146017,
-  "sewMin": 55.351860225555555,
+  "seam": 969.4896253146442,
+  "thread": 140.00711920738905,
+  "sewMin": 55.33490667470082,
   "cutMin": 48,
   "level": "Intermediate",
   "weight": 215
@@ -124,7 +124,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7406,
+   "area": 7407,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -154,5 +154,5 @@
    "slug": "mattcoat-solid-1d1d1f"
   }
  ],
- "fp": "bdf2d607"
+ "fp": "8b3b52c0"
 }

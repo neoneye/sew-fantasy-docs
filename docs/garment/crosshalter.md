@@ -95,7 +95,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - 1 × metal button or ornament, 2.4 cm across
-- Narrow elastic, 6 to 10 mm wide: about 177 cm (nine tenths of the 197 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 177 cm (nine tenths of the 196 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=crosshalter), made by the app for any figure.

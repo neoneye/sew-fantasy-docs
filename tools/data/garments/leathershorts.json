@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 444.05246320197307,
-  "thread": 77.62286034126242,
-  "sewMin": 24.000145177304436,
+  "seam": 444.4432960050187,
+  "thread": 77.69481901490556,
+  "sewMin": 23.988370145535896,
   "cutMin": 39,
   "level": "Beginner",
-  "weight": 154
+  "weight": 153
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.7 cm wide: 68 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4798,
+   "area": 4787,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "pu-solid-7b4326"
   }
  ],
- "fp": "7e1f1743"
+ "fp": "93837eba"
 }

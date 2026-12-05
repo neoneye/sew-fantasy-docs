@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 4,
   "buy": "190 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 786.7595188244103,
-  "thread": 37.94776331621628,
-  "sewMin": 69.79565493223497,
+  "seam": 786.2179047006838,
+  "thread": 37.932598001383994,
+  "sewMin": 69.78329885983649,
   "cutMin": 121,
   "level": "Advanced",
   "weight": 50
@@ -188,7 +188,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4505,
+   "area": 4498,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -327,5 +327,5 @@
    "slug": "satin-solid-7cc8c4"
   }
  ],
- "fp": "4c9b5aa6"
+ "fp": "fb9bd9d"
 }

@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "260 cm of 150 cm wide",
-  "seam": 2694.4526842362593,
-  "thread": 270.6377808657472,
-  "sewMin": 194.16664254410216,
+  "seam": 2694.457005019934,
+  "thread": 270.60336926393563,
+  "sewMin": 194.16143766616378,
   "cutMin": 122,
   "level": "Advanced",
-  "weight": 609
+  "weight": 608
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -272,7 +272,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23407,
+   "area": 23391,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -342,5 +342,5 @@
    "slug": "chino-solid-2c3759"
   }
  ],
- "fp": "888e92e7"
+ "fp": "31e88ad2"
 }

@@ -7,12 +7,12 @@
   "machines": 7,
   "cloths": 3,
   "buy": "240 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 2037.2503531860661,
-  "thread": 119.94716808219574,
-  "sewMin": 127.74882629627865,
+  "seam": 2037.1402050362249,
+  "thread": 119.94903250867947,
+  "sewMin": 127.73331341198724,
   "cutMin": 117,
   "level": "Advanced",
-  "weight": 400
+  "weight": 399
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -223,7 +223,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5956,
+   "area": 5954,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "band",
@@ -249,7 +249,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8900,
+   "area": 8888,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontDL",
@@ -337,5 +337,5 @@
    "slug": "chino-solid-2c2c31"
   }
  ],
- "fp": "6e8993c9"
+ "fp": "c8be5031"
 }

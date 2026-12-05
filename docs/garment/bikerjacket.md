@@ -42,7 +42,7 @@ Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 **Leather, solid colour**, black  
 Leather, about 650 g/m², no stretch. Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.  
-To buy: 0.06 m² of skin (about 1 sq ft), in skins with a clear area of at least 2.4 cm × 42 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;4 / EUR&nbsp;3**.  
+To buy: 0.06 m² of skin (about 1 sq ft), in skins with a clear area of at least 2.4 cm × 41 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;4 / EUR&nbsp;3**.  
 Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>

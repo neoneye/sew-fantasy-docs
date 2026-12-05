@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 870.9353005274672,
-  "thread": 60.508695645296044,
-  "sewMin": 33.997825548321046,
+  "seam": 870.7648647925967,
+  "thread": 60.50788556458488,
+  "sewMin": 33.9970981069907,
   "cutMin": 45,
   "level": "Beginner",
   "weight": 140
@@ -86,7 +86,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12749,
+   "area": 12741,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -110,5 +110,5 @@
    "slug": "micropleat-solid-c8322e"
   }
  ],
- "fp": "4f18aaf3"
+ "fp": "b36a6c0b"
 }

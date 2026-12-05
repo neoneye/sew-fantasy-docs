@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 967.7781336346709,
-  "thread": 46.91954707295939,
-  "sewMin": 41.750853812073984,
+  "seam": 967.7665833829335,
+  "thread": 46.92031064505792,
+  "sewMin": 41.75308587067118,
   "cutMin": 47,
   "level": "Intermediate",
   "weight": 101
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14415,
+   "area": 14410,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "front",
@@ -125,5 +125,5 @@
    "slug": "ripstop-solid-1f7f88"
   }
  ],
- "fp": "8a08d75d"
+ "fp": "506a22bc"
 }

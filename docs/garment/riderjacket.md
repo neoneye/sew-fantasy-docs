@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of black leather and brown leather. It i
 
 **Leather, solid colour**, black  
 Leather, about 650 g/m², no stretch. Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.  
-To buy: 2.10 m² of skin (about 23 sq ft), in skins with a clear area of at least 57 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;147 / EUR&nbsp;126**.  
+To buy: 2.10 m² of skin (about 23 sq ft), in skins with a clear area of at least 57 cm × 93 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;147 / EUR&nbsp;126**.  
 Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>

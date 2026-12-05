@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 3,
   "buy": "290 cm off the roll in 3 cloths",
-  "seam": 2088.357641293314,
-  "thread": 68.02401395621277,
-  "sewMin": 123.12100371013888,
+  "seam": 2087.6115473259324,
+  "thread": 68.0031233251261,
+  "sewMin": 123.11229796081238,
   "cutMin": 128,
   "level": "Intermediate",
-  "weight": 252
+  "weight": 251
  },
  "notions": [
   "Front zip: one zip about 37 cm long",
@@ -180,7 +180,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9786,
+   "area": 9780,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "p0L",
@@ -217,7 +217,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 789,
+   "area": 788,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "laceL",
@@ -296,5 +296,5 @@
    "slug": "tricot-solid-f2f3f5"
   }
  ],
- "fp": "3a468a27"
+ "fp": "1cdb3849"
 }

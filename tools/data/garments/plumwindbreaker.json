@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 4,
   "buy": "190 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 1076.429643352977,
-  "thread": 75.07832118834395,
-  "sewMin": 70.76565162966938,
+  "seam": 1076.2266633859347,
+  "thread": 75.03099717295,
+  "sewMin": 70.76085094893169,
   "cutMin": 140,
   "level": "Advanced",
   "weight": 133
  },
  "notions": [
-  "Front zip: one zip about 60 cm long",
+  "Front zip: one zip about 61 cm long",
   "Pocket zip, left: one zip about 13 cm long",
   "Pocket zip, right: one zip about 13 cm long",
   "2 × metal ring, 0.8 cm across",
@@ -212,7 +212,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8108,
+   "area": 8107,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -268,7 +268,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1428,
+   "area": 1425,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -359,5 +359,5 @@
    "slug": "nylontaffeta-solid-2a1822"
   }
  ],
- "fp": "b50b90a8"
+ "fp": "55caf3aa"
 }

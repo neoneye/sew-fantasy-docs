@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 795.7405950236058,
-  "thread": 141.1420248844683,
-  "sewMin": 32.4897159287159,
+  "seam": 794.3952448188495,
+  "thread": 140.902566702786,
+  "sewMin": 32.45750844381928,
   "cutMin": 41,
   "level": "Beginner",
   "weight": 76
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8422,
+   "area": 8401,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "taffeta-solid-6a2f86"
   }
  ],
- "fp": "fae4067c"
+ "fp": "3b8c8088"
 }

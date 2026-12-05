@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 2,
   "buy": "180 cm off the roll in 2 cloths",
-  "seam": 289.752458339951,
-  "thread": 49.257917917791666,
-  "sewMin": 18.515921619738627,
+  "seam": 289.50957509806216,
+  "thread": 49.21662776667057,
+  "sewMin": 18.489882210129785,
   "cutMin": 51,
   "level": "Beginner",
   "weight": 40
@@ -71,7 +71,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6369,
+   "area": 6358,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -120,5 +120,5 @@
    "slug": "net-solid-141416"
   }
  ],
- "fp": "d9b2ca29"
+ "fp": "956d4380"
 }

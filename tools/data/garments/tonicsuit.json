@@ -6,20 +6,20 @@
   "steps": 24,
   "machines": 6,
   "cloths": 1,
-  "buy": "320 cm of 150 cm wide",
-  "seam": 2795.0970343485415,
-  "thread": 229.749981712068,
-  "sewMin": 167.28947088725874,
+  "buy": "270 cm of 150 cm wide",
+  "seam": 2840.532718949487,
+  "thread": 230.9618468545336,
+  "sewMin": 168.09148975960298,
   "cutMin": 124,
   "level": "Advanced",
-  "weight": 746
+  "weight": 745
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
   "1 × button, 1.5 cm across",
   "3 × button, 2.3 cm across",
   "Iron-on interfacing for waistband, collar: about 1300 cm²",
-  "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker",
+  "Sewing thread: about 240 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 21500 cm²"
  ],
  "machines": [
@@ -266,13 +266,13 @@
    "stretch": 0,
    "note": "A fine worsted of wool and mohair woven with a warp of one colour and a weft of another. The mohair has a lustre, so the cloth shows one colour face on and the other at a slant, and changes as the wearer moves: the suiting of the 1960s mods.",
    "main": true,
-   "buy": 320,
+   "buy": 270,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28682,
-   "buyText": "320 cm of 150 cm wide",
+   "area": 28663,
+   "buyText": "270 cm of 150 cm wide",
    "ids": [
     "legFrontL",
     "backL",
@@ -341,5 +341,5 @@
    "slug": "tonic-solid-2b3550"
   }
  ],
- "fp": "a9e1371"
+ "fp": "b86198d4"
 }

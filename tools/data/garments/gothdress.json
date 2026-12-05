@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 5,
   "buy": "360 cm off the roll in 5 cloths",
-  "seam": 1547.4820515967856,
-  "thread": 178.82301996676057,
-  "sewMin": 65.01046626550747,
+  "seam": 1545.265827287649,
+  "thread": 178.47032423502523,
+  "sewMin": 64.95466566683612,
   "cutMin": 227,
   "level": "Advanced",
   "weight": 206
@@ -279,7 +279,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4501,
+   "area": 4494,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontC",
@@ -345,7 +345,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6225,
+   "area": 6208,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "neckFrill",
@@ -397,7 +397,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3997,
+   "area": 3985,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "net1",
@@ -491,5 +491,5 @@
    "slug": "flocknet-sheernet-0f0f11"
   }
  ],
- "fp": "a4d00044"
+ "fp": "c6546672"
 }

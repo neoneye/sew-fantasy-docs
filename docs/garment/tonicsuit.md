@@ -1,5 +1,5 @@
 ---
-description: "Two-tone tonic suit: navy two-tone mohair suiting. 27 pattern pieces, about USD 176 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Two-tone tonic suit: navy two-tone mohair suiting. 27 pattern pieces, about USD 149 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/tonicsuit.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the trousers, jackets and two-piece sets in Sew Fantasy, made of navy two
 
 **Two-tone mohair suiting (tonic), solid colour**, navy  
 A woven cloth, about 260 g/m², no stretch. A fine worsted of wool and mohair woven with a warp of one colour and a weft of another. The mohair has a lustre, so the cloth shows one colour face on and the other at a slant, and changes as the wearer moves: the suiting of the 1960s mods.  
-To buy: 320 cm of 150 cm wide, about **USD&nbsp;176 / EUR&nbsp;151**.  
+To buy: 270 cm of 150 cm wide, about **USD&nbsp;149 / EUR&nbsp;128**.  
 Wikipedia: [Mohair](https://en.wikipedia.org/wiki/Mohair) · [Worsted](https://en.wikipedia.org/wiki/Worsted)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;176 / EUR&nbsp;151**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;149 / EUR&nbsp;128**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -82,7 +82,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - 1 × button, 1.5 cm across
 - 3 × button, 2.3 cm across
 - Iron-on interfacing for waistband, collar: about 1300 cm²
-- Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 240 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 21500 cm²
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=tonicsuit), made by the app for any figure.

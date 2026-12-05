@@ -85,7 +85,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 - Back zip: one zip about 43 cm long
 - Clear elastic, 6 to 8 mm wide: about 80 cm, for step 9
-- Sewing thread: about 150 m in all, so one 200 m reel
+- Sewing thread: about 140 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=flowerromper), made by the app for any figure.
 

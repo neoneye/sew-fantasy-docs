@@ -6,13 +6,13 @@
   "steps": 12,
   "machines": 4,
   "cloths": 1,
-  "buy": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 43 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
-  "seam": 1687.9153545382514,
-  "thread": 51.96162992707104,
-  "sewMin": 93.27557882325544,
+  "buy": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 42 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 1688.3350247687108,
+  "thread": 51.97338069352391,
+  "sewMin": 93.26463736277651,
   "cutMin": 67,
   "level": "Advanced",
-  "weight": 611
+  "weight": 610
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -151,9 +151,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.5273037957035567,
-   "area": 11748,
-   "buyText": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 43 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.525234488589157,
+   "area": 11733,
+   "buyText": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 42 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "backL",
@@ -192,5 +192,5 @@
    "slug": "nappa-solid-151517"
   }
  ],
- "fp": "862fc6fb"
+ "fp": "afbee126"
 }

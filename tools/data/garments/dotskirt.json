@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 982.7955071497884,
-  "thread": 112.97712987836289,
-  "sewMin": 25.672214967647793,
+  "seam": 981.241774880043,
+  "thread": 112.76581499008563,
+  "sewMin": 25.649244373733247,
   "cutMin": 44,
   "level": "Beginner",
   "weight": 77
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5927,
+   "area": 5914,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -127,5 +127,5 @@
    "slug": "crepe-dots-e3222b"
   }
  ],
- "fp": "f7ff0df8"
+ "fp": "906070ed"
 }

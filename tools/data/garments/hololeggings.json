@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 543.55272223675,
-  "thread": 93.3612269402415,
-  "sewMin": 29.527426290527195,
+  "seam": 543.3845997585627,
+  "thread": 93.33266753935249,
+  "sewMin": 29.50321199164478,
   "cutMin": 43,
   "level": "Beginner",
-  "weight": 244
+  "weight": 243
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.6 cm wide: 66 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9024,
+   "area": 9011,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "holo-solid-0d0d10"
   }
  ],
- "fp": "712d0d88"
+ "fp": "7420c47c"
 }

@@ -7,16 +7,16 @@
   "machines": 5,
   "cloths": 5,
   "buy": "130 cm off the roll in 2 cloths, 3 small remnants",
-  "seam": 1569.3962969012555,
-  "thread": 174.43325685981912,
-  "sewMin": 72.67190091613236,
+  "seam": 1568.6039726217004,
+  "thread": 174.3280669609791,
+  "sewMin": 72.65684005739337,
   "cutMin": 90,
   "level": "Advanced",
   "weight": 93
  },
  "notions": [
   "2 × press stud, 1 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 280 cm (nine tenths of the 311 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 279 cm (nine tenths of the 310 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 180 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2327,
+   "area": 2324,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -179,7 +179,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1431,
+   "area": 1437,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "seatL",
@@ -308,5 +308,5 @@
    "slug": "satinlycra-goldscroll2-f0b53a"
   }
  ],
- "fp": "ae33b2d9"
+ "fp": "3cb456bc"
 }

@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "50 cm of 150 cm wide",
-  "seam": 619.5181294537108,
-  "thread": 109.99948658427863,
-  "sewMin": 27.90708714061689,
+  "seam": 617.8418946040306,
+  "thread": 109.70161518837772,
+  "sewMin": 27.86849412608018,
   "cutMin": 35,
   "level": "Beginner",
   "weight": 60
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2873,
+   "area": 2866,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "foil-solid-c9ccd2"
   }
  ],
- "fp": "6c19cc8c"
+ "fp": "175c0fd2"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "240 cm off the roll in 3 cloths",
-  "seam": 514.7866172312374,
-  "thread": 31.186073921015016,
-  "sewMin": 77.53770627056196,
+  "seam": 514.7983431522721,
+  "thread": 31.186402124122445,
+  "sewMin": 77.53791470022344,
   "cutMin": 86,
   "level": "Intermediate",
   "weight": 24
@@ -224,5 +224,5 @@
    "slug": "batiste-solid-f4f2ee"
   }
  ],
- "fp": "2d9ff77f"
+ "fp": "2b026657"
 }

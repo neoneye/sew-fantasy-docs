@@ -63,7 +63,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - 1 × trim, 11.9 cm across
 - 1 × trim, 11.3 cm across
 - 1 × trim, 11.6 cm across
-- 1 × trim, 12.7 cm across
+- 1 × trim, 12.6 cm across
 - 1 × trim, 12.9 cm across
 - 1 × trim, 12.8 cm across
 - Sewing thread: about 140 m in all, so one 200 m reel

@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 2,
   "buy": "250 cm off the roll in 2 cloths",
-  "seam": 1131.6705149202664,
-  "thread": 54.85144960485114,
-  "sewMin": 61.88015346388124,
+  "seam": 1131.5489091457316,
+  "thread": 54.85520055596346,
+  "sewMin": 61.88087086519899,
   "cutMin": 75,
   "level": "Advanced",
-  "weight": 297
+  "weight": 296
  },
  "notions": [
   "Front zip: one zip about 71 cm long",
@@ -125,7 +125,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10149,
+   "area": 10144,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -188,5 +188,5 @@
    "slug": "pu-solid-17171a"
   }
  ],
- "fp": "fff1482e"
+ "fp": "9667c91f"
 }

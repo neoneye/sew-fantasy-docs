@@ -118,7 +118,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Narrow elastic, 6 to 10 mm wide: about 276 cm (nine tenths of the 306 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 275 cm (nine tenths of the 306 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 250 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=racersuit), made by the app for any figure.

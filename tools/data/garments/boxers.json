@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 505.55526702066715,
-  "thread": 88.95352351091472,
-  "sewMin": 27.381642266775618,
+  "seam": 505.45238566442356,
+  "thread": 88.93909124317139,
+  "sewMin": 27.361209921310586,
   "cutMin": 56,
   "level": "Beginner",
   "weight": 78
@@ -95,7 +95,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3368,
+   "area": 3357,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 740,
+   "area": 738,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "band"
@@ -150,5 +150,5 @@
    "slug": "ponte-solid-333338"
   }
  ],
- "fp": "703a0db4"
+ "fp": "864be92b"
 }

@@ -42,7 +42,7 @@ Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Span
 
 **Stretch mesh (sheer), solid colour**, black  
 A knit, about 80 g/m², stretches 100 %. A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.  
-To buy: a remnant at least 28 cm × 25 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 27 cm × 25 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Tulle (netting)](https://en.wikipedia.org/wiki/Tulle_(netting))
 
 </div>

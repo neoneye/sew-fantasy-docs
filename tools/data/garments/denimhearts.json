@@ -7,12 +7,12 @@
   "machines": 7,
   "cloths": 2,
   "buy": "110 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1393.8362314276042,
-  "thread": 129.89104043027865,
-  "sewMin": 99.96552856541237,
+  "seam": 1386.3090487414006,
+  "thread": 129.08459466875186,
+  "sewMin": 99.80708897325866,
   "cutMin": 74,
   "level": "Advanced",
-  "weight": 157
+  "weight": 156
  },
  "notions": [
   "Fly zip: one zip about 10 cm long",
@@ -191,7 +191,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4267,
+   "area": 4256,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -224,8 +224,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 733,
-   "buyText": "A remnant at least 150 cm × 8.5 cm",
+   "area": 728,
+   "buyText": "A remnant at least 149 cm × 8.5 cm",
    "ids": [
     "cuffL",
     "cuffR"
@@ -266,5 +266,5 @@
    "slug": "jersey-solid-c4dbf0"
   }
  ],
- "fp": "c7a0818f"
+ "fp": "bf4f34be"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1126.7804836113703,
-  "thread": 124.9202289993448,
-  "sewMin": 45.24753449477439,
+  "seam": 1126.0220098281038,
+  "thread": 124.82404668753942,
+  "sewMin": 45.232961057165824,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 80
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4185,
+   "area": 4187,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -125,5 +125,5 @@
    "slug": "tricot-solid-c2264b"
   }
  ],
- "fp": "342653b4"
+ "fp": "27e03824"
 }

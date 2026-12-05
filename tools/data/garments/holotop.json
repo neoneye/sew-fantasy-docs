@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "60 cm of 150 cm wide",
-  "seam": 422.9341526285883,
-  "thread": 74.99613560914975,
-  "sewMin": 22.513457708475723,
+  "seam": 422.934324805048,
+  "thread": 74.9961668703253,
+  "sewMin": 22.51346041855384,
   "cutMin": 32,
   "level": "Beginner",
   "weight": 58
@@ -101,5 +101,5 @@
    "slug": "hololycra-solid-dfe3ea"
   }
  ],
- "fp": "b34104eb"
+ "fp": "210fb616"
 }

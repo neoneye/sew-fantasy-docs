@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1361.023876564654,
-  "thread": 138.6820549343298,
-  "sewMin": 51.481291434833196,
+  "seam": 1360.470672548231,
+  "thread": 138.62742907749595,
+  "sewMin": 51.4745779756334,
   "cutMin": 49,
   "level": "Beginner",
   "weight": 80
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3477,
+   "area": 3481,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -153,5 +153,5 @@
    "slug": "holosnake-nightscales-171c2b"
   }
  ],
- "fp": "5384685b"
+ "fp": "46dd73b4"
 }

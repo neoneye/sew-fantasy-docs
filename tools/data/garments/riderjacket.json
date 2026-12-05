@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 3,
   "buy": "2.15 m² of leather, 1 small remnant",
-  "seam": 1634.8982213850259,
-  "thread": 45.77715019878073,
-  "sewMin": 154.84487693765027,
+  "seam": 1634.4953562932537,
+  "thread": 45.76586997621111,
+  "sewMin": 154.8372344060199,
   "cutMin": 130,
   "level": "Advanced",
   "weight": 1083
@@ -233,9 +233,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 2.099693801361264,
+   "skin": 2.099666590850257,
    "area": 16151,
-   "buyText": "2.10 m² of skin (about 23 sq ft), in skins with a clear area of at least 57 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "buyText": "2.10 m² of skin (about 23 sq ft), in skins with a clear area of at least 57 cm × 93 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "frontR",
@@ -271,8 +271,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.05092622018144689,
-   "area": 392,
+   "skin": 0.05088400211843949,
+   "area": 391,
    "buyText": "0.05 m² of skin (about 1 sq ft), in skins with a clear area of at least 2.4 cm × 35 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "laceL1",
@@ -358,5 +358,5 @@
    "slug": "leather-solid-7a4526"
   }
  ],
- "fp": "511e7ae5"
+ "fp": "8e1fd72e"
 }

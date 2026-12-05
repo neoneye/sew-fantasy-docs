@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "330 cm of 150 cm wide",
-  "seam": 2859.8112007627815,
-  "thread": 229.8359431534728,
-  "sewMin": 165.02637987154952,
+  "seam": 2848.171257739249,
+  "thread": 229.44968648756384,
+  "sewMin": 164.81327983613514,
   "cutMin": 124,
   "level": "Advanced",
   "weight": 416
@@ -271,7 +271,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29715,
+   "area": 29695,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -341,5 +341,5 @@
    "slug": "seersucker-seerstripe-6f8fc4"
   }
  ],
- "fp": "8042e18c"
+ "fp": "884427cf"
 }

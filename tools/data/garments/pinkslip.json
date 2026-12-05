@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "70 cm of 150 cm wide",
-  "seam": 693.4644963436065,
-  "thread": 91.3788338256345,
-  "sewMin": 28.409943292228157,
+  "seam": 693.2532134803162,
+  "thread": 91.34175916631358,
+  "sewMin": 28.406585314890833,
   "cutMin": 37,
   "level": "Beginner",
   "weight": 109
@@ -82,7 +82,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4977,
+   "area": 4973,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "front",
@@ -106,5 +106,5 @@
    "slug": "holofoil-solid-c63a97"
   }
  ],
- "fp": "524502c8"
+ "fp": "33bffa80"
 }

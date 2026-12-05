@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 5,
   "buy": "340 cm off the roll in 5 cloths",
-  "seam": 725.1769429053559,
-  "thread": 103.28961396433218,
-  "sewMin": 70.16744240391165,
+  "seam": 725.211755769825,
+  "thread": 103.29660126422453,
+  "sewMin": 70.16981076991449,
   "cutMin": 127,
   "level": "Advanced",
   "weight": 159
@@ -149,7 +149,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1717,
+   "area": 1723,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -236,7 +236,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7288,
+   "area": 7278,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "panelF",
@@ -299,5 +299,5 @@
    "slug": "tulle-solid-141416"
   }
  ],
- "fp": "a280645a"
+ "fp": "95c6f41f"
 }

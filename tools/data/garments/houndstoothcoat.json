@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "320 cm of 150 cm wide",
-  "seam": 1748.2894024115121,
-  "thread": 53.45210326752233,
-  "sewMin": 96.26100390232614,
+  "seam": 1751.8255289097906,
+  "thread": 53.55111480947414,
+  "sewMin": 96.313651512638,
   "cutMin": 88,
   "level": "Advanced",
-  "weight": 1479
+  "weight": 1476
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 30806,
+   "area": 30759,
    "buyText": "320 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -211,5 +211,5 @@
    "slug": "melton-houndstooth-4a3324"
   }
  ],
- "fp": "6096e806"
+ "fp": "5a71ecc7"
 }

@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 934.5850952748244,
-  "thread": 127.7876495138738,
-  "sewMin": 47.06837228617412,
+  "seam": 934.307276280965,
+  "thread": 127.74177043412752,
+  "sewMin": 47.051531642409714,
   "cutMin": 62,
   "level": "Beginner",
   "weight": 397
  },
  "notions": [
-  "Wide elastic for the elastic waistband, 4.9 cm wide: 93 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 92 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Iron-on interfacing for elastic waistband: about 500 cm²",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15271,
+   "area": 15255,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,5 +154,5 @@
    "slug": "chino-camo-5d6b3f"
   }
  ],
- "fp": "5cb515db"
+ "fp": "6c11710"
 }

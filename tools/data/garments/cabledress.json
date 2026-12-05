@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 3,
   "buy": "220 cm off the roll in 3 cloths",
-  "seam": 823.2056135638827,
-  "thread": 142.3596745359626,
-  "sewMin": 44.20626453445411,
+  "seam": 823.1792264865229,
+  "thread": 142.35496900624892,
+  "sewMin": 44.20551255312611,
   "cutMin": 96,
   "level": "Intermediate",
   "weight": 521
@@ -215,5 +215,5 @@
    "slug": "lambswool-solid-b3cff0"
   }
  ],
- "fp": "e44b110a"
+ "fp": "fa43d76a"
 }

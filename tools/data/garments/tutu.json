@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 3,
   "buy": "390 cm off the roll in 3 cloths",
-  "seam": 2972.7253206324303,
-  "thread": 505.3633045075132,
-  "sewMin": 113.5161728603945,
+  "seam": 2965.6145230588636,
+  "thread": 504.1544689200069,
+  "sewMin": 113.28611446468616,
   "cutMin": 182,
   "level": "Intermediate",
-  "weight": 244
+  "weight": 243
  },
  "notions": [
   "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -211,7 +211,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 27177,
+   "area": 27100,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "one1",
@@ -281,7 +281,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6419,
+   "area": 6392,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "slip1",
@@ -349,5 +349,5 @@
    "slug": "softtulle-solid-b07a88"
   }
  ],
- "fp": "3d77014d"
+ "fp": "2c6c67b9"
 }

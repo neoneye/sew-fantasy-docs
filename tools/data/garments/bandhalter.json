@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "50 cm of 150 cm wide",
-  "seam": 445.85505285687134,
-  "thread": 16.547057713099434,
-  "sewMin": 37.01046098829153,
+  "seam": 445.8550013758835,
+  "thread": 16.547008332370833,
+  "sewMin": 37.01045337322986,
   "cutMin": 51,
   "level": "Beginner",
   "weight": 33
@@ -155,5 +155,5 @@
    "slug": "tricot-solid-f9f9f8"
   }
  ],
- "fp": "d8769156"
+ "fp": "a7c8e30b"
 }

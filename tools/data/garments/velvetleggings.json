@@ -6,13 +6,13 @@
   "steps": 5,
   "machines": 2,
   "cloths": 1,
-  "buy": "170 cm of 150 cm wide",
-  "seam": 513.3079482899983,
-  "thread": 88.1910625566682,
-  "sewMin": 28.469770838345006,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 513.1338224347187,
+  "thread": 88.16148184177618,
+  "sewMin": 28.444253504026452,
   "cutMin": 43,
   "level": "Beginner",
-  "weight": 215
+  "weight": 214
  },
  "notions": [
   "Wide elastic for the elastic waistband, 7.5 cm wide: 64 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -82,13 +82,13 @@
    "stretch": 45,
    "note": "A stretch velvet whose pile was twisted and pressed every which way while wet, so it lies in irregular patches that catch the light differently. The pile goes no one way, so the pieces can be cut either way up.",
    "main": true,
-   "buy": 170,
+   "buy": 100,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8583,
-   "buyText": "170 cm of 150 cm wide",
+   "area": 8570,
+   "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -113,5 +113,5 @@
    "slug": "crushedvelvet-solid-5b2a7a"
   }
  ],
- "fp": "e6431b9b"
+ "fp": "dd84ccd"
 }

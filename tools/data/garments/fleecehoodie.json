@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "240 cm off the roll in 3 cloths",
-  "seam": 1404.8423674062535,
-  "thread": 147.78248061114277,
-  "sewMin": 71.39578243786684,
+  "seam": 1404.4812617968464,
+  "thread": 147.72694500906488,
+  "sewMin": 71.38583951745517,
   "cutMin": 107,
   "level": "Advanced",
   "weight": 450
@@ -162,7 +162,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13621,
+   "area": 13619,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "front",
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1502,
+   "area": 1498,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -260,5 +260,5 @@
    "slug": "fleece-solid-141416"
   }
  ],
- "fp": "deb3c8b7"
+ "fp": "436fc401"
 }

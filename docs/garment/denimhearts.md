@@ -42,7 +42,7 @@ Wikipedia: [Denim](https://en.wikipedia.org/wiki/Denim) · [Spandex](https://en.
 
 **Cotton jersey, solid colour**, silver  
 A knit, about 160 g/m², stretches 35 %. Single knit, the T-shirt fabric: columns of little V-shaped loops.  
-To buy: a remnant at least 150 cm × 8.5 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 149 cm × 8.5 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [Cotton](https://en.wikipedia.org/wiki/Cotton)
 
 </div>

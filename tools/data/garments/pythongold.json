@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 696.2517934735041,
-  "thread": 91.12028599515573,
-  "sewMin": 42.48046787398891,
+  "seam": 696.1528917160111,
+  "thread": 91.10720756157053,
+  "sewMin": 42.478547924685756,
   "cutMin": 101,
   "level": "Intermediate",
   "weight": 87
@@ -248,5 +248,5 @@
    "slug": "foil-solid-c9983a"
   }
  ],
- "fp": "6b0fdfa0"
+ "fp": "13e9edd5"
 }

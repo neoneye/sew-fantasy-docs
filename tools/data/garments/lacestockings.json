@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 2,
   "buy": "130 cm off the roll in 2 cloths",
-  "seam": 236.56829921712958,
-  "thread": 30.37821417764114,
-  "sewMin": 14.50351280362769,
+  "seam": 236.40272440142962,
+  "thread": 30.369312724257046,
+  "sewMin": 14.50547013195434,
   "cutMin": 51,
   "level": "Beginner",
   "weight": 31
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 77 cm (nine tenths of the 85 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 76 cm (nine tenths of the 85 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 40 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -75,7 +75,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3739,
+   "area": 3738,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -96,7 +96,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1484,
+   "area": 1488,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "weltL",
@@ -126,5 +126,5 @@
    "slug": "net-lace-141416"
   }
  ],
- "fp": "9ca32ca1"
+ "fp": "882c761b"
 }

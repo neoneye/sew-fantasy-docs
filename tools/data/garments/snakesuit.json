@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1131.4974322585608,
-  "thread": 133.9054076231187,
-  "sewMin": 48.73391834719755,
+  "seam": 1131.597803756114,
+  "thread": 133.92225994302598,
+  "sewMin": 48.737077237361184,
   "cutMin": 40,
   "level": "Intermediate",
   "weight": 94
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4966,
+   "area": 4970,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -134,5 +134,5 @@
    "slug": "tricot-pinksnake-f4a3bd"
   }
  ],
- "fp": "b1324c6f"
+ "fp": "e379cf3a"
 }

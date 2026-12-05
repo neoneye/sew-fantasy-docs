@@ -40,7 +40,7 @@ Wikipedia: [Artificial leather](https://en.wikipedia.org/wiki/Artificial_leather
 
 **Stretch velvet, solid colour**, navy  
 A knit, about 260 g/m², stretches 45 %. A knit with a short, dense pile of cut threads standing on its face. Seen from above the pile swallows the light; where the cloth turns away its sides show, so velvet is dark in the middle of a fold and bright along its edges. The pile leans one way, and every piece is cut with it leaning down. It is pressed from the back over a needle board, never from the face.  
-To buy: a remnant at least 30 cm × 26 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 29 cm × 26 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Velvet](https://en.wikipedia.org/wiki/Velvet)
 
 </div>

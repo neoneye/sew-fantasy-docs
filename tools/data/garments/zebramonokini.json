@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 1265.2023809341708,
-  "thread": 137.57382741417234,
-  "sewMin": 51.74956059079186,
+  "seam": 1265.030461434001,
+  "thread": 137.56313307930975,
+  "sewMin": 51.74896131833798,
   "cutMin": 64,
   "level": "Intermediate",
   "weight": 91
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2083,
+   "area": 2087,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -180,5 +180,5 @@
    "slug": "chainmail-solid-c9ccd2"
   }
  ],
- "fp": "efa0f780"
+ "fp": "414d272"
 }

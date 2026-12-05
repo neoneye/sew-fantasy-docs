@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "430 cm off the roll in 2 cloths",
-  "seam": 1818.4792211374854,
-  "thread": 55.4174181918496,
-  "sewMin": 98.17618993485996,
+  "seam": 1823.0251562802973,
+  "thread": 55.54470437584832,
+  "sewMin": 98.2516104556977,
   "cutMin": 105,
   "level": "Advanced",
-  "weight": 1698
+  "weight": 1697
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29516,
+   "area": 29485,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -238,5 +238,5 @@
    "slug": "foxfur-solid-3a0c18"
   }
  ],
- "fp": "937100bb"
+ "fp": "bf6cf94d"
 }

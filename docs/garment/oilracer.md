@@ -61,7 +61,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Narrow elastic, 6 to 10 mm wide: about 282 cm (nine tenths of the 314 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 282 cm (nine tenths of the 313 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 160 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=oilracer), made by the app for any figure.

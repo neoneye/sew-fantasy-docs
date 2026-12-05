@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "90 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1145.1805691787895,
-  "thread": 140.60143267859712,
-  "sewMin": 41.32476331901976,
+  "seam": 1145.1808315455755,
+  "thread": 140.60420605986266,
+  "sewMin": 41.32584295336708,
   "cutMin": 36,
   "level": "Beginner",
-  "weight": 82
+  "weight": 83
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 252 cm (nine tenths of the 280 cm of edge it goes on), plus 10 cm to spare",
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3969,
+   "area": 3973,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -137,5 +137,5 @@
    "slug": "gloss-solid-16171e"
   }
  ],
- "fp": "40b8330a"
+ "fp": "dc643085"
 }

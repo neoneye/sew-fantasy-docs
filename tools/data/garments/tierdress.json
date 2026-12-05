@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 4065.973267323092,
-  "thread": 307.9398663825632,
-  "sewMin": 138.76975165474596,
+  "seam": 4062.232615930849,
+  "thread": 307.84238116203204,
+  "sewMin": 138.70409601686416,
   "cutMin": 152,
   "level": "Advanced",
   "weight": 259
@@ -312,7 +312,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3266,
+   "area": 3257,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "lace11",
@@ -377,5 +377,5 @@
    "slug": "poplin-ladderlace-6a6472"
   }
  ],
- "fp": "7c9a6899"
+ "fp": "e3f4c547"
 }

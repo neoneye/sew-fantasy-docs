@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "40 cm of 150 cm wide",
-  "seam": 710.9803521650927,
-  "thread": 87.45594498623936,
-  "sewMin": 29.057730071130415,
+  "seam": 709.6488958934524,
+  "thread": 87.30084780700253,
+  "sewMin": 29.031679903428056,
   "cutMin": 30,
   "level": "Beginner",
   "weight": 28
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 171 cm (nine tenths of the 190 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 170 cm (nine tenths of the 189 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 90 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1215,
+   "area": 1218,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -105,5 +105,5 @@
    "slug": "crinkle-solid-f5f5f2"
   }
  ],
- "fp": "9b01a53e"
+ "fp": "9c88570c"
 }

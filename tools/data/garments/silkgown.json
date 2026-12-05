@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 2,
   "buy": "250 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1216.025401028013,
-  "thread": 34.74871122878436,
-  "sewMin": 88.36982005332437,
+  "seam": 1215.1620065054115,
+  "thread": 34.724536182151525,
+  "sewMin": 88.3623879170106,
   "cutMin": 114,
   "level": "Intermediate",
-  "weight": 293
+  "weight": 292
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 38 cm (nine tenths of the 43 cm of edge it goes on), plus 10 cm to spare",
@@ -180,7 +180,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22330,
+   "area": 22309,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "front",
@@ -269,5 +269,5 @@
    "slug": "satin-solid-f1ebe2"
   }
  ],
- "fp": "c99702b"
+ "fp": "83bffa70"
 }

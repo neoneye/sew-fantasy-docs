@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "230 cm of 150 cm wide",
-  "seam": 977.4334120597917,
-  "thread": 27.36813553767417,
-  "sewMin": 46.84271265044857,
+  "seam": 977.2522976603339,
+  "thread": 27.363064334489344,
+  "sewMin": 46.841157976112214,
   "cutMin": 73,
   "level": "Beginner",
-  "weight": 3051
+  "weight": 3050
  },
  "notions": [
   "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 33901,
+   "area": 33893,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -157,5 +157,5 @@
    "slug": "foxfur-solid-f2e9d4"
   }
  ],
- "fp": "71362adf"
+ "fp": "7eb658d9"
 }

@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "150 cm off the roll in 1 cloth, 2 small remnants",
-  "seam": 1035.0874542759977,
-  "thread": 56.09105452831493,
-  "sewMin": 66.79551663219215,
+  "seam": 1034.9179423829214,
+  "thread": 56.09301363358294,
+  "sewMin": 66.79553901466213,
   "cutMin": 68,
   "level": "Advanced",
   "weight": 313
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11794,
+   "area": 11788,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -222,5 +222,5 @@
    "slug": "chino-solid-17171a"
   }
  ],
- "fp": "e8cf5524"
+ "fp": "54998935"
 }

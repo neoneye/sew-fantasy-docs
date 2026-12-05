@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "270 cm off the roll in 3 cloths",
-  "seam": 2339.082274477325,
-  "thread": 301.8454816161659,
-  "sewMin": 88.61400124726111,
+  "seam": 2338.6787639996874,
+  "thread": 301.8252412406638,
+  "sewMin": 88.6077711323168,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 76
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4002,
+   "area": 4005,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -205,5 +205,5 @@
    "slug": "shinyribbon-solid-2a2a30"
   }
  ],
- "fp": "30ee3b0e"
+ "fp": "b74ae256"
 }

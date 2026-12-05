@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 2,
   "buy": "130 cm off the roll in 2 cloths",
-  "seam": 1252.0673179233752,
-  "thread": 139.67825677929596,
-  "sewMin": 44.41153707199837,
+  "seam": 1251.864953568706,
+  "thread": 139.6775738468698,
+  "sewMin": 44.41191885995244,
   "cutMin": 58,
   "level": "Intermediate",
   "weight": 58
  },
  "notions": [
   "1 × metal ring, 3 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 270 cm (nine tenths of the 301 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 271 cm (nine tenths of the 301 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 140 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2262,
+   "area": 2266,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -137,7 +137,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 166,
+   "area": 165,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "chain"
@@ -169,5 +169,5 @@
    "slug": "chainmail-solid-d9b24a"
   }
  ],
- "fp": "ce8b3351"
+ "fp": "657a7fec"
 }

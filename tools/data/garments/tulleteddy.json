@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 5,
   "buy": "190 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 340.3677918712474,
-  "thread": 24.330336206867184,
-  "sewMin": 38.894990116811066,
+  "seam": 340.04907764309996,
+  "thread": 24.337709928624324,
+  "sewMin": 38.9101542769146,
   "cutMin": 178,
   "level": "Intermediate",
   "weight": 68
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 119 cm (nine tenths of the 132 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 119 cm (nine tenths of the 133 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 30 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -231,7 +231,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 731,
+   "area": 738,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "briefFL",
@@ -254,7 +254,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 960,
+   "area": 958,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "elasticF",
@@ -425,5 +425,5 @@
    "slug": "tulle-solid-f4f1ec"
   }
  ],
- "fp": "4354a3ab"
+ "fp": "9fbebe6f"
 }

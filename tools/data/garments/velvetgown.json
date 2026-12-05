@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "260 cm off the roll in 2 cloths",
-  "seam": 855.5336694738434,
-  "thread": 135.03190133343864,
-  "sewMin": 49.02282311185346,
+  "seam": 855.654352219595,
+  "thread": 135.04686243805818,
+  "sewMin": 49.02589917864685,
   "cutMin": 89,
   "level": "Intermediate",
   "weight": 215
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5574,
+   "area": 5585,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -150,7 +150,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15542,
+   "area": 15552,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -192,5 +192,5 @@
    "slug": "flocknet-sheernet-0f0f11"
   }
  ],
- "fp": "284e726c"
+ "fp": "5d18e845"
 }

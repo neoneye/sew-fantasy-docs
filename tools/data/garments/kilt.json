@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 751.925047475266,
-  "thread": 133.34800517557167,
-  "sewMin": 31.41149787575817,
+  "seam": 751.0000984347732,
+  "thread": 133.18323326774262,
+  "sewMin": 31.389680501757354,
   "cutMin": 40,
   "level": "Beginner",
-  "weight": 203
+  "weight": 202
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7504,
+   "area": 7487,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "gabardine-tartan-a3192b"
   }
  ],
- "fp": "58a50713"
+ "fp": "bcc700c4"
 }

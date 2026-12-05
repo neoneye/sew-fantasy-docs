@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 3,
   "buy": "180 cm off the roll in 3 cloths",
-  "seam": 1644.2647997563329,
-  "thread": 221.60021734195382,
-  "sewMin": 72.58375630247022,
+  "seam": 1642.9777599924548,
+  "thread": 221.46553398304687,
+  "sewMin": 72.55943392867191,
   "cutMin": 86,
   "level": "Intermediate",
   "weight": 71
  },
  "notions": [
   "1 × metal button or ornament, 2.4 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 177 cm (nine tenths of the 197 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 177 cm (nine tenths of the 196 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2235,
+   "area": 2238,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -224,5 +224,5 @@
    "slug": "tricot-solid-6a22b4"
   }
  ],
- "fp": "3f5865f9"
+ "fp": "a4f9ac1a"
 }

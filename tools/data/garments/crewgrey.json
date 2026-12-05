@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "330 cm off the roll in 2 cloths",
-  "seam": 1484.9467914373151,
-  "thread": 144.03819884908518,
-  "sewMin": 73.67569268102552,
+  "seam": 1484.4543738842785,
+  "thread": 143.9960145874962,
+  "sewMin": 73.64855848321257,
   "cutMin": 97,
   "level": "Advanced",
-  "weight": 546
+  "weight": 545
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.9 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -168,7 +168,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 20781,
+   "area": 20760,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -239,5 +239,5 @@
    "slug": "jersey-solid-17171a"
   }
  ],
- "fp": "dc436c39"
+ "fp": "61c4703b"
 }

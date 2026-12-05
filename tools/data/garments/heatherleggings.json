@@ -6,10 +6,10 @@
   "steps": 5,
   "machines": 2,
   "cloths": 1,
-  "buy": "170 cm of 150 cm wide",
-  "seam": 513.3079482899983,
-  "thread": 88.1910625566682,
-  "sewMin": 28.469770838345006,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 513.1338224347187,
+  "thread": 88.16148184177618,
+  "sewMin": 28.444253504026452,
   "cutMin": 43,
   "level": "Beginner",
   "weight": 137
@@ -82,13 +82,13 @@
    "stretch": 35,
    "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
    "main": true,
-   "buy": 170,
+   "buy": 100,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8583,
-   "buyText": "170 cm of 150 cm wide",
+   "area": 8570,
+   "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -113,5 +113,5 @@
    "slug": "jersey-melange-5d6a8c"
   }
  ],
- "fp": "8f855190"
+ "fp": "833c7b92"
 }

@@ -1,5 +1,5 @@
 ---
-description: "Pink leopard bike shorts: pink swim tricot (leopard). 5 pattern pieces, about USD 21 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink leopard bike shorts: pink swim tricot (leopard). 5 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/leopardbikeshorts.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the shorts in Sew Fantasy, made of pink swim tricot (leopard). It is cut 
 
 **Swim tricot, leopard, pink**, pink  
 A knit, about 190 g/m², stretches 80 %. Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.  
-To buy: 130 cm of 150 cm wide, about **USD&nbsp;21 / EUR&nbsp;18**.  
+To buy: 90 cm of 150 cm wide, about **USD&nbsp;14 / EUR&nbsp;12**.  
 Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Spandex](https://en.wikipedia.org/wiki/Spandex) · [Animal print](https://en.wikipedia.org/wiki/Animal_print)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;21 / EUR&nbsp;18**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;14 / EUR&nbsp;12**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

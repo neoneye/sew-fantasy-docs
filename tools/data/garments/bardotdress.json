@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "430 cm off the roll in 3 cloths",
-  "seam": 2189.0921333562924,
-  "thread": 252.59906780954208,
-  "sewMin": 68.98827765401312,
+  "seam": 2189.1519044198644,
+  "thread": 252.59520079362483,
+  "sewMin": 68.99693830616881,
   "cutMin": 115,
   "level": "Intermediate",
   "weight": 228
@@ -144,7 +144,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14436,
+   "area": 14445,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "front",
@@ -242,5 +242,5 @@
    "slug": "chiffon-darkcherries-17181e"
   }
  ],
- "fp": "c7804957"
+ "fp": "7eefe0c"
 }

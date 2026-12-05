@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "110 cm off the roll in 2 cloths",
-  "seam": 827.7336087719881,
-  "thread": 101.34397164252759,
-  "sewMin": 31.955630674825137,
+  "seam": 827.7348935221592,
+  "thread": 101.34409709268941,
+  "sewMin": 31.955652055907418,
   "cutMin": 55,
   "level": "Beginner",
   "weight": 38
@@ -154,5 +154,5 @@
    "slug": "tricot-mesh-f6f6f3"
   }
  ],
- "fp": "43c304d"
+ "fp": "601ff5fa"
 }

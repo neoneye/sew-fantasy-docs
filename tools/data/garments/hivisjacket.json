@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 756.930857814736,
-  "thread": 55.24399734381862,
-  "sewMin": 40.57868720622331,
+  "seam": 756.3466010780487,
+  "thread": 55.152990050175696,
+  "sewMin": 40.56250138908442,
   "cutMin": 53,
   "level": "Advanced",
-  "weight": 178
+  "weight": 177
  },
  "notions": [
   "Front zip: one zip about 51 cm long",
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9866,
+   "area": 9860,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -153,5 +153,5 @@
    "slug": "hivis-hivistape-d7f21c"
   }
  ],
- "fp": "a438bbc8"
+ "fp": "9bd2bedf"
 }

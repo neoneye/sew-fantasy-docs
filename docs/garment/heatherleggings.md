@@ -1,5 +1,5 @@
 ---
-description: "Heather-blue jersey leggings: blue cotton jersey (mélange). 5 pattern pieces, about USD 20 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Heather-blue jersey leggings: blue cotton jersey (mélange). 5 pattern pieces, about USD 12 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/heatherleggings.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the leggings in Sew Fantasy, made of blue cotton jersey (mélange). It is
 
 **Cotton jersey, mélange (heather)**, blue  
 A knit, about 160 g/m², stretches 35 %. Single knit, the T-shirt fabric: columns of little V-shaped loops.  
-To buy: 170 cm of 150 cm wide, about **USD&nbsp;20 / EUR&nbsp;17**.  
+To buy: 100 cm of 150 cm wide, about **USD&nbsp;12 / EUR&nbsp;10**.  
 Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [Cotton](https://en.wikipedia.org/wiki/Cotton) · [Heather (fabric)](https://en.wikipedia.org/wiki/Heather_(fabric))
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;20 / EUR&nbsp;17**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;12 / EUR&nbsp;10**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

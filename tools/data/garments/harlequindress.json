@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 342.0668346150528,
-  "thread": 12.377871369221477,
-  "sewMin": 18.241077952069745,
+  "seam": 341.96101289989974,
+  "thread": 12.374908361197193,
+  "sewMin": 18.238934334338797,
   "cutMin": 38,
   "level": "Beginner",
-  "weight": 587
+  "weight": 586
  },
  "notions": [
   "Sewing thread: about 20 m in all, so one 200 m reel"
@@ -74,7 +74,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6520,
+   "area": 6515,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -98,5 +98,5 @@
    "slug": "chainmail-harlequin-d6b25a"
   }
  ],
- "fp": "2bc0557f"
+ "fp": "83dddc82"
 }

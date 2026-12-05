@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 1123.365654320605,
-  "thread": 145.40531568894392,
-  "sewMin": 46.24286568822903,
+  "seam": 1123.621496023738,
+  "thread": 145.4441317679829,
+  "sewMin": 46.24892048886429,
   "cutMin": 41,
   "level": "Intermediate",
   "weight": 131
@@ -100,7 +100,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6254,
+   "area": 6259,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "front",
@@ -126,5 +126,5 @@
    "slug": "holodot-holodots-b98a3e"
   }
  ],
- "fp": "c5b2c705"
+ "fp": "4b794aff"
 }

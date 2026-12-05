@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "210 cm off the roll in 3 cloths",
-  "seam": 704.4479117558582,
-  "thread": 96.39019553541215,
-  "sewMin": 35.40486600275118,
+  "seam": 705.4374728247996,
+  "thread": 96.55812845556781,
+  "sewMin": 35.436060302152825,
   "cutMin": 88,
   "level": "Intermediate",
   "weight": 256
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4150,
+   "area": 4156,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontC",
@@ -146,7 +146,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 942,
+   "area": 941,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "cableL",
@@ -167,7 +167,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 964,
+   "area": 967,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "back"
@@ -211,5 +211,5 @@
    "slug": "stockinette-solid-2f2f33"
   }
  ],
- "fp": "b748919a"
+ "fp": "cc6f8e69"
 }

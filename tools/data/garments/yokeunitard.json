@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 1004.3972268558074,
-  "thread": 164.6913113389784,
-  "sewMin": 52.74636941717334,
+  "seam": 1002.9303471133998,
+  "thread": 164.44670658805776,
+  "sewMin": 52.70035921921435,
   "cutMin": 63,
   "level": "Intermediate",
   "weight": 133
@@ -124,7 +124,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4588,
+   "area": 4574,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -181,5 +181,5 @@
    "slug": "tricot-yokeblock-1c2238"
   }
  ],
- "fp": "f38abe6f"
+ "fp": "cdb0d595"
 }

@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 1344.7679184407218,
-  "thread": 145.71822432114539,
-  "sewMin": 74.19429404151468,
+  "seam": 1343.6599992552312,
+  "thread": 145.5860999431778,
+  "sewMin": 74.17222475935662,
   "cutMin": 62,
   "level": "Advanced",
-  "weight": 592
+  "weight": 591
  },
  "notions": [
   "4 × metal button or ornament, 1.9 cm across",
@@ -153,7 +153,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15582,
+   "area": 15565,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -187,5 +187,5 @@
    "slug": "boucle-tweedmix-e3a1b4"
   }
  ],
- "fp": "d4dafe6"
+ "fp": "d524153"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 976.1902520056445,
-  "thread": 81.56881327379212,
-  "sewMin": 83.75070010924749,
+  "seam": 976.1981863738283,
+  "thread": 81.56355393478478,
+  "sewMin": 83.75257333956239,
   "cutMin": 61,
   "level": "Advanced",
   "weight": 152
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12674,
+   "area": 12672,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -176,5 +176,5 @@
    "slug": "lame-leopard-cf9a36"
   }
  ],
- "fp": "8a06044f"
+ "fp": "395f23"
 }

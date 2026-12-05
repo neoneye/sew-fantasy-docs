@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "390 cm of 150 cm wide",
-  "seam": 2799.129842483042,
-  "thread": 85.57563558952518,
-  "sewMin": 139.1996098462792,
+  "seam": 2797.4295508228215,
+  "thread": 85.528027423039,
+  "sewMin": 139.1683427488649,
   "cutMin": 119,
   "level": "Advanced",
-  "weight": 958
+  "weight": 957
  },
  "notions": [
   "2 × belt buckle, to take a belt 3.4 cm wide",
@@ -200,7 +200,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 35475,
+   "area": 35443,
    "buyText": "390 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -262,5 +262,5 @@
    "slug": "gabardine-solid-946a38"
   }
  ],
- "fp": "94adaed2"
+ "fp": "80af68d8"
 }

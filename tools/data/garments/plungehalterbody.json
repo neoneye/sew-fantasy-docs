@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "70 cm of 150 cm wide",
-  "seam": 743.3884959438915,
-  "thread": 80.585388692029,
-  "sewMin": 41.337595205776026,
+  "seam": 743.2920467039954,
+  "thread": 80.58796148419397,
+  "sewMin": 41.336968168719395,
   "cutMin": 44,
   "level": "Intermediate",
   "weight": 104
@@ -106,7 +106,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3989,
+   "area": 3994,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "front",
@@ -136,5 +136,5 @@
    "slug": "vinyl-solid-0c0c0e"
   }
  ],
- "fp": "a8101531"
+ "fp": "5381a202"
 }

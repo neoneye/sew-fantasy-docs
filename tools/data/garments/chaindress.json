@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 934.4536707145014,
-  "thread": 58.2907967555789,
-  "sewMin": 42.99672946067323,
+  "seam": 933.7684633193921,
+  "thread": 58.27135195835479,
+  "sewMin": 42.982420827553575,
   "cutMin": 50,
   "level": "Intermediate",
   "weight": 636
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7070,
+   "area": 7063,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "chainmail-solid-c9ccd2"
   }
  ],
- "fp": "efa2eca9"
+ "fp": "2bf6acc9"
 }

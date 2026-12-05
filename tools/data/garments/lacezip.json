@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 3,
   "buy": "220 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 1353.684664750293,
-  "thread": 58.744507534182105,
-  "sewMin": 66.40955572562993,
+  "seam": 1351.7966446718642,
+  "thread": 58.69164297198611,
+  "sewMin": 66.3723981358834,
   "cutMin": 109,
   "level": "Advanced",
-  "weight": 335
+  "weight": 334
  },
  "notions": [
   "Front zip: one zip about 65 cm long",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10269,
+   "area": 10229,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "frontCL",
@@ -277,5 +277,5 @@
    "slug": "tricot-edgelace-5e1a26"
   }
  ],
- "fp": "924445e8"
+ "fp": "699b54aa"
 }

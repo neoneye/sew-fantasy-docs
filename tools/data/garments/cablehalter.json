@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "60 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 517.855389297397,
-  "thread": 67.86041230476819,
-  "sewMin": 29.870175605629726,
+  "seam": 517.8201358409194,
+  "thread": 67.85410440599651,
+  "sewMin": 29.86937551155004,
   "cutMin": 58,
   "level": "Beginner",
   "weight": 68
@@ -180,5 +180,5 @@
    "slug": "crinkle-solid-f4f2ec"
   }
  ],
- "fp": "1025979e"
+ "fp": "d5b65549"
 }

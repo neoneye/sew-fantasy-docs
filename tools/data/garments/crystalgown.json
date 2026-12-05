@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 1479.877325655999,
-  "thread": 116.8485618163441,
-  "sewMin": 53.50088689806751,
+  "seam": 1479.4359784691471,
+  "thread": 116.84389452755413,
+  "sewMin": 53.49056390842112,
   "cutMin": 57,
   "level": "Intermediate",
   "weight": 158
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13172,
+   "area": 13165,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "crystalnet-solid-d8bfa6"
   }
  ],
- "fp": "c6aede7c"
+ "fp": "9bc4d383"
 }

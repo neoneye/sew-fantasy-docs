@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "280 cm off the roll in 2 cloths",
-  "seam": 1157.3733420633966,
-  "thread": 33.9064535777751,
-  "sewMin": 58.948062516175014,
+  "seam": 1188.2932973942877,
+  "thread": 34.77221232704006,
+  "sewMin": 59.49357193919965,
   "cutMin": 96,
   "level": "Intermediate",
-  "weight": 482
+  "weight": 481
  },
  "notions": [
   "1 × metal button or ornament, 2 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14445,
+   "area": 14444,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -240,5 +240,5 @@
    "slug": "silksatin-solid-141416"
   }
  ],
- "fp": "992ce8da"
+ "fp": "f6c23f45"
 }

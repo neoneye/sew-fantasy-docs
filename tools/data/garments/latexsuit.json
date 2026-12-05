@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "160 cm of 150 cm wide",
-  "seam": 1150.7927131419503,
-  "thread": 164.01136849720862,
-  "sewMin": 61.966101702340104,
+  "seam": 1149.0434143101497,
+  "thread": 163.94016461169528,
+  "sewMin": 61.91413831639054,
   "cutMin": 60,
   "level": "Advanced",
   "weight": 397
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13238,
+   "area": 13226,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -166,5 +166,5 @@
    "slug": "latex-solid-0c0c0e"
   }
  ],
- "fp": "e78f3cf3"
+ "fp": "4b920b50"
 }

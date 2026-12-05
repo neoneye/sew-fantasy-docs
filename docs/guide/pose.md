@@ -27,8 +27,11 @@ of nearest to the pointer, so a pose made by hand is saved and shared like any o
   gives a small turn.
 
 With **Left and right separately** off, the other side follows, as it does with the sliders. A garment that takes long to
-draft (more than about 150 ms, as many coats and jackets do) is left off while dragging and drawn again in the new pose when the
-figure is let go; the others follow the drag.
+draft in a new pose (more than about 150 ms, as some coats and jackets still do) is left off while dragging and drawn again in
+the new pose when the figure is let go; the others follow the drag.
+
+A pose never changes how a garment is cut. Each piece keeps the pattern it has at rest, and for a pose only how it is worn is
+worked out again, so a coat follows a new pose in about a fifth of a second (before, it took up to two seconds).
 
 ## Left and right separately
 

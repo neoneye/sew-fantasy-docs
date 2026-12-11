@@ -1,12 +1,12 @@
 ---
-description: "All 262 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 264 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 262 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 264 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -293,6 +293,7 @@ All 262 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Orange-brown corduroy trousers](../garment/cordpants.md) | Corduroy | `cordpants` |
 | [Brown quilted winter trousers](../garment/quiltpants.md) | Diamond-quilted nylon | `quiltpants` |
 | [Mid-blue straight-leg jeans](../garment/straightlegjeans.md) | Denim | `straightlegjeans` |
+| [Acid-wash high-waisted tapered jeans](../garment/acidwashjeans.md) | Denim | `acidwashjeans` |
 | [Balloon cargo trousers](../garment/cargopants.md) | Cotton poplin | `cargopants` |
 | [Teal paisley-stripe flared trousers](../garment/paisleyflares.md) | Cotton jersey | `paisleyflares` |
 | [Grey wide-leg sweatpants](../garment/widesweats.md) | Cotton jersey | `widesweats` |
@@ -333,6 +334,7 @@ All 262 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Acid-wash denim trucker jacket](../garment/acidwashjacket.md) | Denim | `acidwashjacket` |
 | [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
 | [Plum windbreaker, silver chevron yoke](../garment/plumwindbreaker.md) | Nylon taffeta | `plumwindbreaker` |
 | [Red half-zip anorak, striped chest band](../garment/redanorak.md) | Nylon taffeta | `redanorak` |

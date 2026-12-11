@@ -186,3 +186,11 @@ differently.
 The balloon cargo trousers in cotton twill printed with green, brown and black camouflage.
 
 [Its page](../garment/camocargo.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camocargo)
+
+### Acid-wash high-waisted tapered jeans
+
+Jeans as they were cut in the 1980s: the waistband on the natural waist, room over the hip and thigh, and a leg that
+narrows to a 31 cm opening above the ankle. They are built as the straight-leg jeans are, with yokes, patch pockets, belt
+loops, felled seams and a tack button, and are acid washed like the trucker jacket, which they go with.
+
+[Its page](../garment/acidwashjeans.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=acidwashjeans)

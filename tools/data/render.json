@@ -261,7 +261,9 @@
   "plumwindbreaker": "1:55caf3aa",
   "redanorak": "1:71dcd2d",
   "navyworkvest": "1:2596bb7d",
-  "oringcutoutdress": "1:b61223e3"
+  "oringcutoutdress": "1:b61223e3",
+  "acidwashjeans": "1:b6f5c56a",
+  "acidwashjacket": "1:8513094f"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -650,6 +652,7 @@
   "satin-solid-1f2a44": "403344fb",
   "ribknit-solid-4a4c52": "71d78471",
   "jersey-solid-f3f3f0": "8847ee91",
-  "jersey-mottle-2d57b6": "84e297cd"
+  "jersey-mottle-2d57b6": "84e297cd",
+  "denim-acidwash-3b5a8c": "8b2ecd4c"
  }
 }

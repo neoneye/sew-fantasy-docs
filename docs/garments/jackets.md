@@ -297,3 +297,14 @@ A hip-length jacket with a hood and a front zip, in coated ripstop nylon: a thin
 millimetres both ways, so that a tear stops at the next one.
 
 [Its page](../garment/ripstopanorak.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ripstopanorak)
+
+### Acid-wash denim trucker jacket
+
+The denim jacket of the 1980s: short and boxy, ending at the high hip in a straight band that buttons with the front. It
+has a pointed collar, a yoke across the shoulders, a flapped pocket on each side of the chest and cuffs, and two rows of
+stitching on each front that run from under the pocket to the band and draw together as they go down. On the jacket these
+hold two narrow pleats. All ten buttons are tack buttons, pressed on as on jeans. The denim is acid washed: tumbled with
+pumice stones soaked in bleach, which leaves a pale marble with the dark blue left in the creases. Acid wash is a print in
+the page, so any garment can have it, in any colour.
+
+[Its page](../garment/acidwashjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=acidwashjacket)

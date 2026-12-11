@@ -1,23 +1,23 @@
 ---
-description: "Pale aqua linen suit: mint linen. 27 pattern pieces, about USD 75 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pale aqua linen suit, sleeves pushed up, jumper round the shoulders: mint linen and pink fine-gauge knit. 33 pattern pieces, about USD 76 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/linensuit.jpg
 ---
 
 <!-- Written by tools/pages.mjs. Do not edit by hand. -->
 
-# Pale aqua linen suit
+# Pale aqua linen suit, sleeves pushed up, jumper round the shoulders
 
 <div class="sf-garment" markdown>
 
-![Pale aqua linen suit, worn on the Sew Fantasy mannequin](../media/garments/linensuit.jpg){ .sf-pic width="450" height="600" }
+![Pale aqua linen suit, sleeves pushed up, jumper round the shoulders, worn on the Sew Fantasy mannequin](../media/garments/linensuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers and jackets in Sew Fantasy, made of mint linen. It is cut as 27 pattern pieces and sewn in 24 steps on 6 kinds of machine; the sewing is for the advanced level.
+One of the trousers and jackets in Sew Fantasy, made of mint linen and pink fine-gauge knit. It is cut as 33 pattern pieces and sewn in 25 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=linensuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=linensuit){ .md-button }
 
 </div>
 
-## The cloth
+## The cloths
 
 <div class="sf-fabric" markdown>
 
@@ -27,14 +27,29 @@ One of the trousers and jackets in Sew Fantasy, made of mint linen. It is cut as
 
 **Linen, solid colour**, mint  
 A woven cloth, about 180 g/m², no stretch. Plain weave of flax; the uneven yarn shows as slubs.  
-To buy: 340 cm of 150 cm wide, about **USD&nbsp;75 / EUR&nbsp;65**.  
+To buy: 280 cm of 150 cm wide, about **USD&nbsp;62 / EUR&nbsp;53**.  
 Wikipedia: [Linen](https://en.wikipedia.org/wiki/Linen)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;75 / EUR&nbsp;65**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+<div class="sf-fabric" markdown>
+
+<video class="sf-loop" autoplay muted loop playsinline preload="metadata" poster="../../media/fabrics/fineknit-solid-f4a7c0.jpg" width="200" height="200" aria-label="Fine-gauge knit, solid colour, turning in the light"><source src="../media/fabrics/fineknit-solid-f4a7c0.mp4" type="video/mp4"></video>
+
+<div markdown>
+
+**Fine-gauge knit, solid colour**, pink  
+A knit, about 240 g/m², stretches 40 %. A dense, smooth stocking stitch in fine yarn, as in a thin cardigan.  
+To buy: 70 cm of 150 cm wide, about **USD&nbsp;14 / EUR&nbsp;12**.  
+Wikipedia: [Knitting](https://en.wikipedia.org/wiki/Knitting)
+
+</div>
+
+</div>
+
+**The cloths in all: about USD&nbsp;76 / EUR&nbsp;65**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -42,12 +57,13 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 | Look for | Search in |
 |---|---|
-| Something like it | [Amazon](https://www.amazon.com/s?k=Pale+aqua+linen+suit) · [Etsy](https://www.etsy.com/search?q=Pale+aqua+linen+suit) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pale+aqua+linen+suit) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pale+aqua+linen+suit) |
+| Something like it | [Amazon](https://www.amazon.com/s?k=Pale+aqua+linen+suit+sleeves+pushed+up+jumper+round+the+shoulders) · [Etsy](https://www.etsy.com/search?q=Pale+aqua+linen+suit+sleeves+pushed+up+jumper+round+the+shoulders) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pale+aqua+linen+suit+sleeves+pushed+up+jumper+round+the+shoulders) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pale+aqua+linen+suit+sleeves+pushed+up+jumper+round+the+shoulders) |
 | The cloth: linen | [Amazon](https://www.amazon.com/s?k=mint+linen+fabric) · [Etsy](https://www.etsy.com/search?q=mint+linen+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=mint+linen+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=mint+linen+fabric) |
+| The cloth: fine-gauge knit | [Amazon](https://www.amazon.com/s?k=pink+fine-gauge+knit+fabric) · [Etsy](https://www.etsy.com/search?q=pink+fine-gauge+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+fine-gauge+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+fine-gauge+knit+fabric) |
 
 ## How it is made
 
-**The pieces:** Trouser front leg, Trouser back leg, Waistband, Belt loop, Jacket front and lapel, Jacket side front, Jacket back, Jacket side back, Upper sleeve, Under sleeve, Collar, Pocket welt.
+**The pieces:** Trouser front leg, Trouser back leg, Waistband, Belt loop, Jacket front and lapel, Jacket side front, Jacket back, Jacket side back, Upper sleeve, Under sleeve, Collar, Pocket welt, Sleeve of the tied jumper, Cuff end of the tied jumper, Knot of the tied jumper, Body of the tied jumper.
 
 **The steps:**
 
@@ -75,6 +91,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 22. Bartack the belt loops (bartacker)
 23. Buttonhole in the waistband (buttonhole machine)
 24. Sew on the button (button sewer)
+25. Tie the jumper round the shoulders (none: by hand)
 
 **Also needed:**
 

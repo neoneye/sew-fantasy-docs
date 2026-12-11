@@ -1,12 +1,12 @@
 ---
-description: "All 280 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 281 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 280 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 281 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -190,6 +190,7 @@ All 280 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Mint organza blouse](../garment/organzablouse.md) | Silk organza (sheer) | `organzablouse` |
 | [Hibiscus aloha shirt](../garment/alohashirt.md) | Rayon challis | `alohashirt` |
 | [White striped poplin shirt](../garment/stripedshirt.md) | Cotton poplin | `stripedshirt` |
+| [Black shirt with a piano-key tie](../garment/pianotie.md) | Cotton poplin | `pianotie` |
 | [Mint satin shirt, painted flowers](../garment/satinshirt.md) | Glossy satin | `satinshirt` |
 | [Red snap shirt](../garment/snapshirt.md) | Wet-look vinyl | `snapshirt` |
 | [Gold leopard satin shirt](../garment/goldleopard.md) | Metallic satin (lamé) | `goldleopard` |
@@ -303,7 +304,7 @@ All 280 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Mid-blue straight-leg jeans](../garment/straightlegjeans.md) | Denim | `straightlegjeans` |
 | [Acid-wash high-waisted tapered jeans](../garment/acidwashjeans.md) | Denim | `acidwashjeans` |
 | [Stonewashed ankle-zip jeans](../garment/zipjeans.md) | Denim | `zipjeans` |
-| [Pale aqua linen suit](../garment/linensuit.md) | Linen | `linensuit` |
+| [Pale aqua linen suit, sleeves pushed up, jumper round the shoulders](../garment/linensuit.md) | Linen | `linensuit` |
 | [Purple, turquoise and pink shell suit](../garment/shellsuit.md) | Nylon taffeta | `shellsuit` |
 | [Plum shell-suit trousers](../garment/shellpants.md) | Nylon taffeta | `shellpants` |
 | [Gold lamé hammer pants](../garment/hammerpants.md) | Metallic satin (lamé) | `hammerpants` |
@@ -352,7 +353,7 @@ All 280 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Fuchsia power-shoulder blazer](../garment/powerblazer.md) | Wool gabardine | `powerblazer` |
 | [Red varsity jacket, cream leather sleeves](../garment/varsityjacket.md) | Wool coating | `varsityjacket` |
 | [Purple, turquoise and pink shell suit](../garment/shellsuit.md) | Nylon taffeta | `shellsuit` |
-| [Pale aqua linen suit](../garment/linensuit.md) | Linen | `linensuit` |
+| [Pale aqua linen suit, sleeves pushed up, jumper round the shoulders](../garment/linensuit.md) | Linen | `linensuit` |
 | [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
 | [Plum windbreaker, silver chevron yoke](../garment/plumwindbreaker.md) | Nylon taffeta | `plumwindbreaker` |
 | [Red half-zip anorak, striped chest band](../garment/redanorak.md) | Nylon taffeta | `redanorak` |

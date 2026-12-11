@@ -1,0 +1,250 @@
+{
+ "id": "pianotie",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 12,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "200 cm off the roll in 2 cloths, 1 small remnant",
+  "seam": 1099.988199756444,
+  "thread": 85.73707172013336,
+  "sewMin": 94.4907962188653,
+  "cutMin": 86,
+  "level": "Advanced",
+  "weight": 163
+ },
+ "notions": [
+  "9 × button, 1.1 cm across",
+  "Iron-on interfacing for cuff, left, cuff, right, collar: about 900 cm²",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Stitch the front plackets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the chest pocket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the yoke to the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Close side and underarm seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Attach the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the shirt",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Make the tie",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left (buttonholes)",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right (buttons)",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cuff, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  },
+  {
+   "name": "Chest pocket",
+   "cloth": 0
+  },
+  {
+   "name": "Tie",
+   "cloth": 1
+  },
+  {
+   "name": "Knot of the tie",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton poplin, solid colour",
+   "cid": "poplin",
+   "colour": "#15151a",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13414,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "yoke",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar",
+    "pocket"
+   ]
+  },
+  {
+   "text": "Satin, piano keys",
+   "cid": "satin",
+   "colour": "#f6f4ee",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 750,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "tieBlade"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#f6f4ee",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 52,
+   "buyText": "A remnant at least 7.4 cm × 8.6 cm",
+   "ids": [
+    "tieKnot"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "poplin",
+   "print": "solid",
+   "colour": "#15151a",
+   "ids": [
+    "frontL",
+    "frontR",
+    "back",
+    "yoke",
+    "sleeveL",
+    "cuffL",
+    "sleeveR",
+    "cuffR",
+    "collar",
+    "pocket"
+   ],
+   "slug": "poplin-solid-15151a"
+  },
+  {
+   "cloth": "satin",
+   "print": "pianokeys",
+   "colour": "#f6f4ee",
+   "ids": [
+    "tieBlade"
+   ],
+   "slug": "satin-pianokeys-f6f4ee"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#f6f4ee",
+   "ids": [
+    "tieKnot"
+   ],
+   "slug": "satin-solid-f6f4ee"
+  }
+ ],
+ "fp": "caa8b8ea"
+}

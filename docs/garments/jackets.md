@@ -327,11 +327,12 @@ the slanting pockets have leather welts. It is the track jacket's cut in other s
 
 [Its page](../garment/varsityjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=varsityjacket)
 
-### Pale aqua linen suit
+### Pale aqua linen suit, sleeves pushed up, jumper round the shoulders
 
-The pastel suit of the mid 1980s: a two-button jacket and trousers in pale aqua linen, cut easy, with
-mother-of-pearl coloured buttons. It is the lounge suit in another cloth and colour; worn over a T-shirt, with the
-sleeves pushed up.
+The pastel suit of the mid 1980s, worn as it was then: a two-button jacket and trousers in pale aqua linen, cut easy,
+with mother-of-pearl coloured buttons. The jacket's sleeves are pushed up the forearm, where they sit in folds, and a
+pink fine-knit jumper is tied round the shoulders: its body hangs down the back and its sleeves come forward over the
+shoulders and are knotted on the chest. The jumper is drawn simply; only the parts that show are there.
 
 [Its page](../garment/linensuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=linensuit)
 

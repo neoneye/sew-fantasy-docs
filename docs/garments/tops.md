@@ -345,3 +345,11 @@ The ribs at the neck, hem and wrists are plain red. The pattern is a print, "Ski
 centimetre, so it can be put on other garments.
 
 [Its page](../garment/skijumper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=skijumper)
+
+### Black shirt with a piano-key tie
+
+A plain black shirt with a narrow white satin tie printed as a piano keyboard: the white keys run across it and the
+black keys lie over the gaps between them on one side. The tie is a blade that widens to a pointed end, and a knot
+under the collar. The keyboard is a print, "Piano keys", made for something as narrow as a tie.
+
+[Its page](../garment/pianotie.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pianotie)

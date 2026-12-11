@@ -2,17 +2,17 @@
  "id": "linensuit",
  "figure": "Woman M",
  "glance": {
-  "pieces": 27,
-  "steps": 24,
+  "pieces": 33,
+  "steps": 25,
   "machines": 6,
-  "cloths": 1,
-  "buy": "340 cm of 150 cm wide",
-  "seam": 2884.8078784274153,
-  "thread": 230.5685543713987,
-  "sewMin": 166.00051807834237,
-  "cutMin": 125,
+  "cloths": 2,
+  "buy": "350 cm off the roll in 2 cloths",
+  "seam": 2864.530075849074,
+  "thread": 230.00077589920514,
+  "sewMin": 166.56303565657092,
+  "cutMin": 159,
   "level": "Advanced",
-  "weight": 545
+  "weight": 617
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -144,6 +144,10 @@
   {
    "name": "Sew on the button",
    "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Tie the jumper round the shoulders",
+   "machine": "None: by hand"
   }
  ],
  "pieces": [
@@ -254,6 +258,30 @@
   {
    "name": "Pocket welt, right",
    "cloth": 0
+  },
+  {
+   "name": "Sleeve of the tied jumper, left",
+   "cloth": 1
+  },
+  {
+   "name": "Cuff end of the tied jumper, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve of the tied jumper, right",
+   "cloth": 1
+  },
+  {
+   "name": "Cuff end of the tied jumper, right",
+   "cloth": 1
+  },
+  {
+   "name": "Knot of the tied jumper",
+   "cloth": 1
+  },
+  {
+   "name": "Body of the tied jumper",
+   "cloth": 1
   }
  ],
  "cloths": [
@@ -266,13 +294,13 @@
    "stretch": 0,
    "note": "Plain weave of flax; the uneven yarn shows as slubs.",
    "main": true,
-   "buy": 340,
+   "buy": 280,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 30296,
-   "buyText": "340 cm of 150 cm wide",
+   "area": 29931,
+   "buyText": "280 cm of 150 cm wide",
    "ids": [
     "legFrontL",
     "backL",
@@ -301,6 +329,31 @@
     "collar",
     "pocketWL",
     "pocketWR"
+   ]
+  },
+  {
+   "text": "Fine-gauge knit, solid colour",
+   "cid": "fineknit",
+   "colour": "#f4a7c0",
+   "kind": "knit",
+   "weight": 240,
+   "stretch": 40,
+   "note": "A dense, smooth stocking stitch in fine yarn, as in a thin cardigan.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3254,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "tiedSleeveL",
+    "tiedEndL",
+    "tiedSleeveR",
+    "tiedEndR",
+    "tiedKnot",
+    "tiedBody"
    ]
   }
  ],
@@ -339,7 +392,21 @@
     "pocketWR"
    ],
    "slug": "linen-solid-a9dcd6"
+  },
+  {
+   "cloth": "fineknit",
+   "print": "solid",
+   "colour": "#f4a7c0",
+   "ids": [
+    "tiedSleeveL",
+    "tiedEndL",
+    "tiedSleeveR",
+    "tiedEndR",
+    "tiedKnot",
+    "tiedBody"
+   ],
+   "slug": "fineknit-solid-f4a7c0"
   }
  ],
- "fp": "e847f91e"
+ "fp": "5e0d4dbd"
 }

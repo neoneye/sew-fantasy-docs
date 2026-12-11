@@ -270,7 +270,7 @@
   "slouchsweat": "1:2b0ff9c5",
   "aerobicsset": "1:235a336f",
   "promdress": "1:28aa3ec1",
-  "linensuit": "1:e847f91e",
+  "linensuit": "1:5e0d4dbd",
   "shellpants": "1:d88df809",
   "hammerpants": "1:eaf2bdfc",
   "shellsuit": "1:f1d052c2",
@@ -279,7 +279,8 @@
   "skijumper": "1:95192ecd",
   "bridesmaiddress": "1:7d1fd759",
   "leotardshorts": "1:b5701000",
-  "zipjeans": "1:c98f8b11"
+  "zipjeans": "1:c98f8b11",
+  "pianotie": "1:caa8b8ea"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -708,6 +709,10 @@
   "ribknit-solid-f3f1ea": "26d97a44",
   "nylontaffeta-solid-1c1c22": "6b74b0ec",
   "nylontaffeta-solid-c8f51e": "5e295fb8",
-  "denim-solid-6f8fb8": "dd1d283c"
+  "denim-solid-6f8fb8": "dd1d283c",
+  "poplin-solid-15151a": "1cf484cb",
+  "satin-pianokeys-f6f4ee": "6d50cc8b",
+  "satin-solid-f6f4ee": "ecc3e6e5",
+  "fineknit-solid-f4a7c0": "46ad3b3e"
  }
 }

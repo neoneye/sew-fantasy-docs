@@ -287,3 +287,21 @@ A skin-tight catsuit with long sleeves and a high neck, whose right leg stops hi
 to the ankle.
 
 [Its page](../garment/onelegsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onelegsuit)
+
+## The future, as the 1980s drew it
+
+The films of the 1980s dressed the future in what the decade already wore, pushed further: long coats with the collar up,
+clear rainwear, shoulders padded far out, uniforms that fasten down one side, padding, chrome and neon. These are outfits in
+that manner. None copies a costume from a film.
+
+### Chrome catsuit
+
+The zip-through catsuit in silver metallic lycra.
+
+[Its page](../garment/chromesuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chromesuit)
+
+### Black catsuit with a neon grid
+
+The same catsuit in shiny spandex printed with the laser grid: lines of pink and blue light on near-black.
+
+[Its page](../garment/gridsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gridsuit)

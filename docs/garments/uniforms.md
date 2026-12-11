@@ -81,3 +81,23 @@ Calf length with long sleeves and nine buttons down the front, in broad bands, a
 [Its page](../garment/stripedress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripedress)
 
 The jackets and the dress have the stand collar, not the fold-down collars of the references, and no pockets.
+
+## The future, as the 1980s drew it
+
+The films of the 1980s dressed the future in what the decade already wore, pushed further: long coats with the collar up,
+clear rainwear, shoulders padded far out, uniforms that fasten down one side, padding, chrome and neon. These are outfits in
+that manner. None copies a costume from a film.
+
+### Black patrol uniform under a padded vest and arm guards
+
+The patrol uniform in black, under a zipped vest of hexagon-padded jersey. Guards of the same padding go round each
+upper arm and each forearm, over the shirt sleeves; they close with hook-and-loop tape.
+
+[Its page](../garment/riotsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riotsuit)
+
+### Silver quilted crew coverall
+
+The work coverall with a front zip, cut in metallised quilted nylon with more ease, for the crew of a ship that does
+not exist yet.
+
+[Its page](../garment/crewsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewsuit)

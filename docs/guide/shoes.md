@@ -46,6 +46,8 @@ over the ears. Over a face mask or a balaclava they sit out by its thickness; un
 | Round gold wire glasses | thin round gold rims, clear lenses, nose pads | `roundwire` |
 | Black rectangular glasses | a heavy black frame, narrow clear lenses | `rectblack` |
 | Tortoiseshell browline glasses | a heavy tortoiseshell top along the brows over thin gold rims, clear lenses | `browline` |
+| Mirrored wraparound shades | a black frame with long, narrow mirror lenses that all but meet over the nose | `mirrorshades` |
+| Slit glasses with glowing red lenses | two thin slots of red light in a black frame | `redvisor` |
 
 ## Shoes
 

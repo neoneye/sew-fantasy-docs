@@ -11,7 +11,7 @@ image: media/garments/hazmat.jpg
 
 ![Hazmat suit, worn on the Sew Fantasy mannequin](../media/garments/hazmat.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits and uniforms and workwear in Sew Fantasy, made of yellow coated barrier cloth. It is cut as 9 pattern pieces and sewn in 11 steps on 5 kinds of machine; the sewing is for the advanced level.
+One of the catsuits and jumpsuits, uniforms and workwear and retro-future in Sew Fantasy, made of yellow coated barrier cloth. It is cut as 9 pattern pieces and sewn in 11 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hazmat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=hazmat){ .md-button }
 
@@ -73,6 +73,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Catsuits and jumpsuits and Uniforms and workwear. Wikipedia: [Catsuit](https://en.wikipedia.org/wiki/Catsuit) · [Jumpsuit](https://en.wikipedia.org/wiki/Jumpsuit) · [Uniform](https://en.wikipedia.org/wiki/Uniform) · [Workwear](https://en.wikipedia.org/wiki/Workwear)
+- In **Cloth → Categories** under Catsuits and jumpsuits, Uniforms and workwear and Retro-future. Wikipedia: [Catsuit](https://en.wikipedia.org/wiki/Catsuit) · [Jumpsuit](https://en.wikipedia.org/wiki/Jumpsuit) · [Uniform](https://en.wikipedia.org/wiki/Uniform) · [Workwear](https://en.wikipedia.org/wiki/Workwear) · [Retrofuturism](https://en.wikipedia.org/wiki/Retrofuturism) · [Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk)
 - Described with others like it on [Bodysuits, catsuits and jumpsuits](../garments/bodysuits.md).
 - Its id is `hazmat`: a link with `?g=hazmat` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

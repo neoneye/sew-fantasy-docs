@@ -1,0 +1,295 @@
+{
+ "id": "noirsuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 19,
+  "steps": 18,
+  "machines": 5,
+  "cloths": 2,
+  "buy": "310 cm off the roll in 2 cloths",
+  "seam": 1794.8909627980963,
+  "thread": 146.40647560814983,
+  "sewMin": 103.34909806870922,
+  "cutMin": 113,
+  "level": "Advanced",
+  "weight": 905
+ },
+ "notions": [
+  "2 × button, 2.3 cm across",
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
+  "Sewing thread: about 150 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 22500 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke (skirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt (skirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke (skirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem (skirt)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge (skirt)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Join the side panels to the fronts",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the panels of the back",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press in the vent",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the welt pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the two halves of each sleeve",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the fur collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the fronts and line the jacket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn up the hems",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Skirt: yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt: yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt: skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt: skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Front and lapel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front and lapel, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Side back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Upper sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Under sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Fur collar",
+   "cloth": 1
+  },
+  {
+   "name": "Pocket welt, left",
+   "cloth": 0
+  },
+  {
+   "name": "Pocket welt, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Wool gabardine, solid colour",
+   "cid": "gabardine",
+   "colour": "#17171b",
+   "kind": "woven",
+   "weight": 270,
+   "stretch": 4,
+   "note": "A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.",
+   "main": true,
+   "buy": 210,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 23292,
+   "buyText": "210 cm of 150 cm wide",
+   "ids": [
+    "skirtYokeF",
+    "skirtYokeB",
+    "skirtSkF",
+    "skirtSkB",
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "pocketWL",
+    "pocketWR"
+   ]
+  },
+  {
+   "text": "Long faux fur, solid colour",
+   "cid": "foxfur",
+   "colour": "#1c1a1b",
+   "kind": "knit",
+   "weight": 900,
+   "stretch": 10,
+   "note": "A knitted backing that carries acrylic or modacrylic fibres some four centimetres long over a shorter, denser underfur. It is cut from the back with a blade, through the backing only, so that the hairs stay whole. The hairs are tucked in before sewing and combed out of the seam with a needle afterwards, and the seam disappears.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3066,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gabardine",
+   "print": "solid",
+   "colour": "#17171b",
+   "ids": [
+    "skirtYokeF",
+    "skirtYokeB",
+    "skirtSkF",
+    "skirtSkB",
+    "frontL",
+    "sideFL",
+    "frontR",
+    "sideFR",
+    "backCL",
+    "sideBL",
+    "backCR",
+    "sideBR",
+    "capL",
+    "underL",
+    "capR",
+    "underR",
+    "pocketWL",
+    "pocketWR"
+   ],
+   "slug": "gabardine-solid-17171b"
+  },
+  {
+   "cloth": "foxfur",
+   "print": "solid",
+   "colour": "#1c1a1b",
+   "ids": [
+    "collar"
+   ],
+   "slug": "foxfur-solid-1c1a1b"
+  }
+ ],
+ "fp": "bc831da3"
+}

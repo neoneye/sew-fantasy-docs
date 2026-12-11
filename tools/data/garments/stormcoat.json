@@ -1,0 +1,194 @@
+{
+ "id": "stormcoat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 10,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "290 cm off the roll in 1 cloth, 0.15 m² of leather",
+  "seam": 1675.6757963104676,
+  "thread": 100.59266353581867,
+  "sewMin": 83.84411204055982,
+  "cutMin": 85,
+  "level": "Advanced",
+  "weight": 806
+ },
+ "notions": [
+  "8 × dark button, 2 cm across",
+  "1 × belt buckle, to take a belt 4 cm wide",
+  "Iron-on interfacing for mandarin collar, front placket: about 2400 cm²",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the front placket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Attach the trims",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Mandarin collar",
+   "cloth": 0
+  },
+  {
+   "name": "Front placket",
+   "cloth": 0
+  },
+  {
+   "name": "Epaulette, left",
+   "cloth": 1
+  },
+  {
+   "name": "Epaulette, right",
+   "cloth": 1
+  },
+  {
+   "name": "Belt",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Waxed cotton, solid colour",
+   "cid": "waxcotton",
+   "colour": "#5b3a26",
+   "kind": "woven",
+   "weight": 320,
+   "stretch": 0,
+   "note": "A close cotton twill soaked in paraffin wax, so it keeps out rain and wind. It is stiff and a little greasy, darker and shinier where it is creased, and is rewaxed every year or two.",
+   "main": true,
+   "buy": 290,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 22818,
+   "buyText": "290 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "placket"
+   ]
+  },
+  {
+   "text": "Leather, solid colour",
+   "cid": "leather",
+   "colour": "#2a1a12",
+   "kind": "leather",
+   "weight": 650,
+   "stretch": 0,
+   "note": "Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.15100322219848633,
+   "area": 1162,
+   "buyText": "0.15 m² of skin (about 2 sq ft), in skins with a clear area of at least 6 cm × 99 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "epauletteL",
+    "epauletteR",
+    "belt"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "waxcotton",
+   "print": "solid",
+   "colour": "#5b3a26",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "placket"
+   ],
+   "slug": "waxcotton-solid-5b3a26"
+  },
+  {
+   "cloth": "leather",
+   "print": "solid",
+   "colour": "#2a1a12",
+   "ids": [
+    "epauletteL",
+    "epauletteR",
+    "belt"
+   ],
+   "slug": "leather-solid-2a1a12"
+  }
+ ],
+ "fp": "9b38c27e"
+}

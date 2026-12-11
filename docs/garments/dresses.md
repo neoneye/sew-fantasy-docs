@@ -349,3 +349,16 @@ cloth that comes up across the chest and over the left shoulder, where a gold pi
 The right shoulder is bare. The sliders set the length, how high the top edge stands and how far the drape hangs.
 
 [Its page](../garment/chiton.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chiton)
+
+## The future, as the 1980s drew it
+
+The films of the 1980s dressed the future in what the decade already wore, pushed further: long coats with the collar up,
+clear rainwear, shoulders padded far out, uniforms that fasten down one side, padding, chrome and neon. These are outfits in
+that manner. None copies a costume from a film.
+
+### Electric-blue lamé dress, high collar, shoulders built out
+
+A close dress of metallic satin to the knee with long sleeves and a zip down the front. Its stand collar is
+6.5 cm high and its shoulders are built out square over pads. Sliders set the collar and the pads.
+
+[Its page](../garment/collardress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=collardress)

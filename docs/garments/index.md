@@ -1,12 +1,12 @@
 ---
-description: "All 296 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 308 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 296 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 308 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -72,6 +72,7 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Clear raincoat over a black wet-look bodysuit](../garment/clearmac.md) | Clear PVC film | `clearmac` |
 | [Purple one-legged catsuit](../garment/onelegsuit.md) | Shiny spandex | `onelegsuit` |
 | [Pink aerobics leotard, blue tights, leg warmers and sweatbands](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
 | [Pink zebra leotard over cycling shorts, slouch socks and bum bag](../garment/leotardshorts.md) | Shiny spandex | `leotardshorts` |
@@ -103,6 +104,9 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Chrome catsuit](../garment/chromesuit.md) | Metallic lycra | `chromesuit` |
+| [Black catsuit with a neon grid](../garment/gridsuit.md) | Shiny spandex | `gridsuit` |
+| [Silver quilted crew coverall](../garment/crewsuit.md) | Metallised quilted nylon | `crewsuit` |
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Black latex catsuit](../garment/latexsuit.md) | Latex sheet | `latexsuit` |
 | [Black neoprene wetsuit](../garment/wetsuit.md) | Neoprene | `wetsuit` |
@@ -204,6 +208,7 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Electric-blue lamé dress, high collar, shoulders built out](../garment/collardress.md) | Metallic satin (lamé) | `collardress` |
 | [Green jersey wrap dress](../garment/wrapdress.md) | Cotton jersey | `wrapdress` |
 | [Indigo kimono with a red obi](../garment/kimono.md) | Viscose crepe | `kimono` |
 | [Magenta silk sari with a gold blouse](../garment/sari.md) | Glossy satin | `sari` |
@@ -260,6 +265,7 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
 | [White shirt, tartan kilt and a plaid over the shoulder](../garment/flyplaid.md) | Cotton poplin | `flyplaid` |
 | [Memphis ra-ra skirt over black leggings, rubber bangles](../garment/raraskirt.md) | Cotton poplin | `raraskirt` |
 | [Black satin skirt with a slanting hem](../garment/asymskirt.md) | Satin | `asymskirt` |
@@ -306,6 +312,7 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
 | [Blue denim overalls, one strap undone](../garment/onestrapoveralls.md) | Denim | `onestrapoveralls` |
 | [Camouflage cargo trousers](../garment/camocargo.md) | Chino twill | `camocargo` |
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
@@ -363,6 +370,9 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
+| [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
+| [Petrol-blue side-fastened tunic and trousers, red piping](../garment/sidetunic.md) | Wool gabardine | `sidetunic` |
 | [White double-breasted chef’s jacket](../garment/chefjacket.md) | Chino twill | `chefjacket` |
 | [Acid-wash denim trucker jacket](../garment/acidwashjacket.md) | Denim | `acidwashjacket` |
 | [Fuchsia power-shoulder blazer](../garment/powerblazer.md) | Wool gabardine | `powerblazer` |
@@ -409,6 +419,10 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Rust-brown storm coat, collar up](../garment/stormcoat.md) | Waxed cotton | `stormcoat` |
+| [Clear raincoat over a black wet-look bodysuit](../garment/clearmac.md) | Clear PVC film | `clearmac` |
+| [Long vinyl coat printed with city lights](../garment/citycoat.md) | Wet-look vinyl | `citycoat` |
+| [Silver quilted coat with hood](../garment/silverpuffer.md) | Metallised quilted nylon | `silverpuffer` |
 | [Brown houndstooth coat](../garment/houndstoothcoat.md) | Wool coating | `houndstoothcoat` |
 | [Teal ripstop anorak](../garment/ripstopanorak.md) | Ripstop nylon | `ripstopanorak` |
 | [Silver Mylar raincoat](../garment/mylarcoat.md) | Metallised film (Mylar) | `mylarcoat` |
@@ -426,6 +440,9 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black patrol uniform under a padded vest and arm guards](../garment/riotsuit.md) | Chino twill | `riotsuit` |
+| [Petrol-blue side-fastened tunic and trousers, red piping](../garment/sidetunic.md) | Wool gabardine | `sidetunic` |
+| [Silver quilted crew coverall](../garment/crewsuit.md) | Metallised quilted nylon | `crewsuit` |
 | [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
@@ -445,6 +462,10 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
+| [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
+| [Petrol-blue side-fastened tunic and trousers, red piping](../garment/sidetunic.md) | Wool gabardine | `sidetunic` |
+| [Black patrol uniform under a padded vest and arm guards](../garment/riotsuit.md) | Chino twill | `riotsuit` |
 | [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
 | [Blue seersucker suit](../garment/seersuckersuit.md) | Seersucker | `seersuckersuit` |
 | [Two-tone tonic suit](../garment/tonicsuit.md) | Two-tone mohair suiting (tonic) | `tonicsuit` |
@@ -456,3 +477,22 @@ All 296 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
 | [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
+
+## Retro-future
+
+| Garment | Cloth as designed | Id |
+|---|---|---|
+| [Rust-brown storm coat, collar up](../garment/stormcoat.md) | Waxed cotton | `stormcoat` |
+| [Clear raincoat over a black wet-look bodysuit](../garment/clearmac.md) | Clear PVC film | `clearmac` |
+| [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
+| [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
+| [Petrol-blue side-fastened tunic and trousers, red piping](../garment/sidetunic.md) | Wool gabardine | `sidetunic` |
+| [Black patrol uniform under a padded vest and arm guards](../garment/riotsuit.md) | Chino twill | `riotsuit` |
+| [Electric-blue lamé dress, high collar, shoulders built out](../garment/collardress.md) | Metallic satin (lamé) | `collardress` |
+| [Chrome catsuit](../garment/chromesuit.md) | Metallic lycra | `chromesuit` |
+| [Black catsuit with a neon grid](../garment/gridsuit.md) | Shiny spandex | `gridsuit` |
+| [Silver quilted crew coverall](../garment/crewsuit.md) | Metallised quilted nylon | `crewsuit` |
+| [Silver quilted coat with hood](../garment/silverpuffer.md) | Metallised quilted nylon | `silverpuffer` |
+| [Long vinyl coat printed with city lights](../garment/citycoat.md) | Wet-look vinyl | `citycoat` |
+| [Silver Mylar raincoat](../garment/mylarcoat.md) | Metallised film (Mylar) | `mylarcoat` |
+| [Hazmat suit](../garment/hazmat.md) | Coated barrier cloth | `hazmat` |

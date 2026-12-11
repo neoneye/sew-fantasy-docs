@@ -352,3 +352,58 @@ right across the chest, so its edge runs down the wearer's right side and not do
 alike, so either can be worn on top.
 
 [Its page](../garment/chefjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chefjacket)
+
+## The future, as the 1980s drew it
+
+The films of the 1980s dressed the future in what the decade already wore, pushed further: long coats with the collar up,
+clear rainwear, shoulders padded far out, uniforms that fasten down one side, padding, chrome and neon. These are outfits in
+that manner. None copies a costume from a film.
+
+### Rust-brown storm coat, collar up
+
+A long double-breasted coat of waxed cotton to the calf, belted in leather, with shoulder straps and padded shoulders.
+Its stand collar is cut high and worn up round the jaw. Sliders set the height of the collar and the thickness of the pads.
+
+[Its page](../garment/stormcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stormcoat)
+
+### Clear raincoat over a black wet-look bodysuit
+
+Two garments in one: a hooded, belted raincoat of clear PVC film, and under it a black wet-look bodysuit with long
+sleeves and a stand collar. What shows through the coat is part of the look. Each keeps its own pieces and sewing steps.
+
+[Its page](../garment/clearmac.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=clearmac)
+
+### Long vinyl coat printed with city lights
+
+The long black vinyl coat with stitched chest panels, printed with the print "City lights at night": discs of pink,
+blue and amber, as street lights look out of focus through a wet window.
+
+[Its page](../garment/citycoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=citycoat)
+
+### Silver quilted coat with hood
+
+The quilted puffer coat cut in metallised quilted nylon, silver and padded, as a space suit was.
+
+[Its page](../garment/silverpuffer.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverpuffer)
+
+### Gunmetal power suit over a black stand-collar top
+
+A double-breasted jacket with the shoulders padded out by five centimetres and trousers of the same two-tone suiting.
+Under it there is no shirt and tie but a close black top of ribbed rubber with a stand collar. Three garments, each with
+its own pieces and steps. Sliders set the pads, the lapels, the jacket's length and the leg opening.
+
+[Its page](../garment/execsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=execsuit)
+
+### Black wide-shouldered suit, fur collar, narrow skirt
+
+The 1940s as the 1980s saw them: a short black jacket with wide padded shoulders and a fur collar, over a narrow skirt
+to below the knee. The fur can be burgundy, black or beige.
+
+[Its page](../garment/noirsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=noirsuit)
+
+### Petrol-blue side-fastened tunic and trousers, red piping
+
+A tunic with a stand collar whose left front laps right across the chest and fastens down the wearer's right side with
+one row of buttons. A cord covered in red satin runs along the lapping edge. Trousers of the same cloth.
+
+[Its page](../garment/sidetunic.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sidetunic)

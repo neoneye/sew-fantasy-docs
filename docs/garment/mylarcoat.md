@@ -11,7 +11,7 @@ image: media/garments/mylarcoat.jpg
 
 ![Silver Mylar raincoat, worn on the Sew Fantasy mannequin](../media/garments/mylarcoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the coats in Sew Fantasy, made of silver metallised film and silver wet-look vinyl. It is cut as 7 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
+One of the coats and retro-future in Sew Fantasy, made of silver metallised film and silver wet-look vinyl. It is cut as 7 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mylarcoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=mylarcoat){ .md-button }
 
@@ -89,6 +89,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Coats. Wikipedia: [Coat](https://en.wikipedia.org/wiki/Coat)
+- In **Cloth → Categories** under Coats and Retro-future. Wikipedia: [Coat](https://en.wikipedia.org/wiki/Coat) · [Retrofuturism](https://en.wikipedia.org/wiki/Retrofuturism) · [Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk)
 - Described with others like it on [Jackets and coats](../garments/jackets.md).
 - Its id is `mylarcoat`: a link with `?g=mylarcoat` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

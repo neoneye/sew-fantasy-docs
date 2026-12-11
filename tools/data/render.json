@@ -295,7 +295,19 @@
   "onestrapoveralls": "1:3c546f8f",
   "miparti": "1:6d9da073",
   "onelegsuit": "1:1c8355d",
-  "onesleeve": "1:531d14b4"
+  "onesleeve": "1:531d14b4",
+  "stormcoat": "1:9b38c27e",
+  "collardress": "1:e77efe5a",
+  "clearmac": "1:b41bd096",
+  "execsuit": "1:eff13f7c",
+  "noirsuit": "1:bc831da3",
+  "sidetunic": "1:1e4bc95c",
+  "riotsuit": "1:62ae6eb2",
+  "chromesuit": "1:4dba0dce",
+  "gridsuit": "1:cd5dc85f",
+  "crewsuit": "1:1798d8c8",
+  "silverpuffer": "1:1d770bed",
+  "citycoat": "1:ada5317f"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -751,6 +763,24 @@
   "jersey-solid-e2b21c": "5d07ddf0",
   "jersey-solid-c0182a": "96e08a54",
   "spandex-solid-6a2fb3": "d0db64e6",
-  "jersey-solid-e23b6d": "8a6dd823"
+  "jersey-solid-e23b6d": "8a6dd823",
+  "waxcotton-solid-5b3a26": "bcdb27de",
+  "leather-solid-2a1a12": "18ae46a7",
+  "lame-solid-1f4fd8": "a823d584",
+  "vinyl-solid-0d0d10": "74d3a545",
+  "ribrubber-solid-141418": "88945af5",
+  "tonic-solid-4a5058": "4666d868",
+  "gabardine-solid-17171b": "5641def8",
+  "foxfur-solid-1c1a1b": "8ac935b0",
+  "gabardine-solid-1d5560": "b4c50f46",
+  "satin-solid-d8262c": "c4fe4224",
+  "chino-solid-15161b": "524c6d58",
+  "hexpad-solid-3a3e46": "c397df7",
+  "satin-solid-15161b": "74c69c0b",
+  "metallycra-solid-c9cdd4": "96933cb9",
+  "spandex-lasergrid-120a2a": "108549d4",
+  "silverquilt-solid-c5c9d0": "e21c8186",
+  "silverquilt-solid-c9ccd2": "b5bfc46a",
+  "vinyl-citylights-0b0b16": "747e2557"
  }
 }

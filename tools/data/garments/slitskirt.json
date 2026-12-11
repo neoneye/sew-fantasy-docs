@@ -1,0 +1,119 @@
+{
+ "id": "slitskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 708.7221930745486,
+  "thread": 124.83768270912014,
+  "sewMin": 34.2206313979959,
+  "cutMin": 44,
+  "level": "Beginner",
+  "weight": 164
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Face the slit",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#b3141f",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 12638,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#b3141f",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ],
+   "slug": "crepe-solid-b3141f"
+  }
+ ],
+ "fp": "b4fd2031"
+}

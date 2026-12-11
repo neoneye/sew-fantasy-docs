@@ -223,3 +223,10 @@ High-waisted jeans in a mid-blue wash, so narrow at the hem that each leg has a 
 14 cm long, to let the foot through.
 
 [Its page](../garment/zipjeans.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipjeans)
+
+### Blue denim overalls, one strap undone
+
+The denim overalls worn with the right strap unbuckled: it hangs down the back, and the bib is held up by the left
+strap alone.
+
+[Its page](../garment/onestrapoveralls.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onestrapoveralls)

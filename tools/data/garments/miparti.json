@@ -1,0 +1,240 @@
+{
+ "id": "miparti",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 15,
+  "steps": 12,
+  "machines": 4,
+  "cloths": 2,
+  "buy": "340 cm off the roll in 2 cloths",
+  "seam": 1567.9091904527656,
+  "thread": 186.3714653003663,
+  "sewMin": 72.19568742434964,
+  "cutMin": 96,
+  "level": "Intermediate",
+  "weight": 284
+ },
+ "notions": [
+  "Wide elastic for the hose: elastic waistband, 4.7 cm wide: 68 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 190 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams (hose)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam (hose)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams (hose)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband (hose)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems (hose)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Join the panels, seams outside",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Hose: front leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hose: back leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Hose: front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hose: back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hose: elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Front side panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Front centre panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Front side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front centre panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back centre panel, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back side panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Back centre panel, right",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#c0182a",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9337,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "frontR",
+    "backR",
+    "band",
+    "frontLo",
+    "frontLi",
+    "backLo",
+    "backLi",
+    "sleeveL"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#e2b21c",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8410,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontRo",
+    "frontRi",
+    "backRo",
+    "backRi",
+    "sleeveR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#e2b21c",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontRo",
+    "frontRi",
+    "backRo",
+    "backRi",
+    "sleeveR"
+   ],
+   "slug": "jersey-solid-e2b21c"
+  },
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#c0182a",
+   "ids": [
+    "frontR",
+    "backR",
+    "band",
+    "frontLo",
+    "frontLi",
+    "backLo",
+    "backLi",
+    "sleeveL"
+   ],
+   "slug": "jersey-solid-c0182a"
+  }
+ ],
+ "fp": "6d9da073"
+}

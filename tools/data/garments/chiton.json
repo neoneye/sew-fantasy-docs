@@ -1,0 +1,178 @@
+{
+ "id": "chiton",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "270 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1318.501143834655,
+  "thread": 152.2461787090981,
+  "sewMin": 57.1781016596121,
+  "cutMin": 65,
+  "level": "Intermediate",
+  "weight": 102
+ },
+ "notions": [
+  "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the bodice",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the edges of the bodice",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Drape and pin the shoulder",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice, front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice, back",
+   "cloth": 0
+  },
+  {
+   "name": "Girdle, front",
+   "cloth": 1
+  },
+  {
+   "name": "Girdle, back",
+   "cloth": 1
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder drape",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder pin",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton voile (sheer), solid colour",
+   "cid": "voile",
+   "colour": "#f1ecdf",
+   "kind": "woven",
+   "weight": 55,
+   "stretch": 0,
+   "note": "A crisp, open plain weave of hard-twisted cotton. It is see-through, so its edges are rolled or bound and its seams are made as narrow as they can be.",
+   "main": true,
+   "buy": 270,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 17337,
+   "buyText": "270 cm of 150 cm wide",
+   "ids": [
+    "bodiceF",
+    "bodiceB",
+    "skF",
+    "skB",
+    "fall"
+   ]
+  },
+  {
+   "text": "Metallic satin (lamé), solid colour",
+   "cid": "lame",
+   "colour": "#c9a544",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 0,
+   "note": "Satin with a metallised thread in the weft, so its face shines like foil. It frays badly, creases sharply and shows every needle mark.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 518,
+   "buyText": "A remnant at least 96 cm × 9 cm",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "fibula"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "voile",
+   "print": "solid",
+   "colour": "#f1ecdf",
+   "ids": [
+    "bodiceF",
+    "bodiceB",
+    "skF",
+    "skB",
+    "fall"
+   ],
+   "slug": "voile-solid-f1ecdf"
+  },
+  {
+   "cloth": "lame",
+   "print": "solid",
+   "colour": "#c9a544",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "fibula"
+   ],
+   "slug": "lame-solid-c9a544"
+  }
+ ],
+ "fp": "da2eef0e"
+}

@@ -344,3 +344,11 @@ jacket has a rib waistband and zipped pockets; the trousers have elastic and a d
 the ankles. It is the plum windbreaker and the shell-suit trousers worn together.
 
 [Its page](../garment/shellsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shellsuit)
+
+### White double-breasted chef’s jacket
+
+A cook's white jacket in cotton drill: a stand collar, long sleeves and two rows of five buttons. The left front laps
+right across the chest, so its edge runs down the wearer's right side and not down the middle. Both fronts are cut
+alike, so either can be worn on top.
+
+[Its page](../garment/chefjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chefjacket)

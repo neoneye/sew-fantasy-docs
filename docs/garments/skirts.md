@@ -98,3 +98,40 @@ bangles in pink, turquoise, yellow, black and lime. The sliders set the skirt's 
 the length of the leggings.
 
 [Its page](../garment/raraskirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raraskirt)
+
+### Black satin skirt with a slanting hem
+
+A flared satin skirt whose hem is not level: it is cut up to mid-thigh over the wearer's left leg and falls to
+below the knee on the right. The sliders set the length of the long side, the flare and where it sits.
+
+[Its page](../garment/asymskirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=asymskirt)
+
+### Teal chiffon handkerchief-hem skirt
+
+A flared chiffon skirt whose hem falls in four points, front, back and at each side, as a square of cloth does when
+it is hung from a hole in its middle. Between the points the hem rises well up the thigh.
+
+[Its page](../garment/hankyskirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hankyskirt)
+
+### Red crepe skirt with a thigh-high slit
+
+A long, narrow crepe skirt with the left side seam left open from the hem nearly to the hip. The two edges of the
+slit are faced and stand a little apart, so the leg shows when the figure is seen from that side.
+
+[Its page](../garment/slitskirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=slitskirt)
+
+### Hibiscus sarong, knotted on the hip
+
+A rectangle of printed rayon wrapped once round the hips and knotted on the left one. Below the knot its two edges
+part over the thigh, and the hem dips where the corners hang. A sarong is not sewn to shape; it is drawn here as two
+halves so that it can be laid flat.
+
+[Its page](../garment/sarong.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sarong)
+
+### White shirt, tartan kilt and a plaid over the shoulder
+
+The kilt worn with a white shirt and a plaid: a straight length of the kilt's tartan that crosses the chest from the
+right side of the waist, goes over the left shoulder, where a silver brooch pins it, and hangs down the back to the
+seat. The sliders are the shirt's.
+
+[Its page](../garment/flyplaid.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flyplaid)

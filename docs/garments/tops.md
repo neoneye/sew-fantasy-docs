@@ -353,3 +353,24 @@ black keys lie over the gaps between them on one side. The tie is a blade that w
 under the collar. The keyboard is a print, "Piano keys", made for something as narrow as a tie.
 
 [Its page](../garment/pianotie.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pianotie)
+
+### Pink sweatshirt slipped off one shoulder
+
+The slouchy sweatshirt with its neck cut wider still, so that it has slid to one side: the right shoulder is bare and
+the sleeve on that side sits lower on the arm, while the left shoulder is covered.
+
+[Its page](../garment/offshouldersweat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=offshouldersweat)
+
+### Pink one-sleeve top with black leggings
+
+A close pink top with one long sleeve, on the right arm; the left shoulder and arm are bare, and the top is held
+there by a narrow strap. It is cut as a bodysuit and tucked into black leggings.
+
+[Its page](../garment/onesleeve.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onesleeve)
+
+### Red and yellow mi-parti tunic and hose
+
+Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved
+tunic, red on the wearer's left and yellow on the right, over hose that are the other way round.
+
+[Its page](../garment/miparti.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=miparti)

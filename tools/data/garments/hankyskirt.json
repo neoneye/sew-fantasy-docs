@@ -1,0 +1,111 @@
+{
+ "id": "hankyskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "120 cm of 150 cm wide",
+  "seam": 854.4467244855093,
+  "thread": 152.08598905891694,
+  "sewMin": 33.115124426505915,
+  "cutMin": 39,
+  "level": "Beginner",
+  "weight": 29
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Chiffon (sheer), solid colour",
+   "cid": "chiffon",
+   "colour": "#1f8a8a",
+   "kind": "woven",
+   "weight": 40,
+   "stretch": 0,
+   "note": "A very thin plain weave of hard-twisted yarn, soft and slightly crinkled. One layer is see-through; gathered it looks nearly solid. It slips and frays, so it is cut between sheets of paper and sewn with a fine needle.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7128,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "chiffon",
+   "print": "solid",
+   "colour": "#1f8a8a",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ],
+   "slug": "chiffon-solid-1f8a8a"
+  }
+ ],
+ "fp": "db6fface"
+}

@@ -280,3 +280,10 @@ it go thick white socks pushed down round the ankles and a lime nylon bum bag on
 sliders set the leg cut, the neckline, the back and the length of the shorts.
 
 [Its page](../garment/leotardshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leotardshorts)
+
+### Purple one-legged catsuit
+
+A skin-tight catsuit with long sleeves and a high neck, whose right leg stops high on the thigh while the left goes
+to the ankle.
+
+[Its page](../garment/onelegsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onelegsuit)

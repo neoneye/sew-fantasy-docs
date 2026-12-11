@@ -1,12 +1,12 @@
 ---
-description: "All 281 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 296 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 281 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 296 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -72,6 +72,7 @@ All 281 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Purple one-legged catsuit](../garment/onelegsuit.md) | Shiny spandex | `onelegsuit` |
 | [Pink aerobics leotard, blue tights, leg warmers and sweatbands](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
 | [Pink zebra leotard over cycling shorts, slouch socks and bum bag](../garment/leotardshorts.md) | Shiny spandex | `leotardshorts` |
 | [Red vinyl long-sleeve zip bodysuit](../garment/redvinylbodysuit.md) | Wet-look vinyl | `redvinylbodysuit` |
@@ -143,6 +144,9 @@ All 281 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink sweatshirt slipped off one shoulder](../garment/offshouldersweat.md) | Sweatshirt fleece | `offshouldersweat` |
+| [Pink one-sleeve top with black leggings](../garment/onesleeve.md) | Cotton jersey | `onesleeve` |
+| [Red and yellow mi-parti tunic and hose](../garment/miparti.md) | Cotton jersey | `miparti` |
 | [Grey cut-neck slouchy sweatshirt](../garment/slouchsweat.md) | Sweatshirt fleece | `slouchsweat` |
 | [Laser-grid batwing jumper](../garment/batwingjumper.md) | Fine-gauge knit | `batwingjumper` |
 | [Red ski jumper with reindeer](../garment/skijumper.md) | Chunky knit (stocking stitch) | `skijumper` |
@@ -200,6 +204,10 @@ All 281 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Green jersey wrap dress](../garment/wrapdress.md) | Cotton jersey | `wrapdress` |
+| [Indigo kimono with a red obi](../garment/kimono.md) | Viscose crepe | `kimono` |
+| [Magenta silk sari with a gold blouse](../garment/sari.md) | Glossy satin | `sari` |
+| [Ivory one-shoulder chiton, gold girdle](../garment/chiton.md) | Cotton voile (sheer) | `chiton` |
 | [Royal blue taffeta puffball prom dress, lace gloves](../garment/promdress.md) | Shot silk taffeta | `promdress` |
 | [Peach satin bridesmaid dress](../garment/bridesmaiddress.md) | Satin | `bridesmaiddress` |
 | [Plaid shirtwaist dress, corduroy yoke](../garment/plaidshirtdress.md) | Flannel | `plaidshirtdress` |
@@ -252,7 +260,12 @@ All 281 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White shirt, tartan kilt and a plaid over the shoulder](../garment/flyplaid.md) | Cotton poplin | `flyplaid` |
 | [Memphis ra-ra skirt over black leggings, rubber bangles](../garment/raraskirt.md) | Cotton poplin | `raraskirt` |
+| [Black satin skirt with a slanting hem](../garment/asymskirt.md) | Satin | `asymskirt` |
+| [Teal chiffon handkerchief-hem skirt](../garment/hankyskirt.md) | Chiffon (sheer) | `hankyskirt` |
+| [Red crepe skirt with a thigh-high slit](../garment/slitskirt.md) | Viscose crepe | `slitskirt` |
+| [Hibiscus sarong, knotted on the hip](../garment/sarong.md) | Rayon challis | `sarong` |
 | [Purple shot-taffeta skirt](../garment/taffetaskirt.md) | Shot silk taffeta | `taffetaskirt` |
 | [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
 | [Red tartan kilt](../garment/kilt.md) | Wool gabardine | `kilt` |
@@ -293,6 +306,7 @@ All 281 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Blue denim overalls, one strap undone](../garment/onestrapoveralls.md) | Denim | `onestrapoveralls` |
 | [Camouflage cargo trousers](../garment/camocargo.md) | Chino twill | `camocargo` |
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Blue seersucker suit](../garment/seersuckersuit.md) | Seersucker | `seersuckersuit` |
@@ -349,6 +363,7 @@ All 281 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White double-breasted chef’s jacket](../garment/chefjacket.md) | Chino twill | `chefjacket` |
 | [Acid-wash denim trucker jacket](../garment/acidwashjacket.md) | Denim | `acidwashjacket` |
 | [Fuchsia power-shoulder blazer](../garment/powerblazer.md) | Wool gabardine | `powerblazer` |
 | [Red varsity jacket, cream leather sleeves](../garment/varsityjacket.md) | Wool coating | `varsityjacket` |

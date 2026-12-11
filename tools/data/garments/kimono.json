@@ -1,0 +1,248 @@
+{
+ "id": "kimono",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 10,
+  "machines": 2,
+  "cloths": 4,
+  "buy": "520 cm off the roll in 4 cloths",
+  "seam": 1586.7723508494933,
+  "thread": 95.32447614931105,
+  "sewMin": 57.621993224548966,
+  "cutMin": 120,
+  "level": "Advanced",
+  "weight": 317
+ },
+ "notions": [
+  "Iron-on interfacing for collar band, left (on top), collar band, right (beneath): about 900 cm²",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the collar band",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the obi",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the edges of the obi",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Tie the obi",
+   "machine": "None: by hand"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Collar band, left (on top)",
+   "cloth": 2
+  },
+  {
+   "name": "Collar band, right (beneath)",
+   "cloth": 2
+  },
+  {
+   "name": "Obi, front",
+   "cloth": 1
+  },
+  {
+   "name": "Obi, back",
+   "cloth": 1
+  },
+  {
+   "name": "Drum knot of the obi",
+   "cloth": 1
+  },
+  {
+   "name": "Cord over the obi",
+   "cloth": 3
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Viscose crepe, solid colour",
+   "cid": "crepe",
+   "colour": "#27336b",
+   "kind": "woven",
+   "weight": 130,
+   "stretch": 0,
+   "note": "High-twist yarns give a matt, pebbly, drapey cloth.",
+   "main": true,
+   "buy": 270,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 20804,
+   "buyText": "270 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#b3202c",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2594,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "obiF",
+    "obiB",
+    "obiKnot"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#f3efe6",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1255,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "collarL",
+    "collarR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#e8c860",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 409,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "obiCord"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "crepe",
+   "print": "solid",
+   "colour": "#27336b",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "crepe-solid-27336b"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#f3efe6",
+   "ids": [
+    "collarL",
+    "collarR"
+   ],
+   "slug": "satin-solid-f3efe6"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#b3202c",
+   "ids": [
+    "obiF",
+    "obiB",
+    "obiKnot"
+   ],
+   "slug": "satin-solid-b3202c"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#e8c860",
+   "ids": [
+    "obiCord"
+   ],
+   "slug": "satin-solid-e8c860"
+  }
+ ],
+ "fp": "9dc42b1e"
+}

@@ -1,0 +1,207 @@
+{
+ "id": "wrapdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 13,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "180 cm of 150 cm wide",
+  "seam": 1408.355013456597,
+  "thread": 242.01056770257784,
+  "sewMin": 67.25115704684963,
+  "cutMin": 75,
+  "level": "Advanced",
+  "weight": 216
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 2",
+  "Sewing thread: about 250 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the yokes to the fronts",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Finish the neckline",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Cross the fronts and baste them",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the top and the sleeves",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Tie the dress at the side",
+   "machine": "None: by hand"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder yoke, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder yoke, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband, front",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband, back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Tie, knot",
+   "cloth": 0
+  },
+  {
+   "name": "Tie, end",
+   "cloth": 0
+  },
+  {
+   "name": "Tie, end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#1f7a5a",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 180,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 13507,
+   "buyText": "180 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "yokeL",
+    "yokeR",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB",
+    "tieKnot",
+    "tieEndA",
+    "tieEndB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#1f7a5a",
+   "ids": [
+    "frontL",
+    "frontR",
+    "yokeL",
+    "yokeR",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB",
+    "tieKnot",
+    "tieEndA",
+    "tieEndB"
+   ],
+   "slug": "jersey-solid-1f7a5a"
+  }
+ ],
+ "fp": "71685c68"
+}

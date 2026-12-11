@@ -1,0 +1,133 @@
+{
+ "id": "sarong",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 683.8745028349854,
+  "thread": 120.6245241965903,
+  "sewMin": 32.28132831965147,
+  "cutMin": 51,
+  "level": "Beginner",
+  "weight": 126
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Wrap and knot the sarong",
+   "machine": "None: by hand"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  },
+  {
+   "name": "Knot of the sarong, knot",
+   "cloth": 0
+  },
+  {
+   "name": "Knot of the sarong, end",
+   "cloth": 0
+  },
+  {
+   "name": "Knot of the sarong, end",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Rayon challis, hibiscus and palm leaves",
+   "cid": "rayon",
+   "colour": "#c2452f",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 0,
+   "note": "A soft, fluid plain weave of viscose rayon that takes a bright print. It hangs close and moves with the body, creases easily and is cool to wear.",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 10527,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB",
+    "wrapKnot",
+    "wrapEndA",
+    "wrapEndB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "rayon",
+   "print": "hibiscus",
+   "colour": "#c2452f",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB",
+    "wrapKnot",
+    "wrapEndA",
+    "wrapEndB"
+   ],
+   "slug": "rayon-hibiscus-c2452f"
+  }
+ ],
+ "fp": "39974c34"
+}

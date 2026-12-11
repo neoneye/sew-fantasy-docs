@@ -315,3 +315,37 @@ shoulders, a full gathered skirt to the calf held out by a net petticoat, a wide
 waist and a big bow of it at the back. It is the prom dress with a skirt that falls to its hem instead of a puffball.
 
 [Its page](../garment/bridesmaiddress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bridesmaiddress)
+
+### Green jersey wrap dress
+
+The dress that closes by wrapping: the right front of the bodice crosses over the left below a deep V neck, and the
+skirt wraps the same way, its edge curving away to the hem over the left thigh. A tie knotted at the left side of the
+waist holds it shut. The sliders set the skirt's length and flare, how high the fronts cross and the sleeve length.
+The bodice and the skirt are drawn as two parts that meet at the waistband.
+
+[Its page](../garment/wrapdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wrapdress)
+
+### Indigo kimono with a red obi
+
+A straight robe to the ankle with wide sleeves that open out to the wrist, in indigo crepe. A broad ivory collar band
+runs down both fronts, the left one lying over the right. A wide red obi goes round the waist, with a flat drum knot
+behind and a gold cord tied over it. The sliders set the length, the sleeve's length and width, and the ease.
+
+[Its page](../garment/kimono.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=kimono)
+
+### Magenta silk sari with a gold blouse
+
+One length of magenta silk wound round the waist and falling to the feet, with its free end, the pallu, pleated,
+carried across the chest from the right hip and thrown over the left shoulder to hang down the back. Under it is a
+short, close gold blouse that leaves the midriff bare. The part round the legs is drawn as a skirt. The sliders set
+the length, where the sari sits, the blouse's hem and sleeve, and how far the pallu hangs.
+
+[Its page](../garment/sari.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sari)
+
+### Ivory one-shoulder chiton, gold girdle
+
+The dress of ancient Greece: fine ivory cloth to the feet, girdled with gold at the waist, and a length of the same
+cloth that comes up across the chest and over the left shoulder, where a gold pin holds it, and falls down the back.
+The right shoulder is bare. The sliders set the length, how high the top edge stands and how far the drape hangs.
+
+[Its page](../garment/chiton.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chiton)

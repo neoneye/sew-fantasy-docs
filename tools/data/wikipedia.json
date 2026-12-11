@@ -349,6 +349,42 @@
   "tricot": [
    "Warp knitting",
    "Spandex"
+  ],
+  "bubblewrap": [
+   "Bubble wrap"
+  ],
+  "binbag": [
+   "Bin bag"
+  ],
+  "paper": [
+   "Paper clothing"
+  ],
+  "cardboard": [
+   "Corrugated fiberboard"
+  ],
+  "ducttape": [
+   "Duct tape"
+  ],
+  "hessian": [
+   "Hessian fabric"
+  ],
+  "astroturf": [
+   "Artificial turf"
+  ],
+  "shag": [
+   "Shag (fabric)"
+  ],
+  "tinsel": [
+   "Tinsel"
+  ],
+  "flipsequin": [
+   "Sequin"
+  ],
+  "glowcloth": [
+   "Phosphorescence"
+  ],
+  "reflective": [
+   "Retroreflective sheeting"
   ]
  },
  "prints": {
@@ -513,6 +549,57 @@
   ],
   "chambray": [
    "Chambray"
+  ],
+  "cow": [
+   "Animal print"
+  ],
+  "giraffe": [
+   "Animal print"
+  ],
+  "tiger": [
+   "Animal print"
+  ],
+  "dalmatian": [
+   "Animal print"
+  ],
+  "hazard": [
+   "Hazard symbol"
+  ],
+  "barcode": [
+   "Barcode"
+  ],
+  "crossword": [
+   "Crossword"
+  ],
+  "colourbars": [
+   "SMPTE color bars"
+  ],
+  "opart": [
+   "Op art"
+  ],
+  "newsprint": [
+   "Newsprint"
+  ],
+  "grannysquare": [
+   "Granny square"
+  ],
+  "patchwork": [
+   "Patchwork"
+  ],
+  "circuit": [
+   "Printed circuit board"
+  ],
+  "marble": [
+   "Marble"
+  ],
+  "smiley": [
+   "Smiley"
+  ],
+  "brick": [
+   "Brickwork"
+  ],
+  "woodgrain": [
+   "Wood grain"
   ]
  },
  "groups": {

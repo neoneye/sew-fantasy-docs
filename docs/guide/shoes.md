@@ -26,6 +26,9 @@ a face cover stays on.
 | Brown felt fedora | the crown creased down the middle and pinched at the front, a black ribbon with a flat bow, the brim snapped down in front and up behind | `fedora` |
 | Yellow terry sweatband | a strip of towelling round the brow, as worn to an aerobics class | `sweatband` |
 | Huge pink hair bow | two wide loops and a knot, standing on top of the head | `hairbow` |
+| Teal snapback cap, flat pink bill | six panels, the front two stiffened and standing high, a button on top and a wide flat bill | `snapback` |
+| Red spotted bandana, tied round the head | a square of cotton folded to a strip, knotted at the back with its two corners hanging down | `bandana` |
+| Orange foam headphones on a steel band | two thin steel wires over the head and a round foam pad on each ear | `headphones` |
 | Black wool beret | worn full and low on the right, with a little stalk in the middle | `beret` |
 | Red full-face motorbike helmet | a glossy shell with a chin bar, a dark visor, a rubber edge round the bottom | `helmet` |
 | White grinning mask with moustache | rosy cheeks, high arched eyebrows, a wide smile under a thin moustache curled up at its ends, and a thin pointed beard; held on by black elastic | `smilemask` |
@@ -48,6 +51,9 @@ over the ears. Over a face mask or a balaclava they sit out by its thickness; un
 | Tortoiseshell browline glasses | a heavy tortoiseshell top along the brows over thin gold rims, clear lenses | `browline` |
 | Mirrored wraparound shades | a black frame with long, narrow mirror lenses that all but meet over the nose | `mirrorshades` |
 | Slit glasses with glowing red lenses | two thin slots of red light in a black frame | `redvisor` |
+| Neon pink sunglasses, thick trapezoid frame | a heavy pink frame wider along the brow than below, dark lenses | `neonshades` |
+| White shutter shades | a heavy white frame with five bars across each side and no lenses | `shutters` |
+| Oversized tortoiseshell glasses, rose-tinted | very large lenses from above the brow to the cheekbone, tinted pink | `oversized` |
 
 ## Shoes
 
@@ -92,6 +98,10 @@ and right arrow keys step through the shoes, wrapping round at the ends.
 | Silver glitter platform pumps | a high heel on a platform, a strap round the ankle | `glitterheels` |
 | Chunky boots | platform boots | `chunky` |
 | Black patent thigh-high boots | glossy and slim to high on the thigh, an almond toe, a stiletto heel, soft folds at the ankle and a zip up the inside | `thighboots` |
+| Pink jelly sandals | moulded in one piece of clear pink plastic: a flat sole, a band over the toes and four straps over the foot | `jellies` |
+| White leather high-tops, pink laces | padded round the ankle on a thick white sole, laced in neon pink | `whitehightops` |
+| Grey suede pixie boots | soft and flat, a slightly pointed toe, the top of the shaft slouching round the ankle | `pixieboots` |
+| Silver padded moon boots | wide straight shafts to the calf in silver nylon on a thick white sole, laced over the instep | `moonboots` |
 | Black ruched penny loafers | soft black leather gathered in small puckers round a raised moccasin seam, a strap with a slot across the instep, a low heel | `ruchedloafers` |
 | White Edwardian lace-ups, Louis heel | white canvas, a pointed toe, a curved waisted heel, six pairs of small eyelets with flat white laces tied in a soft bow | `edwardian` |
 | Burgundy and white spectator brogues | white leather with a burgundy wingtip, heel cap and lace pieces, punched edges, a low block heel | `spectators` |

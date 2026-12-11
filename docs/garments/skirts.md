@@ -89,3 +89,12 @@ A full skirt to the knee on a narrow yoke, in silk taffeta woven with a purple w
 face on and turns green where it falls away.
 
 [Its page](../garment/taffetaskirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=taffetaskirt)
+
+### Memphis ra-ra skirt over black leggings, rubber bangles
+
+A short skirt of two gathered frills from a band on the hips, as cheerleaders wore, in a white poplin printed with
+Memphis confetti. Under it are black jersey leggings that end on the calf, and on the left wrist six thin rubber
+bangles in pink, turquoise, yellow, black and lime. The sliders set the skirt's length and flare, where it sits, and
+the length of the leggings.
+
+[Its page](../garment/raraskirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raraskirt)

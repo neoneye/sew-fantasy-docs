@@ -1,12 +1,12 @@
 ---
-description: "All 272 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 280 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 272 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 280 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -72,7 +72,8 @@ All 272 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Pink aerobics leotard, blue tights and leg warmers](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
+| [Pink aerobics leotard, blue tights, leg warmers and sweatbands](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
+| [Pink zebra leotard over cycling shorts, slouch socks and bum bag](../garment/leotardshorts.md) | Shiny spandex | `leotardshorts` |
 | [Red vinyl long-sleeve zip bodysuit](../garment/redvinylbodysuit.md) | Wet-look vinyl | `redvinylbodysuit` |
 | [Black vinyl plunge halter bodysuit](../garment/plungehalterbody.md) | Wet-look vinyl | `plungehalterbody` |
 | [Black zip keyhole bodysuit](../garment/zipkeyhole.md) | Wet-look vinyl | `zipkeyhole` |
@@ -143,6 +144,8 @@ All 272 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Grey cut-neck slouchy sweatshirt](../garment/slouchsweat.md) | Sweatshirt fleece | `slouchsweat` |
+| [Laser-grid batwing jumper](../garment/batwingjumper.md) | Fine-gauge knit | `batwingjumper` |
+| [Red ski jumper with reindeer](../garment/skijumper.md) | Chunky knit (stocking stitch) | `skijumper` |
 | [Navy and white Breton top](../garment/bretontop.md) | Cotton jersey | `bretontop` |
 | [Purple argyle sweater](../garment/argylesweater.md) | Fine wool knit | `argylesweater` |
 | [Lilac angora cardigan](../garment/angoracardigan.md) | Angora knit | `angoracardigan` |
@@ -196,7 +199,8 @@ All 272 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
-| [Royal blue taffeta puffball prom dress](../garment/promdress.md) | Shot silk taffeta | `promdress` |
+| [Royal blue taffeta puffball prom dress, lace gloves](../garment/promdress.md) | Shot silk taffeta | `promdress` |
+| [Peach satin bridesmaid dress](../garment/bridesmaiddress.md) | Satin | `bridesmaiddress` |
 | [Plaid shirtwaist dress, corduroy yoke](../garment/plaidshirtdress.md) | Flannel | `plaidshirtdress` |
 | [Rust corduroy shirtwaist dress, plaid belt](../garment/cordshirtdress.md) | Corduroy | `cordshirtdress` |
 | [Teal damask qipao](../garment/damaskqipao.md) | Satin | `damaskqipao` |
@@ -247,6 +251,7 @@ All 272 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Memphis ra-ra skirt over black leggings, rubber bangles](../garment/raraskirt.md) | Cotton poplin | `raraskirt` |
 | [Purple shot-taffeta skirt](../garment/taffetaskirt.md) | Shot silk taffeta | `taffetaskirt` |
 | [Pink bouclé suit](../garment/bouclesuit.md) | Bouclé tweed | `bouclesuit` |
 | [Red tartan kilt](../garment/kilt.md) | Wool gabardine | `kilt` |
@@ -297,8 +302,11 @@ All 272 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown quilted winter trousers](../garment/quiltpants.md) | Diamond-quilted nylon | `quiltpants` |
 | [Mid-blue straight-leg jeans](../garment/straightlegjeans.md) | Denim | `straightlegjeans` |
 | [Acid-wash high-waisted tapered jeans](../garment/acidwashjeans.md) | Denim | `acidwashjeans` |
+| [Stonewashed ankle-zip jeans](../garment/zipjeans.md) | Denim | `zipjeans` |
 | [Pale aqua linen suit](../garment/linensuit.md) | Linen | `linensuit` |
+| [Purple, turquoise and pink shell suit](../garment/shellsuit.md) | Nylon taffeta | `shellsuit` |
 | [Plum shell-suit trousers](../garment/shellpants.md) | Nylon taffeta | `shellpants` |
+| [Gold lamé hammer pants](../garment/hammerpants.md) | Metallic satin (lamé) | `hammerpants` |
 | [Black stirrup pants](../garment/stirruppants.md) | Ponte jersey | `stirruppants` |
 | [Balloon cargo trousers](../garment/cargopants.md) | Cotton poplin | `cargopants` |
 | [Teal paisley-stripe flared trousers](../garment/paisleyflares.md) | Cotton jersey | `paisleyflares` |
@@ -343,6 +351,7 @@ All 272 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Acid-wash denim trucker jacket](../garment/acidwashjacket.md) | Denim | `acidwashjacket` |
 | [Fuchsia power-shoulder blazer](../garment/powerblazer.md) | Wool gabardine | `powerblazer` |
 | [Red varsity jacket, cream leather sleeves](../garment/varsityjacket.md) | Wool coating | `varsityjacket` |
+| [Purple, turquoise and pink shell suit](../garment/shellsuit.md) | Nylon taffeta | `shellsuit` |
 | [Pale aqua linen suit](../garment/linensuit.md) | Linen | `linensuit` |
 | [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
 | [Plum windbreaker, silver chevron yoke](../garment/plumwindbreaker.md) | Nylon taffeta | `plumwindbreaker` |

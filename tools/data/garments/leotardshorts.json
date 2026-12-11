@@ -1,0 +1,325 @@
+{
+ "id": "leotardshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 13,
+  "machines": 5,
+  "cloths": 5,
+  "buy": "290 cm off the roll in 4 cloths, 1 small remnant",
+  "seam": 1631.4358473514244,
+  "thread": 210.97030662522573,
+  "sewMin": 77.40076406099705,
+  "cutMin": 120,
+  "level": "Advanced",
+  "weight": 239
+ },
+ "notions": [
+  "Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 63 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 255 cm of edge it goes on), plus 10 cm to spare",
+  "Iron-on interfacing for belt of the bum bag: about 200 cm²",
+  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams (shorts)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam (shorts)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams (shorts)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband (shorts)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems (shorts)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Close the slouch socks",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Make the bum bag",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Shorts: front leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shorts: back leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shorts: front leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Shorts: back leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Shorts: elastic waistband",
+   "cloth": 1
+  },
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Slouch sock, left",
+   "cloth": 2
+  },
+  {
+   "name": "Slouch sock, right",
+   "cloth": 2
+  },
+  {
+   "name": "Belt of the bum bag",
+   "cloth": 3
+  },
+  {
+   "name": "Pouch of the bum bag",
+   "cloth": 4
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Shiny spandex, zebra",
+   "cid": "spandex",
+   "colour": "#ff3d94",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4229,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Shiny spandex, solid colour",
+   "cid": "spandex",
+   "colour": "#15151a",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5228,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#f3f1ea",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1090,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "sockL",
+    "sockR"
+   ]
+  },
+  {
+   "text": "Nylon taffeta, solid colour",
+   "cid": "nylontaffeta",
+   "colour": "#1c1c22",
+   "kind": "woven",
+   "weight": 65,
+   "stretch": 0,
+   "note": "A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 367,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "bagBelt"
+   ]
+  },
+  {
+   "text": "Nylon taffeta, solid colour",
+   "cid": "nylontaffeta",
+   "colour": "#c8f51e",
+   "kind": "woven",
+   "weight": 65,
+   "stretch": 0,
+   "note": "A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 325,
+   "buyText": "A remnant at least 22 cm × 22 cm",
+   "ids": [
+    "bagPouch"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "spandex",
+   "print": "solid",
+   "colour": "#15151a",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "spandex-solid-15151a"
+  },
+  {
+   "cloth": "spandex",
+   "print": "zebra",
+   "colour": "#ff3d94",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "spandex-zebra-ff3d94"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#f3f1ea",
+   "ids": [
+    "sockL",
+    "sockR"
+   ],
+   "slug": "ribknit-solid-f3f1ea"
+  },
+  {
+   "cloth": "nylontaffeta",
+   "print": "solid",
+   "colour": "#1c1c22",
+   "ids": [
+    "bagBelt"
+   ],
+   "slug": "nylontaffeta-solid-1c1c22"
+  },
+  {
+   "cloth": "nylontaffeta",
+   "print": "solid",
+   "colour": "#c8f51e",
+   "ids": [
+    "bagPouch"
+   ],
+   "slug": "nylontaffeta-solid-c8f51e"
+  }
+ ],
+ "fp": "b5701000"
+}

@@ -329,3 +329,19 @@ shoulder and its edge is left raw, since fleece does not fray. The shoulders are
 are full, and deep ribs at the hem and the wrists draw them in, so that the cloth blouses over them.
 
 [Its page](../garment/slouchsweat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=slouchsweat)
+
+### Laser-grid batwing jumper
+
+A wide jumper in a fine knit printed with a grid of pink and cyan lines on near-black. The sleeves are cut in one with
+the body and hang deep under the arm, and deep ribs draw in the hip and the wrists, so everything between blouses.
+On the figure with its arms down, the wing shows as a deep fold under each arm.
+
+[Its page](../garment/batwingjumper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=batwingjumper)
+
+### Red ski jumper with reindeer
+
+A chunky red jumper knitted in bands across: reindeer, zigzags and snowflakes in white, with lines of navy between.
+The ribs at the neck, hem and wrists are plain red. The pattern is a print, "Ski jumper bands", a stitch to every half
+centimetre, so it can be put on other garments.
+
+[Its page](../garment/skijumper.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=skijumper)

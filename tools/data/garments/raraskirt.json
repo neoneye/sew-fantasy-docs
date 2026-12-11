@@ -1,0 +1,389 @@
+{
+ "id": "raraskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 17,
+  "steps": 12,
+  "machines": 4,
+  "cloths": 7,
+  "buy": "240 cm off the roll in 2 cloths, 5 small remnants",
+  "seam": 1595.4492111648046,
+  "thread": 215.58136253919588,
+  "sewMin": 58.29586509087818,
+  "cutMin": 115,
+  "level": "Intermediate",
+  "weight": 218
+ },
+ "notions": [
+  "Wide elastic for the leggings: elastic waistband, 4.9 cm wide: 73 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow elastic, 6 to 10 mm wide: about 143 cm (nine tenths of the 158 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
+  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams (leggings)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam (leggings)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams (leggings)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband (leggings)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems (leggings)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shirr the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams of the tiers",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the upper tier on to the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the lower tier on under the upper",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem both tiers",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Put on the bangles",
+   "machine": "None: by hand"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Leggings: front leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Leggings: back leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Leggings: front leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Leggings: back leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Leggings: elastic waistband",
+   "cloth": 1
+  },
+  {
+   "name": "Shirred waistband, front",
+   "cloth": 0
+  },
+  {
+   "name": "Shirred waistband, back",
+   "cloth": 0
+  },
+  {
+   "name": "Lower tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Lower tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Upper tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Upper tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Rubber bangle, left",
+   "cloth": 2
+  },
+  {
+   "name": "Rubber bangle, left",
+   "cloth": 3
+  },
+  {
+   "name": "Rubber bangle, left",
+   "cloth": 4
+  },
+  {
+   "name": "Rubber bangle, left",
+   "cloth": 5
+  },
+  {
+   "name": "Rubber bangle, left",
+   "cloth": 2
+  },
+  {
+   "name": "Rubber bangle, left",
+   "cloth": 6
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton poplin, memphis confetti",
+   "cid": "poplin",
+   "colour": "#f4f1e8",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5242,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "lowF",
+    "lowB",
+    "upF",
+    "upB"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#17171c",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9049,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  },
+  {
+   "text": "Latex sheet, solid colour",
+   "cid": "latex",
+   "colour": "#ff3d94",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 90,
+   "note": "Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 133,
+   "buyText": "A remnant at least 50 cm × 6.4 cm",
+   "ids": [
+    "bangle1L",
+    "bangle5L"
+   ]
+  },
+  {
+   "text": "Latex sheet, solid colour",
+   "cid": "latex",
+   "colour": "#16b8b0",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 90,
+   "note": "Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 69,
+   "buyText": "A remnant at least 26 cm × 6.4 cm",
+   "ids": [
+    "bangle2L"
+   ]
+  },
+  {
+   "text": "Latex sheet, solid colour",
+   "cid": "latex",
+   "colour": "#ffd028",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 90,
+   "note": "Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 66,
+   "buyText": "A remnant at least 25 cm × 6.4 cm",
+   "ids": [
+    "bangle3L"
+   ]
+  },
+  {
+   "text": "Latex sheet, solid colour",
+   "cid": "latex",
+   "colour": "#17171c",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 90,
+   "note": "Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 72,
+   "buyText": "A remnant at least 27 cm × 6.4 cm",
+   "ids": [
+    "bangle4L"
+   ]
+  },
+  {
+   "text": "Latex sheet, solid colour",
+   "cid": "latex",
+   "colour": "#c8f51e",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 90,
+   "note": "Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 76,
+   "buyText": "A remnant at least 28 cm × 6.4 cm",
+   "ids": [
+    "bangle6L"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#17171c",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "jersey-solid-17171c"
+  },
+  {
+   "cloth": "poplin",
+   "print": "memphis",
+   "colour": "#f4f1e8",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "lowF",
+    "lowB",
+    "upF",
+    "upB"
+   ],
+   "slug": "poplin-memphis-f4f1e8"
+  },
+  {
+   "cloth": "latex",
+   "print": "solid",
+   "colour": "#ff3d94",
+   "ids": [
+    "bangle1L",
+    "bangle5L"
+   ],
+   "slug": "latex-solid-ff3d94"
+  },
+  {
+   "cloth": "latex",
+   "print": "solid",
+   "colour": "#16b8b0",
+   "ids": [
+    "bangle2L"
+   ],
+   "slug": "latex-solid-16b8b0"
+  },
+  {
+   "cloth": "latex",
+   "print": "solid",
+   "colour": "#ffd028",
+   "ids": [
+    "bangle3L"
+   ],
+   "slug": "latex-solid-ffd028"
+  },
+  {
+   "cloth": "latex",
+   "print": "solid",
+   "colour": "#17171c",
+   "ids": [
+    "bangle4L"
+   ],
+   "slug": "latex-solid-17171c"
+  },
+  {
+   "cloth": "latex",
+   "print": "solid",
+   "colour": "#c8f51e",
+   "ids": [
+    "bangle6L"
+   ],
+   "slug": "latex-solid-c8f51e"
+  }
+ ],
+ "fp": "e864e524"
+}

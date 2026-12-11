@@ -2,17 +2,17 @@
  "id": "promdress",
  "figure": "Woman M",
  "glance": {
-  "pieces": 14,
-  "steps": 10,
-  "machines": 1,
-  "cloths": 1,
-  "buy": "190 cm of 150 cm wide",
-  "seam": 1122.3293503655807,
-  "thread": 31.425221810236255,
-  "sewMin": 65.73554330163151,
-  "cutMin": 81,
-  "level": "Intermediate",
-  "weight": 259
+  "pieces": 16,
+  "steps": 11,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "190 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1149.2966884362875,
+  "thread": 36.00966928225639,
+  "sewMin": 69.22496157682605,
+  "cutMin": 90,
+  "level": "Advanced",
+  "weight": 264
  },
  "notions": [
   "Back zip: one zip about 47 cm long",
@@ -25,6 +25,10 @@
   {
    "name": "Single-needle lockstitch",
    "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
   }
  ],
  "steps": [
@@ -67,6 +71,10 @@
   {
    "name": "Make the bow and sew it on",
    "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the lace gloves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
   }
  ],
  "pieces": [
@@ -125,6 +133,14 @@
   {
    "name": "Bow, knot",
    "cloth": 0
+  },
+  {
+   "name": "Fingerless lace glove, left",
+   "cloth": 1
+  },
+  {
+   "name": "Fingerless lace glove, right",
+   "cloth": 1
   }
  ],
  "cloths": [
@@ -160,6 +176,27 @@
     "bowEndR",
     "bowKnot"
    ]
+  },
+  {
+   "text": "Stretch mesh (sheer), lace",
+   "cid": "tulle",
+   "colour": "#16161a",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 624,
+   "buyText": "A remnant at least 52 cm × 19 cm",
+   "ids": [
+    "gloveL",
+    "gloveR"
+   ]
   }
  ],
  "fabrics": [
@@ -184,7 +221,17 @@
     "bowKnot"
    ],
    "slug": "taffeta-solid-3140c8"
+  },
+  {
+   "cloth": "tulle",
+   "print": "lace",
+   "colour": "#16161a",
+   "ids": [
+    "gloveL",
+    "gloveR"
+   ],
+   "slug": "tulle-lace-16161a"
   }
  ],
- "fp": "f7140cdb"
+ "fp": "28aa3ec1"
 }

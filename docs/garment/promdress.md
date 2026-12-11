@@ -1,23 +1,23 @@
 ---
-description: "Royal blue taffeta puffball prom dress: blue shot silk taffeta. 14 pattern pieces, about USD 86 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Royal blue taffeta puffball prom dress, lace gloves: blue shot silk taffeta and black stretch mesh (lace). 16 pattern pieces, about USD 87 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/promdress.jpg
 ---
 
 <!-- Written by tools/pages.mjs. Do not edit by hand. -->
 
-# Royal blue taffeta puffball prom dress
+# Royal blue taffeta puffball prom dress, lace gloves
 
 <div class="sf-garment" markdown>
 
-![Royal blue taffeta puffball prom dress, worn on the Sew Fantasy mannequin](../media/garments/promdress.jpg){ .sf-pic width="450" height="600" }
+![Royal blue taffeta puffball prom dress, lace gloves, worn on the Sew Fantasy mannequin](../media/garments/promdress.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses in Sew Fantasy, made of blue shot silk taffeta. It is cut as 14 pattern pieces and sewn in 10 steps on 1 kind of machine; the sewing is for the intermediate level.
+One of the dresses in Sew Fantasy, made of blue shot silk taffeta and black stretch mesh (lace). It is cut as 16 pattern pieces and sewn in 11 steps on 2 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=promdress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=promdress){ .md-button }
 
 </div>
 
-## The cloth
+## The cloths
 
 <div class="sf-fabric" markdown>
 
@@ -34,7 +34,22 @@ Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Silk](https://en
 
 </div>
 
-**The cloth in all: about USD&nbsp;86 / EUR&nbsp;74**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+<div class="sf-fabric" markdown>
+
+<video class="sf-loop" autoplay muted loop playsinline preload="metadata" poster="../../media/fabrics/tulle-lace-16161a.jpg" width="200" height="200" aria-label="Stretch mesh, lace, turning in the light"><source src="../media/fabrics/tulle-lace-16161a.mp4" type="video/mp4"></video>
+
+<div markdown>
+
+**Stretch mesh (sheer), lace**, black  
+A knit, about 80 g/m², stretches 100 %. A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.  
+To buy: a remnant at least 52 cm × 19 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+Wikipedia: [Tulle (netting)](https://en.wikipedia.org/wiki/Tulle_(netting)) · [Lace](https://en.wikipedia.org/wiki/Lace)
+
+</div>
+
+</div>
+
+**The cloths in all: about USD&nbsp;87 / EUR&nbsp;75**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -42,12 +57,13 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 | Look for | Search in |
 |---|---|
-| Something like it | [Amazon](https://www.amazon.com/s?k=Royal+blue+taffeta+puffball+prom+dress) · [Etsy](https://www.etsy.com/search?q=Royal+blue+taffeta+puffball+prom+dress) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Royal+blue+taffeta+puffball+prom+dress) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Royal+blue+taffeta+puffball+prom+dress) |
+| Something like it | [Amazon](https://www.amazon.com/s?k=Royal+blue+taffeta+puffball+prom+dress+lace+gloves) · [Etsy](https://www.etsy.com/search?q=Royal+blue+taffeta+puffball+prom+dress+lace+gloves) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Royal+blue+taffeta+puffball+prom+dress+lace+gloves) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Royal+blue+taffeta+puffball+prom+dress+lace+gloves) |
 | The cloth: shot silk taffeta | [Amazon](https://www.amazon.com/s?k=blue+shot+silk+taffeta+fabric) · [Etsy](https://www.etsy.com/search?q=blue+shot+silk+taffeta+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=blue+shot+silk+taffeta+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=blue+shot+silk+taffeta+fabric) |
+| The cloth: stretch mesh (lace) | [Amazon](https://www.amazon.com/s?k=black+stretch+mesh+lace+fabric) · [Etsy](https://www.etsy.com/search?q=black+stretch+mesh+lace+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=black+stretch+mesh+lace+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=black+stretch+mesh+lace+fabric) |
 
 ## How it is made
 
-**The pieces:** Bodice front, Bodice back, Puff sleeve, Sleeve band, Puffball skirt, front, Puffball skirt, back, Bow, left loop, Bow, left end, Bow, right loop, Bow, right end, Bow, knot.
+**The pieces:** Bodice front, Bodice back, Puff sleeve, Sleeve band, Puffball skirt, front, Puffball skirt, back, Bow, left loop, Bow, left end, Bow, right loop, Bow, right end, Bow, knot, Fingerless lace glove.
 
 **The steps:**
 
@@ -61,6 +77,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 8. Draw in the hem over the lining (single-needle lockstitch)
 9. Set the back zip (single-needle lockstitch)
 10. Make the bow and sew it on (single-needle lockstitch)
+11. Close the lace gloves (four-thread overlock)
 
 **Also needed:**
 

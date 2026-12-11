@@ -264,11 +264,19 @@ The denim overalls in heavy brown cotton duck, a coarse plain weave, stitched in
 
 [Its page](../garment/canvasoveralls.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls)
 
-### Pink aerobics leotard, blue tights and leg warmers
+### Pink aerobics leotard, blue tights, leg warmers and sweatbands
 
 What an aerobics class wore in 1983, as one outfit: a pink tank leotard cut high on the hip, worn over shiny blue
 footed tights, a narrow yellow elastic belt round the waist, and yellow knitted leg warmers pushed down into folds
-round the ankles. Each is a garment of its own with its own pieces and steps. The sliders set the height of the leg
+round the ankles, with a yellow terry sweatband on each wrist. Each is a garment of its own with its own pieces and steps. The sliders set the height of the leg
 cut, the neckline, the back and how far the leg warmers reach up the calf.
 
 [Its page](../garment/aerobicsset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=aerobicsset)
+
+### Pink zebra leotard over cycling shorts, slouch socks and bum bag
+
+A tank leotard in hot-pink zebra, cut very high on the hip and worn over close black cycling shorts to the thigh. With
+it go thick white socks pushed down round the ankles and a lime nylon bum bag on a black belt, worn in front. The
+sliders set the leg cut, the neckline, the back and the length of the shorts.
+
+[Its page](../garment/leotardshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leotardshorts)

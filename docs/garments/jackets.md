@@ -334,3 +334,12 @@ mother-of-pearl coloured buttons. It is the lounge suit in another cloth and col
 sleeves pushed up.
 
 [Its page](../garment/linensuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=linensuit)
+
+### Purple, turquoise and pink shell suit
+
+A whole shell suit: a hooded zipped jacket and gathered trousers in thin, crisp nylon taffeta. The body and legs are
+purple, a yoke of turquoise runs across the chest, the back and the sleeves, and the parts above it are pink. The
+jacket has a rib waistband and zipped pockets; the trousers have elastic and a drawstring at the waist and elastic at
+the ankles. It is the plum windbreaker and the shell-suit trousers worn together.
+
+[Its page](../garment/shellsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shellsuit)

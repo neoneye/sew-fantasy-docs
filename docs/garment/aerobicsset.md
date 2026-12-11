@@ -1,17 +1,17 @@
 ---
-description: "Pink aerobics leotard, blue tights and leg warmers: red shiny spandex, teal shiny spandex, yellow ribbed wool knit and yellow shiny elastic ribbon. 11 pattern pieces, about USD 58 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink aerobics leotard, blue tights, leg warmers and sweatbands: red shiny spandex, teal shiny spandex, yellow ribbed wool knit, yellow terry towelling and yellow shiny elastic ribbon. 13 pattern pieces, about USD 59 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/aerobicsset.jpg
 ---
 
 <!-- Written by tools/pages.mjs. Do not edit by hand. -->
 
-# Pink aerobics leotard, blue tights and leg warmers
+# Pink aerobics leotard, blue tights, leg warmers and sweatbands
 
 <div class="sf-garment" markdown>
 
-![Pink aerobics leotard, blue tights and leg warmers, worn on the Sew Fantasy mannequin](../media/garments/aerobicsset.jpg){ .sf-pic width="450" height="600" }
+![Pink aerobics leotard, blue tights, leg warmers and sweatbands, worn on the Sew Fantasy mannequin](../media/garments/aerobicsset.jpg){ .sf-pic width="450" height="600" }
 
-One of the bodysuits in Sew Fantasy, made of red shiny spandex, teal shiny spandex, yellow ribbed wool knit and yellow shiny elastic ribbon. It is cut as 11 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the intermediate level.
+One of the bodysuits in Sew Fantasy, made of red shiny spandex, teal shiny spandex, yellow ribbed wool knit, yellow terry towelling and yellow shiny elastic ribbon. It is cut as 13 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=aerobicsset){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=aerobicsset){ .md-button }
 
@@ -66,6 +66,21 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 <div class="sf-fabric" markdown>
 
+<video class="sf-loop" autoplay muted loop playsinline preload="metadata" poster="../../media/fabrics/terry-solid-f2d21f.jpg" width="200" height="200" aria-label="Terry towelling, solid colour, turning in the light"><source src="../media/fabrics/terry-solid-f2d21f.mp4" type="video/mp4"></video>
+
+<div markdown>
+
+**Terry towelling, solid colour**, yellow  
+A woven cloth, about 380 g/m², stretches 4 %. A cotton woven with an extra warp that is left in little uncut loops on the face, so it drinks up water. The loops snag, and a cut edge sheds them, so every edge is overlocked at once.  
+To buy: a remnant at least 42 cm × 11 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+Wikipedia: [Terrycloth](https://en.wikipedia.org/wiki/Terrycloth)
+
+</div>
+
+</div>
+
+<div class="sf-fabric" markdown>
+
 <video class="sf-loop" autoplay muted loop playsinline preload="metadata" poster="../../media/fabrics/shinyribbon-solid-f2d21f.jpg" width="200" height="200" aria-label="Shiny elastic ribbon, solid colour, turning in the light"><source src="../media/fabrics/shinyribbon-solid-f2d21f.mp4" type="video/mp4"></video>
 
 <div markdown>
@@ -79,7 +94,7 @@ Wikipedia: [Elastic (notion)](https://en.wikipedia.org/wiki/Elastic_(notion))
 
 </div>
 
-**The cloths in all: about USD&nbsp;58 / EUR&nbsp;50**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;59 / EUR&nbsp;51**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -87,14 +102,14 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 | Look for | Search in |
 |---|---|
-| Something like it | [Amazon](https://www.amazon.com/s?k=Pink+aerobics+leotard+blue+tights+and+leg+warmers) · [Etsy](https://www.etsy.com/search?q=Pink+aerobics+leotard+blue+tights+and+leg+warmers) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pink+aerobics+leotard+blue+tights+and+leg+warmers) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pink+aerobics+leotard+blue+tights+and+leg+warmers) |
+| Something like it | [Amazon](https://www.amazon.com/s?k=Pink+aerobics+leotard+blue+tights+leg+warmers+and+sweatbands) · [Etsy](https://www.etsy.com/search?q=Pink+aerobics+leotard+blue+tights+leg+warmers+and+sweatbands) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pink+aerobics+leotard+blue+tights+leg+warmers+and+sweatbands) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pink+aerobics+leotard+blue+tights+leg+warmers+and+sweatbands) |
 | The cloth: shiny spandex | [Amazon](https://www.amazon.com/s?k=red+shiny+spandex+fabric) · [Etsy](https://www.etsy.com/search?q=red+shiny+spandex+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=red+shiny+spandex+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=red+shiny+spandex+fabric) |
 | The cloth: shiny spandex | [Amazon](https://www.amazon.com/s?k=teal+shiny+spandex+fabric) · [Etsy](https://www.etsy.com/search?q=teal+shiny+spandex+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=teal+shiny+spandex+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=teal+shiny+spandex+fabric) |
 | The cloth: ribbed wool knit | [Amazon](https://www.amazon.com/s?k=yellow+ribbed+wool+knit+fabric) · [Etsy](https://www.etsy.com/search?q=yellow+ribbed+wool+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=yellow+ribbed+wool+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=yellow+ribbed+wool+knit+fabric) |
 
 ## How it is made
 
-**The pieces:** Tights: leg, Waist elastic of the tights, Front, Back, Gusset lining, Shoulder strap, Elastic belt, Leg warmer.
+**The pieces:** Tights: leg, Waist elastic of the tights, Front, Back, Gusset lining, Shoulder strap, Elastic belt, Leg warmer, Wrist sweatband.
 
 **The steps:**
 
@@ -109,7 +124,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 9. Apply elastic to legs, neck and armholes (zigzag lockstitch)
 10. Turn the edges and coverstitch (coverstitch)
 11. Make the belt (zigzag lockstitch)
-12. Close the leg warmers (four-thread overlock)
+12. Make the wrist sweatbands (four-thread overlock)
+13. Close the leg warmers (four-thread overlock)
 
 **Also needed:**
 

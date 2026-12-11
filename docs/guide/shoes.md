@@ -24,6 +24,8 @@ a face cover stays on.
 | Black silk top hat | a tall crown a little wider at the top, a grosgrain band, the brim curled up at the sides | `tophat` |
 | Mustard ribbed beanie | rib knit with a turned-up cuff, slouched a little at the back, a pompom on top | `beanie` |
 | Brown felt fedora | the crown creased down the middle and pinched at the front, a black ribbon with a flat bow, the brim snapped down in front and up behind | `fedora` |
+| Yellow terry sweatband | a strip of towelling round the brow, as worn to an aerobics class | `sweatband` |
+| Huge pink hair bow | two wide loops and a knot, standing on top of the head | `hairbow` |
 | Black wool beret | worn full and low on the right, with a little stalk in the middle | `beret` |
 | Red full-face motorbike helmet | a glossy shell with a chin bar, a dark visor, a rubber edge round the bottom | `helmet` |
 | White grinning mask with moustache | rosy cheeks, high arched eyebrows, a wide smile under a thin moustache curled up at its ends, and a thin pointed beard; held on by black elastic | `smilemask` |

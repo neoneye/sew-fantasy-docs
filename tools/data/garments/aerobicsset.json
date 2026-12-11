@@ -2,17 +2,17 @@
  "id": "aerobicsset",
  "figure": "Woman M",
  "glance": {
-  "pieces": 11,
-  "steps": 12,
+  "pieces": 13,
+  "steps": 13,
   "machines": 4,
-  "cloths": 4,
-  "buy": "320 cm off the roll in 4 cloths",
-  "seam": 1516.0445592618944,
-  "thread": 190.1365346472287,
-  "sewMin": 72.17759596513001,
-  "cutMin": 111,
-  "level": "Intermediate",
-  "weight": 317
+  "cloths": 5,
+  "buy": "320 cm off the roll in 4 cloths, 1 small remnant",
+  "seam": 1527.5313546779662,
+  "thread": 192.0892898679609,
+  "sewMin": 75.09893082845174,
+  "cutMin": 120,
+  "level": "Advanced",
+  "weight": 327
  },
  "notions": [
   "Wide elastic for the waist elastic of the tights, 1.3 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -83,6 +83,10 @@
    "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
   },
   {
+   "name": "Make the wrist sweatbands",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
    "name": "Close the leg warmers",
    "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
   }
@@ -122,7 +126,7 @@
   },
   {
    "name": "Elastic belt",
-   "cloth": 3
+   "cloth": 4
   },
   {
    "name": "Leg warmer, left",
@@ -131,6 +135,14 @@
   {
    "name": "Leg warmer, right",
    "cloth": 2
+  },
+  {
+   "name": "Wrist sweatband, left",
+   "cloth": 3
+  },
+  {
+   "name": "Wrist sweatband, right",
+   "cloth": 3
   }
  ],
  "cloths": [
@@ -202,6 +214,27 @@
    ]
   },
   {
+   "text": "Terry towelling, solid colour",
+   "cid": "terry",
+   "colour": "#f2d21f",
+   "kind": "woven",
+   "weight": 380,
+   "stretch": 4,
+   "note": "A cotton woven with an extra warp that is left in little uncut loops on the face, so it drinks up water. The loops snag, and a cut edge sheds them, so every edge is overlocked at once.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 287,
+   "buyText": "A remnant at least 42 cm × 11 cm",
+   "ids": [
+    "wristL",
+    "wristR"
+   ]
+  },
+  {
    "text": "Shiny elastic ribbon, solid colour",
    "cid": "shinyribbon",
    "colour": "#f2d21f",
@@ -265,7 +298,17 @@
     "warmerR"
    ],
    "slug": "ribknit-solid-f2d21f"
+  },
+  {
+   "cloth": "terry",
+   "print": "solid",
+   "colour": "#f2d21f",
+   "ids": [
+    "wristL",
+    "wristR"
+   ],
+   "slug": "terry-solid-f2d21f"
   }
  ],
- "fp": "1da57436"
+ "fp": "235a336f"
 }

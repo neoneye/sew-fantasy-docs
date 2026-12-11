@@ -209,3 +209,17 @@ The lower half of a shell suit: wide trousers of thin, crisp nylon taffeta that 
 waist and the ankles, so the legs balloon. The waist has a drawstring.
 
 [Its page](../garment/shellpants.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shellpants)
+
+### Gold lamé hammer pants
+
+Trousers of gold lamé that are enormously full from the hip to the knee and close at the ankle. They have an elastic
+waist. The fullness stands out to the sides; the crotch itself is not dropped, as it is on the real thing.
+
+[Its page](../garment/hammerpants.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hammerpants)
+
+### Stonewashed ankle-zip jeans
+
+High-waisted jeans in a mid-blue wash, so narrow at the hem that each leg has a brass zip up the outside of the ankle,
+14 cm long, to let the foot through.
+
+[Its page](../garment/zipjeans.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipjeans)

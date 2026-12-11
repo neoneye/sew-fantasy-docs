@@ -1,0 +1,345 @@
+{
+ "id": "varsityjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 29,
+  "steps": 11,
+  "machines": 3,
+  "cloths": 3,
+  "buy": "110 cm off the roll in 2 cloths, 0.59 m² of leather",
+  "seam": 954.9549502528149,
+  "thread": 61.08821760491761,
+  "sewMin": 75.94053882764554,
+  "cutMin": 147,
+  "level": "Advanced",
+  "weight": 675
+ },
+ "notions": [
+  "6 × press stud, 1.5 cm across",
+  "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
+  "Sewing thread: about 70 m in all, so one 200 m reel",
+  "Thin lining or pocketing cloth: about 1900 cm²"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Piece the top sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the under sleeves to the top sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the sleeves over the shoulder",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the raglan seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the welt pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the rib collar",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the rib at the hem",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Face the front edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Press on the snaps",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Raglan part, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, back left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder part of the sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Raglan part, back right",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder part of the sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, upper part, left",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, second part, left",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, third part, left",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, lower part, left",
+   "cloth": 1
+  },
+  {
+   "name": "Under sleeve, front, left",
+   "cloth": 1
+  },
+  {
+   "name": "Under sleeve, back, left",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed cuff, left",
+   "cloth": 2
+  },
+  {
+   "name": "Top sleeve, upper part, right",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, second part, right",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, third part, right",
+   "cloth": 1
+  },
+  {
+   "name": "Top sleeve, lower part, right",
+   "cloth": 1
+  },
+  {
+   "name": "Under sleeve, front, right",
+   "cloth": 1
+  },
+  {
+   "name": "Under sleeve, back, right",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbed cuff, right",
+   "cloth": 2
+  },
+  {
+   "name": "Rib collar",
+   "cloth": 2
+  },
+  {
+   "name": "Rib at the hem, left front",
+   "cloth": 2
+  },
+  {
+   "name": "Rib at the hem, back",
+   "cloth": 2
+  },
+  {
+   "name": "Rib at the hem, right front",
+   "cloth": 2
+  },
+  {
+   "name": "Leather welts of the pocket, left",
+   "cloth": 1
+  },
+  {
+   "name": "Leather welts of the pocket, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Wool coating, solid colour",
+   "cid": "melton",
+   "colour": "#8f1a26",
+   "kind": "woven",
+   "weight": 480,
+   "stretch": 2,
+   "note": "A heavy woollen twill, fulled and brushed until the weave is closed, as in coats. It does not fray, can be steamed into shape, and is pressed with a cloth over it, or it turns shiny.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 6451,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontR",
+    "frontL",
+    "back"
+   ]
+  },
+  {
+   "text": "Leather, solid colour",
+   "cid": "leather",
+   "colour": "#ece2cc",
+   "kind": "leather",
+   "weight": 650,
+   "stretch": 0,
+   "note": "Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.5938200698681527,
+   "area": 4568,
+   "buyText": "0.59 m² of skin (about 7 sq ft), in skins with a clear area of at least 17 cm × 55 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "frontRL",
+    "backRL",
+    "yokeL",
+    "frontRR",
+    "backRR",
+    "yokeR",
+    "slvTopL",
+    "slvBlueL",
+    "slvGreyL",
+    "slvLowL",
+    "undFL",
+    "undBL",
+    "slvTopR",
+    "slvBlueR",
+    "slvGreyR",
+    "slvLowR",
+    "undFR",
+    "undBR",
+    "lipL",
+    "lipR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, paired stripes, across",
+   "cid": "ribknit",
+   "colour": "#8f1a26",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1639,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "collar",
+    "ribHemL",
+    "ribHemB",
+    "ribHemR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "melton",
+   "print": "solid",
+   "colour": "#8f1a26",
+   "ids": [
+    "frontR",
+    "frontL",
+    "back"
+   ],
+   "slug": "melton-solid-8f1a26"
+  },
+  {
+   "cloth": "leather",
+   "print": "solid",
+   "colour": "#ece2cc",
+   "ids": [
+    "frontRL",
+    "backRL",
+    "yokeL",
+    "frontRR",
+    "backRR",
+    "yokeR",
+    "slvTopL",
+    "slvBlueL",
+    "slvGreyL",
+    "slvLowL",
+    "undFL",
+    "undBL",
+    "slvTopR",
+    "slvBlueR",
+    "slvGreyR",
+    "slvLowR",
+    "undFR",
+    "undBR",
+    "lipL",
+    "lipR"
+   ],
+   "slug": "leather-solid-ece2cc"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "varsitystripe",
+   "colour": "#8f1a26",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "collar",
+    "ribHemL",
+    "ribHemB",
+    "ribHemR"
+   ],
+   "slug": "ribknit-varsitystripe-8f1a26"
+  }
+ ],
+ "fp": "4136c226"
+}

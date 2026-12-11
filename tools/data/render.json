@@ -263,7 +263,15 @@
   "navyworkvest": "1:2596bb7d",
   "oringcutoutdress": "1:b61223e3",
   "acidwashjeans": "1:b6f5c56a",
-  "acidwashjacket": "1:8513094f"
+  "acidwashjacket": "1:8513094f",
+  "powerblazer": "1:f9bf292a",
+  "stirruppants": "1:24ec7f71",
+  "varsityjacket": "1:4136c226",
+  "slouchsweat": "1:2b0ff9c5",
+  "aerobicsset": "1:1da57436",
+  "promdress": "1:f7140cdb",
+  "linensuit": "1:e847f91e",
+  "shellpants": "1:d88df809"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -653,6 +661,19 @@
   "ribknit-solid-4a4c52": "71d78471",
   "jersey-solid-f3f3f0": "8847ee91",
   "jersey-mottle-2d57b6": "84e297cd",
-  "denim-acidwash-3b5a8c": "8b2ecd4c"
+  "denim-acidwash-3b5a8c": "8b2ecd4c",
+  "gabardine-solid-c2187a": "53f44a41",
+  "ponte-solid-1b1b20": "4471ba33",
+  "melton-solid-8f1a26": "ef263f7c",
+  "leather-solid-ece2cc": "f9ff777c",
+  "ribknit-varsitystripe-8f1a26": "86e96949",
+  "sweat-melange-a4a7ae": "6da13432",
+  "ribknit-melange-a4a7ae": "a353baa5",
+  "spandex-solid-2a8fd6": "dfe467b1",
+  "spandex-solid-ec2f8c": "8d6444a5",
+  "shinyribbon-solid-f2d21f": "ad16859d",
+  "ribknit-solid-f2d21f": "572e9fdd",
+  "taffeta-solid-3140c8": "409a6868",
+  "linen-solid-a9dcd6": "f63229ee"
  }
 }

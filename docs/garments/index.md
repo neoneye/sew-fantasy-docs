@@ -1,12 +1,12 @@
 ---
-description: "All 264 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 272 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 264 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 272 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -72,6 +72,7 @@ All 264 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink aerobics leotard, blue tights and leg warmers](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
 | [Red vinyl long-sleeve zip bodysuit](../garment/redvinylbodysuit.md) | Wet-look vinyl | `redvinylbodysuit` |
 | [Black vinyl plunge halter bodysuit](../garment/plungehalterbody.md) | Wet-look vinyl | `plungehalterbody` |
 | [Black zip keyhole bodysuit](../garment/zipkeyhole.md) | Wet-look vinyl | `zipkeyhole` |
@@ -141,6 +142,7 @@ All 264 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Grey cut-neck slouchy sweatshirt](../garment/slouchsweat.md) | Sweatshirt fleece | `slouchsweat` |
 | [Navy and white Breton top](../garment/bretontop.md) | Cotton jersey | `bretontop` |
 | [Purple argyle sweater](../garment/argylesweater.md) | Fine wool knit | `argylesweater` |
 | [Lilac angora cardigan](../garment/angoracardigan.md) | Angora knit | `angoracardigan` |
@@ -194,6 +196,7 @@ All 264 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Royal blue taffeta puffball prom dress](../garment/promdress.md) | Shot silk taffeta | `promdress` |
 | [Plaid shirtwaist dress, corduroy yoke](../garment/plaidshirtdress.md) | Flannel | `plaidshirtdress` |
 | [Rust corduroy shirtwaist dress, plaid belt](../garment/cordshirtdress.md) | Corduroy | `cordshirtdress` |
 | [Teal damask qipao](../garment/damaskqipao.md) | Satin | `damaskqipao` |
@@ -294,6 +297,9 @@ All 264 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown quilted winter trousers](../garment/quiltpants.md) | Diamond-quilted nylon | `quiltpants` |
 | [Mid-blue straight-leg jeans](../garment/straightlegjeans.md) | Denim | `straightlegjeans` |
 | [Acid-wash high-waisted tapered jeans](../garment/acidwashjeans.md) | Denim | `acidwashjeans` |
+| [Pale aqua linen suit](../garment/linensuit.md) | Linen | `linensuit` |
+| [Plum shell-suit trousers](../garment/shellpants.md) | Nylon taffeta | `shellpants` |
+| [Black stirrup pants](../garment/stirruppants.md) | Ponte jersey | `stirruppants` |
 | [Balloon cargo trousers](../garment/cargopants.md) | Cotton poplin | `cargopants` |
 | [Teal paisley-stripe flared trousers](../garment/paisleyflares.md) | Cotton jersey | `paisleyflares` |
 | [Grey wide-leg sweatpants](../garment/widesweats.md) | Cotton jersey | `widesweats` |
@@ -335,6 +341,9 @@ All 264 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Acid-wash denim trucker jacket](../garment/acidwashjacket.md) | Denim | `acidwashjacket` |
+| [Fuchsia power-shoulder blazer](../garment/powerblazer.md) | Wool gabardine | `powerblazer` |
+| [Red varsity jacket, cream leather sleeves](../garment/varsityjacket.md) | Wool coating | `varsityjacket` |
+| [Pale aqua linen suit](../garment/linensuit.md) | Linen | `linensuit` |
 | [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
 | [Plum windbreaker, silver chevron yoke](../garment/plumwindbreaker.md) | Nylon taffeta | `plumwindbreaker` |
 | [Red half-zip anorak, striped chest band](../garment/redanorak.md) | Nylon taffeta | `redanorak` |

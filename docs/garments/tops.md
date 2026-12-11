@@ -321,3 +321,11 @@ The half-zip hoodie in polar fleece: a soft brushed pile that needs no hems and 
 The cropped cardigan in an angora knit, with a short soft haze standing out of it.
 
 [Its page](../garment/angoracardigan.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=angoracardigan)
+
+### Grey cut-neck slouchy sweatshirt
+
+A grey marl sweatshirt a size or two too big, with the neck band cut away. The neckline is wide enough to slip off one
+shoulder and its edge is left raw, since fleece does not fray. The shoulders are dropped well down the arm, the sleeves
+are full, and deep ribs at the hem and the wrists draw them in, so that the cloth blouses over them.
+
+[Its page](../garment/slouchsweat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=slouchsweat)

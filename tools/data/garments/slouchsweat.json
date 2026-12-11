@@ -1,0 +1,177 @@
+{
+ "id": "slouchsweat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "190 cm off the roll in 2 cloths",
+  "seam": 555.1820423082361,
+  "thread": 95.31060845540021,
+  "sewMin": 34.79866032095694,
+  "cutMin": 79,
+  "level": "Beginner",
+  "weight": 475
+ },
+ "notions": [
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Continue the body over the shoulder",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the ribs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Stay the cut neckline",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Dropped shoulder, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Narrow rib of the sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "Dropped shoulder, right",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Narrow rib of the sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "Narrow rib of the hem, front",
+   "cloth": 1
+  },
+  {
+   "name": "Narrow rib of the hem, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Sweatshirt fleece, mélange (heather)",
+   "cid": "sweat",
+   "colour": "#a4a7ae",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 25,
+   "note": "A cotton knit that is smooth outside and has loops inside, which have been brushed into a soft nap.",
+   "main": true,
+   "buy": 160,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 12625,
+   "buyText": "160 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "dropL",
+    "capL",
+    "dropR",
+    "capR"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, mélange (heather)",
+   "cid": "ribknit",
+   "colour": "#a4a7ae",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1698,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "bandF",
+    "bandB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "sweat",
+   "print": "melange",
+   "colour": "#a4a7ae",
+   "ids": [
+    "front",
+    "back",
+    "dropL",
+    "capL",
+    "dropR",
+    "capR"
+   ],
+   "slug": "sweat-melange-a4a7ae"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "melange",
+   "colour": "#a4a7ae",
+   "ids": [
+    "cuffL",
+    "cuffR",
+    "bandF",
+    "bandB"
+   ],
+   "slug": "ribknit-melange-a4a7ae"
+  }
+ ],
+ "fp": "2b0ff9c5"
+}

@@ -263,3 +263,12 @@ The sports romper in terry towelling: a cotton with little uncut loops on its fa
 The denim overalls in heavy brown cotton duck, a coarse plain weave, stitched in gold thread.
 
 [Its page](../garment/canvasoveralls.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls)
+
+### Pink aerobics leotard, blue tights and leg warmers
+
+What an aerobics class wore in 1983, as one outfit: a pink tank leotard cut high on the hip, worn over shiny blue
+footed tights, a narrow yellow elastic belt round the waist, and yellow knitted leg warmers pushed down into folds
+round the ankles. Each is a garment of its own with its own pieces and steps. The sliders set the height of the leg
+cut, the neckline, the back and how far the leg warmers reach up the calf.
+
+[Its page](../garment/aerobicsset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=aerobicsset)

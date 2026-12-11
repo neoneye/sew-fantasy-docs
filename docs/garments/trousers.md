@@ -194,3 +194,18 @@ narrows to a 31 cm opening above the ankle. They are built as the straight-leg j
 loops, felled seams and a tack button, and are acid washed like the trucker jacket, which they go with.
 
 [Its page](../garment/acidwashjeans.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=acidwashjeans)
+
+### Black stirrup pants
+
+Close trousers of black ponte, a firm double knit, with a strap of elastic under each foot that keeps the leg pulled
+taut from the waist to the instep. They have an elastic waist and no fastening. The strap is shown on the figure's
+foot.
+
+[Its page](../garment/stirruppants.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stirruppants)
+
+### Plum shell-suit trousers
+
+The lower half of a shell suit: wide trousers of thin, crisp nylon taffeta that rustles, gathered into elastic at the
+waist and the ankles, so the legs balloon. The waist has a drawstring.
+
+[Its page](../garment/shellpants.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shellpants)

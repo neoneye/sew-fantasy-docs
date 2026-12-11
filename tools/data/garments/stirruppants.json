@@ -1,0 +1,121 @@
+{
+ "id": "stirruppants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 569.1278052018856,
+  "thread": 97.75827300023562,
+  "sewMin": 32.821353763595546,
+  "cutMin": 44,
+  "level": "Beginner",
+  "weight": 334
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 4.8 cm wide: 71 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew on the stirrups",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Ponte jersey, solid colour",
+   "cid": "ponte",
+   "colour": "#1b1b20",
+   "kind": "knit",
+   "weight": 330,
+   "stretch": 25,
+   "note": "A firm, smooth double knit with some stretch both ways. It does not curl, hardly creases and hangs like a woven cloth, so trousers are made of it.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 10110,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "ponte",
+   "print": "solid",
+   "colour": "#1b1b20",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "ponte-solid-1b1b20"
+  }
+ ],
+ "fp": "24ec7f71"
+}

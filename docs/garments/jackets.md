@@ -308,3 +308,29 @@ pumice stones soaked in bleach, which leaves a pale marble with the dark blue le
 the page, so any garment can have it, in any colour.
 
 [Its page](../garment/acidwashjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=acidwashjacket)
+
+### Fuchsia power-shoulder blazer
+
+The blazer of the 1980s office: double-breasted, long enough to cover the seat, with wide lapels, four gilt buttons and
+shoulders built out square over pads. The slider "Shoulder pads" sets how thick the pads are, from none to 5 cm; they
+lift the end of the shoulder and carry it out past the arm, so the sleeve hangs straight down from a corner. There is
+no collar above the lapels, and a vent at the back.
+
+[Its page](../garment/powerblazer.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=powerblazer)
+
+### Red varsity jacket, cream leather sleeves
+
+A letterman jacket: a body of red wool melton, raglan sleeves of cream leather that run right up to the neck, and a
+collar, cuffs and hem of knitted rib with two narrow white stripes in it. It closes with six snaps instead of a zip, and
+the slanting pockets have leather welts. It is the track jacket's cut in other stuff. The striped rib is a print,
+"Paired stripes, across", and can be put on other garments.
+
+[Its page](../garment/varsityjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=varsityjacket)
+
+### Pale aqua linen suit
+
+The pastel suit of the mid 1980s: a two-button jacket and trousers in pale aqua linen, cut easy, with
+mother-of-pearl coloured buttons. It is the lounge suit in another cloth and colour; worn over a T-shirt, with the
+sleeves pushed up.
+
+[Its page](../garment/linensuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=linensuit)

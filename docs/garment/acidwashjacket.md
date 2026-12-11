@@ -78,4 +78,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 ## More
 
 - In **Cloth → Categories** under Jackets. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- Described with others like it on [Jackets and coats](../garments/jackets.md).
 - Its id is `acidwashjacket`: a link with `?g=acidwashjacket` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

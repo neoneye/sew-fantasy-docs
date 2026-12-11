@@ -295,3 +295,14 @@ towelling, fleece, ripstop, canvas, chambray, taffeta, organza, angora, lurex, c
 The qipao in teal satin woven with a damask: rosettes, rings and leaves in a lighter shine on the same colour.
 
 [Its page](../garment/damaskqipao.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=damaskqipao)
+
+### Royal blue taffeta puffball prom dress
+
+A prom dress in shot taffeta, royal blue turning green in the folds. The bodice is close and runs down to a dropped
+waist on the hips, the neck is wide and round, and the short sleeves are puffed out over the shoulder and gathered into
+a band above the elbow. The skirt is a puffball: a full gathered skirt whose hem is gathered in again and sewn to a
+shorter, narrower lining, so the taffeta stands out like a bubble with a layer of net inside. A big bow of the same
+taffeta sits in front, under the waist seam. The sliders set the length of the skirt, how far it stands out, how far
+the waist is dropped and the fullness of the sleeves.
+
+[Its page](../garment/promdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=promdress)

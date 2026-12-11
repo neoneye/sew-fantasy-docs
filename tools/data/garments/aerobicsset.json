@@ -1,0 +1,271 @@
+{
+ "id": "aerobicsset",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 12,
+  "machines": 4,
+  "cloths": 4,
+  "buy": "320 cm off the roll in 4 cloths",
+  "seam": 1516.0445592618944,
+  "thread": 190.1365346472287,
+  "sewMin": 72.17759596513001,
+  "cutMin": 111,
+  "level": "Intermediate",
+  "weight": 317
+ },
+ "notions": [
+  "Wide elastic for the waist elastic of the tights, 1.3 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow elastic, 6 to 10 mm wide: about 226 cm (nine tenths of the 251 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close each leg (tights)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the toes (tights)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the legs through the crotch (tights)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the waist elastic (tights)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Baste the gusset lining to the front",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Crotch seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bartack the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Apply elastic to legs, neck and armholes",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Turn the edges and coverstitch",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Make the belt",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the leg warmers",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Tights: leg, left",
+   "cloth": 1
+  },
+  {
+   "name": "Tights: leg, right",
+   "cloth": 1
+  },
+  {
+   "name": "Waist elastic of the tights",
+   "cloth": 1
+  },
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Gusset lining",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic belt",
+   "cloth": 3
+  },
+  {
+   "name": "Leg warmer, left",
+   "cloth": 2
+  },
+  {
+   "name": "Leg warmer, right",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Shiny spandex, solid colour",
+   "cid": "spandex",
+   "colour": "#ec2f8c",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3869,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Shiny spandex, solid colour",
+   "cid": "spandex",
+   "colour": "#2a8fd6",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.",
+   "main": false,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7558,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "legL",
+    "legR",
+    "band"
+   ]
+  },
+  {
+   "text": "Ribbed wool knit, solid colour",
+   "cid": "ribknit",
+   "colour": "#f2d21f",
+   "kind": "knit",
+   "weight": 420,
+   "stretch": 80,
+   "note": "Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1963,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "warmerL",
+    "warmerR"
+   ]
+  },
+  {
+   "text": "Shiny elastic ribbon, solid colour",
+   "cid": "shinyribbon",
+   "colour": "#f2d21f",
+   "kind": "knit",
+   "weight": 180,
+   "stretch": 60,
+   "note": "A narrow ribbon woven to width with rubber or elastane threads along it and a glossy satin face. It stretches along its length with the cloth under it, and both its edges are already finished.",
+   "main": false,
+   "buy": 90,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 308,
+   "buyText": "90 cm of 150 cm wide",
+   "ids": [
+    "sash"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "spandex",
+   "print": "solid",
+   "colour": "#2a8fd6",
+   "ids": [
+    "legL",
+    "legR",
+    "band"
+   ],
+   "slug": "spandex-solid-2a8fd6"
+  },
+  {
+   "cloth": "spandex",
+   "print": "solid",
+   "colour": "#ec2f8c",
+   "ids": [
+    "front",
+    "back",
+    "gusset",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "spandex-solid-ec2f8c"
+  },
+  {
+   "cloth": "shinyribbon",
+   "print": "solid",
+   "colour": "#f2d21f",
+   "ids": [
+    "sash"
+   ],
+   "slug": "shinyribbon-solid-f2d21f"
+  },
+  {
+   "cloth": "ribknit",
+   "print": "solid",
+   "colour": "#f2d21f",
+   "ids": [
+    "warmerL",
+    "warmerR"
+   ],
+   "slug": "ribknit-solid-f2d21f"
+  }
+ ],
+ "fp": "1da57436"
+}

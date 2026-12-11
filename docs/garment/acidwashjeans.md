@@ -78,4 +78,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 ## More
 
 - In **Cloth → Categories** under Trousers. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers)
+- Described with others like it on [Shorts, leggings and trousers](../garments/trousers.md).
 - Its id is `acidwashjeans`: a link with `?g=acidwashjeans` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

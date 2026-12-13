@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, navel jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, navel jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list of items has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -276,6 +276,20 @@ band. Like the other accessories, a garment is drawn over it.
 | Long string of pearls | hanging down the chest | `pearls` |
 | Layered gold chains | three chains of different lengths, the longest with a bead | `layered` |
 | Silver collar | a thick, stiff ring at the base of the neck | `collar` |
+
+## Navel
+
+The mannequin has a navel, a little below the waist. **Navel** puts jewellery in it, or a chain round the hips; a
+garment is drawn over it, so it shows under a cropped top. **Colour** changes the metal.
+
+| Navel | What it looks like | In a link, `&navel=` |
+|---|---|---|
+| None: the plain navel | | `none` |
+| Navel bar with a gem | a ball above the navel and a cut stone in it | `bar` |
+| Navel ring with a bead | a gold ring through the top of the navel, a bead at its bottom | `ring` |
+| Dangling gems | the bar, with two stones and a drop hanging down the belly from it | `dangle` |
+| Belly-dancer jewel in a gold setting | a large cut stone over the navel in a gold ring, with three gold drops hanging from it | `jewel` |
+| Gold belly chain, low on the hips | a fine chain round the hips, dipping in front, with a drop | `chain` |
 
 ## Nails
 

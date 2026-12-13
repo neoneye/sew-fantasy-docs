@@ -43,6 +43,12 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `detailc` | its colour, six hex digits |
 | `beard` | from [the list of facial hair](../guide/shoes.md#facial-hair) |
 | `beardc` | its colour, six hex digits |
+| `earrings` | from [the list of earrings](../guide/shoes.md#earrings) |
+| `earringc` | their colour, six hex digits |
+| `piercings` | from [the list of piercings](../guide/shoes.md#piercings) |
+| `piercingc` | their colour, six hex digits |
+| `necklace` | from [the list of necklaces](../guide/shoes.md#necklace) |
+| `necklacec` | its colour, six hex digits |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |
 | `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |

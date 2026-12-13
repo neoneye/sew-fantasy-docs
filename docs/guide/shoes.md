@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -203,6 +203,57 @@ picture shows the beard or moustache chosen.
 | Goatee and moustache | the chin and the moustache, joined round the mouth | `goatee` |
 | Short full beard | up the cheeks to the sideburns and under the jaw | `beard` |
 | Graphic painted beard | the full beard in solid black | `graphic` |
+
+## Earrings
+
+**Earrings** hang from the lobes of the mannequin's own ears, so they go with the Ear size and Ear angle sliders and turn with
+the head. A helmet or a balaclava, which hide the ears, hides them too. **Colour** changes the metal, or the pearls.
+
+| Earrings | What they look like | In a link, `&earrings=` |
+|---|---|---|
+| None | | `none` |
+| Gold ball studs | | `goldstuds` |
+| Pearl studs | | `pearlstuds` |
+| Small gold hoops | | `smallhoops` |
+| Large silver hoops | | `bighoops` |
+| Long gold drops | a gold teardrop on a fine bar | `drops` |
+| Diamond drops | a cut stone at the lobe and a larger one below it | `diamond` |
+| Gold ear cuffs | two open rings clipped on the back rim of each ear | `cuffs` |
+| Mismatched: a gold hoop and a pearl drop | a hoop on the right ear, a pearl drop on the left | `mismatch` |
+
+## Piercings
+
+**Piercings** are placed on the face from where the nose, the mouth and the brows are, so they follow the Head sliders. They are
+left off under a face cover. **Colour** changes their metal.
+
+| Piercing | Where it is | In a link, `&piercings=` |
+|---|---|---|
+| None | | `none` |
+| Nose stud | a small cut stone on the side of the nose | `nosestud` |
+| Nose ring | a ring through the side of the nose | `nosering` |
+| Septum ring | a ring under the tip of the nose | `septum` |
+| Lip ring | a ring through the side of the lower lip | `lipring` |
+| Labret stud under the lip | | `labret` |
+| Eyebrow bar | a bar through the outer end of the eyebrow, its two ends showing | `brow` |
+| Bridge bar | across the top of the nose, between the eyes | `bridge` |
+| Nose stud, eyebrow bar and lip ring | | `several` |
+
+## Necklace
+
+**Necklace** lies on the neck and the chest, worked out from the body's own shape: a choker goes round the neck, a chain
+lies round the back of the neck and hangs down the front of the chest. **Colour** changes the metal, the pearls or the
+band. Like the other accessories, a garment is drawn over it.
+
+| Necklace | What it looks like | In a link, `&necklace=` |
+|---|---|---|
+| None | | `none` |
+| Black velvet choker | a band round the neck | `choker` |
+| Pearl choker | three rows of pearls round the neck | `pearlchoker` |
+| Fine gold chain | | `chain` |
+| Gold chain with a pendant | a teardrop hanging on a little ring | `pendant` |
+| Long string of pearls | hanging down the chest | `pearls` |
+| Layered gold chains | three chains of different lengths, the longest with a bead | `layered` |
+| Silver collar | a thick, stiff ring at the base of the neck | `collar` |
 
 ## Nails
 

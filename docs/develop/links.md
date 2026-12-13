@@ -19,6 +19,14 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `shoe` | from [the list of shoes](../guide/shoes.md) |
 | `hat` | a hat or face cover, from [the list of headwear](../guide/shoes.md#headwear) |
 | `glasses` | from [the list of glasses](../guide/shoes.md#glasses) |
+| `eyes` | from [the list of eyes](../guide/shoes.md#eyes) |
+| `eyec` | the iris colour, six hex digits without `#`; without it the eyes' own colour |
+| `brows` | from [the list of eyebrows](../guide/shoes.md#eyebrows) |
+| `browc` | the eyebrows' colour, six hex digits |
+| `shadow` | from [the list of eyeshadows](../guide/shoes.md#makeup-eyeshadow) |
+| `shadowc` | the eyeshadow's colour on the lid, six hex digits |
+| `liner` | from [the list of eyeliners](../guide/shoes.md#makeup-eyeliner) |
+| `linerc` | the eyeliner's colour, six hex digits |
 | `lips` | from [the list of lipsticks](../guide/shoes.md#makeup-lipstick) |
 | `lipc` | the lipstick's shade, six hex digits without `#` (`lipc=2a9d8f`); without it the lipstick's own colour |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |

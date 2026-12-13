@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses, lipstick and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses, lipstick and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Headwear, glasses, eyes, eyebrows, makeup and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -55,9 +55,78 @@ over the ears. Over a face mask or a balaclava they sit out by its thickness; un
 | White shutter shades | a heavy white frame with five bars across each side and no lenses | `shutters` |
 | Oversized tortoiseshell glasses, rose-tinted | very large lenses from above the brow to the cheekbone, tinted pink | `oversized` |
 
+## Eyes
+
+Under Glasses is **Eyes**. The mannequin's head has empty sockets; an eye style makes them shallower and sets an eye in each,
+seen through an almond-shaped opening between lids that roll over on to it and meet the face in a crease. The eyes follow the
+Eye spacing and Eye socket depth sliders on the Model page and look straight ahead. The full-face helmet and the grinning mask
+cover them; the surgical mask sits lower, under the eyes, when there are eyes to see.
+
+**Iris** changes the colour of the iris, for the eyes that have one, without rebuilding the figure.
+
+| Eyes | What they look like | In a link, `&eyes=` |
+|---|---|---|
+| None: empty sockets | the mannequin as it comes | `none` |
+| Natural eyes | brown, with upper and lower lashes | `natural` |
+| Big doll eyes, long lashes | wide open and blue, with long lashes | `doll` |
+| Painted mannequin eyes | a flat painted iris with a white catchlight, no lashes | `painted` |
+| Closed eyes | the lids shut, the lashes along the line where they meet | `closed` |
+| Yellow cat eyes, slit pupils | | `cat` |
+| Chrome eyes | polished metal, no lashes | `chrome` |
+| Black glass eyes | glossy black, short lashes | `blackglass` |
+
+## Eyebrows
+
+**Eyebrows** are drawn on the brow above each eye, as fine hairs or painted solid; **Colour** changes them.
+
+| Eyebrows | What they look like | In a link, `&brows=` |
+|---|---|---|
+| None | | `none` |
+| Natural brown brows | | `natural` |
+| Thin arched 1930s brows | a thin, high, pencilled arch | `arched` |
+| Straight thick brows | | `straight` |
+| Bushy brows, brushed up | | `bushy` |
+| Bold black graphic brows | painted solid, with a crisp edge | `graphic` |
+| Bleached brows | pale blonde | `bleached` |
+
+## Makeup: eyeshadow
+
+**Makeup: eyeshadow** is painted on the lids and the skin round them, so it works with or without eyes. Most shadows are one
+colour on the lid that deepens to a second in the crease and at the outer corner, sweeping up and out past it; some reach under
+the lower lashes. The finishes are matte, shimmer, a scatter of glitter flakes, or metallic. **Colour** changes the colour on
+the lid; the deeper colour stays the look's own.
+
+| Eyeshadow | What it looks like | In a link, `&shadow=` |
+|---|---|---|
+| None | | `none` |
+| Soft brown, matte | | `softbrown` |
+| Black smoky eye | charcoal on the lid and under the lower lashes, the edge blurred | `smoky` |
+| Gold shimmer | | `gold` |
+| 1980s blue, up to the brow | blue fading to violet, all the way up to the brow | `blue80s` |
+| Pink cut crease | pale pink on the lid, a sharp line where the deep pink in the crease begins | `cutcrease` |
+| Lilac to plum ombré | | `purple` |
+| Emerald glitter | | `emerald` |
+| Silver metallic | | `silver` |
+
+## Makeup: eyeliner
+
+**Makeup: eyeliner** is a line along the upper lashes, thin at the inner corner and wider at the outer one, sometimes with a
+flick out past it or a line under the lower lashes. **Colour** changes it.
+
+| Eyeliner | What it looks like | In a link, `&liner=` |
+|---|---|---|
+| None | | `none` |
+| Thin brown line | | `thin` |
+| Classic black wing | a short flick up and out | `wing` |
+| Dramatic cat-eye | a thick line with a long wing, and longer lashes | `cateye` |
+| Smudged black kohl | soft, all the way round the eye | `kohl` |
+| Electric blue liner | a blue wing | `blue` |
+| White floating crease line | a thin white line high in the crease, above the lid | `floating` |
+| Gold metallic liner | | `gold` |
+
 ## Makeup: lipstick
 
-Under Glasses is **Makeup: lipstick**. The lipstick is laid on the head's own lips, so it follows the mouth sliders on the
+**Makeup: lipstick** comes after the eyes. The lipstick is laid on the head's own lips, so it follows the mouth sliders on the
 Model page (width, height on the face, lip fullness) and nods and turns with the head; under a face cover it is hidden. Its
 outline is crisp at any distance, or soft where the look calls for it. The looks differ in colour and in finish: matte, a wet
 gloss under a clear coat, metallic, or glitter, a scatter of tiny flakes that each catch the light at their own angle. Matte and

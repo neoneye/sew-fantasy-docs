@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, nails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses, eyes, eyebrows, makeup, nails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Headwear, glasses, eyes, eyebrows, makeup, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -176,6 +176,15 @@ colour under the flakes). **Randomize** picks a polish, a shape and a length. Th
 | Gold glitter | gold flakes, each catching the light at its own angle | `glitter` |
 | Holographic silver | silver with a rainbow sheen that shifts as the hand turns | `holo` |
 | Burgundy cat-eye | deep burgundy with a soft pink streak of shimmer across | `cateye` |
+
+## Toenails
+
+**Toenails** is a card of its own, so the toes can have another polish than the fingers. It has the same polishes (in a link
+`&toenails=`, with "None: plain toes" for `none`), the same **Shape** buttons, a **Colour**, and a **Length past the toe**
+of 0 to 15 mm for the big toe, the other toes in proportion; **Randomize** picks all three, mostly short. Each nail lies on
+the top of its toe and follows it over the start of its rounded tip, so it bends with the foot in heels and in a crouch.
+The toenails show on bare feet and in sandals, flip-flops and slides; closed shoes and boots hide them, and an opaque
+stocking's foot covers them. The x-ray leaves them off.
 
 ## Shoes
 

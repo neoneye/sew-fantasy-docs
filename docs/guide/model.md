@@ -31,7 +31,7 @@ There are also [figures after people's published measurements](people.md).
 
 ## Head
 
-The head is sculpted like a shop mannequin's: hollow eye sockets without eyes, a nose, closed lips, a jaw and two plain
+The head is sculpted like a shop mannequin's: hollow eye sockets without eyes, a nose with two nostrils under it, closed lips, a jaw and two plain
 ears. The Head card shapes it with 21 sliders: size, skull width, depth, crown and base, jaw and chin, brow, eye sockets and
 their spacing, cheekbones, nose length, projection and width, mouth position, width and lip fullness, ear size and angle,
 and how far the head blends into the neck.

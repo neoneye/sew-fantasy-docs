@@ -1,5 +1,5 @@
 ---
-description: "The Model page: set the mannequin's height, chest, waist, hip, shoulders, legs and arms, and give it a head, hair, bust and a skin finish."
+description: "The Model page: set the mannequin's height, chest, waist, hip, shoulders, legs and arms, and give it a head, bust and a skin finish."
 ---
 
 # Model
@@ -35,21 +35,6 @@ The head is sculpted like a shop mannequin's: hollow eye sockets without eyes, a
 ears. The Head card shapes it with 21 sliders: size, skull width, depth, crown and base, jaw and chin, brow, eye sockets and
 their spacing, cheekbones, nose length, projection and width, mouth position, width and lip fullness, ear size and angle,
 and how far the head blends into the neck.
-
-## Hair
-
-The figure is hairless or has one of five styles: two-tone long, black curls, brown waves, a blonde slicked-back bun
-and feathered 1980s layers.
-Two colours are used as one colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume.
-
-The hair is worn loose, in feathered layers (`&haircut=shag`), or slicked back into a bun (`&haircut=slick`).
-Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a wispy fringe
-cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from the hairline with
-a parting in front and wound into a knot low on the back of the head, where Length sets the size of the knot and Volume how far
-the hair stands off the scalp.
-
-Hair hangs under gravity, lies on the head, neck and shoulders, and is tucked away under a hood. Like the shoes, it is worn,
-not cut or sewn.
 
 ## Legs and bust
 

@@ -1,14 +1,31 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
-tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
+Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+tried with them. The dress form has no head or feet and wears none of them. Each list of items has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
+
+## Hair
+
+The figure is hairless or has one of eleven styles: two-tone long, black curls, brown waves, a blonde slicked-back bun,
+feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
+mop-top, a rounded 1970s afro, a 1980s flat-top, a 1980s mullet and a slicked-back 1980s cut. Two colours are used as one
+colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume.
+
+Each style comes with its own cut, which can be changed: loose, feathered layers (`&haircut=shag`), slicked back into a bun
+(`&haircut=slick`), a side parting with short back and sides, a mop-top, an afro, a flat-top, a mullet, or slicked straight
+back. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
+wispy fringe cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from
+the hairline with a parting in front and wound into a knot low on the back of the head, where Length sets the size of the
+knot and Volume how far the hair stands off the scalp.
+
+Hair hangs under gravity, lies on the head, neck and shoulders, and is tucked away under a hood. The card has a
+**Randomize** button for its sliders and a **Reset** button that puts them back.
 
 ## Headwear
 

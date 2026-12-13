@@ -30,6 +30,8 @@ a face cover stays on.
 | Red spotted bandana, tied round the head | a square of cotton folded to a strip, knotted at the back with its two corners hanging down | `bandana` |
 | Orange foam headphones on a steel band | two thin steel wires over the head and a round foam pad on each ear | `headphones` |
 | Black wool beret | worn full and low on the right, with a little stalk in the middle | `beret` |
+| Black birdcage veil and a little felt hat | a stiff black diamond net standing off the face from the forehead to the tip of the nose, gathered at a small felt disc with a curled feather on the left | `birdcage` |
+| Long white wedding veil | sheer white tulle from a row of pearls on the crown, falling over the back of the head and the hair and down the back to the hips | `weddingveil` |
 | Red full-face motorbike helmet | a glossy shell with a chin bar, a dark visor, a rubber edge round the bottom | `helmet` |
 | White grinning mask with moustache | rosy cheeks, high arched eyebrows, a wide smile under a thin moustache curled up at its ends, and a thin pointed beard; held on by black elastic | `smilemask` |
 | Blue surgical face mask | three pleats, drawn taut over the nose and chin, with white ear loops | `surgical` |
@@ -49,6 +51,8 @@ over the ears. Over a face mask or a balaclava they sit out by its thickness; un
 | Round gold wire glasses | thin round gold rims, clear lenses, nose pads | `roundwire` |
 | Black rectangular glasses | a heavy black frame, narrow clear lenses | `rectblack` |
 | Tortoiseshell browline glasses | a heavy tortoiseshell top along the brows over thin gold rims, clear lenses | `browline` |
+| Black eye patch | over the left eye, its strap across the forehead and round the back of the head above the ears | `patch` |
+| Gold monocle on a chain | over the right eye, its fine chain hanging down the cheek to the top of the ear | `monocle` |
 | Mirrored wraparound shades | a black frame with long, narrow mirror lenses that all but meet over the nose | `mirrorshades` |
 | Slit glasses with glowing red lenses | two thin slots of red light in a black frame | `redvisor` |
 | Neon pink sunglasses, thick trapezoid frame | a heavy pink frame wider along the brow than below, dark lenses | `neonshades` |
@@ -68,6 +72,7 @@ cover them; the surgical mask sits lower, under the eyes, when there are eyes to
 |---|---|---|
 | None: empty sockets | the mannequin as it comes | `none` |
 | Natural eyes | brown, with upper and lower lashes | `natural` |
+| Natural eyes, long false lashes | the natural eyes with longer, thicker lashes on a black band along the lid | `falselashes` |
 | Big doll eyes, long lashes | wide open and blue, with long lashes | `doll` |
 | Painted mannequin eyes | a flat painted iris with a white catchlight, no lashes | `painted` |
 | Closed eyes | the lids shut, the lashes along the line where they meet | `closed` |

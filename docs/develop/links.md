@@ -19,6 +19,8 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `shoe` | from [the list of shoes](../guide/shoes.md) |
 | `hat` | a hat or face cover, from [the list of headwear](../guide/shoes.md#headwear) |
 | `glasses` | from [the list of glasses](../guide/shoes.md#glasses) |
+| `lips` | from [the list of lipsticks](../guide/shoes.md#makeup-lipstick) |
+| `lipc` | the lipstick's shade, six hex digits without `#` (`lipc=2a9d8f`); without it the lipstick's own colour |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |
 | `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |

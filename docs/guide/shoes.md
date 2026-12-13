@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: ready-made hats, face covers, glasses, lipstick and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Headwear, glasses, lipstick and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -54,6 +54,31 @@ over the ears. Over a face mask or a balaclava they sit out by its thickness; un
 | Neon pink sunglasses, thick trapezoid frame | a heavy pink frame wider along the brow than below, dark lenses | `neonshades` |
 | White shutter shades | a heavy white frame with five bars across each side and no lenses | `shutters` |
 | Oversized tortoiseshell glasses, rose-tinted | very large lenses from above the brow to the cheekbone, tinted pink | `oversized` |
+
+## Makeup: lipstick
+
+Under Glasses is **Makeup: lipstick**. The lipstick is laid on the head's own lips, so it follows the mouth sliders on the
+Model page (width, height on the face, lip fullness) and nods and turns with the head; under a face cover it is hidden. Its
+outline is crisp at any distance, or soft where the look calls for it. The looks differ in colour and in finish: matte, a wet
+gloss under a clear coat, metallic, or glitter, a scatter of tiny flakes that each catch the light at their own angle. Matte and
+satin lipsticks show fine lines across the lips; a gloss fills them in.
+
+**Shade** changes the colour of the lipstick that is on. The darker corners and paler middle of the berry gloss follow it; the
+black edge of the goth ombré and the glitter keep their own colour. Choosing another lipstick puts its own colour back.
+
+| Lipstick | What it looks like | In a link, `&lips=` |
+|---|---|---|
+| None | | `none` |
+| Classic red matte lipstick | a true red with no shine, the lip lines showing | `redmatte` |
+| Glossy cherry red | a deep red under a wet clear gloss, a little darker at the corners | `cherrygloss` |
+| Sheer nude-pink gloss | a sheer pinkish nude with a soft edge and a high shine | `nudegloss` |
+| Orange gloss | a bright orange under a wet gloss | `orangegloss` |
+| Berry gloss, darker at the corners | magenta, deepening to plum at the corners, paler in the middle of the lower lip | `berryombre` |
+| Red lipstick with a pale glitter centre | red with a pale pink, glittering patch in the middle of the lower lip | `glittercentre` |
+| Purple metallic glitter | a lilac-grey metallic, covered with silvery flakes | `purpleglitter` |
+| Red to black goth ombré | deep red in the middle shading to black at a soft, smudged outline, the lip lines showing | `gothombre` |
+| Black vinyl gloss | black with a high, wet shine | `blackvinyl` |
+| Liquid gold metallic | polished gold | `liquidgold` |
 
 ## Shoes
 

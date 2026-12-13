@@ -37,6 +37,12 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `toenaillen` | the big toe's nail past the toe in mm, 0 to 15 (without it 1) |
 | `lips` | from [the list of lipsticks](../guide/shoes.md#makeup-lipstick) |
 | `lipc` | the lipstick's shade, six hex digits without `#` (`lipc=2a9d8f`); without it the lipstick's own colour |
+| `cheeks` | blush and contour, from [the list](../guide/shoes.md#makeup-blush-and-contour) |
+| `cheekc` | its colour, six hex digits |
+| `details` | from [the list of face details](../guide/shoes.md#face-details) |
+| `detailc` | its colour, six hex digits |
+| `beard` | from [the list of facial hair](../guide/shoes.md#facial-hair) |
+| `beardc` | its colour, six hex digits |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |
 | `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |

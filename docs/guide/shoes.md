@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses, eyes, eyebrows, makeup, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -148,6 +148,61 @@ black edge of the goth ombré and the glitter keep their own colour. Choosing an
 | Red to black goth ombré | deep red in the middle shading to black at a soft, smudged outline, the lip lines showing | `gothombre` |
 | Black vinyl gloss | black with a high, wet shine | `blackvinyl` |
 | Liquid gold metallic | polished gold | `liquidgold` |
+
+## Makeup: blush and contour
+
+**Makeup: blush and contour** paints the cheeks: blush, contour (shading under the cheekbones, along the jaw, at the temples
+and down the sides of the nose) and highlighter (on the cheekbones, the bridge of the nose, the brow bone, the cupid's bow and
+the chin, with a sheen of its own). Like the lipstick it is painted on the head's own face, so it follows the Head sliders and
+turns with the head. **Colour** changes the blush's colour, or for the contour and the highlighter looks their own.
+
+| Look | What it looks like | In a link, `&cheeks=` |
+|---|---|---|
+| None | | `none` |
+| Soft rose blush | rose on the apples of the cheeks | `rose` |
+| Peach blush | | `peach` |
+| Sunburnt, across the nose | the cheeks and a band across the bridge of the nose | `sunburnt` |
+| 80s draped blush, up to the temples | a strong pink swept up and out from the cheekbones | `draped` |
+| Sharp contour | brown shading under the cheekbones, along the jaw, at the temples and down the nose | `contour` |
+| Soft contour and highlight | lighter shading, a little blush and a highlighter | `sculpted` |
+| Glassy highlighter | a glossy, warm highlighter with a few flakes | `glass` |
+| Blush, contour and highlighter | all three | `full` |
+
+## Face details
+
+**Face details** adds one thing to the face, painted, or for the rhinestones and the jewelled bindi glued on. **Colour** changes
+its colour. The stones are left off under a face cover.
+
+| Detail | What it looks like | In a link, `&details=` |
+|---|---|---|
+| None | | `none` |
+| Freckles | dots of different sizes and tones across the nose and cheeks | `freckles` |
+| Beauty mark above the lip | | `beautymark` |
+| Glitter on the cheekbones | | `glitter` |
+| Painted Pierrot tear | a blue tear under one eye | `tear` |
+| Painted gold stars by the eye | three stars of different sizes by the outer corner of one eye | `stars` |
+| Painted heart on the cheek | | `heart` |
+| Cat whiskers and nose | three whiskers on each cheek and the tip of the nose painted | `whiskers` |
+| Red bindi | a red dot between the brows | `bindi` |
+| Rhinestones under the eyes | a curve of small cut stones under each eye | `gems` |
+| Jewelled bindi | a cut stone in a gold ring between the brows | `jewelbindi` |
+
+## Facial hair
+
+**Facial hair** is painted, as a mannequin's would be: drawn as short strokes of hair, or solid. It follows the mouth and the
+Head sliders and leaves the lips bare. **Colour** changes its colour. Facial hair is also told to the Picture step, so the
+picture shows the beard or moustache chosen.
+
+| Facial hair | What it looks like | In a link, `&beard=` |
+|---|---|---|
+| None | | `none` |
+| Stubble | a shadow of short hairs over the jaw, the chin and the upper lip | `stubble` |
+| Pencil moustache | a thin line above the lip | `pencil` |
+| Full moustache | over the upper lip, narrowing to rounded ends past the corners of the mouth | `moustache` |
+| Handlebar moustache | a moustache whose tips curl up | `handlebar` |
+| Goatee and moustache | the chin and the moustache, joined round the mouth | `goatee` |
+| Short full beard | up the cheeks to the sideburns and under the jaw | `beard` |
+| Graphic painted beard | the full beard in solid black | `graphic` |
 
 ## Nails
 

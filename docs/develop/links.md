@@ -27,6 +27,10 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `shadowc` | the eyeshadow's colour on the lid, six hex digits |
 | `liner` | from [the list of eyeliners](../guide/shoes.md#makeup-eyeliner) |
 | `linerc` | the eyeliner's colour, six hex digits |
+| `nails` | the polish, from [the list of nails](../guide/shoes.md#nails) |
+| `nailc` | the polish's colour, six hex digits |
+| `nailshape` | `round`, `square`, `squoval`, `oval` (without it), `almond`, `stiletto`, `coffin` |
+| `naillen` | the nails' length past the fingertip in mm, 0 to 30 (without it 3) |
 | `lips` | from [the list of lipsticks](../guide/shoes.md#makeup-lipstick) |
 | `lipc` | the lipstick's shade, six hex digits without `#` (`lipc=2a9d8f`); without it the lipstick's own colour |
 | `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |

@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: ready-made hats, face covers, glasses, eyes, eyebrows, makeup, nails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Headwear, glasses, eyes, eyebrows, makeup and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Headwear, glasses, eyes, eyebrows, makeup, nails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -148,6 +148,34 @@ black edge of the goth ombré and the glitter keep their own colour. Choosing an
 | Red to black goth ombré | deep red in the middle shading to black at a soft, smudged outline, the lip lines showing | `gothombre` |
 | Black vinyl gloss | black with a high, wet shine | `blackvinyl` |
 | Liquid gold metallic | polished gold | `liquidgold` |
+
+## Nails
+
+**Nails** puts a nail on each finger and the thumb, lying on the back of the last bone from a rounded cuticle to past the
+fingertip, so it bends with the fingers however the pose curls them. Under the polish are its shape and its length:
+
+- **Shape**, the outline of the free end: Round, Square, Squoval (a square with rounded corners), Oval, Almond, Stiletto (a
+  sharp point) or Coffin (narrowing in straight to a flat end). The longer the nail, the more of it the tapering shapes take.
+- **Length past the fingertip**, 0 to 30 mm, for the middle finger; the others are in proportion to their width. The free edge
+  curves down a little as it goes, as a nail does.
+
+**Colour** changes the polish's colour (for the French manicure and the ombré, the colour on the nail bed; for the glitter, the
+colour under the flakes). **Randomize** picks a polish, a shape and a length. The x-ray leaves the nails off.
+
+| Polish | What it looks like | In a link, `&nails=` |
+|---|---|---|
+| None: plain fingertips | the mannequin as it comes | `none` |
+| Bare nails, buffed | the nail's own colour, a little pinker than the skin, with a pale half-moon at the base and a whiter free edge, a soft sheen | `bare` |
+| Clear gloss | the bare nail under a clear coat | `clear` |
+| Classic red gloss | | `red` |
+| Sheer nude pink | a pink that lets the nail show through | `nude` |
+| French manicure | a sheer pink nail with a white tip, its line curving up at the sides | `french` |
+| Nude to white ombré | nude at the cuticle fading to white at the tip | `ombre` |
+| Black matte | no shine | `black` |
+| Silver chrome | a mirror | `chrome` |
+| Gold glitter | gold flakes, each catching the light at its own angle | `glitter` |
+| Holographic silver | silver with a rainbow sheen that shifts as the hand turns | `holo` |
+| Burgundy cat-eye | deep burgundy with a soft pink streak of shimmer across | `cateye` |
 
 ## Shoes
 

@@ -55,6 +55,11 @@ Prices and the shapes a model can make are looked up at OpenRouter. The fixed-pr
 size the price is for. A failed call is not tried again by itself. To start with another model, set `OPENROUTER_MODEL` in
 `.env`.
 
+The shape *As on the screen* is, of the shapes the model makes, the one nearest the 3D view's. With it, and the view as on
+the screen sent, the picture is framed as that view is: as near or as far, cut off where it is cut off, whatever the scene
+says. With any other shape the picture shows the whole figure, even when the view as on the screen shows less of it: sent
+first, its crop was copied, and the boots were cut off below the knee.
+
 ## Good to know
 
 - **Back and front.** The model is told which view is the camera's (the view as on the screen if it is sent, which then comes first, as picture 1, else the front)

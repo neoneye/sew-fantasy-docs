@@ -57,7 +57,7 @@ size the price is for. A failed call is not tried again by itself. To start with
 
 ## Good to know
 
-- **Back and front.** The model is told which view is the camera's (the view as on the screen if it is sent, else the front)
+- **Back and front.** The model is told which view is the camera's (the view as on the screen if it is sent, which then comes first, as picture 1, else the front)
   and that the front of the outfit is as the front views show it and its back as the back view does, never the back's cloth
   on the front: a catsuit with other cloths on the back came back with them on the front. If it still mixes them, leave
   out the back view.

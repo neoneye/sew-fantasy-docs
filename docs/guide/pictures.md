@@ -65,8 +65,11 @@ size the price is for. A failed call is not tried again by itself. To start with
   fashion model, in the right clothes. So the model is told the figure's measurements (height, the girths of bust or chest,
   waist, hips, thigh and neck, the shoulders and the inside leg) and its build in words (petite or tall, slim, average,
   full-figured or plus-size, muscular, an hourglass or fuller at the hips), shown under **Told about the body**, and told to
-  keep the body at its size: not slimmer and not heavier, with the same waist, limbs, face and neck. A model may still not
-  quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.
+  keep the body at its size: not slimmer and not heavier, with the same waist, limbs, face and neck. What the models slim
+  most is said for the body in words: for a full figure a full, soft neck, a soft jaw and a full or double chin and a thick
+  waist that is no carved hourglass, and for every figure that the thighs nearly touch at mid-thigh, as the mannequin's do,
+  with how far apart they are. And **Studio photo** asks for an unretouched photograph, not a fashion photograph, which
+  called up a slim fashion model. A model may still not quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.
 - **The colours are kept.** Each cloth's colour is given in words as well as its code ("dark green (#3f6b4f)"), and so is
   the hair's, and the model is told that the colours and prints in the views are the true ones. A garment's name says the
   cloth and colour it was designed in, such as *Peach satin bridesmaid dress*: once its main cloth is changed, those words are

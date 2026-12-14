@@ -237,7 +237,7 @@ the head. A helmet or a balaclava, which hide the ears, hides them too. **Colour
 | Gold ball studs | | `goldstuds` |
 | Pearl studs | | `pearlstuds` |
 | Small gold hoops | | `smallhoops` |
-| Large silver hoops | | `bighoops` |
+| Large silver hoops | hanging alongside the jaw, tilted out where the head or the neck is in their way | `bighoops` |
 | Long gold drops | a gold teardrop on a fine bar | `drops` |
 | Diamond drops | a cut stone at the lobe and a larger one below it | `diamond` |
 | Gold ear cuffs | two open rings clipped on the back rim of each ear | `cuffs` |

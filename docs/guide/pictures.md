@@ -57,8 +57,13 @@ size the price is for. A failed call is not tried again by itself. To start with
 
 ## Good to know
 
-- **Back and front.** A model may put what it sees in the back view, such as back pockets, where it can be seen. For a picture
-  from the front, leave out the back view if that happens.
+- **Back and front.** The model is told which view is the camera's (the view as on the screen if it is sent, else the front)
+  and that the front of the outfit is as the front views show it and its back as the back view does, never the back's cloth
+  on the front: a catsuit with other cloths on the back came back with them on the front. If it still mixes them, leave
+  out the back view.
+- **The pose** is that of the camera's view, said in words too: the angles of the arms, the bend of the elbows and the
+  wrists, the hands, the head and how wide the legs stand, not a standard standing pose. The views are cut close round the
+  figure, so the pose shows clearly.
 - **Woman or man.** The model is told who to show: as the mannequin (Woman or Man under Model), a woman, a man, a person
   who is neither, or nothing, which leaves it to the model.
 - **The body is kept.** Image models tend to make every body slimmer: a plus-size mannequin came back as a slender

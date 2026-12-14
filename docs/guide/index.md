@@ -32,8 +32,10 @@ its own view and comes back to where it was left, unless the garment changed. Th
 ## What is remembered
 
 The figure, the Model and Pose sliders, hair, finish, backdrop, shoes, the garment and the Lab's settings are kept
-in the browser and restored on the next visit. The garment's fit sliders and fabric are not. A
-[link](../develop/links.md) that names a figure, shoe or garment uses that instead.
+in the browser and restored on the next visit. So is the garment as it was left: its fit sliders, its cloth, print and
+colour, a fabric of its own on any piece, its thread, and after **Randomize** the Lab's list of what was changed. A value
+that no longer exists (a cloth or print since renamed) is left as designed. A [link](../develop/links.md) that names a
+figure, shoe or garment uses that instead; one that names a garment shows it as designed.
 
 ## Randomize and Reset
 

@@ -58,6 +58,12 @@ size the price is for. A failed call is not tried again by itself. To start with
   from the front, leave out the back view if that happens.
 - **Woman or man.** The model is told who to show: as the mannequin (Woman or Man under Model), a woman, a man, a person
   who is neither, or nothing, which leaves it to the model.
+- **The body is kept.** Image models tend to make every body slimmer: a plus-size mannequin came back as a slender
+  fashion model, in the right clothes. So the model is told the figure's measurements (height, the girths of bust or chest,
+  waist, hips, thigh and neck, the shoulders and the inside leg) and its build in words (petite or tall, slim, average,
+  full-figured or plus-size, muscular, an hourglass or fuller at the hips), shown under **Told about the body**, and told to
+  keep the body at its size: not slimmer and not heavier, with the same waist, limbs, face and neck. A model may still not
+  quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.
 - **The face is invented.** The model is told to make an adult who resembles no real person.
 - **Nothing is left bare.** Where an outfit leaves the breasts or the lower body bare, as jeans without a top do, the model is
   told to add a plain white top or underwear.

@@ -35,6 +35,9 @@ You need a copy of [the code](https://github.com/neoneye/sew-fantasy), Python 3.
     .venv/bin/python server/app.py
     ```
 
+    It starts again by itself when its own code changes, as after `git pull`. One started before that was so has to be
+    stopped and started again by hand: the page says so when it needs something the server does not yet know.
+
 ## What it costs
 
 The page says what the picture will cost before it is made. The models with a fixed price come first, and the cheapest is

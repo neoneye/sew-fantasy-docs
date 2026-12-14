@@ -6,7 +6,10 @@ description: "The Finished page: the garment on the full figure or a dress form,
 
 The garment on the mannequin. **Full figure** shows it with head, arms and legs; **Dress form on a stand** on a tailor's dress
 form, which hangs from a rail for trousers and swimwear, since those need the crotch free. **Save image** saves the view as it
-is on the screen, larger and without the panels. **Turntable** turns the figure.
+is on the screen, larger and without the panels. **Transparent background** saves the same view as a PNG with nothing
+behind the figure: no backdrop, floor, shadow or disc under it, only the figure (or the dress form and its stand) and
+what it wears, cut to fit with a small margin. A see-through cloth and the x-ray's body stay see-through in it.
+**Turntable** turns the figure.
 
 ## X-ray
 

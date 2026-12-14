@@ -32,5 +32,5 @@ machines are described under [Machines](../how/machines.md).
 
 ## Export and Picture
 
-**Export** holds the [sewing instructions](instructions.md). **Picture** is there when the page is served by the
+**Export** holds the [sewing instructions](instructions.md) and the [pattern at full size](instructions.md#the-pattern-at-full-size), to print and cut out. **Picture** is there when the page is served by the
 [local server](pictures.md).

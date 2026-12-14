@@ -1,5 +1,5 @@
 ---
-description: "Sewing instructions for any garment in Sew Fantasy, with its pattern pieces and every step, to print or save as HTML, Markdown or JSON."
+description: "Sewing instructions for any garment in Sew Fantasy, with its pattern pieces and every step, to print or save as HTML, Markdown or JSON, and the pattern at full size as a PDF."
 ---
 
 # Sewing instructions
@@ -58,3 +58,28 @@ another program to read. It holds:
 
 The times and thread amounts are estimates from the length of stitching; the total sewing time is the sum of the times
 given at the steps. The document says of itself that it comes from a simplified model that nobody has sewn.
+
+## The pattern at full size
+
+**Pattern at full size**, under the instructions, saves the pieces to print and cut out, as a PDF. **Paper** picks A4 or
+US Letter, sheets to tape together, or A0 for a copy shop. The PDF is made in the browser, so it needs no server.
+
+The first page has a 10 cm test square (print at 100 %, "Actual size"; the same square is on the sheets), how to put the
+sheets together, the marks used, and a map of the sheets with the pieces on them. Each sheet has a frame to trim to, its
+name (letters down, numbers across) and the names of its neighbours at the middle of each side. The pieces are laid out
+upright, grain up the page, in the fewest sheets that hold them; sheets with nothing on them are left out.
+
+Each piece has:
+
+- a solid cut line: 1 cm of seam allowance, and the deeper allowance a hem needs where the hem step folds it, so nothing
+  has to be added by hand. Where two edges meet at a corner the allowance is square; at a sharp point it is cut off
+  square rather than running far out;
+- a dashed stitching line, a grain arrow to lay along the length of the cloth, and notches at the middle of each seam
+  between two edges of one length;
+- its name, its number, its cloth, and how to cut it: once, printed side up on the right side of the cloth. Pieces are
+  turned to show the outside of the garment, so a left and a right piece come out as each other's mirror image;
+- straps, ties, belt loops and bands that are sewn from a strip folded lengthwise are printed opened out to their whole
+  width, with the fold as a dash-dot line.
+
+What is simplified in the [pieces](../how/simplified.md) holds for the printed pattern too: no darts, facings or linings,
+and nobody has yet sewn one of these patterns and checked its fit.

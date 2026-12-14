@@ -4,7 +4,7 @@ description: "Generated pictures: send views of the dressed mannequin to an imag
 
 # Generated pictures
 
-**Finished → Picture** makes a picture of somebody wearing what the mannequin wears. It sends one to five views of the
+**Finished → Picture** makes a picture of somebody wearing what the mannequin wears. It sends one to six views of the
 mannequin, what the outfit is made of, and a scene in your own words to an image model at
 [OpenRouter](https://openrouter.ai), and shows what comes back.
 
@@ -68,6 +68,11 @@ size the price is for. A failed call is not tried again by itself. To start with
   the hair's, and the model is told that the colours and prints in the views are the true ones. A garment's name says the
   cloth and colour it was designed in, such as *Peach satin bridesmaid dress*: once its main cloth is changed, those words are
   left out of what the model is told (*Bridesmaid dress*), as a model told "peach satin" made it peach whatever the views showed.
+- **The hair is shown on its own.** A hood worn up, a hat or a high collar hides the hair in the views of the figure, and the
+  model then has to guess it. The view **Head, from four sides**, on by default, is one picture of the head from the front,
+  its left side, the back and its right side, taken without the garment and the hat, so the hairstyle, its length and its
+  colour can be seen, with the makeup and the earrings. The model is told what it is: a guide to the hair, not a picture of
+  four heads, with the outfit and any hood or hat still worn over it as the other views show.
 - **The backdrop is kept.** The scene **Studio photo** asks for the backdrop seen behind the mannequin, as chosen under
   **Studio**; the other scenes put the person somewhere else.
 - **The face is invented.** The model is told to make an adult who resembles no real person.

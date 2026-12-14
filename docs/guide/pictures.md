@@ -65,6 +65,8 @@ size the price is for. A failed call is not tried again by itself. To start with
   higher, a sleeve much shorter, a sleeve or pocket on one side only, the wearer's left and right named; and a cloth on one
   side only is said with its side. The model is then told to keep it so and not make it symmetric: a one-legged catsuit
   came back with two long legs.
+- **The whole figure** is asked for, from the top of the head to the soles of the shoes with a little floor below them,
+  unless the scene asks for a closer view: boots came back cut off at the bottom edge.
 - **The pose** is that of the camera's view, said in words too: the angles of the arms, the bend of the elbows and the
   wrists, the hands, the head and how wide the legs stand, not a standard standing pose. The views are cut close round the
   figure, so the pose shows clearly.
@@ -92,9 +94,11 @@ size the price is for. A failed call is not tried again by itself. To start with
   its left side, the back and its right side, taken without the garment and the hat, so the hairstyle, its length and its
   colour can be seen, with the makeup and the earrings. The model is told what it is: a guide to the hair, not a picture of
   four heads, with the outfit and any hood or hat still worn over it as the other views show.
-- **The outfit without the body.** The views **Upper part, without the body** and **Lower part, without the body**, off by
-  default, show the outfit alone on a transparent background, its front and its back side by side: the upper part down to a
-  little below the waist, with whatever is on the arms whole however they hang, and the lower part from a little above the
+- **The views sent at first** are the front, the front turned a little, the head from four sides, and the upper and the
+  lower part of the outfit without the body: these together kept the cloths, the cut, the pose and the body best. The back
+  is left out, as a model shown it sometimes put the back's cloths on the front; the parts without the body show the back.
+- **The outfit without the body.** The views **Upper part, without the body** and **Lower part, without the body** show the outfit alone on a transparent background, its front and its back side by side: the upper part down to a
+  little below the waist, with the sleeves, cuffs and gloves whole however the arms hang or fold, and the lower part from a little above the
   waist. With nobody in it the cut and the cloth of each piece can be seen where the arms, the hair or the pose hide them. For
   an outfit with nothing in one part, such as jeans alone, that view is not sent. The model is told to take the cut and the
   cloth from them, and not to make a picture of an empty garment.

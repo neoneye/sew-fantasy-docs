@@ -45,7 +45,10 @@ as measured. "Front of the crotch: fullness" gives the front of the crotch a man
 woman) to 3; the men have about 1. With it his thighs meet lower in front, under the fullness, and close-cut garments
 such as briefs, swimwear and trousers go over it. Posed, the legs swing round it and it stays where it is. Randomize
 leaves it as the figure has it. The card also sets the gap between the thighs (as a share of the hip width) and the thigh, knee, calf and ankle
-girths. Seven more sliders shape the bust: projection, spacing, height, width, fullness above and below, and the rib
+girths. **Thigh** widens the thigh outwards, its inside kept where it is; **Thigh: fat on the inside** (0 to 6 cm) swells
+the inside of the thigh in towards the other one instead, most over the upper third of the thigh and gone by the crotch
+and the knee. Standing, full thighs then touch and press together; with the feet apart the swelling shows round. Trousers
+and other garments over it are cut wider on the inside for it, and the thigh girth shown under the sliders grows with it. Seven more sliders shape the bust: projection, spacing, height, width, fullness above and below, and the rib
 cage under the bust as a share of the bust girth.
 
 ## Skin

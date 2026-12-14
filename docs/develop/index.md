@@ -9,7 +9,12 @@ The code is in [neoneye/sew-fantasy](https://github.com/neoneye/sew-fantasy); th
 
 The page is too large to keep in one file. `index.html` starts with Jekyll front matter and consists of
 `include_relative` lines, one for each file under `parts/`. They are joined into one self-contained page when the site is
-built. It cannot be opened straight from disk. three.js is loaded from a CDN.
+built. It cannot be opened straight from disk. three.js is loaded from a CDN (jsDelivr), version 0.187, by the import
+map in `index.html`; its two lines name the version. To move to another, change both, read the
+[migration guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide) for every release in between, and compare
+renders of a few garments, cloths and the face before and after: the shaders' additions in `parts/` replace three.js's
+own shader pieces by name (`#include <color_fragment>` and the like), and a piece that is renamed or rewritten leaves an
+addition out without any error.
 
 ## Seeing the page
 

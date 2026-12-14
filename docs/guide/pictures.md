@@ -68,7 +68,9 @@ size the price is for. A failed call is not tried again by itself. To start with
   keep the body at its size: not slimmer and not heavier, with the same waist, limbs, face and neck. What the models slim
   most is said for the body in words: for a full figure a full, soft neck, a soft jaw and a full or double chin and a thick
   waist that is no carved hourglass, and for every figure that the thighs nearly touch at mid-thigh, as the mannequin's do,
-  with how far apart they are. And **Studio photo** asks for an unretouched photograph, not a fashion photograph, which
+  with how far apart they are. The build and the clothing size the figure would buy come first of all, in the line that says
+  who to show (*a woman, plus-size, about EU size 58 (US 28W)*), and the body comes before the outfit: a model knows what a
+  size 58 looks like better than a girth in centimetres. And **Studio photo** asks for an unretouched photograph, not a fashion photograph, which
   called up a slim fashion model. A model may still not quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.
 - **The colours are kept.** Each cloth's colour is given in words as well as its code ("dark green (#3f6b4f)"), and so is
   the hair's, and the model is told that the colours and prints in the views are the true ones. A garment's name says the

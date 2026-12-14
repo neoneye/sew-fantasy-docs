@@ -1,5 +1,5 @@
 ---
-description: "Sewing instructions for any garment in Sew Fantasy, with its pattern pieces and every step, to print or save as HTML, Markdown or JSON, and the pattern at full size as a PDF."
+description: "Sewing instructions for any garment in Sew Fantasy, with its pattern pieces and every step, to print or save as HTML, Markdown or JSON, and the pattern at full size as a PDF or DXF."
 ---
 
 # Sewing instructions
@@ -61,7 +61,7 @@ given at the steps. The document says of itself that it comes from a simplified 
 
 ## The pattern at full size
 
-**Pattern at full size**, under the instructions, saves the pieces to print and cut out, as a PDF. **Paper** picks A4 or
+**Pattern at full size**, under the instructions, saves the pieces to print and cut out, as a PDF, or as DXF for a pattern-making program. **Paper** picks A4 or
 US Letter, sheets to tape together, or A0 for a copy shop. The PDF is made in the browser, so it needs no server.
 
 The first page has a 10 cm test square (print at 100 %, "Actual size"; the same square is on the sheets), how to put the
@@ -80,6 +80,13 @@ Each piece has:
   turned to show the outside of the garment, so a left and a right piece come out as each other's mirror image;
 - straps, ties, belt loops and bands that are sewn from a strip folded lengthwise are printed opened out to their whole
   width, with the fold as a dash-dot line.
+
+**Save pattern as DXF** saves the same pieces for a pattern-making or cutting program, in the garment industry's
+flavour of DXF (AAMA / ASTM D6673), as DXF R12 in millimetres. Each piece is a block on numbered layers: 1 the cut line
+and the piece's text (name, number, quantity, the figure as its size, its cloth), 4 the notches, 6 a fold, 7 the grain
+line, 14 the stitching line; the garment's name, the figure, the units and the date are written once, on layer 15. The
+blocks are placed as the pieces lie on a strip 150 cm wide, so the file also opens in an ordinary CAD program as the
+pieces laid out. It has not yet been tried in a commercial pattern program.
 
 What is simplified in the [pieces](../how/simplified.md) holds for the printed pattern too: no darts, facings or linings,
 and nobody has yet sewn one of these patterns and checked its fit.

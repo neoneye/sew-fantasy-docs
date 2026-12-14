@@ -43,6 +43,7 @@ nav:
       - Links: develop/links.md
       - The local server: develop/server.md
       - Tests: develop/tests.md
+      - Saving a 3D model (GLB): develop/glb.md
       - This documentation: develop/docs.md
 
 theme:

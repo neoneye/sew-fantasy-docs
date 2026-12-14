@@ -66,7 +66,8 @@ size the price is for. A failed call is not tried again by itself. To start with
   side only is said with its side. The model is then told to keep it so and not make it symmetric: a one-legged catsuit
   came back with two long legs.
 - **The whole figure** is asked for, from the top of the head to the soles of the shoes with a little floor below them,
-  unless the scene asks for a closer view: boots came back cut off at the bottom edge.
+  unless the scene asks for a closer view (a close-up, a portrait, head and shoulders, from the waist up): boots came back
+  cut off at the bottom edge. It is said in the prompt's first line, *full length, from head to toe*, and again with the scene.
 - **The pose** is that of the camera's view, said in words too: the angles of the arms, the bend of the elbows and the
   wrists, the hands, the head and how wide the legs stand, not a standard standing pose. The views are cut close round the
   figure, so the pose shows clearly.

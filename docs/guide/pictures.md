@@ -4,7 +4,7 @@ description: "Generated pictures: send views of the dressed mannequin to an imag
 
 # Generated pictures
 
-**Finished → Picture** makes a picture of somebody wearing what the mannequin wears. It sends one to six views of the
+**Finished → Picture** makes a picture of somebody wearing what the mannequin wears. It sends one to eight views of the
 mannequin, what the outfit is made of, and a scene in your own words to an image model at
 [OpenRouter](https://openrouter.ai), and shows what comes back.
 
@@ -92,6 +92,12 @@ size the price is for. A failed call is not tried again by itself. To start with
   its left side, the back and its right side, taken without the garment and the hat, so the hairstyle, its length and its
   colour can be seen, with the makeup and the earrings. The model is told what it is: a guide to the hair, not a picture of
   four heads, with the outfit and any hood or hat still worn over it as the other views show.
+- **The outfit without the body.** The views **Upper part, without the body** and **Lower part, without the body**, off by
+  default, show the outfit alone on a transparent background, its front and its back side by side: the upper part down to a
+  little below the waist, with whatever is on the arms whole however they hang, and the lower part from a little above the
+  waist. With nobody in it the cut and the cloth of each piece can be seen where the arms, the hair or the pose hide them. For
+  an outfit with nothing in one part, such as jeans alone, that view is not sent. The model is told to take the cut and the
+  cloth from them, and not to make a picture of an empty garment.
 - **The backdrop is kept.** The scene **Studio photo** asks for the backdrop seen behind the mannequin, as chosen under
   **Studio**; the other scenes put the person somewhere else.
 - **The face is invented.** The model is told to make an adult who resembles no real person.

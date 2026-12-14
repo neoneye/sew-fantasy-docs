@@ -67,8 +67,10 @@ size the price is for. A failed call is not tried again by itself. To start with
   full-figured or plus-size, muscular, an hourglass or fuller at the hips), shown under **Told about the body**, and told to
   keep the body at its size: not slimmer and not heavier, with the same waist, limbs, face and neck. What the models slim
   most is said for the body in words: for a full figure a full, soft neck, a soft jaw and a full or double chin and a thick
-  waist that is no carved hourglass, and for every figure that the thighs nearly touch at mid-thigh, as the mannequin's do,
-  with how far apart they are. The build and the clothing size the figure would buy come first of all, in the line that says
+  waist that is no carved hourglass, for a heavy one a neck about as wide as the face and thighs that touch from the crotch
+  down, and for every other figure that the thighs nearly touch at mid-thigh, as the mannequin's do, with how far apart
+  they are. The prompt ends by asking the model to check the body against the mannequin once more and to make fuller
+  whatever came out slimmer. The build and the clothing size the figure would buy come first of all, in the line that says
   who to show (*a woman, plus-size, about EU size 58 (US 28W)*), and the body comes before the outfit: a model knows what a
   size 58 looks like better than a girth in centimetres. And **Studio photo** asks for an unretouched photograph, not a fashion photograph, which
   called up a slim fashion model. A model may still not quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.

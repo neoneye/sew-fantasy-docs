@@ -24,6 +24,9 @@ The sliders are in three groups.
   the elbow bent, the forearm swings in across the body or out to the side), elbow bend, and **forearm turn** (from palm down,
   −90°, to palm up, 90°). The twist grows down the upper arm from nothing at the shoulder, so a sleeve head stays on its
   armhole, and the forearm turn grows along the forearm; sleeves follow both.
+  On a full figure an arm hanging close to the side rests against the hips instead of passing through them, so it hangs
+  further out than **arm out** says: on Woman 3XL about 35° in Relaxed, which asks for 17°. An arm held forwards or bent
+  at the elbow is left where it is put.
 - **Hands**: **wrist bend** towards the palm (−60° to 70°; below zero it bends towards the back of the hand), **wrist bend
   towards the thumb** (−25° to 30°), **fingers curled** (from a flat hand, 0 %, through the resting hand, 20 %, to a fist,
   100 %) and **thumb and finger together**, which brings the tips of the thumb and the index finger together, as in a hand

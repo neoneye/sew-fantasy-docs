@@ -21,6 +21,13 @@ it and shaded by it. The join is widest where the two surfaces meet at a right a
 face each other, so a hanging arm does not grow on to the side. Cloth without a sleeve is lifted with the join. On a
 side with a sleeve the plain shoulder is kept under it. The wider the chest, the further down the arm the join lies.
 
+An arm hanging close to the side rests against it (`makeArms` in `parts/shared-01-body.js`). It is swung out, never in,
+until from halfway down it to the wrist, between the armpit and the crotch, it sinks into the side by no more than
+1.5 cm, the flesh of the two giving a little. Without this, a full figure's arms hung through the hips, and a coat with
+room over them hid the arms and the sleeves. An arm held forwards or bent at the elbow by more than about 34° is left
+alone. The resting pose the patterns are drafted on is moved the same way, so a sleeve is drafted on the arm where it
+hangs. In Relaxed, Woman 3XL's arms hang out about 35° and the large man's 22°; the slim figures are as posed.
+
 ## The lower body
 
 Each side of the lower body is one surface: the thigh, whose ring opens out into half of the hip section over the 6 cm

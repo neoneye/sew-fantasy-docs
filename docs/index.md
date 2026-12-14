@@ -1,12 +1,12 @@
 ---
-description: "Sew Fantasy: a 3D mannequin in your browser with over 250 garments. Set its measurements, pose it, and see each garment as a real pattern, cut and sewn."
+description: "Sew Fantasy: a 3D mannequin in your browser with over 300 garments. Set its measurements, pose it, and see each garment as a real pattern, cut and sewn."
 hide:
   - navigation
 ---
 
 # Sew Fantasy
 
-A mannequin, 252 garments and a lot of sliders. Set the figure's measurements, pose it, give it hair and shoes, pick a
+A mannequin, 308 garments and a lot of sliders. Set the figure's measurements, pose it, give it hair and shoes, pick a
 garment or let Randomize pick one, and change the cloth, print and fit of every piece.
 
 [Open Sew Fantasy](https://neoneye.github.io/sew-fantasy/){ .md-button .md-button--primary }
@@ -26,7 +26,7 @@ other and sewn step by step on the machines a factory would use. Instructions fo
 
 -   **The garments**
 
-    [All 252](garments/index.md), each with a link that opens it, and [108 cloths and 82 prints](garments/cloths.md).
+    [All 308](garments/index.md), each with a link that opens it, and [125 cloths and 122 prints](garments/cloths.md).
 
 -   **How it works**
 

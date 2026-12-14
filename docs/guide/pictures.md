@@ -64,6 +64,12 @@ size the price is for. A failed call is not tried again by itself. To start with
   full-figured or plus-size, muscular, an hourglass or fuller at the hips), shown under **Told about the body**, and told to
   keep the body at its size: not slimmer and not heavier, with the same waist, limbs, face and neck. A model may still not
   quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.
+- **The colours are kept.** Each cloth's colour is given in words as well as its code ("dark green (#3f6b4f)"), and so is
+  the hair's, and the model is told that the colours and prints in the views are the true ones. A garment's name says the
+  cloth and colour it was designed in, such as *Peach satin bridesmaid dress*: once its main cloth is changed, those words are
+  left out of what the model is told (*Bridesmaid dress*), as a model told "peach satin" made it peach whatever the views showed.
+- **The backdrop is kept.** The scene **Studio photo** asks for the backdrop seen behind the mannequin, as chosen under
+  **Studio**; the other scenes put the person somewhere else.
 - **The face is invented.** The model is told to make an adult who resembles no real person.
 - **Nothing is left bare.** Where an outfit leaves the breasts or the lower body bare, as jeans without a top do, the model is
   told to add a plain white top or underwear.

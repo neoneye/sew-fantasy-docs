@@ -62,7 +62,8 @@ given at the steps. The document says of itself that it comes from a simplified 
 ## The pattern at full size
 
 **Pattern at full size**, under the instructions, saves the pieces to print and cut out, as a PDF, or as DXF for a pattern-making program. **Paper** picks A4 or
-US Letter, sheets to tape together, or A0 for a copy shop. The PDF is made in the browser, so it needs no server.
+US Letter, sheets to tape together, or A0 for a copy shop. The PDF is made in the browser, so it needs no server; the same files can be made without a browser too
+(see [making the files without a browser](../develop/index.md#making-the-files-without-a-browser)).
 
 The first page has a 10 cm test square (print at 100 %, "Actual size"; the same square is on the sheets), how to put the
 sheets together, the marks used, and a map of the sheets with the pieces on them. Each sheet has a frame to trim to, its

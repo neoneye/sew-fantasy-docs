@@ -77,6 +77,11 @@ In the order they are joined:
 | `parts/shared-10-prints-cloth.js` | how prints, weaves and embossed leathers are drawn |
 | `parts/shared-11-machines.js` | sewing machines, stitch geometry, seam types |
 | `parts/shared-12-tests.js` | the tests `node test.mjs` runs |
+| `parts/shared-13a-document-text.js` | the instructions' wording: seam how-tos, glossary, the document's styles |
+| `parts/shared-13b-document.js` | the instructions as a model, and as HTML, Markdown and JSON |
+| `parts/shared-13c-pattern.js` | the pattern at full size: its model of the pieces, the layout, the PDF |
+| `parts/shared-13d-pattern-dxf.js` | the pattern as DXF (AAMA / ASTM layers) |
+| `parts/shared-13e-order.js` | an order: what decides a garment's pieces, as plain data, and what is made from it |
 | `parts/ui-01-machine.js` | the 3D close-up of a sewing machine |
 | `parts/ui-02-scene.js` | page state, renderer, scene, studio backdrop |
 | `parts/ui-03-figure.js` | mesh helpers, mannequin finishes, head, hair, hands |
@@ -85,13 +90,31 @@ In the order they are joined:
 | `parts/ui-06-pieces.js` | cloth textures, pieces as meshes, stitching, cutting table, cameras, labels |
 | `parts/ui-07-controls.js` | every panel and control |
 | `parts/ui-08-loop.js` | resizing, pose animation, the frame loop |
-| `parts/ui-09a-export-image.js` | picture export |
-| `parts/ui-09b-document.js` | the making-up document (HTML, Markdown, JSON) |
+| `parts/ui-09b-document.js` | the instructions on the page: their gallery, saving, printing, picture export |
+| `parts/ui-09d-pattern.js` | the page's order, and saving the pattern as PDF or DXF |
 | `parts/ui-09c-picture.js` | generated pictures, with the local server |
 | `parts/ui-10-start.js` | start-up and URL parameters |
 
 The `shared-*` files together are one `<script>`, and the `ui-*` files together are one `<script type="module">`. A part
 is a slice of that script, not a module of its own: it cannot be loaded or syntax-checked alone, and the order matters.
+
+## Making the files without a browser
+
+The instructions and the pattern are made by the shared code from an *order*: the garment, the figure's measurements,
+the fit, the cloths and the thread, as plain data (`SF.orderSpec`, in `parts/shared-13e-order.js`). The page makes its
+files from its own order and the garment it has already built; `tools/pattern.mjs` builds the garment from an order in
+Node, with the same code, and makes the same files byte for byte. It is for a server, or for files in bulk.
+
+```bash
+node tools/pattern.mjs floralsundress --paper=a4,a0 --out=out
+node tools/pattern.mjs order.json --formats=pdf,dxf,md,json,html
+```
+
+An order is given by a garment's id (on the standard figure Woman M, or `--form=` another of the figures), or as a JSON
+file: an order itself, or the JSON saved from **Finished → Export**, which carries the order it was made from
+(`spec`, its numbers not rounded). What an order leaves out is the figure's and the garment's own. `--date=` sets the
+date the DXF names, to make one again byte for byte. Another Node program can import `orderFiles(spec, options)` from it,
+which returns the files as `{ name, bytes }`. A test checks that the order saved in the JSON makes the same DXF again.
 
 ## Google Analytics
 

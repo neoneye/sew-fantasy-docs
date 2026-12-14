@@ -61,6 +61,10 @@ size the price is for. A failed call is not tried again by itself. To start with
   and that the front of the outfit is as the front views show it and its back as the back view does, never the back's cloth
   on the front: a catsuit with other cloths on the back came back with them on the front. If it still mixes them, leave
   out the back view.
+- **One side and the other.** The outfit is said to be cut alike on both sides, or how it is not: a leg that ends
+  higher, a sleeve much shorter, a sleeve or pocket on one side only, the wearer's left and right named; and a cloth on one
+  side only is said with its side. The model is then told to keep it so and not make it symmetric: a one-legged catsuit
+  came back with two long legs.
 - **The pose** is that of the camera's view, said in words too: the angles of the arms, the bend of the elbows and the
   wrists, the hands, the head and how wide the legs stand, not a standard standing pose. The views are cut close round the
   figure, so the pose shows clearly.

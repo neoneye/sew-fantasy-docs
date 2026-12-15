@@ -6,6 +6,21 @@ description: "Swimsuits in Sew Fantasy: how each one is cut, its pattern pieces 
 
 Every garment, with a link that opens it, is in [the list](index.md).
 
+## Seat cut away (thong)
+
+Every swimsuit, monokini, bikini and bodysuit has a slider **Seat cut away (thong)**, and so do the white lace brief with
+tulle drapes, the white rib set with lace and hearts and the black high-waisted brief with mesh panels. It goes from 0 %,
+the back as it is drawn, to 100 %, a thong: the back narrows to a strip down the middle over the seat, a little wider at
+the top, and from there its edges run up and out to the sides in a V, to the leg line at the side. 50 % is a cheeky cut.
+The front, the crotch seam and the leg line at the side stay where they are. In a link it is `&thong=100`.
+
+The thong reaches as high as the leg line does, so on a low leg (the plaid boy-leg swimsuit, the high-waisted brief) it
+is a small one until Leg cut height is raised. A bikini's leg line is held down by its side band, which is seamed to the
+front, so on a low bikini the thong also narrows the side band, front and back, as far as it needs to (to 1.2 cm at the
+least) to bring the leg line 4 cm above the hip. The wetsuit has legs and has no slider, and the python swimsuit with gold
+binding is a thong already. A garment worn under something keeps its slider: the zebra leotard over its cycling shorts,
+the bodysuit under the clear raincoat.
+
 ## Long sleeves and high necks
 
 ### Long-sleeve swimsuit

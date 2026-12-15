@@ -8,11 +8,8 @@ Every garment, with a link that opens it, is in [the list](index.md).
 
 ## Bodysuits
 
-Every bodysuit has a slider **Seat cut away (thong)**, from 0 %, the back as it is drawn, to 100 %, a thong: the back
-narrows to a strip down the middle over the seat, a little wider at the top, and from there its edges run up and out to
-the sides in a V, to where Leg cut height puts the leg line. 50 % is a cheeky cut. The front, the crotch seam and the leg
-line at the side stay where they are. A bodysuit worn under something keeps its slider: the zebra leotard over its
-cycling shorts, the bodysuit under the clear raincoat. In a link it is `&thong=100`.
+Every bodysuit has the slider [Seat cut away (thong)](swimsuits.md#seat-cut-away-thong), from the back as it is drawn to a
+thong; so do the white lace brief with tulle drapes and the black high-waisted brief below.
 
 ### Red vinyl long-sleeve zip bodysuit
 

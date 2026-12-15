@@ -95,7 +95,6 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Floral sequin romper](../garment/flowerromper.md) | Sequin mesh, in rows | `flowerromper` |
 | [Pink net romper](../garment/pinkromper.md) | Hosiery net | `pinkromper` |
 | [Black zip sports romper](../garment/sportromper.md) | Cotton jersey | `sportromper` |
-| [Plaid boy-leg swimsuit](../garment/plaidromper.md) | Swim tricot | `plaidromper` |
 | [Red vinyl unitard](../garment/redunitard.md) | Wet-look vinyl | `redunitard` |
 | [Navy and yellow swim unitard](../garment/yokeunitard.md) | Swim tricot | `yokeunitard` |
 

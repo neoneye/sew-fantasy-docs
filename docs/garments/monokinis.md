@@ -4,7 +4,8 @@ description: "Monokinis and bikinis in Sew Fantasy: how each one is cut, its cup
 
 # Monokinis and bikinis
 
-Every garment, with a link that opens it, is in [the list](index.md).
+Every garment, with a link that opens it, is in [the list](index.md). Every monokini and bikini has the slider
+[Seat cut away (thong)](swimsuits.md#seat-cut-away-thong), from the back as it is drawn to a thong.
 
 ## Monokinis
 

@@ -11,7 +11,7 @@ image: media/garments/plaidromper.jpg
 
 ![Plaid boy-leg swimsuit, worn on the Sew Fantasy mannequin](../media/garments/plaidromper.jpg){ .sf-pic width="450" height="600" }
 
-One of the swimsuits and rompers and unitards in Sew Fantasy, made of cream swim tricot (window plaid). It is cut as 5 pattern pieces and sewn in 6 steps on 4 kinds of machine; the sewing is for the beginner level.
+One of the swimsuits in Sew Fantasy, made of cream swim tricot (window plaid). It is cut as 5 pattern pieces and sewn in 6 steps on 4 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plaidromper){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=plaidromper){ .md-button }
 
@@ -67,6 +67,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Swimsuits and Rompers and unitards. Wikipedia: [Swimsuit](https://en.wikipedia.org/wiki/Swimsuit) · [Romper suit](https://en.wikipedia.org/wiki/Romper_suit) · [Unitard](https://en.wikipedia.org/wiki/Unitard)
+- In **Cloth → Categories** under Swimsuits. Wikipedia: [Swimsuit](https://en.wikipedia.org/wiki/Swimsuit)
 - Described with others like it on [Swimsuits](../garments/swimsuits.md).
 - Its id is `plaidromper`: a link with `?g=plaidromper` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

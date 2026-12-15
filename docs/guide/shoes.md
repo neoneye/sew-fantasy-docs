@@ -283,7 +283,8 @@ band. Like the other accessories, a garment is drawn over it.
 ## Bracelet
 
 **Bracelet** goes round the arm just above the wrist bone, worked out from the arm's own shape there, so it follows the
-pose and the mannequin's size: a band lies on the skin, a bangle stands a little off it. The buttons under the list put
+pose and the mannequin's size: a band lies on the skin, a bangle stands a little off it. Over a glove it is worn on the glove,
+as over the long evening gloves of the 1890s to the 1950s. The buttons under the list put
 it on the **Left wrist**, the **Right wrist** or **Both wrists** (in a link, `&braceleton=left`, `right` or `both`).
 **Colour** changes the metal, the beads or the band; on those of several colours it changes the first of them.
 

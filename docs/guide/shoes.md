@@ -24,7 +24,10 @@ wispy fringe cut at the brows; only the back reaches the full Length, and the en
 the hairline with a parting in front and wound into a knot low on the back of the head, where Length sets the size of the
 knot and Volume how far the hair stands off the scalp.
 
-Hair hangs under gravity, lies on the head, neck and shoulders, and is tucked away under a hood. The card has a
+Hair hangs under gravity, lies on the head, neck and shoulders, and is tucked away under a hood. Long hair (loose and
+feathered layers) shines across its strands, as real hair does: each light makes a narrow white band of gloss and, a little
+further towards the tips, a wider one in the hair's own colour, so waves and curls catch the light on their crests. The
+card has a
 **Randomize** button for its sliders and a **Reset** button that puts them back.
 
 ## Headwear

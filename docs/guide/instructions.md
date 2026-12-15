@@ -32,7 +32,9 @@ another program to read. It holds:
   seam, and the step says how the band is closed, folded and attached;
 - corrections the generator makes itself, each listed in the audit as "Corrected". Seams are trued (`SF.trueSeams`): two
   edges that are sewn together are one line on the body, but each is unrolled flat with its own piece, and where they
-  came out more than 2.5 % and 1 cm apart both are brought to their mean length. Where a sleeve head is more than 6 %
+  came out more than 2.5 % and 1 cm apart both are brought to their mean length. A seam to a binding or ruffle strip is
+  left alone, since that strip is recut to its own length rule just after (truing it only pulled the other edge and its
+  corners: it shortened a zip swimsuit's crotch by a centimetre). Where a sleeve head is more than 6 %
   longer than its armhole, the armhole is re-cut to leave 3 % of ease. A collar or hood is redrafted to the length of
   the neckline it is sewn to. Only the flat pieces change; the picture shows the garment as first drawn;
 - an audit sweep (`SF.auditSweep`, run by the tests): every garment on the four standard figures, 488 builds. None is

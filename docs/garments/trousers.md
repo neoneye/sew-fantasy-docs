@@ -28,6 +28,12 @@ The hem of the short ones can be cut higher at the side of the thigh than at the
 skin-tight: the body's own surface pushed out by the ease, so the cloth goes into the cleft and tucks under each
 buttock. The looser jeans and chino shorts span across instead.
 
+On a man, a hem shorter than his fullness hangs would cut across it. The hem then dips towards the inside leg, front
+and back alike, as a running short's curved hem does, until it clears him there; the outside leg keeps the length
+the slider gives. The dip grows with the fullness, so with none nothing changes, and the rows under the crotch are let
+down with it. A ribbed cuff hangs below the hem as a tube and covers him already, so it does not dip. Skin-tight cloth
+that would follow his body in behind the fullness goes over it instead.
+
 ### Faux-leather shorts
 
 The **faux-leather shorts** are the knit shorts in a polyurethane-coated stretch cloth.

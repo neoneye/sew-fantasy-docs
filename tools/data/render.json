@@ -328,7 +328,17 @@
   "stripebathing": "1:e86d772d",
   "norfolksuit": "1:1492e946",
   "sacksuit": "1:9ce51252",
-  "dustercoat": "1:f5b20355"
+  "dustercoat": "1:f5b20355",
+  "crinolinecage": "1:bebdcb66",
+  "tartandome": "1:96a56b6d",
+  "flouncedome": "1:a22a04dd",
+  "pantalettes": "1:b9e4c0ce",
+  "chemise1850": "1:8adcdcba",
+  "bloomercostume": "1:ceb3f68f",
+  "frockcoat": "1:fc45290d",
+  "waistcoat": "1:da322a5e",
+  "cravatshirt": "1:6642de1f",
+  "straptrousers": "1:f7da9a6a"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -833,6 +843,18 @@
   "herringbone-solid-5a4c3a": "ed96e11c",
   "flannel-melange-5f6066": "8881a4be",
   "linen-solid-d8cbae": "b6eae2b4",
-  "velvet-solid-383234": "9ac4a74a"
+  "velvet-solid-383234": "9ac4a74a",
+  "satin-solid-d9d6cc": "237479a8",
+  "batiste-solid-ece6d8": "f2e2c122",
+  "taffeta-tartan-1f4a3a": "c1907c3b",
+  "taffeta-solid-b59ac9": "b51fa76c",
+  "linen-solid-f1ece0": "1564e2ed",
+  "batiste-solid-efe7d6": "fff8fba0",
+  "batiste-floral-5c6f9e": "121a2a0d",
+  "melton-solid-1c1c20": "da5ac206",
+  "silksatin-damask-6d1f2a": "df4cd8b9",
+  "satin-solid-2a2522": "41049009",
+  "linen-solid-f4f1ea": "311a0dfe",
+  "flannel-greycheck-8a8a8e": "5896e7b0"
  }
 }

@@ -1,12 +1,12 @@
 ---
-description: "All 329 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 339 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 329 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 339 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -130,6 +130,9 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Crinoline cage, steel hoops on tapes](../garment/crinolinecage.md) | Cotton batiste | `crinolinecage` |
+| [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
+| [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
 | [White cotton petticoat, two flounces](../garment/petticoat.md) | Cotton batiste | `petticoat` |
 | [White cotton drawers, lace at the knee](../garment/drawers1900.md) | Cotton batiste | `drawers1900` |
 | [White lawn tea gown, ruffled V](../garment/teagown.md) | Cotton batiste | `teagown` |
@@ -153,6 +156,8 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
+| [Silk brocade waistcoat, gilt buttons](../garment/waistcoat.md) | Glossy satin | `waistcoat` |
 | [White lawn shirtwaist, black ribbon bow](../garment/shirtwaist1900.md) | Cotton batiste | `shirtwaist1900` |
 | [White ringer baby tee](../garment/ringertee.md) | Cotton jersey | `ringertee` |
 | [Grey sweater vest over a white shirt](../garment/vestovershirt.md) | Fine wool knit | `vestovershirt` |
@@ -201,6 +206,7 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
 | [White lawn shirtwaist, black ribbon bow](../garment/shirtwaist1900.md) | Cotton batiste | `shirtwaist1900` |
 | [Grey sweater vest over a white shirt](../garment/vestovershirt.md) | Fine wool knit | `vestovershirt` |
 | [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
@@ -219,6 +225,8 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Bloomer costume: short dress over Turkish trousers](../garment/bloomercostume.md) | Cotton batiste | `bloomercostume` |
+| [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
 | [White lawn tea gown, ruffled V](../garment/teagown.md) | Cotton batiste | `teagown` |
 | [Navy wool bathing dress over bloomers, white bands](../garment/bathingdress.md) | Cotton jersey | `bathingdress` |
 | [Pink floral babydoll dress, empire waist](../garment/babydoll.md) | Rayon challis | `babydoll` |
@@ -282,6 +290,8 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Tartan silk dome skirt over a crinoline](../garment/tartandome.md) | Shot silk taffeta | `tartandome` |
+| [Lilac and green shot silk skirt, three flounces, over a crinoline](../garment/flouncedome.md) | Shot silk taffeta | `flouncedome` |
 | [Navy serge walking skirt, ankle length](../garment/walkingskirt.md) | Wool gabardine | `walkingskirt` |
 | [White cotton petticoat, two flounces](../garment/petticoat.md) | Cotton batiste | `petticoat` |
 | [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
@@ -309,6 +319,7 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
 | [White cotton drawers, lace at the knee](../garment/drawers1900.md) | Cotton batiste | `drawers1900` |
 | [Black boxers](../garment/boxers.md) | Cotton jersey | `boxers` |
 | [Khaki chino shorts](../garment/chinoshorts.md) | Chino twill | `chinoshorts` |
@@ -333,6 +344,8 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Grey check trousers, straps under the foot](../garment/straptrousers.md) | Flannel | `straptrousers` |
+| [Bloomer costume: short dress over Turkish trousers](../garment/bloomercostume.md) | Cotton batiste | `bloomercostume` |
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
 | [Grey flannel sack suit, four buttons](../garment/sacksuit.md) | Flannel | `sacksuit` |
 | [Light-wash baggy skater jeans](../garment/baggyjeans.md) | Denim | `baggyjeans` |
@@ -396,6 +409,7 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Silk brocade waistcoat, gilt buttons](../garment/waistcoat.md) | Glossy satin | `waistcoat` |
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
 | [Grey flannel sack suit, four buttons](../garment/sacksuit.md) | Flannel | `sacksuit` |
 | [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
@@ -448,6 +462,7 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black wool frock coat, knee length](../garment/frockcoat.md) | Wool coating | `frockcoat` |
 | [Linen motoring duster, ankle length](../garment/dustercoat.md) | Linen | `dustercoat` |
 | [Rust-brown storm coat, collar up](../garment/stormcoat.md) | Waxed cotton | `stormcoat` |
 | [Clear raincoat over a black wet-look bodysuit](../garment/clearmac.md) | Clear PVC film | `clearmac` |
@@ -510,6 +525,21 @@ All 329 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
 | [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
+
+## The 1850s
+
+| Garment | Cloth as designed | Id |
+|---|---|---|
+| [Crinoline cage, steel hoops on tapes](../garment/crinolinecage.md) | Cotton batiste | `crinolinecage` |
+| [Tartan silk dome skirt over a crinoline](../garment/tartandome.md) | Shot silk taffeta | `tartandome` |
+| [Lilac and green shot silk skirt, three flounces, over a crinoline](../garment/flouncedome.md) | Shot silk taffeta | `flouncedome` |
+| [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
+| [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
+| [Bloomer costume: short dress over Turkish trousers](../garment/bloomercostume.md) | Cotton batiste | `bloomercostume` |
+| [Black wool frock coat, knee length](../garment/frockcoat.md) | Wool coating | `frockcoat` |
+| [Silk brocade waistcoat, gilt buttons](../garment/waistcoat.md) | Glossy satin | `waistcoat` |
+| [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
+| [Grey check trousers, straps under the foot](../garment/straptrousers.md) | Flannel | `straptrousers` |
 
 ## The 1900s
 

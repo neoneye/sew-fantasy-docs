@@ -1,0 +1,136 @@
+{
+ "id": "waistcoat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 3,
+  "steps": 5,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "140 cm off the roll in 2 cloths",
+  "seam": 441.69350552821584,
+  "thread": 21.36741815479004,
+  "sewMin": 43.93733916094073,
+  "cutMin": 49,
+  "level": "Beginner",
+  "weight": 78
+ },
+ "notions": [
+  "6 × button, 1.1 cm across",
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind the edges",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonholes",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy satin, damask",
+   "cid": "silksatin",
+   "colour": "#6d1f2a",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 8,
+   "note": "A close satin of fine, bright filament with a little elastane: its long floats all lie one way and throw back light like a still pool, in broad soft streaks.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 4268,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#2a2522",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2415,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "back"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "silksatin",
+   "print": "damask",
+   "colour": "#6d1f2a",
+   "ids": [
+    "frontL",
+    "frontR"
+   ],
+   "slug": "silksatin-damask-6d1f2a"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#2a2522",
+   "ids": [
+    "back"
+   ],
+   "slug": "satin-solid-2a2522"
+  }
+ ],
+ "fp": "da322a5e"
+}

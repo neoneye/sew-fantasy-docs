@@ -1,0 +1,266 @@
+{
+ "id": "crinolinecage",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 26,
+  "steps": 4,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "290 cm off the roll in 2 cloths",
+  "seam": 1822.8822246896334,
+  "thread": 98.64070229130974,
+  "sewMin": 102.00996452562387,
+  "cutMin": 118,
+  "level": "Beginner",
+  "weight": 142
+ },
+ "notions": [
+  "Iron-on interfacing for waistband, left, waistband, right: about 200 cm²",
+  "Sewing thread: about 100 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Make the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the tapes to the waistband",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Thread the hoops through the tapes",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Rivet the hoops to the tapes",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Hoop 1, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 1, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 2, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 2, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 3, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 3, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 4, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 4, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 5, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 5, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 6, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 6, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 7, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 7, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 8, left half",
+   "cloth": 1
+  },
+  {
+   "name": "Hoop 8, right half",
+   "cloth": 1
+  },
+  {
+   "name": "Tape 1",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 2",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 3",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 4",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 5",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 6",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 7",
+   "cloth": 0
+  },
+  {
+   "name": "Tape 8",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband, left",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton batiste, solid colour",
+   "cid": "batiste",
+   "colour": "#ece6d8",
+   "kind": "woven",
+   "weight": 75,
+   "stretch": 0,
+   "note": "A fine, soft plain weave of combed cotton: the cloth of fine underwear and christening gowns. It is sewn with a fine needle and a short stitch, and the seams are felled or French.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5712,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "tape1",
+    "tape2",
+    "tape3",
+    "tape4",
+    "tape5",
+    "tape6",
+    "tape7",
+    "tape8",
+    "waistbandL",
+    "waistbandR"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#d9d6cc",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 170,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8991,
+   "buyText": "170 cm of 150 cm wide",
+   "ids": [
+    "hoop1a",
+    "hoop1b",
+    "hoop2a",
+    "hoop2b",
+    "hoop3a",
+    "hoop3b",
+    "hoop4a",
+    "hoop4b",
+    "hoop5a",
+    "hoop5b",
+    "hoop6a",
+    "hoop6b",
+    "hoop7a",
+    "hoop7b",
+    "hoop8a",
+    "hoop8b"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#d9d6cc",
+   "ids": [
+    "hoop1a",
+    "hoop1b",
+    "hoop2a",
+    "hoop2b",
+    "hoop3a",
+    "hoop3b",
+    "hoop4a",
+    "hoop4b",
+    "hoop5a",
+    "hoop5b",
+    "hoop6a",
+    "hoop6b",
+    "hoop7a",
+    "hoop7b",
+    "hoop8a",
+    "hoop8b"
+   ],
+   "slug": "satin-solid-d9d6cc"
+  },
+  {
+   "cloth": "batiste",
+   "print": "solid",
+   "colour": "#ece6d8",
+   "ids": [
+    "tape1",
+    "tape2",
+    "tape3",
+    "tape4",
+    "tape5",
+    "tape6",
+    "tape7",
+    "tape8",
+    "waistbandL",
+    "waistbandR"
+   ],
+   "slug": "batiste-solid-ece6d8"
+  }
+ ],
+ "fp": "bebdcb66"
+}

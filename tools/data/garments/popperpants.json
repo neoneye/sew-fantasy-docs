@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "310 cm off the roll in 2 cloths",
-  "seam": 1340.7293082819372,
-  "thread": 236.75221587758645,
-  "sewMin": 102.29956512596426,
+  "seam": 1339.1679184199306,
+  "thread": 236.4704563562824,
+  "sewMin": 102.26799628161135,
   "cutMin": 68,
   "level": "Beginner",
   "weight": 262
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11610,
+   "area": 11626,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 894,
+   "area": 909,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "stripeL",
@@ -165,5 +165,5 @@
    "slug": "gloss-solid-f3f3f1"
   }
  ],
- "fp": "94dc7e0b"
+ "fp": "a87d3831"
 }

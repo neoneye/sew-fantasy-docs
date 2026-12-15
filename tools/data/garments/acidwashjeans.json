@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1950.7545411365872,
-  "thread": 121.20151766857205,
-  "sewMin": 114.3850128500999,
+  "seam": 1950.735804234126,
+  "thread": 121.19871970018465,
+  "sewMin": 114.38559518531537,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 516
@@ -177,7 +177,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12890,
+   "area": 12900,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -221,5 +221,5 @@
    "slug": "denim-acidwash-3b5a8c"
   }
  ],
- "fp": "730f2444"
+ "fp": "ab16f578"
 }

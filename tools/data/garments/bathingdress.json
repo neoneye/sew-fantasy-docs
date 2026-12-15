@@ -1,0 +1,243 @@
+{
+ "id": "bathingdress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 15,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "220 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1540.6404531101862,
+  "thread": 257.23503577349214,
+  "sewMin": 79.56686008116377,
+  "cutMin": 83,
+  "level": "Advanced",
+  "weight": 296
+ },
+ "notions": [
+  "Wide elastic for the bloomers: elastic waistband, 1.2 cm wide: 71 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 6",
+  "Sewing thread: about 260 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams (bloomers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam (bloomers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams (bloomers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband (bloomers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems (bloomers)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the sleeve bands",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the tunic",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew the skirt on at the waist",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bloomers: front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bloomers: back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bloomers: front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bloomers: back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bloomers: elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve band, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve band, right",
+   "cloth": 1
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#1d2747",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 220,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 17729,
+   "buyText": "220 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "skF",
+    "skB"
+   ]
+  },
+  {
+   "text": "Fine rib, solid colour",
+   "cid": "finerib",
+   "colour": "#f3f2ee",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 615,
+   "buyText": "A remnant at least 135 cm × 9.1 cm",
+   "ids": [
+    "neckBand",
+    "ringBandL",
+    "ringBandR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#1d2747",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "front",
+    "back",
+    "capL",
+    "capR",
+    "skF",
+    "skB"
+   ],
+   "slug": "jersey-solid-1d2747"
+  },
+  {
+   "cloth": "finerib",
+   "print": "solid",
+   "colour": "#f3f2ee",
+   "ids": [
+    "neckBand",
+    "ringBandL",
+    "ringBandR"
+   ],
+   "slug": "finerib-solid-f3f2ee"
+  }
+ ],
+ "fp": "e1fb914f"
+}

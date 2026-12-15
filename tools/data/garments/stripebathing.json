@@ -1,0 +1,161 @@
+{
+ "id": "stripebathing",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 10,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "130 cm of 150 cm wide",
+  "seam": 815.0734354894452,
+  "thread": 142.24806728365374,
+  "sewMin": 49.915697959631544,
+  "cutMin": 56,
+  "level": "Intermediate",
+  "weight": 151
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 8",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close side and underarm seams of the bodice",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Waist seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Coverstitch the wrists",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Stand collar",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, breton stripes",
+   "cid": "jersey",
+   "colour": "#1f2c5c",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 130,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 9423,
+   "buyText": "130 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "breton",
+   "colour": "#1f2c5c",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar"
+   ],
+   "slug": "jersey-breton-1f2c5c"
+  }
+ ],
+ "fp": "e86d772d"
+}

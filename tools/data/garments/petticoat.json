@@ -1,0 +1,131 @@
+{
+ "id": "petticoat",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "220 cm of 150 cm wide",
+  "seam": 1080.9137785495354,
+  "thread": 172.53198744004138,
+  "sewMin": 32.34656968713195,
+  "cutMin": 58,
+  "level": "Beginner",
+  "weight": 143
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 164 cm (nine tenths of the 182 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the tiers",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the upper tier on to the waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the lower tier on under the upper",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem both tiers",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Lower tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Lower tier, back",
+   "cloth": 0
+  },
+  {
+   "name": "Upper tier, front",
+   "cloth": 0
+  },
+  {
+   "name": "Upper tier, back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton batiste, solid colour",
+   "cid": "batiste",
+   "colour": "#f6f3ec",
+   "kind": "woven",
+   "weight": 75,
+   "stretch": 0,
+   "note": "A fine, soft plain weave of combed cotton: the cloth of fine underwear and christening gowns. It is sewn with a fine needle and a short stitch, and the seams are felled or French.",
+   "main": true,
+   "buy": 220,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 19056,
+   "buyText": "220 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "lowF",
+    "lowB",
+    "upF",
+    "upB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "batiste",
+   "print": "solid",
+   "colour": "#f6f3ec",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "lowF",
+    "lowB",
+    "upF",
+    "upB"
+   ],
+   "slug": "batiste-solid-f6f3ec"
+  }
+ ],
+ "fp": "b5164f99"
+}

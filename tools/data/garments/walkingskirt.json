@@ -1,0 +1,111 @@
+{
+ "id": "walkingskirt",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 5,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "210 cm of 150 cm wide",
+  "seam": 979.9389753920098,
+  "thread": 173.38652864330595,
+  "sewMin": 37.7749972335196,
+  "cutMin": 51,
+  "level": "Beginner",
+  "weight": 485
+ },
+ "notions": [
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams of the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams of the skirt",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the skirt to the yoke",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Yoke front",
+   "cloth": 0
+  },
+  {
+   "name": "Yoke back",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Wool gabardine, solid colour",
+   "cid": "gabardine",
+   "colour": "#1f2a44",
+   "kind": "woven",
+   "weight": 270,
+   "stretch": 4,
+   "note": "A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.",
+   "main": true,
+   "buy": 210,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 17981,
+   "buyText": "210 cm of 150 cm wide",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gabardine",
+   "print": "solid",
+   "colour": "#1f2a44",
+   "ids": [
+    "yokeF",
+    "yokeB",
+    "skF",
+    "skB"
+   ],
+   "slug": "gabardine-solid-1f2a44"
+  }
+ ],
+ "fp": "8ddd7aa4"
+}

@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 1265.030461434001,
-  "thread": 137.56313307930975,
-  "sewMin": 51.74896131833798,
+  "seam": 1265.035937685808,
+  "thread": 137.5639849823871,
+  "sewMin": 51.749059519862925,
   "cutMin": 64,
   "level": "Intermediate",
-  "weight": 95
+  "weight": 96
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 258 cm (nine tenths of the 287 cm of edge it goes on), plus 10 cm to spare",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2087,
+   "area": 2098,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -180,5 +180,5 @@
    "slug": "chainmail-solid-c9ccd2"
   }
  ],
- "fp": "36717e0e"
+ "fp": "f5f10588"
 }

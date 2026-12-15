@@ -12,7 +12,7 @@
   "sewMin": 67.25115704684963,
   "cutMin": 75,
   "level": "Advanced",
-  "weight": 216
+  "weight": 217
  },
  "notions": [
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 2",
@@ -159,7 +159,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13507,
+   "area": 13534,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",

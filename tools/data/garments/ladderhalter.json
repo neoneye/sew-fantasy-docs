@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1835,
+   "area": 1842,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -123,7 +123,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 160,
+   "area": 163,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "mesh"

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 5,
   "buy": "340 cm off the roll in 5 cloths",
-  "seam": 725.211755769825,
-  "thread": 103.29660126422453,
-  "sewMin": 70.16981076991449,
+  "seam": 725.2150384195991,
+  "thread": 103.2971711862519,
+  "sewMin": 70.16986654555149,
   "cutMin": 127,
   "level": "Advanced",
   "weight": 159
@@ -149,7 +149,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1723,
+   "area": 1734,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -172,7 +172,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2407,
+   "area": 2415,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontLTop",
@@ -194,7 +194,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2006,
+   "area": 2009,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "laceBand",
@@ -299,5 +299,5 @@
    "slug": "tulle-solid-141416"
   }
  ],
- "fp": "95c6f41f"
+ "fp": "9828a279"
 }

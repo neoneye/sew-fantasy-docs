@@ -6,19 +6,19 @@
   "steps": 13,
   "machines": 5,
   "cloths": 5,
-  "buy": "290 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1631.4358473514244,
-  "thread": 210.97030662522573,
-  "sewMin": 77.40076406099705,
-  "cutMin": 120,
+  "buy": "280 cm off the roll in 4 cloths, 1 small remnant",
+  "seam": 1619.5210254268343,
+  "thread": 208.8585294817256,
+  "sewMin": 77.12155124800837,
+  "cutMin": 119,
   "level": "Advanced",
-  "weight": 239
+  "weight": 237
  },
  "notions": [
-  "Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 63 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 255 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for belt of the bum bag: about 200 cm²",
-  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
   {
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4229,
+   "area": 4241,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -188,13 +188,13 @@
    "stretch": 90,
    "note": "A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.",
    "main": false,
-   "buy": 90,
+   "buy": 80,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5228,
-   "buyText": "90 cm of 150 cm wide",
+   "area": 5078,
+   "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -217,7 +217,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1090,
+   "area": 1096,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "sockL",
@@ -238,7 +238,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 367,
+   "area": 370,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "bagBelt"
@@ -321,5 +321,5 @@
    "slug": "nylontaffeta-solid-c8f51e"
   }
  ],
- "fp": "b5701000"
+ "fp": "92664b5c"
 }

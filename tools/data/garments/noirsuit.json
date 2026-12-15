@@ -12,7 +12,7 @@
   "sewMin": 103.34909806870922,
   "cutMin": 113,
   "level": "Advanced",
-  "weight": 905
+  "weight": 906
  },
  "notions": [
   "2 × button, 2.3 cm across",
@@ -210,7 +210,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23292,
+   "area": 23343,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "skirtYokeF",

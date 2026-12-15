@@ -107,7 +107,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9004,
+   "area": 9017,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "front",
@@ -150,7 +150,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1396,
+   "area": 1399,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "bandeau"

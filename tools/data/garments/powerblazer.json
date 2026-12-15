@@ -12,7 +12,7 @@
   "sewMin": 79.23414784355525,
   "cutMin": 78,
   "level": "Advanced",
-  "weight": 534
+  "weight": 535
  },
  "notions": [
   "4 × button, 2.3 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 19787,
+   "area": 19827,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",

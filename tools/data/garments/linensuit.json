@@ -7,19 +7,19 @@
   "machines": 6,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 2864.530075849074,
-  "thread": 230.00077589920514,
-  "sewMin": 166.56303565657092,
+  "seam": 2863.025154721832,
+  "thread": 229.80480375628787,
+  "sewMin": 166.53089173928828,
   "cutMin": 159,
   "level": "Advanced",
-  "weight": 617
+  "weight": 618
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
   "1 × button, 1.5 cm across",
   "2 × button, 2.3 cm across",
   "Iron-on interfacing for waistband, collar: about 1200 cm²",
-  "Sewing thread: about 240 m in all, so two 200 m reels, or cones for the overlocker",
+  "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 22800 cm²"
  ],
  "machines": [
@@ -299,7 +299,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29931,
+   "area": 30005,
    "buyText": "280 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -345,7 +345,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3254,
+   "area": 3256,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "tiedSleeveL",
@@ -408,5 +408,5 @@
    "slug": "fineknit-solid-f4a7c0"
   }
  ],
- "fp": "5e0d4dbd"
+ "fp": "5f535b61"
 }

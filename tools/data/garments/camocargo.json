@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 934.307276280965,
-  "thread": 127.74177043412752,
-  "sewMin": 47.051531642409714,
+  "seam": 934.0225908807959,
+  "thread": 127.69337391609878,
+  "sewMin": 47.04116644844319,
   "cutMin": 62,
   "level": "Beginner",
   "weight": 397
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15255,
+   "area": 15284,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,5 +154,5 @@
    "slug": "chino-camo-5d6b3f"
   }
  ],
- "fp": "6c11710"
+ "fp": "abf4b2de"
 }

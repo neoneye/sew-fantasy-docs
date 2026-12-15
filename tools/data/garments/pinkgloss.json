@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1325.365184748271,
-  "thread": 157.08083406143888,
-  "sewMin": 50.443541967498,
+  "seam": 1325.1396440083367,
+  "thread": 157.0427949165054,
+  "sewMin": 50.43889316289279,
   "cutMin": 36,
   "level": "Intermediate",
-  "weight": 88
+  "weight": 89
  },
  "notions": [
   "Back zip: one zip about 55 cm long",
@@ -105,7 +105,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4419,
+   "area": 4429,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -129,5 +129,5 @@
    "slug": "gloss-solid-f6b6d6"
   }
  ],
- "fp": "9c714010"
+ "fp": "44737f7b"
 }

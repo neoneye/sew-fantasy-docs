@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 5,
   "buy": "380 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1782.519243058949,
-  "thread": 189.94749631990905,
-  "sewMin": 111.49282967497932,
+  "seam": 1782.3623326606362,
+  "thread": 189.9208215521959,
+  "sewMin": 111.48725522267073,
   "cutMin": 188,
   "level": "Advanced",
-  "weight": 218
+  "weight": 220
  },
  "notions": [
   "Front zip: one zip about 59 cm long",
@@ -270,7 +270,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21130,
+   "area": 21166,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -303,7 +303,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 805,
+   "area": 888,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontRL",
@@ -328,7 +328,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2357,
+   "area": 2386,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "yokeFL",
@@ -352,7 +352,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1415,
+   "area": 1428,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -458,5 +458,5 @@
    "slug": "nylontaffeta-solid-2a1822"
   }
  ],
- "fp": "f1d052c2"
+ "fp": "efaa7ec2"
 }

@@ -1,5 +1,5 @@
 ---
-description: "Sheepskin flying jacket: brown suede and beige shearling. 15 pattern pieces, about USD 185 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Sheepskin flying jacket: brown suede and beige shearling. 15 pattern pieces, about USD 186 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/flyingjacket.jpg
 ---
 
@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of brown suede and beige shearling. It i
 
 **Suede, solid colour**, brown  
 Leather, about 420 g/m², no stretch. The flesh side of a hide, buffed to a short, soft nap (or a microfibre cloth finished to look like it). The nap lies one way and is darker against it, so handling leaves light and dark patches, and every piece has to be cut the same way round.  
-To buy: 1.84 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;138 / EUR&nbsp;119**.  
+To buy: 1.85 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;139 / EUR&nbsp;120**.  
 Wikipedia: [Suede](https://en.wikipedia.org/wiki/Suede)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Shearling](https://en.wikipedia.org/wiki/Shearling)
 
 </div>
 
-**The cloths in all: about USD&nbsp;185 / EUR&nbsp;159**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;186 / EUR&nbsp;160**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

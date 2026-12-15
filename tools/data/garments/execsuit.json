@@ -7,12 +7,12 @@
   "machines": 9,
   "cloths": 2,
   "buy": "520 cm off the roll in 2 cloths",
-  "seam": 4393.471173330857,
-  "thread": 427.52222842900943,
-  "sewMin": 229.75366116101475,
+  "seam": 4393.049521073379,
+  "thread": 427.45794134143404,
+  "sewMin": 229.74410142115994,
   "cutMin": 169,
   "level": "Advanced",
-  "weight": 1472
+  "weight": 1476
  },
  "notions": [
   "Trousers: fly zip: one zip about 13 cm long",
@@ -342,7 +342,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 31743,
+   "area": 31825,
    "buyText": "350 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -388,7 +388,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9239,
+   "area": 9261,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "front",
@@ -451,5 +451,5 @@
    "slug": "tonic-solid-4a5058"
   }
  ],
- "fp": "eff13f7c"
+ "fp": "25b7e8d0"
 }

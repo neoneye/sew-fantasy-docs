@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1192.3614307676924,
-  "thread": 154.215701180106,
-  "sewMin": 44.2460073873582,
+  "seam": 1192.3806123508618,
+  "thread": 154.21813033251817,
+  "sewMin": 44.24616710912552,
   "cutMin": 42,
   "level": "Beginner",
   "weight": 37
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1954,
+   "area": 1966,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -145,5 +145,5 @@
    "slug": "tricot-dots-f2c230"
   }
  ],
- "fp": "b627d9a6"
+ "fp": "22bc626c"
 }

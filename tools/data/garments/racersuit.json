@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 4,
   "buy": "260 cm off the roll in 4 cloths",
-  "seam": 1798.2721305544321,
-  "thread": 244.58120820778407,
-  "sewMin": 94.17575084634225,
+  "seam": 1798.1006448462012,
+  "thread": 244.55302981358238,
+  "sewMin": 94.17222659831057,
   "cutMin": 137,
   "level": "Advanced",
-  "weight": 98
+  "weight": 99
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 275 cm (nine tenths of the 306 cm of edge it goes on), plus 10 cm to spare",
@@ -215,7 +215,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2285,
+   "area": 2315,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -245,7 +245,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2120,
+   "area": 2134,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "sideFL",
@@ -272,7 +272,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 320,
+   "area": 325,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "lineL",
@@ -294,7 +294,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 68,
+   "area": 70,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "lineS"
@@ -358,5 +358,5 @@
    "slug": "tricot-solid-17181c"
   }
  ],
- "fp": "88c018dd"
+ "fp": "41bae041"
 }

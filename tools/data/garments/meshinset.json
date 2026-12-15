@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 997.4682276987074,
-  "thread": 146.00576126117255,
-  "sewMin": 79.9278167615553,
+  "seam": 997.4639414094923,
+  "thread": 146.00599345702676,
+  "sewMin": 79.92771768973392,
   "cutMin": 131,
   "level": "Advanced",
-  "weight": 93
+  "weight": 94
  },
  "notions": [
   "Elastic: steps 3, 10, 13 call for it, but the model does not give its length. Measure it on the wearer.",
@@ -239,7 +239,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4675,
+   "area": 4716,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "vbindL",
@@ -282,7 +282,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 769,
+   "area": 784,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "vmeshL",
@@ -344,5 +344,5 @@
    "slug": "net-fishnet3-f8f8f6"
   }
  ],
- "fp": "6f4c843b"
+ "fp": "d1b4b3c0"
 }

@@ -12,7 +12,7 @@
   "sewMin": 57.621993224548966,
   "cutMin": 120,
   "level": "Advanced",
-  "weight": 317
+  "weight": 318
  },
  "notions": [
   "Iron-on interfacing for collar band, left (on top), collar band, right (beneath): about 900 cm²",
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 20804,
+   "area": 20830,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "front",
@@ -150,7 +150,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2594,
+   "area": 2605,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "obiF",
@@ -172,7 +172,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1255,
+   "area": 1261,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "collarL",

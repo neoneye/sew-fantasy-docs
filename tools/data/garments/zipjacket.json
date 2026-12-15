@@ -12,7 +12,7 @@
   "sewMin": 106.38922259297091,
   "cutMin": 81,
   "level": "Advanced",
-  "weight": 752
+  "weight": 754
  },
  "notions": [
   "Collar zip: one zip about 46 cm long",
@@ -208,8 +208,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.8069417979125446,
-   "area": 13900,
+   "skin": 1.8102831801103592,
+   "area": 13925,
    "buyText": "1.81 m² of skin (about 20 sq ft), in skins with a clear area of at least 27 cm × 108 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -240,7 +240,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 263,
+   "area": 275,
    "buyText": "A remnant at least 38 cm × 18 cm",
    "ids": [
     "meshFL",

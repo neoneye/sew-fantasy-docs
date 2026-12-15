@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 1016.816997934838,
-  "thread": 107.94829779932047,
-  "sewMin": 56.41731550421292,
+  "seam": 1016.8138256101491,
+  "thread": 107.94869463328843,
+  "sewMin": 56.41725735045117,
   "cutMin": 102,
   "level": "Intermediate",
-  "weight": 123
+  "weight": 124
  },
  "notions": [
   "Front zip: one zip about 41 cm long",
@@ -176,7 +176,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4476,
+   "area": 4491,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "back",
@@ -201,7 +201,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1314,
+   "area": 1332,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "bindLFL",
@@ -261,5 +261,5 @@
    "slug": "tricot-solid-141416"
   }
  ],
- "fp": "910dc901"
+ "fp": "61ddb8e9"
 }

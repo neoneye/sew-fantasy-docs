@@ -12,7 +12,7 @@
   "sewMin": 62.424458852668096,
   "cutMin": 117,
   "level": "Advanced",
-  "weight": 366
+  "weight": 367
  },
  "notions": [
   "1 × metal button or ornament, 2 cm across",
@@ -173,7 +173,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14808,
+   "area": 14830,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -200,7 +200,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3995,
+   "area": 4012,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "collar",
@@ -227,7 +227,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 478,
+   "area": 483,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "studsL",

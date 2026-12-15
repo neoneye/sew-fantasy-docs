@@ -12,7 +12,7 @@
   "sewMin": 115.80755761673075,
   "cutMin": 105,
   "level": "Advanced",
-  "weight": 410
+  "weight": 411
  },
  "notions": [
   "7 × button, 1.1 cm across",
@@ -194,7 +194,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17796,
+   "area": 17824,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -221,7 +221,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3374,
+   "area": 3390,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "yoke",

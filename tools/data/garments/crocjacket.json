@@ -12,7 +12,7 @@
   "sewMin": 82.35129383243424,
   "cutMin": 95,
   "level": "Advanced",
-  "weight": 773
+  "weight": 776
  },
  "notions": [
   "3 × trim, 1.9 cm across",
@@ -170,8 +170,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.355525732686223,
-   "area": 10427,
+   "skin": 1.3606146476733543,
+   "area": 10466,
    "buyText": "1.36 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontRo",
@@ -205,8 +205,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.039719057236829065,
-   "area": 306,
+   "skin": 0.04011210610709876,
+   "area": 309,
    "buyText": "0.04 m² of skin (about 1 sq ft), in skins with a clear area of at least 16 cm × 25 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "slitUnder"

@@ -42,7 +42,7 @@ Wikipedia: [Wool](https://en.wikipedia.org/wiki/Wool)
 
 **Leather, solid colour**, cream  
 Leather, about 650 g/m², no stretch. Tanned hide, about 1 mm thick, cut one layer at a time round the flaws in each skin. It does not fray, cannot be pinned, and every needle hole is permanent.  
-To buy: 0.59 m² of skin (about 7 sq ft), in skins with a clear area of at least 17 cm × 55 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;42 / EUR&nbsp;36**.  
+To buy: 0.60 m² of skin (about 7 sq ft), in skins with a clear area of at least 17 cm × 55 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;42 / EUR&nbsp;36**.  
 Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>

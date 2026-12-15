@@ -12,7 +12,7 @@
   "sewMin": 61.88087086519899,
   "cutMin": 75,
   "level": "Advanced",
-  "weight": 296
+  "weight": 297
  },
  "notions": [
   "Front zip: one zip about 71 cm long",
@@ -125,7 +125,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10144,
+   "area": 10158,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -149,7 +149,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1020,
+   "area": 1024,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "tapeL",

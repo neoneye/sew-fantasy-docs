@@ -6,13 +6,13 @@
   "steps": 22,
   "machines": 3,
   "cloths": 3,
-  "buy": "2.89 m² of leather",
-  "seam": 2236.6242144477974,
-  "thread": 68.62547800453832,
-  "sewMin": 135.70947227099637,
+  "buy": "2.90 m² of leather",
+  "seam": 2236.589086129846,
+  "thread": 68.62449441163568,
+  "sewMin": 135.70848311157542,
   "cutMin": 136,
   "level": "Advanced",
-  "weight": 1375
+  "weight": 1379
  },
  "notions": [
   "Trouser fly zip: one zip about 12 cm long",
@@ -228,8 +228,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.386583772686223,
-   "area": 10666,
+   "skin": 1.391672687673354,
+   "area": 10705,
    "buyText": "1.39 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontRo",
@@ -263,8 +263,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.4635238985680084,
-   "area": 11258,
+   "skin": 1.4639383911756756,
+   "area": 11261,
    "buyText": "1.46 m² of skin (about 16 sq ft), in skins with a clear area of at least 42 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -287,8 +287,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.039719057236829065,
-   "area": 306,
+   "skin": 0.04011210610709876,
+   "area": 309,
    "buyText": "0.04 m² of skin (about 1 sq ft), in skins with a clear area of at least 16 cm × 25 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "slitUnder"
@@ -343,5 +343,5 @@
    "slug": "croc-solid-571a1d"
   }
  ],
- "fp": "ad698f66"
+ "fp": "8c3b9362"
 }

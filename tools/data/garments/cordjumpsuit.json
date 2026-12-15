@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 2,
   "buy": "380 cm off the roll in 2 cloths",
-  "seam": 1721.9713888947267,
-  "thread": 211.70642196460454,
-  "sewMin": 100.8273450370643,
+  "seam": 1721.0462768248453,
+  "thread": 211.5491529127247,
+  "sewMin": 100.79283961875282,
   "cutMin": 118,
   "level": "Advanced",
-  "weight": 742
+  "weight": 745
  },
  "notions": [
   "Front zip: one zip about 37 cm long",
@@ -211,7 +211,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22579,
+   "area": 22658,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -245,7 +245,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1158,
+   "area": 1168,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "belt",
@@ -294,5 +294,5 @@
    "slug": "flannel-plaid70-c4b58d"
   }
  ],
- "fp": "e85f5395"
+ "fp": "e21eb425"
 }

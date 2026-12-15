@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17337,
+   "area": 17353,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "bodiceF",
@@ -139,7 +139,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 518,
+   "area": 524,
    "buyText": "A remnant at least 96 cm × 9 cm",
    "ids": [
     "yokeF",

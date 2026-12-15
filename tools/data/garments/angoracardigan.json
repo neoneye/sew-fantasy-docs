@@ -12,7 +12,7 @@
   "sewMin": 74.18263531000149,
   "cutMin": 74,
   "level": "Intermediate",
-  "weight": 177
+  "weight": 178
  },
  "notions": [
   "9 × button, 1.2 cm across",
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5212,
+   "area": 5225,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 871,
+   "area": 877,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "weltL",
@@ -187,7 +187,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 243,
+   "area": 246,
    "buyText": "A remnant at least 64 cm × 7.5 cm",
    "ids": [
     "neckBand"

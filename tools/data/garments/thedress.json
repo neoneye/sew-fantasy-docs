@@ -12,7 +12,7 @@
   "sewMin": 72.98408627961635,
   "cutMin": 93,
   "level": "Intermediate",
-  "weight": 277
+  "weight": 278
  },
  "notions": [
   "Back zip: one zip about 48 cm long",
@@ -151,7 +151,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7841,
+   "area": 7861,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -176,7 +176,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4733,
+   "area": 4763,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "strapL",

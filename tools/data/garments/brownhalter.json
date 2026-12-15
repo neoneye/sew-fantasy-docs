@@ -12,7 +12,7 @@
   "sewMin": 25.96547085292341,
   "cutMin": 33,
   "level": "Beginner",
-  "weight": 23
+  "weight": 24
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 165 cm (nine tenths of the 183 cm of edge it goes on), plus 10 cm to spare",
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1467,
+   "area": 1471,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "front",

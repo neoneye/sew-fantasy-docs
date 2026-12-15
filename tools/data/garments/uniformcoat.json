@@ -12,7 +12,7 @@
   "sewMin": 66.79553901466213,
   "cutMin": 68,
   "level": "Advanced",
-  "weight": 313
+  "weight": 314
  },
  "notions": [
   "4 × dark button, 1.6 cm across",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11788,
+   "area": 11806,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -157,7 +157,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 191,
+   "area": 193,
    "buyText": "A remnant at least 22 cm × 14 cm",
    "ids": [
     "tapeL",
@@ -179,7 +179,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 64,
+   "area": 66,
    "buyText": "A remnant at least 9.4 cm × 12 cm",
    "ids": [
     "patch"

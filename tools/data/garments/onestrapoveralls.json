@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 2611.528294451036,
-  "thread": 155.37198293410427,
-  "sewMin": 149.18044731945062,
+  "seam": 2610.5832773231937,
+  "thread": 155.32201441812762,
+  "sewMin": 149.1537937351183,
   "cutMin": 82,
   "level": "Advanced",
-  "weight": 651
+  "weight": 653
  },
  "notions": [
   "2 × metal shank button, 2 cm across",
@@ -207,7 +207,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16274,
+   "area": 16325,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -255,5 +255,5 @@
    "slug": "denim-solid-41659a"
   }
  ],
- "fp": "3c546f8f"
+ "fp": "63fa36dd"
 }

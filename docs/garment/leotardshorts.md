@@ -42,7 +42,7 @@ Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex) · [Animal print](ht
 
 **Shiny spandex, solid colour**, black  
 A knit, about 200 g/m², stretches 90 %. A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.  
-To buy: 90 cm of 150 cm wide, about **USD&nbsp;16 / EUR&nbsp;14**.  
+To buy: 80 cm of 150 cm wide, about **USD&nbsp;14 / EUR&nbsp;12**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex)
 
 </div>
@@ -125,10 +125,10 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 63 cm (nine tenths of the band, plus 2 cm to overlap)
+- Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)
 - Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 255 cm of edge it goes on), plus 10 cm to spare
 - Iron-on interfacing for belt of the bum bag: about 200 cm²
-- Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=leotardshorts), made by the app for any figure.
 

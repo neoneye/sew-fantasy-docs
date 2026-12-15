@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 3,
   "buy": "580 cm off the roll in 3 cloths",
-  "seam": 3103.316957021615,
-  "thread": 290.02769810704274,
-  "sewMin": 132.59702349697613,
+  "seam": 3103.3283082153375,
+  "thread": 290.02938136382664,
+  "sewMin": 132.59723453019805,
   "cutMin": 119,
   "level": "Advanced",
-  "weight": 853
+  "weight": 854
  },
  "notions": [
   "6 × dark button, 1.6 cm across",
@@ -191,7 +191,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 25824,
+   "area": 25849,
    "buyText": "280 cm of 150 cm wide",
    "ids": [
     "xFront",
@@ -216,7 +216,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9057,
+   "area": 9076,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -287,5 +287,5 @@
    "slug": "pu-solid-17171a"
   }
  ],
- "fp": "b41bd096"
+ "fp": "f6bcd48e"
 }

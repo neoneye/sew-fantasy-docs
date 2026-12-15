@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 2,
   "buy": "80 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1013.0057378443913,
-  "thread": 106.04629790473881,
-  "sewMin": 59.24459150403717,
+  "seam": 1013.0039118287075,
+  "thread": 106.04662675166558,
+  "sewMin": 59.244544335601915,
   "cutMin": 93,
   "level": "Intermediate",
-  "weight": 111
+  "weight": 112
  },
  "notions": [
   "Front zip: one zip about 40 cm long",
@@ -180,7 +180,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5532,
+   "area": 5563,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "back",
@@ -267,5 +267,5 @@
    "slug": "tricot-solid-141416"
   }
  ],
- "fp": "790259b8"
+ "fp": "6e7442f0"
 }

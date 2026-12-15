@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 5,
   "buy": "320 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1527.5313546779662,
-  "thread": 192.0892898679609,
-  "sewMin": 75.09893082845174,
+  "seam": 1541.9089168208513,
+  "thread": 193.6852953879489,
+  "sewMin": 75.3767901794018,
   "cutMin": 120,
   "level": "Advanced",
-  "weight": 327
+  "weight": 328
  },
  "notions": [
   "Wide elastic for the waist elastic of the tights, 1.3 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Narrow elastic, 6 to 10 mm wide: about 226 cm (nine tenths of the 251 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 254 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
@@ -160,7 +160,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3869,
+   "area": 3895,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -184,7 +184,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7558,
+   "area": 7564,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -206,7 +206,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1963,
+   "area": 1967,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "warmerL",
@@ -227,7 +227,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 287,
+   "area": 291,
    "buyText": "A remnant at least 42 cm × 11 cm",
    "ids": [
     "wristL",
@@ -248,7 +248,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 308,
+   "area": 311,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "sash"
@@ -310,5 +310,5 @@
    "slug": "terry-solid-f2d21f"
   }
  ],
- "fp": "235a336f"
+ "fp": "b85a4170"
 }

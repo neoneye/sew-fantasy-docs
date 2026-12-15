@@ -12,7 +12,7 @@
   "sewMin": 167.9655204101062,
   "cutMin": 112,
   "level": "Advanced",
-  "weight": 1060
+  "weight": 1062
  },
  "notions": [
   "Front zip, left half: one zip about 29 cm long",
@@ -212,8 +212,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 2.059421714140253,
-   "area": 15842,
+   "skin": 2.063028830927091,
+   "area": 15869,
    "buyText": "2.06 m² of skin (about 23 sq ft), in skins with a clear area of at least 37 cm × 89 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",

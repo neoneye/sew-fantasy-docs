@@ -158,7 +158,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28792,
+   "area": 28816,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -191,7 +191,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 624,
+   "area": 629,
    "buyText": "A remnant at least 52 cm × 19 cm",
    "ids": [
     "gloveL",

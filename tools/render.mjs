@@ -39,18 +39,40 @@ const server = createServer((req, res) => { res.writeHead(200, { "content-type":
 await new Promise(r => server.listen(0, "127.0.0.1", r));
 const base = `http://127.0.0.1:${server.address().port}/`;
 
-// Chrome, driven over its DevTools protocol
-const chrome = spawn(CHROME, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${join(tmp, "chrome")}`, "--window-size=1200,900", "--hide-scrollbars", "--no-first-run", "--no-default-browser-check", "--mute-audio", "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
-const wsURL = await new Promise((ok, no) => { let buf = ""; chrome.stderr.on("data", d => { buf += d; const m = buf.match(/DevTools listening on (ws:\/\/\S+)/); if (m) ok(m[1]); }); chrome.on("exit", c => no(new Error(`Chrome exited (${c})`))); });
-const ws = new WebSocket(wsURL);
-await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = no; });
-let nextId = 1; const waiting = new Map();
-ws.onmessage = e => { const m = JSON.parse(e.data); if (m.id && waiting.has(m.id)) { const w = waiting.get(m.id); waiting.delete(m.id); m.error ? w.no(new Error(m.error.message)) : w.ok(m.result); } };
-const send = (method, params = {}, sessionId) => new Promise((ok, no) => { const id = nextId++; waiting.set(id, { ok, no }); ws.send(JSON.stringify({ id, method, params, sessionId })); });
-const { targetId } = await send("Target.createTarget", { url: "about:blank" });
-const { sessionId } = await send("Target.attachToTarget", { targetId, flatten: true });
+// Chrome, driven over its DevTools protocol. After a hundred or so pages of WebGL a headless Chrome can die; when it did, the calls
+// waiting on it never settled and node, with nothing left to do, quit at once with code 0, as if it had finished. So Chrome is started
+// afresh every so often, a lost connection fails every call waiting on it, and each call has a time limit.
+let chrome, ws, sessionId, nextId = 1, run = 0;
+const waiting = new Map();
+const fail = why => { for (const [id, w] of waiting) { waiting.delete(id); w.no(new Error(why)); } };
+const send = (method, params = {}, sid) => new Promise((ok, no) => {
+  if (!ws || ws.readyState !== 1) return no(new Error("Chrome is not connected"));
+  const id = nextId++, t = setTimeout(() => { waiting.delete(id); no(new Error(`${method}: no answer in 120 s`)); }, 120000);
+  waiting.set(id, { ok: v => { clearTimeout(t); ok(v); }, no: e => { clearTimeout(t); no(e); } }); ws.send(JSON.stringify({ id, method, params, sessionId: sid }));
+});
 const S = (method, params) => send(method, params, sessionId);
-await S("Page.enable"); await S("Runtime.enable");
+async function stopChrome() {
+  const c = chrome; chrome = null; if (ws) { ws.onclose = null; ws.close(); ws = null; } fail("Chrome was stopped");
+  if (c && c.exitCode === null) { const gone = new Promise(r => c.once("exit", r)); c.kill(); await gone; }
+}
+async function startChrome() {
+  await stopChrome();
+  const c = chrome = spawn(CHROME, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${join(tmp, "chrome" + run++)}`, "--window-size=1200,900", "--hide-scrollbars", "--no-first-run", "--no-default-browser-check", "--mute-audio", "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+  const wsURL = await new Promise((ok, no) => { let buf = ""; c.stderr.on("data", d => { buf += d; const m = buf.match(/DevTools listening on (ws:\/\/\S+)/); if (m) ok(m[1]); }); c.on("exit", code => no(new Error(`Chrome exited (${code})`))); });
+  c.on("exit", code => { if (chrome === c) { chrome = null; fail(`Chrome exited (${code})`); } });
+  const w = ws = new WebSocket(wsURL);
+  await new Promise((ok, no) => { w.onopen = ok; w.onerror = no; });
+  w.onmessage = e => { const m = JSON.parse(e.data); if (m.id && waiting.has(m.id)) { const x = waiting.get(m.id); waiting.delete(m.id); m.error ? x.no(new Error(m.error.message)) : x.ok(m.result); } };
+  w.onclose = () => { if (ws === w) { ws = null; fail("the connection to Chrome closed"); } };
+  const { targetId } = await send("Target.createTarget", { url: "about:blank" });
+  ({ sessionId } = await send("Target.attachToTarget", { targetId, flatten: true }));
+  await S("Page.enable"); await S("Runtime.enable");
+}
+// should node find itself with nothing to do before the end, say so and fail
+let finished = false;
+process.on("exit", () => { if (chrome && chrome.exitCode === null) chrome.kill(); if (!finished) { console.error("\nrender.mjs stopped before the end"); process.exitCode = 1; } });   // and leave no Chrome behind
+for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => { if (chrome && chrome.exitCode === null) chrome.kill(); process.exit(1); });
+await startChrome();
 async function evaluate(expression) {
   const r = await S("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
   if (r.exceptionDetails) throw new Error((r.exceptionDetails.exception && r.exceptionDetails.exception.description) || r.exceptionDetails.text);
@@ -61,7 +83,7 @@ async function open(query) {
   await S("Page.navigate", { url: base + "?" + query });
   for (let t = 0; t < 600; t++) {
     await sleep(100);
-    const st = await evaluate(`({ title: document.title, err: (document.getElementById('err') || {}).textContent || '' })`).catch(() => null);
+    const st = await evaluate(`({ title: document.title, err: (document.getElementById('err') || {}).textContent || '' })`).catch(e => { if (!ws) throw e; return null; });   // a page still loading may not answer; a Chrome that is gone never will
     if (st && st.err) throw new Error(st.err);
     if (st && st.title === "ready") return;
   }
@@ -75,7 +97,8 @@ const only = opt("only") ? opt("only").split(",") : null;
 const ids = Object.keys(SF.GARMENTS).filter(id => !only || only.includes(id));
 const fabrics = new Map();
 let drawn = 0;
-for (const [i, id] of ids.entries()) {
+const RESTART = 40;
+async function garment(i, id) {
   await open(`still&stage=finished&g=${id}&${PICTURE.params}`);
   const R = await evaluate(`(() => {
     const D = __sf.docModel(), g = __sf.garment;
@@ -98,6 +121,11 @@ for (const [i, id] of ids.entries()) {
     dataURL(await evaluate(`__sf.exportURL(${PICTURE.w}, ${PICTURE.h}, 'image/jpeg')`), pic);
     manifest.garments[id] = fp; drawn++; saveManifest();
   }
+}
+for (const [i, id] of ids.entries()) {
+  if (i > 0 && i % RESTART === 0) await startChrome();
+  try { await garment(i, id); }
+  catch (e) { process.stdout.write(`\n${id}: ${e.message}; starting Chrome again\n`); await startChrome(); await garment(i, id); }
   process.stdout.write(`\rgarments ${i + 1}/${ids.length}, ${drawn} drawn   `);
 }
 console.log();
@@ -124,5 +152,5 @@ if (!flag("no-loops")) {
   console.log(`\nfabrics: ${list.length} in use, ${made} made`);
 }
 
-ws.close(); const gone = new Promise(r => chrome.once("exit", r)); chrome.kill(); await gone; server.close();
+await stopChrome(); server.close(); finished = true;
 rmSync(tmp, { recursive: true, force: true, maxRetries: 5 });

@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "270 cm of 150 cm wide",
-  "seam": 2840.532718949487,
-  "thread": 230.9618468545336,
-  "sewMin": 168.09148975960298,
+  "seam": 2839.1205480495178,
+  "thread": 230.78070796454477,
+  "sewMin": 168.06118837932476,
   "cutMin": 124,
   "level": "Advanced",
-  "weight": 745
+  "weight": 747
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -271,7 +271,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28663,
+   "area": 28737,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -341,5 +341,5 @@
    "slug": "tonic-solid-2b3550"
   }
  ],
- "fp": "b86198d4"
+ "fp": "c6edc1a4"
 }

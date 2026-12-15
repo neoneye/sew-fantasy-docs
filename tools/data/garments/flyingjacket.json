@@ -6,13 +6,13 @@
   "steps": 13,
   "machines": 3,
   "cloths": 2,
-  "buy": "2.18 m² of leather",
+  "buy": "2.19 m² of leather",
   "seam": 1103.9674169831537,
   "thread": 35.4110876755283,
   "sewMin": 76.1090137937882,
   "cutMin": 92,
   "level": "Advanced",
-  "weight": 934
+  "weight": 936
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -163,9 +163,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.8427372328820737,
-   "area": 14175,
-   "buyText": "1.84 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.8473611509946295,
+   "area": 14210,
+   "buyText": "1.85 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "sideFL",

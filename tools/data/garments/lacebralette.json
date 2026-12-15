@@ -124,7 +124,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1220,
+   "area": 1232,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -147,7 +147,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 269,
+   "area": 279,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "edgeF",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 890,
+   "area": 896,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "laceL",
@@ -190,7 +190,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 23,
+   "area": 25,
    "buyText": "A remnant at least 6.3 cm × 8.2 cm",
    "ids": [
     "closure"

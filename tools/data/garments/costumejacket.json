@@ -6,13 +6,13 @@
   "steps": 15,
   "machines": 4,
   "cloths": 2,
-  "buy": "80 cm off the roll in 1 cloth, 1.29 m² of leather",
+  "buy": "80 cm off the roll in 1 cloth, 1.30 m² of leather",
   "seam": 1257.2121947897806,
   "thread": 42.401941454113846,
   "sewMin": 94.02576666903644,
   "cutMin": 92,
   "level": "Advanced",
-  "weight": 529
+  "weight": 531
  },
  "notions": [
   "6 × dark button, 1.1 cm across",
@@ -180,9 +180,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.2945337598616276,
-   "area": 9958,
-   "buyText": "1.29 m² of skin (about 14 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.2981296443801364,
+   "area": 9986,
+   "buyText": "1.30 m² of skin (about 14 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "frontR",
@@ -214,7 +214,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1034,
+   "area": 1044,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "collarLining",

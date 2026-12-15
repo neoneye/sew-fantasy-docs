@@ -1,5 +1,5 @@
 ---
-description: "Red-brown crocodile leather jacket: red crocodile-embossed leather and burgundy crocodile-embossed leather. 17 pattern pieces, about USD 111 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Red-brown crocodile leather jacket: red crocodile-embossed leather and burgundy crocodile-embossed leather. 17 pattern pieces, about USD 112 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/crocjacket.jpg
 ---
 
@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of red crocodile-embossed leather and bu
 
 **Crocodile-embossed leather, solid colour**, red  
 Leather, about 720 g/m², no stretch. Cowhide pressed between heated plates that carry a crocodile skin: rows of large, nearly square tiles from the belly, shrinking to small rounded scales towards the flanks. The plate is taken from a real hide, so no two rows are alike. The tops of the scales take a glaze and rub paler with wear; the grooves stay dark.  
-To buy: 1.36 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;108 / EUR&nbsp;93**.  
+To buy: 1.36 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;109 / EUR&nbsp;94**.  
 Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>
 
-**The cloths in all: about USD&nbsp;111 / EUR&nbsp;95**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;112 / EUR&nbsp;96**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "190 cm of 150 cm wide",
-  "seam": 2019.0190621167344,
-  "thread": 241.81530337786157,
-  "sewMin": 63.95374319535535,
+  "seam": 2019.0864075474105,
+  "thread": 241.82155766608324,
+  "sewMin": 63.955317524271656,
   "cutMin": 77,
   "level": "Beginner",
   "weight": 65
@@ -143,7 +143,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16212,
+   "area": 16240,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "front",
@@ -187,5 +187,5 @@
    "slug": "chiffon-solid-111114"
   }
  ],
- "fp": "90b82750"
+ "fp": "1638050d"
 }

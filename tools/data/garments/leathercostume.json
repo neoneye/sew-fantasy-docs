@@ -6,13 +6,13 @@
   "steps": 27,
   "machines": 5,
   "cloths": 2,
-  "buy": "80 cm off the roll in 1 cloth, 2.82 m² of leather",
-  "seam": 2945.5472195584916,
-  "thread": 94.37532214763773,
-  "sewMin": 187.29040403181295,
+  "buy": "80 cm off the roll in 1 cloth, 2.83 m² of leather",
+  "seam": 2945.8519598805933,
+  "thread": 94.38385487665659,
+  "sewMin": 187.29079167092112,
   "cutMin": 139,
   "level": "Advanced",
-  "weight": 1139
+  "weight": 1143
  },
  "notions": [
   "Trouser fly zip: one zip about 13 cm long",
@@ -282,9 +282,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 2.8197682484507847,
-   "area": 21691,
-   "buyText": "2.82 m² of skin (about 31 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 2.8288070492654995,
+   "area": 21760,
+   "buyText": "2.83 m² of skin (about 31 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "legFrontL",
     "backL",
@@ -328,7 +328,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1034,
+   "area": 1044,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "collarLining",
@@ -382,5 +382,5 @@
    "slug": "satin-solid-c4161f"
   }
  ],
- "fp": "dd3a65e6"
+ "fp": "77db8fc0"
 }

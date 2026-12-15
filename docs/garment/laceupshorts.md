@@ -36,6 +36,8 @@ Wikipedia: [Artificial leather](https://en.wikipedia.org/wiki/Artificial_leather
 
 <div class="sf-fabric" markdown>
 
+<video class="sf-loop" autoplay muted loop playsinline preload="metadata" poster="../../media/fabrics/velvet-solid-383234.jpg" width="200" height="200" aria-label="Stretch velvet, solid colour, turning in the light"><source src="../media/fabrics/velvet-solid-383234.mp4" type="video/mp4"></video>
+
 <div markdown>
 
 **Stretch velvet, solid colour**, navy  

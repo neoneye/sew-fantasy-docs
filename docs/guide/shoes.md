@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, gloves, bracelets, navel jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, scarves and shawls, gloves, bracelets, belts, navel jewellery, nails, toenails, socks and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, gloves, bracelets, navel jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, scarves and shawls, gloves, bracelets, belts, navel jewellery, nails, toenails, socks and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list of items has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -280,6 +280,26 @@ band. Like the other accessories, a garment is drawn over it.
 | Layered gold chains | three chains of different lengths, the longest with a bead | `layered` |
 | Silver collar | a thick, stiff ring at the base of the neck | `collar` |
 
+## Scarf and shawl
+
+**Scarf and shawl** puts something round the neck or over the shoulders, worn over whatever garment is on: it lies on
+the garment as it is worn, and falls from the bust or the shoulders as cloth does. A shawl lies over the tops of the arms
+too, and stays on the shoulders when they are raised. Each is drawn in its own cloth, as the garments are, the grain
+running down a scarf. **Colour** changes the colour of the cloth (or of the feathers).
+
+| Scarf and shawl | What it looks like | In a link, `&scarf=` |
+|---|---|---|
+| None | | `none` |
+| Woven damask shawl over the shoulders (1850s–60s) | red woven damask over the shoulders and round the back, open in front, longer behind | `paisley` |
+| Pink feather boa (1920s, 1970s) | pink feathers round the neck, both ends hanging down the front | `boa` |
+| White fur stole round the shoulders (1940s–50s) | white fox fur round the shoulders, open in front | `stole` |
+| Silk neck scarf, tied at the side (1950s) | red with white dots round the neck, knotted at the side with two short ends | `silk` |
+| Red bandana, knotted at the throat (cowboy) | red with white dots, knotted at the throat, a triangle down the chest | `bandana` |
+| Long knit scarf, ends hanging, fringed (1970s) | mustard ribbed knit round the neck once, both ends hanging in front to below the waist, fringed | `knit` |
+| Pashmina round the shoulders (2000s) | soft lilac wool round the shoulders, open in front | `pashmina` |
+| Chunky knit snood, two loose loops (2010s) | cream cable knit in two loops, one close round the neck, one hanging lower | `snood` |
+| Tartan blanket scarf, wrapped (2010s) | big red tartan wrapped twice round the neck, its ends hanging in front, fringed | `tartan` |
+
 ## Gloves
 
 **Gloves** puts a pair on both hands, worn with whatever garment is on. Each is shaped round the hand as it is posed, so the
@@ -327,6 +347,27 @@ it on the **Left wrist**, the **Right wrist** or **Both wrists** (in a link, `&b
 | Slap bracelet, neon print (1990s) | a wide band in pink, green, yellow and black | `slap` |
 | Yellow silicone wristband (2000s) | a plain rubber band | `silicone` |
 | Smartwatch, black band (2010s on) | a black band and a square black case | `smartwatch` |
+
+## Belt
+
+**Belt** puts a belt round the waist or the hips, over whatever garment is on: it lies on the garment as it is worn, so
+it sits on a dress's bodice, a coat's front or the top of the jeans. Each sits where that kind is usually worn, from the
+natural waist (the 1890s and 1950s) down to the hips (the 1970s, punk). **Colour** changes the colour of the belt; the
+buckles keep their metal.
+
+| Belt | What it looks like | In a link, `&belt=` |
+|---|---|---|
+| None | | `none` |
+| Black petersham belt, silver buckle (1890s) | black ribbed silk ribbon at the natural waist, a small square silver buckle | `petersham` |
+| Brown leather belt, pin buckle | plain brown leather a little below the waist, a brass pin buckle | `classic` |
+| Red patent cinch belt, wide (1950s) | wide shiny red patent at the waist, a round gold buckle | `cinch` |
+| Pink satin sash, tied in a bow (1950s) | wide pink satin round the waist, tied in a bow at the side with two ends hanging | `sash` |
+| Gold chain belt, low on the hips (1960s–70s) | gold links loose on the hips, an end hanging in front | `chain` |
+| Woven rope belt with tassels (1970s) | twisted cords in three colours on the hips, knotted at the side with two tasselled ends | `rope` |
+| Black wide elastic belt, metal clasp (1980s) | wide black elastic at the waist, a two-part gold clasp in front | `elastic` |
+| Black leather belt with pyramid studs (punk, 1980s on) | black leather on the hips, two rows of silver pyramid studs, a square buckle | `studded` |
+| Tan leather belt, big oval buckle (Western) | tan leather below the waist, a big silver oval buckle with a gold rim | `western` |
+| Khaki canvas web belt, roller buckle (1990s) | khaki woven canvas, a brass box buckle | `web` |
 
 ## Navel
 
@@ -378,6 +419,27 @@ of 0 to 15 mm for the big toe, the other toes in proportion; **Randomize** picks
 the top of its toe and follows it over the start of its rounded tip, so it bends with the foot in heels and in a crouch.
 The toenails show on bare feet and in sandals, flip-flops and slides; closed shoes and boots hide them, and an opaque
 stocking's foot covers them. The x-ray leaves them off.
+
+## Socks
+
+**Socks** puts a pair on both feet, under whatever garment is on: up the leg as it is posed, over tights and leggings,
+under trousers. The foot is drawn in the sock's cloth and the toenails do not show, except under a fishnet, where the
+skin shows through. Leg warmers have no foot. **Colour** changes the colour of the cloth; stripes keep theirs.
+
+| Socks | What it looks like | In a link, `&socks=` |
+|---|---|---|
+| None | | `none` |
+| White bobby socks, turned-down cuff (1950s) | white, just above the ankle, the top turned down in a cuff | `bobby` |
+| White ankle socks with a lace frill (1980s–90s) | white, at the ankle, a gathered chiffon ruffle round the top | `frill` |
+| White tube socks, two red stripes (1970s) | white ribbed to mid-calf, two red stripes near the top | `tube` |
+| Black fine dress socks, mid-calf | thin black knit to mid-calf | `dress` |
+| Argyle knee socks (1920s–30s, prep) | diamonds in blue and green with a white line, to below the knee | `argyle` |
+| Navy ribbed knee socks | navy ribbed knit to below the knee | `school` |
+| Black and white striped over-the-knee socks (2000s) | black and white stripes to above the knee | `overknee` |
+| White slouch socks, pushed down (1980s–90s) | white ribbed, pushed down into rolls round the ankle | `slouch` |
+| Grey wool hiking socks, folded over | grey heather wool, folded over at the top, a red stripe | `hiking` |
+| Fishnet ankle socks with a ruffle (1980s) | white fishnet at the ankle, the skin showing through, a ruffle round the top | `fishnet` |
+| Pink knitted leg warmers (1980s) | pink ribbed knit from the ankle to below the knee, bunched, no foot | `warmers` |
 
 ## Shoes
 

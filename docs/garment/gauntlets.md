@@ -1,5 +1,5 @@
 ---
-description: "Brown leather gauntlets, flared cuff: brown smooth nappa leather. 12 pattern pieces, about USD 31 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Brown leather gauntlets, flared cuff: brown smooth nappa leather. 12 pattern pieces, about USD 32 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/gauntlets.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the gloves in Sew Fantasy, made of brown smooth nappa leather. It is cut 
 
 **Smooth nappa leather, solid colour**, brown  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 0.33 m² of skin (about 4 sq ft), in skins with a clear area of at least 44 cm × 35 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;31 / EUR&nbsp;27**.  
+To buy: 0.33 m² of skin (about 4 sq ft), in skins with a clear area of at least 44 cm × 36 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;32 / EUR&nbsp;28**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;31 / EUR&nbsp;27**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;32 / EUR&nbsp;28**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

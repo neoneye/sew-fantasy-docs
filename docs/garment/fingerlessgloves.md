@@ -27,7 +27,7 @@ One of the gloves in Sew Fantasy, made of black smooth nappa leather. It is cut 
 
 **Smooth nappa leather, solid colour**, black  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 0.12 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 17 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;12 / EUR&nbsp;10**.  
+To buy: 0.13 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 18 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;12 / EUR&nbsp;10**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>

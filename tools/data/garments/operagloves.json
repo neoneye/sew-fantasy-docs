@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "0.53 m² of skin (about 6 sq ft), in skins with a clear area of at least 33 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
-  "seam": 413.4116412944256,
-  "thread": 13.375525956243916,
-  "sewMin": 37.86718168656111,
+  "seam": 419.0904505304335,
+  "thread": 13.534532614852136,
+  "sewMin": 38.01718446842406,
   "cutMin": 60,
   "level": "Intermediate",
-  "weight": 211
+  "weight": 213
  },
  "notions": [
   "6 × button, 0.6 cm across",
@@ -118,8 +118,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.5264771625771277,
-   "area": 4050,
+   "skin": 0.532288100793386,
+   "area": 4095,
    "buyText": "0.53 m² of skin (about 6 sq ft), in skins with a clear area of at least 33 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "handL",
@@ -159,5 +159,5 @@
    "slug": "nappa-solid-f2ede2"
   }
  ],
- "fp": "450370e3"
+ "fp": "f4ceb6b7"
 }

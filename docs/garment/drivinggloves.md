@@ -27,7 +27,7 @@ One of the gloves in Sew Fantasy, made of olive smooth nappa leather. It is cut 
 
 **Smooth nappa leather, solid colour**, olive  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 0.17 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 16 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;16 / EUR&nbsp;14**.  
+To buy: 0.17 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 17 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;16 / EUR&nbsp;14**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
@@ -62,7 +62,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - 2 × press stud, 0.9 cm across
-- Sewing thread: about 10 m in all, so one 200 m reel
+- Sewing thread: about 20 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=drivinggloves), made by the app for any figure.
 

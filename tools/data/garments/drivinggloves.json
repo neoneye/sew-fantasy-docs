@@ -6,17 +6,17 @@
   "steps": 7,
   "machines": 2,
   "cloths": 1,
-  "buy": "0.17 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 16 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
-  "seam": 331.1828061984662,
-  "thread": 9.873118573557052,
-  "sewMin": 28.88299181348307,
+  "buy": "0.17 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 17 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 341.04345394378703,
+  "thread": 10.149216710426035,
+  "sewMin": 29.07396299271536,
   "cutMin": 57,
   "level": "Intermediate",
-  "weight": 68
+  "weight": 69
  },
  "notions": [
   "2 × press stud, 0.9 cm across",
-  "Sewing thread: about 10 m in all, so one 200 m reel"
+  "Sewing thread: about 20 m in all, so one 200 m reel"
  ],
  "machines": [
   {
@@ -122,9 +122,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.17058430921991655,
-   "area": 1312,
-   "buyText": "0.17 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 16 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 0.1736764292878401,
+   "area": 1336,
+   "buyText": "0.17 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 17 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "handL",
     "indexL",
@@ -163,5 +163,5 @@
    "slug": "nappa-solid-9b6b40"
   }
  ],
- "fp": "3cd3a28"
+ "fp": "f0fb7916"
 }

@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 437.9752119282018,
-  "thread": 64.73629052837795,
-  "sewMin": 24.49910065404056,
+  "seam": 445.3391646491022,
+  "thread": 65.99133111846112,
+  "sewMin": 24.672171255336956,
   "cutMin": 60,
   "level": "Beginner",
-  "weight": 114
+  "weight": 115
  },
  "notions": [
   "Sewing thread: about 70 m in all, so one 200 m reel"
@@ -114,7 +114,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4370,
+   "area": 4429,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "handL",
@@ -154,5 +154,5 @@
    "slug": "vinyl-solid-0d0d10"
   }
  ],
- "fp": "b41d021e"
+ "fp": "3d8f132a"
 }

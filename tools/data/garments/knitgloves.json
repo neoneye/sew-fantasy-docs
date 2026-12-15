@@ -7,15 +7,15 @@
   "machines": 1,
   "cloths": 1,
   "buy": "50 cm of 150 cm wide",
-  "seam": 385.39303467056885,
-  "thread": 65.5168158939967,
-  "sewMin": 20.93486893510901,
+  "seam": 389.1294728223191,
+  "thread": 66.15201037979423,
+  "sewMin": 21.041375354416076,
   "cutMin": 58,
   "level": "Beginner",
-  "weight": 55
+  "weight": 56
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 43 cm (nine tenths of the 48 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 43 cm (nine tenths of the 47 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 70 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -111,7 +111,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2289,
+   "area": 2341,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "handL",
@@ -151,5 +151,5 @@
    "slug": "fineknit-solid-a3202a"
   }
  ],
- "fp": "704e277a"
+ "fp": "774ab648"
 }

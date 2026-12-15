@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 1,
   "buy": "60 cm of 150 cm wide",
-  "seam": 364.64182733598426,
-  "thread": 10.20997116540756,
-  "sewMin": 22.637742759058447,
+  "seam": 370.38508592109025,
+  "thread": 10.370782405790525,
+  "sewMin": 22.792488480710695,
   "cutMin": 58,
   "level": "Beginner",
   "weight": 30
@@ -110,7 +110,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2714,
+   "area": 2759,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "handL",
@@ -150,5 +150,5 @@
    "slug": "satin-solid-121214"
   }
  ],
- "fp": "e6053c33"
+ "fp": "7d88655"
 }

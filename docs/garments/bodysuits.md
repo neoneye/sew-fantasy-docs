@@ -8,6 +8,12 @@ Every garment, with a link that opens it, is in [the list](index.md).
 
 ## Bodysuits
 
+Every bodysuit has a slider **Seat cut away (thong)**, from 0 %, the back as it is drawn, to 100 %, a thong: the back
+narrows to a strip down the middle over the seat, a little wider at the top, and from there its edges run up and out to
+the sides in a V, to where Leg cut height puts the leg line. 50 % is a cheeky cut. The front, the crotch seam and the leg
+line at the side stay where they are. A bodysuit worn under something keeps its slider: the zebra leotard over its
+cycling shorts, the bodysuit under the clear raincoat. In a link it is `&thong=100`.
+
 ### Red vinyl long-sleeve zip bodysuit
 
 The **zip bodysuit** is the long-sleeved swimsuit in red vinyl with a stand collar and a front zip.
@@ -269,10 +275,8 @@ The denim overalls in heavy brown cotton duck, a coarse plain weave, stitched in
 What an aerobics class wore in 1983, as one outfit: a pink tank leotard cut high on the hip, worn over shiny blue
 footed tights, a narrow yellow elastic belt round the waist, and yellow knitted leg warmers pushed down into folds
 round the ankles, with a yellow terry sweatband on each wrist. Each is a garment of its own with its own pieces and steps. The sliders set the height of the leg
-cut, the neckline, the back, how much of the seat the back leaves bare and how far the leg warmers reach up the
-calf. Seat cut away (thong) goes from the full back to a thong: the back narrows to a strip down the middle over the seat,
-and from there its edges run up and out to the sides in a V, while the front and the leg line at the side stay where they
-are.
+cut, the neckline, the back, how much of the seat the back leaves bare (as on [every bodysuit](#bodysuits)) and how
+far the leg warmers reach up the calf.
 
 [Its page](../garment/aerobicsset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=aerobicsset)
 

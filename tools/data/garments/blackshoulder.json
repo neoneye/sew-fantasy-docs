@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1424.6108288914038,
-  "thread": 191.45421756623134,
-  "sewMin": 52.58378733438629,
+  "seam": 1424.6222285926017,
+  "thread": 191.45600000091477,
+  "sewMin": 52.583997595078046,
   "cutMin": 46,
   "level": "Beginner",
-  "weight": 70
+  "weight": 71
  },
  "notions": [
   "2 × metal button or ornament, 3 cm across",
@@ -116,7 +116,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3051,
+   "area": 3076,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -148,5 +148,5 @@
    "slug": "crinkle-solid-151517"
   }
  ],
- "fp": "2b6a44a"
+ "fp": "1f5b8f00"
 }

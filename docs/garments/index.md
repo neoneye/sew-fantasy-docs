@@ -1,12 +1,12 @@
 ---
-description: "All 308 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 319 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 308 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 319 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -147,6 +147,9 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White ringer baby tee](../garment/ringertee.md) | Cotton jersey | `ringertee` |
+| [Grey sweater vest over a white shirt](../garment/vestovershirt.md) | Fine wool knit | `vestovershirt` |
+| [Pale blue satin handkerchief top, lace edge](../garment/hankytop.md) | Satin | `hankytop` |
 | [Pink sweatshirt slipped off one shoulder](../garment/offshouldersweat.md) | Sweatshirt fleece | `offshouldersweat` |
 | [Pink one-sleeve top with black leggings](../garment/onesleeve.md) | Cotton jersey | `onesleeve` |
 | [Red and yellow mi-parti tunic and hose](../garment/miparti.md) | Cotton jersey | `miparti` |
@@ -191,6 +194,7 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Grey sweater vest over a white shirt](../garment/vestovershirt.md) | Fine wool knit | `vestovershirt` |
 | [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
 | [Pale pink oxford shirt](../garment/oxfordshirt.md) | Oxford | `oxfordshirt` |
 | [Green buffalo-check flannel shirt](../garment/flannelshirt.md) | Flannel | `flannelshirt` |
@@ -207,6 +211,10 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink floral babydoll dress, empire waist](../garment/babydoll.md) | Rayon challis | `babydoll` |
+| [Denim pinafore dress over a white T-shirt](../garment/pinafore.md) | Denim | `pinafore` |
+| [Black satin slip dress over a white T-shirt](../garment/slipovertee.md) | Satin | `slipovertee` |
+| [Red bandage dress, strapless](../garment/bandagedress.md) | Ponte jersey | `bandagedress` |
 | [Electric-blue lamé dress, high collar, shoulders built out](../garment/collardress.md) | Metallic satin (lamé) | `collardress` |
 | [Green jersey wrap dress](../garment/wrapdress.md) | Cotton jersey | `wrapdress` |
 | [Indigo kimono with a red obi](../garment/kimono.md) | Viscose crepe | `kimono` |
@@ -264,6 +272,7 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
 | [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
 | [White shirt, tartan kilt and a plaid over the shoulder](../garment/flyplaid.md) | Cotton poplin | `flyplaid` |
 | [Memphis ra-ra skirt over black leggings, rubber bangles](../garment/raraskirt.md) | Cotton poplin | `raraskirt` |
@@ -311,6 +320,9 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Light-wash baggy skater jeans](../garment/baggyjeans.md) | Denim | `baggyjeans` |
+| [Mid-blue carpenter jeans, hammer loop](../garment/carpenterjeans.md) | Denim | `carpenterjeans` |
+| [Navy popper track pants, white side stripes](../garment/popperpants.md) | Satin lycra | `popperpants` |
 | [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
 | [Blue denim overalls, one strap undone](../garment/onestrapoveralls.md) | Denim | `onestrapoveralls` |
 | [Camouflage cargo trousers](../garment/camocargo.md) | Chino twill | `camocargo` |
@@ -369,6 +381,7 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
 | [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
 | [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
 | [Petrol-blue side-fastened tunic and trousers, red piping](../garment/sidetunic.md) | Wool gabardine | `sidetunic` |
@@ -461,6 +474,7 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
 | [Gunmetal power suit over a black stand-collar top](../garment/execsuit.md) | Two-tone mohair suiting (tonic) | `execsuit` |
 | [Black wide-shouldered suit, fur collar, narrow skirt](../garment/noirsuit.md) | Wool gabardine | `noirsuit` |
 | [Petrol-blue side-fastened tunic and trousers, red piping](../garment/sidetunic.md) | Wool gabardine | `sidetunic` |
@@ -476,6 +490,22 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
 | [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
+
+## The 1990s
+
+| Garment | Cloth as designed | Id |
+|---|---|---|
+| [Pale blue satin handkerchief top, lace edge](../garment/hankytop.md) | Satin | `hankytop` |
+| [White ringer baby tee](../garment/ringertee.md) | Cotton jersey | `ringertee` |
+| [Grey sweater vest over a white shirt](../garment/vestovershirt.md) | Fine wool knit | `vestovershirt` |
+| [Light-wash baggy skater jeans](../garment/baggyjeans.md) | Denim | `baggyjeans` |
+| [Mid-blue carpenter jeans, hammer loop](../garment/carpenterjeans.md) | Denim | `carpenterjeans` |
+| [Navy popper track pants, white side stripes](../garment/popperpants.md) | Satin lycra | `popperpants` |
+| [Pink floral babydoll dress, empire waist](../garment/babydoll.md) | Rayon challis | `babydoll` |
+| [Denim pinafore dress over a white T-shirt](../garment/pinafore.md) | Denim | `pinafore` |
+| [Black satin slip dress over a white T-shirt](../garment/slipovertee.md) | Satin | `slipovertee` |
+| [Red bandage dress, strapless](../garment/bandagedress.md) | Ponte jersey | `bandagedress` |
+| [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
 
 ## Retro-future
 

@@ -1,5 +1,5 @@
 ---
-description: "Light-wash denim shorts with turn-ups: silver stretch denim. 16 pattern pieces, about USD 18 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Light-wash denim shorts with turn-ups: light blue stretch denim. 16 pattern pieces, about USD 18 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/cuffeddenimshorts.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/cuffeddenimshorts.jpg
 
 ![Light-wash denim shorts with turn-ups, worn on the Sew Fantasy mannequin](../media/garments/cuffeddenimshorts.jpg){ .sf-pic width="450" height="600" }
 
-One of the shorts in Sew Fantasy, made of silver stretch denim. It is cut as 16 pattern pieces and sewn in 15 steps on 6 kinds of machine; the sewing is for the advanced level.
+One of the shorts in Sew Fantasy, made of light blue stretch denim. It is cut as 16 pattern pieces and sewn in 15 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cuffeddenimshorts){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=cuffeddenimshorts){ .md-button }
 
@@ -25,7 +25,7 @@ One of the shorts in Sew Fantasy, made of silver stretch denim. It is cut as 16 
 
 <div markdown>
 
-**Stretch denim, solid colour**, silver  
+**Stretch denim, solid colour**, light blue  
 A woven cloth, about 340 g/m², stretches 15 %. Denim with 1–2 % elastane in the weft.  
 To buy: 120 cm of 150 cm wide, about **USD&nbsp;18 / EUR&nbsp;15**.  
 Wikipedia: [Denim](https://en.wikipedia.org/wiki/Denim) · [Spandex](https://en.wikipedia.org/wiki/Spandex)
@@ -43,7 +43,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Light-wash+denim+shorts+with+turn-ups) · [Etsy](https://www.etsy.com/search?q=Light-wash+denim+shorts+with+turn-ups) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Light-wash+denim+shorts+with+turn-ups) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Light-wash+denim+shorts+with+turn-ups) |
-| The cloth: stretch denim | [Amazon](https://www.amazon.com/s?k=silver+stretch+denim+fabric) · [Etsy](https://www.etsy.com/search?q=silver+stretch+denim+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+stretch+denim+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+stretch+denim+fabric) |
+| The cloth: stretch denim | [Amazon](https://www.amazon.com/s?k=light+blue+stretch+denim+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+stretch+denim+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+stretch+denim+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+stretch+denim+fabric) |
 
 ## How it is made
 

@@ -1,5 +1,5 @@
 ---
-description: "Ruched blue bikini: silver swim tricot. 8 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Ruched blue bikini: light blue swim tricot. 8 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bluebikini.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/bluebikini.jpg
 
 ![Ruched blue bikini, worn on the Sew Fantasy mannequin](../media/garments/bluebikini.jpg){ .sf-pic width="450" height="600" }
 
-One of the bikinis in Sew Fantasy, made of silver swim tricot. It is cut as 8 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the beginner level.
+One of the bikinis in Sew Fantasy, made of light blue swim tricot. It is cut as 8 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluebikini){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bluebikini){ .md-button }
 
@@ -25,7 +25,7 @@ One of the bikinis in Sew Fantasy, made of silver swim tricot. It is cut as 8 pa
 
 <div markdown>
 
-**Swim tricot, solid colour**, silver  
+**Swim tricot, solid colour**, light blue  
 A knit, about 190 g/m², stretches 80 %. Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.  
 To buy: 90 cm of 150 cm wide, about **USD&nbsp;14 / EUR&nbsp;12**.  
 Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Spandex](https://en.wikipedia.org/wiki/Spandex)
@@ -43,7 +43,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Ruched+blue+bikini) · [Etsy](https://www.etsy.com/search?q=Ruched+blue+bikini) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Ruched+blue+bikini) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Ruched+blue+bikini) |
-| The cloth: swim tricot | [Amazon](https://www.amazon.com/s?k=silver+swim+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=silver+swim+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+swim+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+swim+tricot+fabric) |
+| The cloth: swim tricot | [Amazon](https://www.amazon.com/s?k=light+blue+swim+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+swim+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+swim+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+swim+tricot+fabric) |
 
 ## How it is made
 

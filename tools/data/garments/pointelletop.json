@@ -12,7 +12,7 @@
   "sewMin": 57.76051258069367,
   "cutMin": 77,
   "level": "Beginner",
-  "weight": 154
+  "weight": 155
  },
  "notions": [
   "7 × button, 1 cm across",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5603,
+   "area": 5616,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 732,
+   "area": 743,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "edgeF",

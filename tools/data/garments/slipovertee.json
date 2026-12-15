@@ -1,0 +1,192 @@
+{
+ "id": "slipovertee",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 10,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "180 cm off the roll in 2 cloths",
+  "seam": 1314.0331904741763,
+  "thread": 203.07445375863256,
+  "sewMin": 61.33081093921944,
+  "cutMin": 75,
+  "level": "Intermediate",
+  "weight": 176
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams (T-shirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the neck band (T-shirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band (T-shirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves (T-shirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams (T-shirt)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the shirt and the sleeves (T-shirt)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the top edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "T-shirt: front",
+   "cloth": 1
+  },
+  {
+   "name": "T-shirt: back",
+   "cloth": 1
+  },
+  {
+   "name": "T-shirt: sleeve, left",
+   "cloth": 1
+  },
+  {
+   "name": "T-shirt: sleeve, right",
+   "cloth": 1
+  },
+  {
+   "name": "T-shirt: neck band",
+   "cloth": 1
+  },
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#18181c",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": true,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 7891,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#f4f4f2",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5591,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "teeFront",
+    "teeBack",
+    "teeCapL",
+    "teeCapR",
+    "teeNeckBand"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#f4f4f2",
+   "ids": [
+    "teeFront",
+    "teeBack",
+    "teeCapL",
+    "teeCapR",
+    "teeNeckBand"
+   ],
+   "slug": "jersey-solid-f4f4f2"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#18181c",
+   "ids": [
+    "front",
+    "back",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "satin-solid-18181c"
+  }
+ ],
+ "fp": "d78bdb78"
+}

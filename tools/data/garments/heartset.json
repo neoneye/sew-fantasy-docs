@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "110 cm off the roll in 2 cloths",
-  "seam": 932.596865117875,
-  "thread": 45.432339616621874,
-  "sewMin": 73.25977854126631,
+  "seam": 932.594343380187,
+  "thread": 45.432530092784404,
+  "sewMin": 73.25969481572785,
   "cutMin": 151,
   "level": "Beginner",
-  "weight": 63
+  "weight": 64
  },
  "notions": [
   "3 × trim, 1.8 cm across",
@@ -228,7 +228,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1394,
+   "area": 1414,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -253,7 +253,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1850,
+   "area": 1904,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "laceIL",
@@ -347,5 +347,5 @@
    "slug": "tricot-edgelace-f27fb4"
   }
  ],
- "fp": "d5c01ec"
+ "fp": "6e1ddb50"
 }

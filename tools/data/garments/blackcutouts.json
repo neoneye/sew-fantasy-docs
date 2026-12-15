@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1329.2994714267115,
-  "thread": 142.91982261941135,
-  "sewMin": 51.41537321053643,
+  "seam": 1329.3052739502962,
+  "thread": 142.92071919936106,
+  "sewMin": 51.415477727611815,
   "cutMin": 49,
   "level": "Beginner",
-  "weight": 61
+  "weight": 62
  },
  "notions": [
   "1 × metal ring, 3 cm across",
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3234,
+   "area": 3247,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -155,5 +155,5 @@
    "slug": "tricot-solid-141416"
   }
  ],
- "fp": "5c53c586"
+ "fp": "e4d61a5e"
 }

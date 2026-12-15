@@ -1,5 +1,5 @@
 ---
-description: "White camisole, lace yoke: white cotton batiste, white hosiery net (fine flowered lace), mint satin and white hosiery net (guipure flowers). 21 pattern pieces, about USD 23 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "White camisole, lace yoke: white cotton batiste, white hosiery net (fine flowered lace), light blue satin and white hosiery net (guipure flowers). 21 pattern pieces, about USD 23 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/camisole.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/camisole.jpg
 
 ![White camisole, lace yoke, worn on the Sew Fantasy mannequin](../media/garments/camisole.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tops in Sew Fantasy, made of white cotton batiste, white hosiery net (fine flowered lace), mint satin and white hosiery net (guipure flowers). It is cut as 21 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
+One of the lingerie and corsets and tops in Sew Fantasy, made of white cotton batiste, white hosiery net (fine flowered lace), light blue satin and white hosiery net (guipure flowers). It is cut as 21 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camisole){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=camisole){ .md-button }
 
@@ -55,7 +55,7 @@ Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://e
 
 <div markdown>
 
-**Satin, solid colour**, mint  
+**Satin, solid colour**, light blue  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
 To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
@@ -90,7 +90,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Something like it | [Amazon](https://www.amazon.com/s?k=White+camisole+lace+yoke) · [Etsy](https://www.etsy.com/search?q=White+camisole+lace+yoke) · [eBay](https://www.ebay.com/sch/i.html?_nkw=White+camisole+lace+yoke) · [Google Shopping](https://www.google.com/search?tbm=shop&q=White+camisole+lace+yoke) |
 | The cloth: cotton batiste | [Amazon](https://www.amazon.com/s?k=white+cotton+batiste+fabric) · [Etsy](https://www.etsy.com/search?q=white+cotton+batiste+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=white+cotton+batiste+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=white+cotton+batiste+fabric) |
 | The cloth: hosiery net (fine flowered lace) | [Amazon](https://www.amazon.com/s?k=white+hosiery+net+fine+flowered+lace+fabric) · [Etsy](https://www.etsy.com/search?q=white+hosiery+net+fine+flowered+lace+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=white+hosiery+net+fine+flowered+lace+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=white+hosiery+net+fine+flowered+lace+fabric) |
-| The cloth: satin | [Amazon](https://www.amazon.com/s?k=mint+satin+fabric) · [Etsy](https://www.etsy.com/search?q=mint+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=mint+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=mint+satin+fabric) |
+| The cloth: satin | [Amazon](https://www.amazon.com/s?k=light+blue+satin+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+satin+fabric) |
 
 ## How it is made
 

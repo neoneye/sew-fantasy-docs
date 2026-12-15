@@ -1,0 +1,164 @@
+{
+ "id": "ringertee",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "60 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 395.74465980324845,
+  "thread": 68.67038556951732,
+  "sewMin": 29.86806735639614,
+  "cutMin": 48,
+  "level": "Beginner",
+  "weight": 67
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the neck band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the sleeve bands",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the shirt",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve band, left",
+   "cloth": 1
+  },
+  {
+   "name": "Sleeve band, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#f6f5f1",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3605,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR"
+   ]
+  },
+  {
+   "text": "Fine rib, solid colour",
+   "cid": "finerib",
+   "colour": "#c8202c",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 90,
+   "note": "A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 488,
+   "buyText": "A remnant at least 119 cm × 8.3 cm",
+   "ids": [
+    "neckBand",
+    "ringBandL",
+    "ringBandR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#f6f5f1",
+   "ids": [
+    "front",
+    "back",
+    "capL",
+    "capR"
+   ],
+   "slug": "jersey-solid-f6f5f1"
+  },
+  {
+   "cloth": "finerib",
+   "print": "solid",
+   "colour": "#c8202c",
+   "ids": [
+    "neckBand",
+    "ringBandL",
+    "ringBandR"
+   ],
+   "slug": "finerib-solid-c8202c"
+  }
+ ],
+ "fp": "a497c92"
+}

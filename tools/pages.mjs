@@ -29,7 +29,7 @@ const usd = n => `USD&nbsp;${n}`, eur = n => `EUR&nbsp;${Math.max(1, Math.round(
 const firstLower = s => s.charAt(0).toLowerCase() + s.slice(1);
 
 // The nearest plain colour word, for a search in a shop.
-const COLOURS = { black: "#111111", white: "#f4f4f2", cream: "#efe6cf", beige: "#d6c4a3", grey: "#8a8c90", silver: "#c4c7cc", red: "#c0262d", burgundy: "#6e1a2b", pink: "#e58fb0", orange: "#e57a2a", brown: "#6b4a2f", camel: "#b48a5a", yellow: "#e8cf3a", gold: "#c9a13b", olive: "#6b6b2f", green: "#2f7a3a", mint: "#a8dcc0", teal: "#1f7a7a", blue: "#2f5bb0", navy: "#1c2a4a", purple: "#6a3a8a", lilac: "#b9a2d6" };
+const COLOURS = { black: "#111111", white: "#f4f4f2", cream: "#efe6cf", beige: "#d6c4a3", grey: "#8a8c90", silver: "#c4c7cc", red: "#c0262d", burgundy: "#6e1a2b", pink: "#e58fb0", orange: "#e57a2a", brown: "#6b4a2f", camel: "#b48a5a", yellow: "#e8cf3a", gold: "#c9a13b", olive: "#6b6b2f", green: "#2f7a3a", mint: "#a8dcc0", teal: "#1f7a7a", blue: "#2f5bb0", "light blue": "#a8c8ee", navy: "#1c2a4a", purple: "#6a3a8a", lilac: "#b9a2d6" };
 const rgb = h => { const s = String(h).replace("#", ""); return [0, 2, 4].map(i => parseInt(s.slice(i, i + 2), 16) || 0); };
 const colourWord = h => { const a = rgb(h); let best = "", d = Infinity; for (const [w, c] of Object.entries(COLOURS)) { const b = rgb(c), e = (a[0] - b[0]) ** 2 * 0.3 + (a[1] - b[1]) ** 2 * 0.59 + (a[2] - b[2]) ** 2 * 0.11; if (e < d) { d = e; best = w; } } return best; };
 

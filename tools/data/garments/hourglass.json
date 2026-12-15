@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "90 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1159.5877258227652,
-  "thread": 142.5282176187987,
-  "sewMin": 41.53813394868918,
+  "seam": 1159.3844444119695,
+  "thread": 142.49412142338596,
+  "sewMin": 41.53394926282217,
   "cutMin": 36,
   "level": "Beginner",
   "weight": 77
@@ -88,7 +88,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 150,
+   "area": 155,
    "buyText": "A remnant at least 13 cm × 21 cm",
    "ids": [
     "gusset"
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3888,
+   "area": 3897,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -137,5 +137,5 @@
    "slug": "tricot-solid-f7f7f4"
   }
  ],
- "fp": "43fa2015"
+ "fp": "87f4d737"
 }

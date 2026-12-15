@@ -1,0 +1,169 @@
+{
+ "id": "popperpants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 7,
+  "steps": 7,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "310 cm off the roll in 2 cloths",
+  "seam": 1340.7293082819372,
+  "thread": 236.75221587758645,
+  "sewMin": 102.29956512596426,
+  "cutMin": 68,
+  "level": "Beginner",
+  "weight": 262
+ },
+ "notions": [
+  "26 × press stud, 1.1 cm across",
+  "Wide elastic for the elastic waistband, 4.7 cm wide: 79 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 240 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew on the side stripes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Press on the poppers",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Side stripe, left",
+   "cloth": 1
+  },
+  {
+   "name": "Side stripe, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Satin lycra, solid colour",
+   "cid": "satinlycra",
+   "colour": "#1d2650",
+   "kind": "knit",
+   "weight": 210,
+   "stretch": 70,
+   "note": "Warp-knitted nylon and elastane whose long, bright floats all lie one way on the face, so it has the broad, soft shine of satin and still stretches both ways.",
+   "main": true,
+   "buy": 200,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 11610,
+   "buyText": "200 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ]
+  },
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#f3f3f1",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": false,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 894,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "stripeL",
+    "stripeR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "satinlycra",
+   "print": "solid",
+   "colour": "#1d2650",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band"
+   ],
+   "slug": "satinlycra-solid-1d2650"
+  },
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#f3f3f1",
+   "ids": [
+    "stripeL",
+    "stripeR"
+   ],
+   "slug": "gloss-solid-f3f3f1"
+  }
+ ],
+ "fp": "94dc7e0b"
+}

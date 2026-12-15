@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "150 cm off the roll in 2 cloths",
-  "seam": 1275.771329907705,
-  "thread": 135.71851268402094,
-  "sewMin": 50.46041058575465,
+  "seam": 1275.7760461438265,
+  "thread": 135.71926117204075,
+  "sewMin": 50.46049407916163,
   "cutMin": 64,
   "level": "Intermediate",
   "weight": 57
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2005,
+   "area": 2016,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -180,5 +180,5 @@
    "slug": "tricot-solid-efe6d2"
   }
  ],
- "fp": "6dae1e84"
+ "fp": "354e9d5b"
 }

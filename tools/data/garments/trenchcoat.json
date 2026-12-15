@@ -12,7 +12,7 @@
   "sewMin": 139.1683427488649,
   "cutMin": 119,
   "level": "Advanced",
-  "weight": 957
+  "weight": 959
  },
  "notions": [
   "2 × belt buckle, to take a belt 3.4 cm wide",
@@ -200,7 +200,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 35443,
+   "area": 35512,
    "buyText": "390 cm of 150 cm wide",
    "ids": [
     "frontL",

@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 5,
   "buy": "130 cm off the roll in 2 cloths, 3 small remnants",
-  "seam": 1568.6039726217004,
-  "thread": 174.3280669609791,
-  "sewMin": 72.65684005739337,
+  "seam": 1568.6098650530123,
+  "thread": 174.32899577767128,
+  "sewMin": 72.6569460658497,
   "cutMin": 90,
   "level": "Advanced",
-  "weight": 93
+  "weight": 94
  },
  "notions": [
   "2 × press stud, 1 cm across",
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2324,
+   "area": 2340,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -179,7 +179,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1437,
+   "area": 1447,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "seatL",
@@ -204,7 +204,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 207,
+   "area": 211,
    "buyText": "A remnant at least 28 cm × 16 cm",
    "ids": [
     "bandL",
@@ -225,7 +225,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 275,
+   "area": 277,
    "buyText": "A remnant at least 15 cm × 24 cm",
    "ids": [
     "scrollL"
@@ -245,7 +245,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 275,
+   "area": 277,
    "buyText": "A remnant at least 15 cm × 24 cm",
    "ids": [
     "scrollR"
@@ -308,5 +308,5 @@
    "slug": "satinlycra-goldscroll2-f0b53a"
   }
  ],
- "fp": "3cb456bc"
+ "fp": "79ac4e86"
 }

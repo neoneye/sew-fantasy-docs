@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "90 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1145.1808315455755,
-  "thread": 140.60420605986266,
-  "sewMin": 41.32584295336708,
+  "seam": 1144.9757618618942,
+  "thread": 140.56973999570718,
+  "sewMin": 41.32161902786708,
   "cutMin": 36,
   "level": "Beginner",
   "weight": 83
@@ -88,7 +88,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 153,
+   "area": 158,
    "buyText": "A remnant at least 14 cm × 21 cm",
    "ids": [
     "gusset"
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3973,
+   "area": 3981,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -137,5 +137,5 @@
    "slug": "gloss-solid-16171e"
   }
  ],
- "fp": "dc643085"
+ "fp": "e6621e"
 }

@@ -1,5 +1,5 @@
 ---
-description: "Light blue cable-knit dress: silver cable knit, silver ribbed wool knit and silver fine wool knit. 11 pattern pieces, about USD 69 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Light blue cable-knit dress: light blue cable knit, light blue ribbed wool knit and light blue fine wool knit. 11 pattern pieces, about USD 69 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/cabledress.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/cabledress.jpg
 
 ![Light blue cable-knit dress, worn on the Sew Fantasy mannequin](../media/garments/cabledress.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses in Sew Fantasy, made of silver cable knit, silver ribbed wool knit and silver fine wool knit. It is cut as 11 pattern pieces and sewn in 8 steps on 2 kinds of machine; the sewing is for the intermediate level.
+One of the dresses in Sew Fantasy, made of light blue cable knit, light blue ribbed wool knit and light blue fine wool knit. It is cut as 11 pattern pieces and sewn in 8 steps on 2 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabledress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=cabledress){ .md-button }
 
@@ -25,7 +25,7 @@ One of the dresses in Sew Fantasy, made of silver cable knit, silver ribbed wool
 
 <div markdown>
 
-**Cable knit, solid colour**, silver  
+**Cable knit, solid colour**, light blue  
 A knit, about 480 g/m², stretches 45 %. A wool-mix knit with ropes of stocking stitch, made by crossing one half of each over the other every few rows, between sunk columns of purl. It is knitted to shape or cut from knitted panels.  
 To buy: 110 cm of 150 cm wide, about **USD&nbsp;33 / EUR&nbsp;28**.  
 Wikipedia: [Cable knitting](https://en.wikipedia.org/wiki/Cable_knitting)
@@ -40,7 +40,7 @@ Wikipedia: [Cable knitting](https://en.wikipedia.org/wiki/Cable_knitting)
 
 <div markdown>
 
-**Ribbed wool knit, solid colour**, silver  
+**Ribbed wool knit, solid colour**, light blue  
 A knit, about 420 g/m², stretches 80 %. Two columns of knit stitches, then two of purl. The columns fold together like a concertina, so it springs back: the usual knit for cuffs and waistbands.  
 To buy: 30 cm of 150 cm wide, about **USD&nbsp;8 / EUR&nbsp;7**.  
 Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)) · [Wool](https://en.wikipedia.org/wiki/Wool)
@@ -55,7 +55,7 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 <div markdown>
 
-**Fine wool knit, solid colour**, silver  
+**Fine wool knit, solid colour**, light blue  
 A knit, about 300 g/m², stretches 35 %. A fine stocking stitch in soft, slightly felted wool.  
 To buy: 80 cm of 150 cm wide, about **USD&nbsp;28 / EUR&nbsp;24**.  
 Wikipedia: [Wool](https://en.wikipedia.org/wiki/Wool)
@@ -73,9 +73,9 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Light+blue+cable-knit+dress) · [Etsy](https://www.etsy.com/search?q=Light+blue+cable-knit+dress) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Light+blue+cable-knit+dress) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Light+blue+cable-knit+dress) |
-| The cloth: cable knit | [Amazon](https://www.amazon.com/s?k=silver+cable+knit+fabric) · [Etsy](https://www.etsy.com/search?q=silver+cable+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+cable+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+cable+knit+fabric) |
-| The cloth: ribbed wool knit | [Amazon](https://www.amazon.com/s?k=silver+ribbed+wool+knit+fabric) · [Etsy](https://www.etsy.com/search?q=silver+ribbed+wool+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+ribbed+wool+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+ribbed+wool+knit+fabric) |
-| The cloth: fine wool knit | [Amazon](https://www.amazon.com/s?k=silver+fine+wool+knit+fabric) · [Etsy](https://www.etsy.com/search?q=silver+fine+wool+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+fine+wool+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+fine+wool+knit+fabric) |
+| The cloth: cable knit | [Amazon](https://www.amazon.com/s?k=light+blue+cable+knit+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+cable+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+cable+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+cable+knit+fabric) |
+| The cloth: ribbed wool knit | [Amazon](https://www.amazon.com/s?k=light+blue+ribbed+wool+knit+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+ribbed+wool+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+ribbed+wool+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+ribbed+wool+knit+fabric) |
+| The cloth: fine wool knit | [Amazon](https://www.amazon.com/s?k=light+blue+fine+wool+knit+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+fine+wool+knit+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+fine+wool+knit+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+fine+wool+knit+fabric) |
 
 ## How it is made
 

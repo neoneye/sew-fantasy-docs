@@ -12,7 +12,7 @@
   "sewMin": 64.25528347595397,
   "cutMin": 87,
   "level": "Intermediate",
-  "weight": 352
+  "weight": 353
  },
  "notions": [
   "Side zip: one zip about 29 cm long",
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16282,
+   "area": 16298,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "bib",
@@ -143,7 +143,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3287,
+   "area": 3304,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "trimL",

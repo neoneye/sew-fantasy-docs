@@ -1,5 +1,5 @@
 ---
-description: "Pale blue jersey hot shorts: silver cotton jersey. 5 pattern pieces, about USD 11 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pale blue jersey hot shorts: light blue cotton jersey. 5 pattern pieces, about USD 11 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/jerseyhotshorts.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/jerseyhotshorts.jpg
 
 ![Pale blue jersey hot shorts, worn on the Sew Fantasy mannequin](../media/garments/jerseyhotshorts.jpg){ .sf-pic width="450" height="600" }
 
-One of the shorts in Sew Fantasy, made of silver cotton jersey. It is cut as 5 pattern pieces and sewn in 5 steps on 2 kinds of machine; the sewing is for the beginner level.
+One of the shorts in Sew Fantasy, made of light blue cotton jersey. It is cut as 5 pattern pieces and sewn in 5 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=jerseyhotshorts){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=jerseyhotshorts){ .md-button }
 
@@ -25,7 +25,7 @@ One of the shorts in Sew Fantasy, made of silver cotton jersey. It is cut as 5 p
 
 <div markdown>
 
-**Cotton jersey, solid colour**, silver  
+**Cotton jersey, solid colour**, light blue  
 A knit, about 160 g/m², stretches 35 %. Single knit, the T-shirt fabric: columns of little V-shaped loops.  
 To buy: 90 cm of 150 cm wide, about **USD&nbsp;11 / EUR&nbsp;9**.  
 Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [Cotton](https://en.wikipedia.org/wiki/Cotton)
@@ -43,7 +43,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Pale+blue+jersey+hot+shorts) · [Etsy](https://www.etsy.com/search?q=Pale+blue+jersey+hot+shorts) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pale+blue+jersey+hot+shorts) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pale+blue+jersey+hot+shorts) |
-| The cloth: cotton jersey | [Amazon](https://www.amazon.com/s?k=silver+cotton+jersey+fabric) · [Etsy](https://www.etsy.com/search?q=silver+cotton+jersey+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silver+cotton+jersey+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silver+cotton+jersey+fabric) |
+| The cloth: cotton jersey | [Amazon](https://www.amazon.com/s?k=light+blue+cotton+jersey+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+cotton+jersey+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+cotton+jersey+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+cotton+jersey+fabric) |
 
 ## How it is made
 

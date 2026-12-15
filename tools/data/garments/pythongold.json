@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 696.1528917160111,
-  "thread": 91.10720756157053,
-  "sewMin": 42.478547924685756,
+  "seam": 696.1519432868192,
+  "thread": 91.1075866232551,
+  "sewMin": 42.47852146259794,
   "cutMin": 101,
   "level": "Intermediate",
-  "weight": 87
+  "weight": 88
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -163,7 +163,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3448,
+   "area": 3464,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "backL",
@@ -188,7 +188,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1032,
+   "area": 1050,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "bindLFL",
@@ -248,5 +248,5 @@
    "slug": "foil-solid-c9983a"
   }
  ],
- "fp": "13e9edd5"
+ "fp": "2986ace8"
 }

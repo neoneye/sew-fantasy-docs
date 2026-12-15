@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "40 cm of 150 cm wide",
-  "seam": 709.6488958934524,
-  "thread": 87.30084780700253,
-  "sewMin": 29.031679903428056,
+  "seam": 709.6568313369692,
+  "thread": 87.30203002888175,
+  "sewMin": 29.03182597319395,
   "cutMin": 30,
   "level": "Beginner",
   "weight": 28
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1218,
+   "area": 1228,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -105,5 +105,5 @@
    "slug": "crinkle-solid-f5f5f2"
   }
  ],
- "fp": "9c88570c"
+ "fp": "8dc210f5"
 }

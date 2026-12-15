@@ -1,0 +1,175 @@
+{
+ "id": "hankytop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 4,
+  "machines": 4,
+  "cloths": 3,
+  "buy": "230 cm off the roll in 3 cloths",
+  "seam": 633.5276240238377,
+  "thread": 42.49890107517737,
+  "sewMin": 24.628702436305918,
+  "cutMin": 67,
+  "level": "Intermediate",
+  "weight": 31
+ },
+ "notions": [
+  "Elastic: step 4 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 50 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Roll the hem",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Sew on the lace edging",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back band",
+   "cloth": 0
+  },
+  {
+   "name": "Lace edging",
+   "cloth": 2
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 1
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#9fc9ec",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1869,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back"
+   ]
+  },
+  {
+   "text": "Clear PVC film, solid colour",
+   "cid": "clearpvc",
+   "colour": "#e9edf0",
+   "kind": "woven",
+   "weight": 230,
+   "stretch": 0,
+   "note": "A transparent plastic film, not a woven cloth at all. It does not fray and cannot be pinned or unpicked: every needle hole stays. Rainwear in it is often welded and its edges bound in a dark tape.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 372,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "strapL",
+    "strapR"
+   ]
+  },
+  {
+   "text": "Hosiery net, edging lace",
+   "cid": "net",
+   "colour": "#7e8a80",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 360,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "lace"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#9fc9ec",
+   "ids": [
+    "front",
+    "back"
+   ],
+   "slug": "satin-solid-9fc9ec"
+  },
+  {
+   "cloth": "net",
+   "print": "edgelace",
+   "colour": "#7e8a80",
+   "ids": [
+    "lace"
+   ],
+   "slug": "net-edgelace-7e8a80"
+  },
+  {
+   "cloth": "clearpvc",
+   "print": "solid",
+   "colour": "#e9edf0",
+   "ids": [
+    "strapL",
+    "strapR"
+   ],
+   "slug": "clearpvc-solid-e9edf0"
+  }
+ ],
+ "fp": "e950f5ec"
+}

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "190 cm off the roll in 3 cloths",
-  "seam": 1650.7233907980822,
-  "thread": 207.60447972313992,
-  "sewMin": 59.66063053570387,
+  "seam": 1650.736130262768,
+  "thread": 207.6064524929171,
+  "sewMin": 59.6608660792636,
   "cutMin": 80,
   "level": "Intermediate",
   "weight": 75
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1632,
+   "area": 1636,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "topF",
@@ -141,7 +141,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1523,
+   "area": 1540,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -164,7 +164,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 771,
+   "area": 776,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "drape",
@@ -207,5 +207,5 @@
    "slug": "tricot-solid-ffe338"
   }
  ],
- "fp": "351a3a2b"
+ "fp": "17f1e59d"
 }

@@ -12,7 +12,7 @@
   "sewMin": 32.426598921943906,
   "cutMin": 80,
   "level": "Beginner",
-  "weight": 401
+  "weight": 402
  },
  "notions": [
   "Sewing thread: about 90 m in all, so one 200 m reel"
@@ -110,7 +110,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10943,
+   "area": 10959,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -135,7 +135,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1200,
+   "area": 1211,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",

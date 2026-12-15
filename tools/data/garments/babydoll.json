@@ -1,0 +1,151 @@
+{
+ "id": "babydoll",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 8,
+  "steps": 8,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "120 cm of 150 cm wide",
+  "seam": 1032.8882175764686,
+  "thread": 64.16024027431595,
+  "sewMin": 44.63518861319538,
+  "cutMin": 51,
+  "level": "Intermediate",
+  "weight": 101
+ },
+ "notions": [
+  "Back zip: one zip about 49 cm long",
+  "Sewing thread: about 70 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Finish neckline and armholes",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Waist seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Centre back seam below the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bodice front",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Bodice back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt front",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Skirt back, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Rayon challis, floral",
+   "cid": "rayon",
+   "colour": "#f0d3dc",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 0,
+   "note": "A soft, fluid plain weave of viscose rayon that takes a bright print. It hangs close and moves with the body, creases easily and is cool to wear.",
+   "main": true,
+   "buy": 120,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8401,
+   "buyText": "120 cm of 150 cm wide",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "rayon",
+   "print": "floral",
+   "colour": "#f0d3dc",
+   "ids": [
+    "bodF",
+    "bodBL",
+    "bodBR",
+    "strapL",
+    "strapR",
+    "skF",
+    "skBL",
+    "skBR"
+   ],
+   "slug": "rayon-floral-f0d3dc"
+  }
+ ],
+ "fp": "fae84497"
+}

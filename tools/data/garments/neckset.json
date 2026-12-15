@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1224.9667201395882,
-  "thread": 152.49459869914784,
-  "sewMin": 48.82950914933357,
+  "seam": 1224.9546248801435,
+  "thread": 152.49382207108812,
+  "sewMin": 48.82923277989565,
   "cutMin": 41,
   "level": "Intermediate",
   "weight": 66
@@ -111,7 +111,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3146,
+   "area": 3163,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -139,5 +139,5 @@
    "slug": "metallycra-solid-dde1e8"
   }
  ],
- "fp": "1b9e30ec"
+ "fp": "e5541f36"
 }

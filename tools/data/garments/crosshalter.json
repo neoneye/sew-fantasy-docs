@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 3,
   "buy": "180 cm off the roll in 3 cloths",
-  "seam": 1642.9777599924548,
-  "thread": 221.46553398304687,
-  "sewMin": 72.55943392867191,
+  "seam": 1642.988092122683,
+  "thread": 221.4670551356286,
+  "sewMin": 72.5596261284872,
   "cutMin": 86,
   "level": "Intermediate",
-  "weight": 71
+  "weight": 72
  },
  "notions": [
   "1 × metal button or ornament, 2.4 cm across",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2238,
+   "area": 2251,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -157,7 +157,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 906,
+   "area": 915,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "band",
@@ -179,7 +179,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 614,
+   "area": 615,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "crossR",
@@ -224,5 +224,5 @@
    "slug": "tricot-solid-6a22b4"
   }
  ],
- "fp": "a4f9ac1a"
+ "fp": "76360248"
 }

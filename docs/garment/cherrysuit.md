@@ -1,5 +1,5 @@
 ---
-description: "Cherry swimsuit: mint swim tricot (cherries) and red swim tricot. 10 pattern pieces, about USD 24 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Cherry swimsuit: light blue swim tricot (cherries) and red swim tricot. 10 pattern pieces, about USD 24 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/cherrysuit.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/cherrysuit.jpg
 
 ![Cherry swimsuit, worn on the Sew Fantasy mannequin](../media/garments/cherrysuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the swimsuits in Sew Fantasy, made of mint swim tricot (cherries) and red swim tricot. It is cut as 10 pattern pieces and sewn in 9 steps on 5 kinds of machine; the sewing is for the intermediate level.
+One of the swimsuits in Sew Fantasy, made of light blue swim tricot (cherries) and red swim tricot. It is cut as 10 pattern pieces and sewn in 9 steps on 5 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cherrysuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=cherrysuit){ .md-button }
 
@@ -25,7 +25,7 @@ One of the swimsuits in Sew Fantasy, made of mint swim tricot (cherries) and red
 
 <div markdown>
 
-**Swim tricot, cherries**, mint  
+**Swim tricot, cherries**, light blue  
 A knit, about 190 g/m², stretches 80 %. Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.  
 To buy: 80 cm of 150 cm wide, about **USD&nbsp;13 / EUR&nbsp;11**.  
 Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Spandex](https://en.wikipedia.org/wiki/Spandex)
@@ -58,7 +58,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Cherry+swimsuit) · [Etsy](https://www.etsy.com/search?q=Cherry+swimsuit) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Cherry+swimsuit) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Cherry+swimsuit) |
-| The cloth: swim tricot (cherries) | [Amazon](https://www.amazon.com/s?k=mint+swim+tricot+cherries+fabric) · [Etsy](https://www.etsy.com/search?q=mint+swim+tricot+cherries+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=mint+swim+tricot+cherries+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=mint+swim+tricot+cherries+fabric) |
+| The cloth: swim tricot (cherries) | [Amazon](https://www.amazon.com/s?k=light+blue+swim+tricot+cherries+fabric) · [Etsy](https://www.etsy.com/search?q=light+blue+swim+tricot+cherries+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=light+blue+swim+tricot+cherries+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=light+blue+swim+tricot+cherries+fabric) |
 | The cloth: swim tricot | [Amazon](https://www.amazon.com/s?k=red+swim+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=red+swim+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=red+swim+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=red+swim+tricot+fabric) |
 
 ## How it is made

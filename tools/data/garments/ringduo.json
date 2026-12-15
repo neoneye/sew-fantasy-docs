@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "130 cm off the roll in 2 cloths",
-  "seam": 1484.299406301624,
-  "thread": 143.53757209854388,
-  "sewMin": 59.20145527879368,
+  "seam": 1484.304608592573,
+  "thread": 143.53838652636833,
+  "sewMin": 59.201548177242756,
   "cutMin": 71,
   "level": "Beginner",
-  "weight": 70
+  "weight": 71
  },
  "notions": [
   "1 × metal ring, 3 cm across",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2002,
+   "area": 2006,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1701,
+   "area": 1714,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "back",
@@ -197,5 +197,5 @@
    "slug": "tricot-solid-a8563d"
   }
  ],
- "fp": "ee7d0235"
+ "fp": "529e67cd"
 }

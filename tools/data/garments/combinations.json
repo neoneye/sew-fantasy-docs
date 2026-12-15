@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "310 cm off the roll in 2 cloths",
-  "seam": 1085.1877620752416,
-  "thread": 54.276317881167074,
-  "sewMin": 91.90150310281079,
+  "seam": 1085.18098756968,
+  "thread": 54.27612819501134,
+  "sewMin": 91.90037916025607,
   "cutMin": 153,
   "level": "Advanced",
   "weight": 125
@@ -242,7 +242,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13518,
+   "area": 13537,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -285,7 +285,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3970,
+   "area": 3990,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frillNF",
@@ -353,5 +353,5 @@
    "slug": "net-guipure-f5f2ea"
   }
  ],
- "fp": "323f107f"
+ "fp": "a1c18ae5"
 }

@@ -1,0 +1,111 @@
+{
+ "id": "mittens",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 4,
+  "steps": 6,
+  "machines": 1,
+  "cloths": 1,
+  "buy": "50 cm of 150 cm wide",
+  "seam": 279.63287085475355,
+  "thread": 47.53758804530811,
+  "sewMin": 20.54633575547491,
+  "cutMin": 34,
+  "level": "Beginner",
+  "weight": 102
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 47 cm (nine tenths of the 52 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 50 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close the hand",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the thumbs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the tips",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set in the thumbs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the top of the mitten",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Knit on the cuffs",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Mitten, left hand",
+   "cloth": 0
+  },
+  {
+   "name": "Mitten, left thumb",
+   "cloth": 0
+  },
+  {
+   "name": "Mitten, right hand",
+   "cloth": 0
+  },
+  {
+   "name": "Mitten, right thumb",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cable knit, solid colour",
+   "cid": "cableknit",
+   "colour": "#7a7d82",
+   "kind": "knit",
+   "weight": 480,
+   "stretch": 45,
+   "note": "A wool-mix knit with ropes of stocking stitch, made by crossing one half of each over the other every few rows, between sunk columns of purl. It is knitted to shape or cut from knitted panels.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2119,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "handL",
+    "thumbL",
+    "handR",
+    "thumbR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "cableknit",
+   "print": "solid",
+   "colour": "#7a7d82",
+   "ids": [
+    "handL",
+    "thumbL",
+    "handR",
+    "thumbR"
+   ],
+   "slug": "cableknit-solid-7a7d82"
+  }
+ ],
+ "fp": "7af688fb"
+}

@@ -1,12 +1,12 @@
 ---
-description: "All 339 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 349 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 339 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 349 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -404,6 +404,21 @@ All 339 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Purple lurex tights](../garment/lurextights.md) | Lurex knit | `lurextights` |
 | [Fishnet tights](../garment/fishnets.md) | Hosiery net | `fishnets` |
 | [Lace stockings](../garment/lacestockings.md) | Hosiery net | `lacestockings` |
+
+## Gloves
+
+| Garment | Cloth as designed | Id |
+|---|---|---|
+| [White kid opera gloves, above the elbow](../garment/operagloves.md) | Smooth nappa leather | `operagloves` |
+| [Black lace mitts, fingerless, to the forearm](../garment/lacemitts.md) | Hosiery net | `lacemitts` |
+| [Brown leather gauntlets, flared cuff](../garment/gauntlets.md) | Smooth nappa leather | `gauntlets` |
+| [White cotton day gloves, wrist length](../garment/daygloves.md) | Cotton poplin | `daygloves` |
+| [Black satin evening gloves, to the elbow](../garment/eveninggloves.md) | Satin | `eveninggloves` |
+| [Tan leather driving gloves, open knuckles](../garment/drivinggloves.md) | Smooth nappa leather | `drivinggloves` |
+| [Red wool knit gloves, ribbed cuff](../garment/knitgloves.md) | Fine-gauge knit | `knitgloves` |
+| [Grey cable knit mittens](../garment/mittens.md) | Cable knit | `mittens` |
+| [Black vinyl gloves, over the elbow](../garment/vinylgloves.md) | Wet-look vinyl | `vinylgloves` |
+| [Black leather fingerless gloves, open knuckles](../garment/fingerlessgloves.md) | Smooth nappa leather | `fingerlessgloves` |
 
 ## Jackets
 

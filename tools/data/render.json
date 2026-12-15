@@ -338,7 +338,17 @@
   "frockcoat": "1:fc45290d",
   "waistcoat": "1:da322a5e",
   "cravatshirt": "1:6642de1f",
-  "straptrousers": "1:f7da9a6a"
+  "straptrousers": "1:f7da9a6a",
+  "operagloves": "1:450370e3",
+  "lacemitts": "1:d73667d5",
+  "daygloves": "1:32c711d3",
+  "eveninggloves": "1:e6053c33",
+  "drivinggloves": "1:3cd3a28",
+  "gauntlets": "1:2105c4e5",
+  "knitgloves": "1:704e277a",
+  "mittens": "1:7af688fb",
+  "vinylgloves": "1:b41d021e",
+  "fingerlessgloves": "1:5774fb1d"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -855,6 +865,14 @@
   "silksatin-damask-6d1f2a": "df4cd8b9",
   "satin-solid-2a2522": "41049009",
   "linen-solid-f4f1ea": "311a0dfe",
-  "flannel-greycheck-8a8a8e": "5896e7b0"
+  "flannel-greycheck-8a8a8e": "5896e7b0",
+  "nappa-solid-f2ede2": "885f401a",
+  "net-guipure-141416": "509be8c5",
+  "poplin-solid-f6f4ee": "cf7e1245",
+  "satin-solid-121214": "e6639ba6",
+  "nappa-solid-9b6b40": "a4c78d5b",
+  "nappa-solid-5a3a24": "e7949ba8",
+  "fineknit-solid-a3202a": "cb30019c",
+  "cableknit-solid-7a7d82": "72560e5a"
  }
 }

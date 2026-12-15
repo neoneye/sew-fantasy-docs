@@ -1,0 +1,163 @@
+{
+ "id": "operagloves",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 6,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "0.53 m² of skin (about 6 sq ft), in skins with a clear area of at least 33 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 413.4116412944256,
+  "thread": 13.375525956243916,
+  "sewMin": 37.86718168656111,
+  "cutMin": 60,
+  "level": "Intermediate",
+  "weight": 211
+ },
+ "notions": [
+  "6 × button, 0.6 cm across",
+  "Sewing thread: about 20 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close the hand",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the fingers",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the tips",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the fingers and thumbs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Opera glove, left hand",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, left index finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, left middle finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, left ring finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, left little finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, left thumb",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, right hand",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, right index finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, right middle finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, right ring finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, right little finger",
+   "cloth": 0
+  },
+  {
+   "name": "Opera glove, right thumb",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Smooth nappa leather, solid colour",
+   "cid": "nappa",
+   "colour": "#f2ede2",
+   "kind": "leather",
+   "weight": 520,
+   "stretch": 0,
+   "note": "A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.5264771625771277,
+   "area": 4050,
+   "buyText": "0.53 m² of skin (about 6 sq ft), in skins with a clear area of at least 33 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "handL",
+    "indexL",
+    "middleL",
+    "ringL",
+    "littleL",
+    "thumbL",
+    "handR",
+    "indexR",
+    "middleR",
+    "ringR",
+    "littleR",
+    "thumbR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "nappa",
+   "print": "solid",
+   "colour": "#f2ede2",
+   "ids": [
+    "handL",
+    "indexL",
+    "middleL",
+    "ringL",
+    "littleL",
+    "thumbL",
+    "handR",
+    "indexR",
+    "middleR",
+    "ringR",
+    "littleR",
+    "thumbR"
+   ],
+   "slug": "nappa-solid-f2ede2"
+  }
+ ],
+ "fp": "450370e3"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "fingerlessgloves",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 12,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "0.12 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 17 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 201.58360662718587,
+  "thread": 6.244340985561204,
+  "sewMin": 23.322143043042797,
+  "cutMin": 57,
+  "level": "Intermediate",
+  "weight": 49
+ },
+ "notions": [
+  "2 × press stud, 0.9 cm across",
+  "Sewing thread: about 10 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Close the hand",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Close the fingers",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Bind the open ends",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the fingers and thumbs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the top",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Finish the cuffs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the snaps",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Fingerless glove, left hand",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, left index finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, left middle finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, left ring finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, left little finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, left thumb",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, right hand",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, right index finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, right middle finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, right ring finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, right little finger",
+   "cloth": 0
+  },
+  {
+   "name": "Fingerless glove, right thumb",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Smooth nappa leather, solid colour",
+   "cid": "nappa",
+   "colour": "#151517",
+   "kind": "leather",
+   "weight": 520,
+   "stretch": 0,
+   "note": "A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.",
+   "main": true,
+   "buy": 0,
+   "width": 150,
+   "small": false,
+   "hide": true,
+   "skin": 0.1222612957872097,
+   "area": 940,
+   "buyText": "0.12 m² of skin (about 2 sq ft), in skins with a clear area of at least 22 cm × 17 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "ids": [
+    "handL",
+    "indexL",
+    "middleL",
+    "ringL",
+    "littleL",
+    "thumbL",
+    "handR",
+    "indexR",
+    "middleR",
+    "ringR",
+    "littleR",
+    "thumbR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "nappa",
+   "print": "solid",
+   "colour": "#151517",
+   "ids": [
+    "handL",
+    "indexL",
+    "middleL",
+    "ringL",
+    "littleL",
+    "thumbL",
+    "handR",
+    "indexR",
+    "middleR",
+    "ringR",
+    "littleR",
+    "thumbR"
+   ],
+   "slug": "nappa-solid-151517"
+  }
+ ],
+ "fp": "5774fb1d"
+}

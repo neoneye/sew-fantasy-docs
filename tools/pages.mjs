@@ -120,7 +120,7 @@ const dir = join(here, "docs/garment");
 for (const f of readdirSync(dir)) {
   const id = f.replace(/\.md$/, "");
   if (f.endsWith(".md") && !SF.GARMENTS[id]) { rmSync(join(dir, f)); console.log(`removed ${f}`); }
-  if (!f.includes(".") && !SF.GARMENTS[MERGED[id]]) rmSync(join(dir, f), { recursive: true });
+  if (!f.includes(".") && !SF.GARMENTS[MERGED[id]] && !(SF.GLOVES || {})[id]) rmSync(join(dir, f), { recursive: true });
 }
 let moved = 0;
 for (const [old, id] of Object.entries(MERGED)) {
@@ -128,6 +128,13 @@ for (const [old, id] of Object.entries(MERGED)) {
   const to = `https://neoneye.github.io/sew-fantasy/documentation/garment/${id}/`, name = SF.GARMENTS[id].name.replace(/&/g, "&amp;").replace(/</g, "&lt;");
   mkdirSync(join(dir, old), { recursive: true });
   writeFileSync(join(dir, old, "index.html"), `<!DOCTYPE html>\n<!-- Written by tools/pages.mjs: the garment "${old}" is now "${id}". -->\n<html lang="en"><head><meta charset="utf-8"><title>${name}</title><meta name="robots" content="noindex"><link rel="canonical" href="${to}"><meta http-equiv="refresh" content="0; url=../${id}/"></head>\n<body><p>This page has moved: <a href="../${id}/">${name}</a>.</p></body></html>\n`);
+  moved++;
+}
+// The gloves were garments until they became an accessory (Accessories → Gloves): their old pages send the reader to it.
+for (const [id, g] of Object.entries(SF.GLOVES || {})) {
+  const to = "https://neoneye.github.io/sew-fantasy/documentation/guide/shoes/#gloves", name = g.name.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  mkdirSync(join(dir, id), { recursive: true });
+  writeFileSync(join(dir, id, "index.html"), `<!DOCTYPE html>\n<!-- Written by tools/pages.mjs: the gloves "${id}" are now an accessory. -->\n<html lang="en"><head><meta charset="utf-8"><title>${name}</title><meta name="robots" content="noindex"><link rel="canonical" href="${to}"><meta http-equiv="refresh" content="0; url=../../guide/shoes/#gloves"></head>\n<body><p>The gloves are now worn as an accessory: <a href="../../guide/shoes/#gloves">${name}</a>.</p></body></html>\n`);
   moved++;
 }
 console.log(`${n} garment pages, ${moved} old addresses sent on`);

@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, bracelets, navel jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, gloves, bracelets, navel jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, bracelets, navel jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, gloves, bracelets, navel jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list of items has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -279,6 +279,30 @@ band. Like the other accessories, a garment is drawn over it.
 | Long string of pearls | hanging down the chest | `pearls` |
 | Layered gold chains | three chains of different lengths, the longest with a bead | `layered` |
 | Silver collar | a thick, stiff ring at the base of the neck | `collar` |
+
+## Gloves
+
+**Gloves** puts a pair on both hands, worn with whatever garment is on. Each is shaped round the hand as it is posed, so the
+fingers curl inside it and the wrist bends with it, and goes up the arm as far as that kind is usually worn. It is drawn in
+its own cloth, as the garments are: the lace mitts show the skin through their holes. Under a glove that closes over the
+whole hand, no skin shows through. **Colour** changes the colour of the cloth.
+
+| Gloves | What they look like | In a link, `&gloves=` |
+|---|---|---|
+| None | | `none` |
+| White kid opera gloves, above the elbow | smooth white leather to above the elbow, three small buttons at the wrist (1850s to 1920s) | `operagloves` |
+| Black lace mitts, fingerless, to the forearm | black lace from the knuckles to the forearm, a short thumb (1850s and 60s) | `lacemitts` |
+| White cotton day gloves, wrist length | plain white cotton to the wrist, one button (1950s) | `daygloves` |
+| Black satin evening gloves, to the elbow | glossy black satin to the elbow (1950s) | `eveninggloves` |
+| Tan leather driving gloves, open knuckles | tan leather with an open back over the knuckles and a snap at the wrist (1960s) | `drivinggloves` |
+| Brown leather gauntlets, flared cuff | brown leather with a wide cuff that flares up the forearm (1920s) | `gauntlets` |
+| Red wool knit gloves, ribbed cuff | red knitted wool, a little loose | `knitgloves` |
+| Grey cable knit mittens | grey cable knit over all four fingers together, the thumb apart | `mittens` |
+| Black vinyl gloves, over the elbow | shiny black vinyl to above the elbow (1990s) | `vinylgloves` |
+| Black leather fingerless gloves, open knuckles | black leather cut off at the first joint, open over the knuckles, a snap at the wrist (2000s on) | `fingerlessgloves` |
+
+Until December 2026 the gloves were garments, with patterns of their own. A link from then (such as `&g=operagloves`)
+now shows the gloves with the usual garment.
 
 ## Bracelet
 

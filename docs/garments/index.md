@@ -73,7 +73,6 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 | Garment | Cloth as designed | Id |
 |---|---|---|
 | [Clear raincoat over a black wet-look bodysuit](../garment/clearmac.md) | Clear PVC film | `clearmac` |
-| [Purple one-legged catsuit](../garment/onelegsuit.md) | Shiny spandex | `onelegsuit` |
 | [Pink aerobics leotard, blue tights, leg warmers and sweatbands](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
 | [Pink zebra leotard over cycling shorts, slouch socks and bum bag](../garment/leotardshorts.md) | Shiny spandex | `leotardshorts` |
 | [Red vinyl long-sleeve zip bodysuit](../garment/redvinylbodysuit.md) | Wet-look vinyl | `redvinylbodysuit` |
@@ -106,6 +105,7 @@ All 308 garments, in the groups of **Cloth → Categories**. A garment can be in
 |---|---|---|
 | [Chrome catsuit](../garment/chromesuit.md) | Metallic lycra | `chromesuit` |
 | [Black catsuit with a neon grid](../garment/gridsuit.md) | Shiny spandex | `gridsuit` |
+| [Purple one-legged catsuit](../garment/onelegsuit.md) | Shiny spandex | `onelegsuit` |
 | [Silver quilted crew coverall](../garment/crewsuit.md) | Metallised quilted nylon | `crewsuit` |
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Black latex catsuit](../garment/latexsuit.md) | Latex sheet | `latexsuit` |

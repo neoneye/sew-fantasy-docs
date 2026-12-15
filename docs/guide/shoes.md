@@ -1,12 +1,12 @@
 ---
-description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, navel jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
+description: "The Accessories page: hair, ready-made hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, bracelets, navel jewellery, nails, toenails and shoes that stay on the mannequin while you try garments."
 ---
 
 # Accessories
 
 ![The Accessories page: a red crocodile suit with black engineer boots](../images/shoes.jpg)
 
-Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, navel jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
+Hair, headwear, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, bracelets, navel jewellery, nails, toenails and shoes are ready-made: nothing about them is cut or sewn. They stay on at every stage, so garments can be
 tried with them. The dress form has no head or feet and wears none of them. Each list of items has a **Randomize** button at the top,
 which puts on another item from it, picked at random.
 
@@ -279,6 +279,29 @@ band. Like the other accessories, a garment is drawn over it.
 | Long string of pearls | hanging down the chest | `pearls` |
 | Layered gold chains | three chains of different lengths, the longest with a bead | `layered` |
 | Silver collar | a thick, stiff ring at the base of the neck | `collar` |
+
+## Bracelet
+
+**Bracelet** goes round the arm just above the wrist bone, worked out from the arm's own shape there, so it follows the
+pose and the mannequin's size: a band lies on the skin, a bangle stands a little off it. The buttons under the list put
+it on the **Left wrist**, the **Right wrist** or **Both wrists** (in a link, `&braceleton=left`, `right` or `both`).
+**Colour** changes the metal, the beads or the band; on those of several colours it changes the first of them.
+
+| Bracelet | What it looks like | In a link, `&bracelet=` |
+|---|---|---|
+| None | | `none` |
+| Victorian gold bangle with a garnet (1850s–80s) | a gold band with a red stone and two small gold balls | `victorian` |
+| Jet beads, three strands (1860s–80s mourning) | three rows of glossy black beads | `jet` |
+| Art Deco platinum and diamond bracelet (1920s) | a band with a row of stones on top, smaller ones beside them | `deco` |
+| Gold watch on a leather strap (1920s on) | a round gold case with a white dial and two hands | `watch` |
+| Bakelite bangles, three colours (1930s) | three thick, glossy bangles: red, butterscotch and green | `bakelite` |
+| Gold charm bracelet (1950s) | a loose chain with drops and discs hanging from it | `charm` |
+| Woven friendship bracelet (1970s on) | a flat band in diagonal stripes of five colours | `friendship` |
+| Jelly bracelets, a stack (1980s) | eleven thin, clear-coloured rings | `jelly` |
+| Diamond tennis bracelet (1980s on) | a fine line of stones all round | `tennis` |
+| Slap bracelet, neon print (1990s) | a wide band in pink, green, yellow and black | `slap` |
+| Yellow silicone wristband (2000s) | a plain rubber band | `silicone` |
+| Smartwatch, black band (2010s on) | a black band and a square black case | `smartwatch` |
 
 ## Navel
 

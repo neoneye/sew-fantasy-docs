@@ -27,6 +27,14 @@ and 67) are taped over a bent elbow, so the men here have 62 and 64.5, which giv
 people have. The men's table has no hip column, so the men's hips, like every shoulder width, inside leg and shape slider,
 are this page's own proportions. The ASTM tables (D5585, D6240, D6960) are paywalled and were not used.
 
+**Upper arm, round the biceps** is the girth of the upper arm, taped at its fullest, about a quarter of the way from the
+shoulder joint to the wrist. A figure starts with the upper arm that goes with its chest (Woman 27.5 cm, Man 29.5, Woman
+3XL 41.5, Man 3XL 41), or with its own where one is published (Arnold Schwarzenegger 56). Moved, it changes the arm
+above the elbow: fully over the upper arm, by half at the shoulder joint, less and less down the forearm and not at the
+wrist, so a heavy arm is heavy where arms are. It is its own measurement: it stays where it is when the chest changes.
+Sleeves are drafted round it, so a fuller arm gets a wider sleeve. The Model stage labels it on the figure's right arm;
+in a link it is `&upperArm=34`.
+
 There are also [figures after people's published measurements](people.md).
 
 ## Head

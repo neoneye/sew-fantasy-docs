@@ -12,7 +12,7 @@
   "sewMin": 13.742853671309524,
   "cutMin": 35,
   "level": "Beginner",
-  "weight": 248
+  "weight": 249
  },
  "notions": [
   "Sewing thread: about 10 m in all, so one 200 m reel"
@@ -70,7 +70,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2760,
+   "area": 2765,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "skF",

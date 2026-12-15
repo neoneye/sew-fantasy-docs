@@ -279,7 +279,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4494,
+   "area": 4506,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontC",
@@ -345,7 +345,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6208,
+   "area": 6224,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "neckFrill",
@@ -397,7 +397,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3985,
+   "area": 3989,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "net1",

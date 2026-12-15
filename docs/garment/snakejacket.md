@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of black scale-embossed leather. It is c
 
 **Scale-embossed leather, solid colour**, black  
 Leather, about 700 g/m², no stretch. Real snake and crocodile skins are small and costly, so most "exotic" jackets are cowhide pressed between heated plates that emboss the scales, then glazed.  
-To buy: 1.41 m² of skin (about 16 sq ft), in skins with a clear area of at least 59 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;120 / EUR&nbsp;103**.  
+To buy: 1.42 m² of skin (about 16 sq ft), in skins with a clear area of at least 59 cm × 66 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;120 / EUR&nbsp;103**.  
 Wikipedia: [Snakeskin](https://en.wikipedia.org/wiki/Snakeskin) · [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>

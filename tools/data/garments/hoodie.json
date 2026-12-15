@@ -12,7 +12,7 @@
   "sewMin": 71.38583951745517,
   "cutMin": 107,
   "level": "Advanced",
-  "weight": 505
+  "weight": 507
  },
  "notions": [
   "Front zip, left half: one zip about 19 cm long",
@@ -162,7 +162,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13619,
+   "area": 13663,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "front",
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1498,
+   "area": 1508,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",

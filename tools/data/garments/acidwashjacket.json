@@ -12,7 +12,7 @@
   "sewMin": 97.13873421706407,
   "cutMin": 73,
   "level": "Advanced",
-  "weight": 495
+  "weight": 496
  },
  "notions": [
   "7 × metal button or ornament, 1.1 cm across",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12381,
+   "area": 12412,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",

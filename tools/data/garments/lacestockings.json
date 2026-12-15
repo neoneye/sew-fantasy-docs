@@ -75,7 +75,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3738,
+   "area": 3742,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -126,5 +126,5 @@
    "slug": "net-lace-141416"
   }
  ],
- "fp": "882c761b"
+ "fp": "601251d1"
 }

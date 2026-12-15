@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1205.061579974816,
-  "thread": 156.01477308426053,
-  "sewMin": 44.44309627431134,
+  "seam": 1205.075002628099,
+  "thread": 156.01673716542578,
+  "sewMin": 44.44335072759217,
   "cutMin": 42,
   "level": "Beginner",
   "weight": 38
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2000,
+   "area": 2012,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -145,5 +145,5 @@
    "slug": "tricot-pastel-f6efe6"
   }
  ],
- "fp": "2dc3336d"
+ "fp": "4be4ba53"
 }

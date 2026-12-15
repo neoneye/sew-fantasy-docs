@@ -12,7 +12,7 @@
   "sewMin": 116.6347921293674,
   "cutMin": 66,
   "level": "Advanced",
-  "weight": 464
+  "weight": 465
  },
  "notions": [
   "Front zip: one zip about 83 cm long",
@@ -131,7 +131,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 24438,
+   "area": 24461,
    "buyText": "240 cm of 150 cm wide",
    "ids": [
     "frontL",

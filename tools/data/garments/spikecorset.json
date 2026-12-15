@@ -12,7 +12,7 @@
   "sewMin": 360.1893451480624,
   "cutMin": 103,
   "level": "Intermediate",
-  "weight": 92
+  "weight": 93
  },
  "notions": [
   "8 × press stud, 0.6 cm across",
@@ -183,7 +183,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2835,
+   "area": 2866,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "buskL",

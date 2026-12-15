@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2093,
+   "area": 2100,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -178,7 +178,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1505,
+   "area": 1514,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "midL",

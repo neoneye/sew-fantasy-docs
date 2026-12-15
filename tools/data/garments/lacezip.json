@@ -12,7 +12,7 @@
   "sewMin": 66.3723981358834,
   "cutMin": 109,
   "level": "Advanced",
-  "weight": 334
+  "weight": 335
  },
  "notions": [
   "Front zip: one zip about 65 cm long",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10229,
+   "area": 10251,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "frontCL",
@@ -197,7 +197,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4364,
+   "area": 4378,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeFL",
@@ -221,7 +221,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 587,
+   "area": 612,
    "buyText": "A remnant at least 127 cm × 9.7 cm",
    "ids": [
     "edgeFL",

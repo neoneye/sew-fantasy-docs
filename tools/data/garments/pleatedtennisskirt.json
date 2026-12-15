@@ -12,7 +12,7 @@
   "sewMin": 28.414413194859797,
   "cutMin": 36,
   "level": "Beginner",
-  "weight": 81
+  "weight": 82
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4271,
+   "area": 4317,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeF",

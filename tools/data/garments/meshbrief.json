@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "50 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 381.92944538800873,
-  "thread": 66.15334898168652,
-  "sewMin": 31.02880849196511,
+  "seam": 381.9277011327584,
+  "thread": 66.15144357305331,
+  "sewMin": 31.02863782904882,
   "cutMin": 64,
   "level": "Intermediate",
-  "weight": 47
+  "weight": 48
  },
  "notions": [
   "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -131,7 +131,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2332,
+   "area": 2358,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "front",
@@ -161,7 +161,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 352,
+   "area": 356,
    "buyText": "A remnant at least 27 cm × 25 cm",
    "ids": [
     "meshL",
@@ -200,5 +200,5 @@
    "slug": "tulle-solid-141416"
   }
  ],
- "fp": "f776d441"
+ "fp": "14978fe1"
 }

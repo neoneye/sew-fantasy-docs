@@ -211,7 +211,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 27100,
+   "area": 27161,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "one1",
@@ -260,7 +260,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 824,
+   "area": 830,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "band2",
@@ -281,7 +281,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6392,
+   "area": 6397,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "slip1",

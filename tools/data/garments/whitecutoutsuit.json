@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1247.0065927641906,
-  "thread": 174.40858188417502,
-  "sewMin": 44.00622942723939,
+  "seam": 1247.0146178538942,
+  "thread": 174.4097905225688,
+  "sewMin": 44.0063773285142,
   "cutMin": 36,
   "level": "Beginner",
-  "weight": 79
+  "weight": 80
  },
  "notions": [
   "2 × metal ring, 2.5 cm across",
@@ -105,7 +105,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3954,
+   "area": 3978,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -129,5 +129,5 @@
    "slug": "gloss-solid-f1f2f4"
   }
  ],
- "fp": "1e1109f"
+ "fp": "cdf433fd"
 }

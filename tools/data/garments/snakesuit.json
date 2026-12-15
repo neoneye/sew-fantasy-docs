@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1131.597803756114,
-  "thread": 133.92225994302598,
-  "sewMin": 48.737077237361184,
+  "seam": 1131.6045488250998,
+  "thread": 133.92328844182228,
+  "sewMin": 48.73720011435082,
   "cutMin": 40,
   "level": "Intermediate",
-  "weight": 94
+  "weight": 95
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 194 cm (nine tenths of the 215 cm of edge it goes on), plus 10 cm to spare",
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4970,
+   "area": 4982,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -134,5 +134,5 @@
    "slug": "tricot-pinksnake-f4a3bd"
   }
  ],
- "fp": "e379cf3a"
+ "fp": "59a2bdcc"
 }

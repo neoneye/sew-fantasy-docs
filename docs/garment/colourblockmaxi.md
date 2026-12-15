@@ -77,7 +77,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=colourblockmaxi), made by the app for any figure.
 

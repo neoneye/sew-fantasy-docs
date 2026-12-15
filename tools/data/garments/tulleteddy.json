@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 5,
   "buy": "190 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 340.04907764309996,
-  "thread": 24.337709928624324,
-  "sewMin": 38.9101542769146,
+  "seam": 340.04751313676627,
+  "thread": 24.33795778496928,
+  "sewMin": 38.910099017033744,
   "cutMin": 178,
   "level": "Intermediate",
   "weight": 68
@@ -231,7 +231,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 738,
+   "area": 745,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "briefFL",
@@ -254,7 +254,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 958,
+   "area": 961,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "elasticF",
@@ -287,7 +287,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5468,
+   "area": 5472,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "drapeL",
@@ -318,7 +318,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 352,
+   "area": 360,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "laceFL",
@@ -341,7 +341,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 142,
+   "area": 147,
    "buyText": "A remnant at least 15 cm × 20 cm",
    "ids": [
     "gusset"
@@ -425,5 +425,5 @@
    "slug": "tulle-solid-f4f1ec"
   }
  ],
- "fp": "9fbebe6f"
+ "fp": "88cb900e"
 }

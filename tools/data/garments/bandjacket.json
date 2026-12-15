@@ -12,7 +12,7 @@
   "sewMin": 86.2795579156892,
   "cutMin": 133,
   "level": "Advanced",
-  "weight": 311
+  "weight": 312
  },
  "notions": [
   "12 × press stud, 1.9 cm across",
@@ -208,7 +208,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10839,
+   "area": 10869,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontCL",
@@ -269,7 +269,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 488,
+   "area": 498,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "goldL1",

@@ -12,7 +12,7 @@
   "sewMin": 62.42005199125434,
   "cutMin": 196,
   "level": "Advanced",
-  "weight": 293
+  "weight": 295
  },
  "notions": [
   "Front zip: one zip about 62 cm long",
@@ -246,7 +246,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8252,
+   "area": 8284,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -279,7 +279,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2004,
+   "area": 2030,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontRL",
@@ -306,7 +306,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 964,
+   "area": 967,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "slvBlueL",
@@ -333,7 +333,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1289,
+   "area": 1300,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",

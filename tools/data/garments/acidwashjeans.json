@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1952.4197896595315,
-  "thread": 121.31254718127411,
-  "sewMin": 114.43084298950673,
+  "seam": 1950.7545411365872,
+  "thread": 121.20151766857205,
+  "sewMin": 114.3850128500999,
   "cutMin": 74,
   "level": "Advanced",
-  "weight": 514
+  "weight": 516
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -177,7 +177,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12856,
+   "area": 12890,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -221,5 +221,5 @@
    "slug": "denim-acidwash-3b5a8c"
   }
  ],
- "fp": "b6f5c56a"
+ "fp": "730f2444"
 }

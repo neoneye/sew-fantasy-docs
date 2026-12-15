@@ -188,7 +188,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4498,
+   "area": 4518,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -214,7 +214,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 959,
+   "area": 969,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frillNF",
@@ -264,7 +264,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 723,
+   "area": 729,
    "buyText": "A remnant at least 72 cm × 28 cm",
    "ids": [
     "yokeF",

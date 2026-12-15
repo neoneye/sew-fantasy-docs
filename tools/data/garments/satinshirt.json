@@ -114,7 +114,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 595,
+   "area": 599,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "collar",
@@ -136,7 +136,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2872,
+   "area": 2876,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "sleeveL",
@@ -157,7 +157,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2617,
+   "area": 2620,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front"
@@ -177,7 +177,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2602,
+   "area": 2606,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "back"

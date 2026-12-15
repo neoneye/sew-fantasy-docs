@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "190 cm of 150 cm wide",
-  "seam": 659.3074921019544,
-  "thread": 114.35927056720234,
-  "sewMin": 31.60905107317861,
+  "seam": 659.0730427970345,
+  "thread": 114.31941417108669,
+  "sewMin": 31.5995539516265,
   "cutMin": 46,
   "level": "Beginner",
-  "weight": 181
+  "weight": 182
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.6 cm wide: 80 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11341,
+   "area": 11365,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "jersey-melange-a9adb6"
   }
  ],
- "fp": "fd504d2"
+ "fp": "b0b2e416"
 }

@@ -12,7 +12,7 @@
   "sewMin": 35.436060302152825,
   "cutMin": 88,
   "level": "Intermediate",
-  "weight": 256
+  "weight": 257
  },
  "notions": [
   "Elastic: step 3 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4156,
+   "area": 4170,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontC",
@@ -146,7 +146,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 941,
+   "area": 946,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "cableL",
@@ -167,7 +167,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 967,
+   "area": 971,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "back"

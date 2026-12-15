@@ -12,7 +12,7 @@
   "sewMin": 42.982420827553575,
   "cutMin": 50,
   "level": "Intermediate",
-  "weight": 636
+  "weight": 637
  },
  "notions": [
   "Back zip: one zip about 48 cm long",
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7063,
+   "area": 7082,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",

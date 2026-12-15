@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "110 cm off the roll in 2 cloths",
-  "seam": 953.6565972663172,
-  "thread": 170.66979593199454,
-  "sewMin": 40.54668064147769,
+  "seam": 953.614416800337,
+  "thread": 170.66220321276694,
+  "sewMin": 40.545798161495675,
   "cutMin": 52,
   "level": "Beginner",
   "weight": 87
@@ -100,7 +100,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2977,
+   "area": 2979,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "skirtF",
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2445,
+   "area": 2452,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "topF",
@@ -151,5 +151,5 @@
    "slug": "jersey-mottle-2d57b6"
   }
  ],
- "fp": "b61223e3"
+ "fp": "9aec1bbe"
 }

@@ -50,6 +50,84 @@ badge, belt or shoes.
 Not made: boots, gloves, holsters and the knee guards (shoes and props are not garments here), raglan seams on the
 navy suit, and the lettering on tapes and badges.
 
+## Hi-vis and emergency uniforms
+
+For people who work where traffic, trains or fire can reach them. The cloth is fluorescent, so it is seen by day.
+Bands of retroreflective tape send a headlight's beam back to the driver, so they are seen at night. The tape goes
+round the body, the arms and the legs, which is where a driver sees the shape of a person.
+
+Each band of tape is a piece of its own. It is laid on the piece under it, on that piece's own pattern, so it follows
+the folds of the cloth, and it is stitched along both its edges. On a real garment the tape goes on while the pieces
+are still flat, so the side and underarm seams catch its ends. A firefighter's tape is *triple trim*: a silver
+stripe between two fluorescent lime ones, 7.5 cm wide.
+
+### Yellow hi-vis vest
+
+A road worker's vest. The leather zip vest, made loose and to the hip, with two bands round the body and two braces of
+tape over the shoulders.
+
+[Its page](../garment/hivisvest.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisvest)
+
+### Orange hi-vis parka with a hood
+
+The uniform sheath with a hood and a little flare, cut to the hip, with two bands round the body and two round each
+sleeve.
+
+[Its page](../garment/hivisparka.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisparka)
+
+### Paramedic's jacket, yellow and green
+
+The same jacket with a stand collar, its body fluorescent yellow and its sleeves bottle-green gabardine.
+
+[Its page](../garment/paramedicjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=paramedicjacket)
+
+### Traffic officer's hi-vis jacket with a check band
+
+A deep band of blue and white checks goes round the chest, and silver tape goes round the sleeves.
+
+[Its page](../garment/checkbandjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=checkbandjacket)
+
+### Firefighter's turnout coat
+
+To mid-thigh in tan duck canvas, with a tall storm collar and triple trim round the body and the sleeves. A real turnout
+coat is of flame-resistant aramid, with a moisture barrier and a thermal lining, and its zip is under a flap.
+
+[Its page](../garment/turnoutcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=turnoutcoat)
+
+### Firefighter's turnout trousers with braces
+
+Roomy trousers, high in the waist, with big pockets on the thighs and triple trim round each leg. Black braces hold
+them up.
+
+[Its page](../garment/turnoutpants.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=turnoutpants)
+
+### Orange hi-vis work trousers
+
+Straight trousers with belt loops and cargo pockets, and two bands of tape round each leg below the knee.
+
+[Its page](../garment/hivistrousers.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivistrousers)
+
+### Orange hi-vis railway coverall
+
+The tailored coverall with tape round the body, the arms and the legs.
+
+[Its page](../garment/hiviscoverall.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hiviscoverall)
+
+### Yellow hi-vis bib overalls
+
+The denim bib overalls cut in fluorescent cloth, with two bands round each leg.
+
+[Its page](../garment/hivisbib.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisbib)
+
+### Neon orange hi-vis hoodie
+
+The half-zip hoodie in neon orange sweatshirting, with one band round the chest and one round each sleeve.
+
+[Its page](../garment/hivishoodie.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivishoodie)
+
+Not made: the reflective lettering on backs, the radio loops and badge holders, the knee pads of turnout trousers,
+helmets, boots and breathing sets.
+
 ## Prison uniforms
 
 After reference photos, with two prints: *Broad bands, across* and *Ticking stripes, lengthwise*.

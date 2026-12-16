@@ -340,7 +340,17 @@
   "cravatshirt": "1:6642de1f",
   "straptrousers": "1:f7da9a6a",
   "frenchknickers": "1:52fd3d26",
-  "bloomers": "1:883280f4"
+  "bloomers": "1:883280f4",
+  "hivisvest": "1:16c777a2",
+  "hivisparka": "1:93248f4",
+  "paramedicjacket": "1:e887d9e6",
+  "checkbandjacket": "1:651e8638",
+  "turnoutcoat": "1:c060983f",
+  "turnoutpants": "1:dcb62929",
+  "hivistrousers": "1:654e91b3",
+  "hiviscoverall": "1:4bbdedd8",
+  "hivisbib": "1:9b77cb96",
+  "hivishoodie": "1:91a27914"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -868,6 +878,17 @@
   "cableknit-solid-7a7d82": "72560e5a",
   "silksatin-solid-e9c3ae": "bf62521f",
   "net-finelace-efe3d3": "64658954",
-  "batiste-solid-f2cbd0": "c6de6b78"
+  "batiste-solid-f2cbd0": "c6de6b78",
+  "hivis-solid-d7f21c": "f7d5e38c",
+  "reflective-solid-c9ccd2": "699cc43f",
+  "hivis-solid-ff6a1c": "44f7926c",
+  "hivis-solid-dcf21e": "c1ce7972",
+  "gabardine-solid-1d5236": "e7fd4328",
+  "reflective-checkband-1f3d96": "368b0a67",
+  "canvas-solid-b8955a": "f75f34a2",
+  "reflective-tripletrim-c9ccd2": "5c76c985",
+  "canvas-solid-1a1a1c": "8b644f68",
+  "sweat-solid-ff5a14": "d73ec07e",
+  "ribknit-solid-ff5a14": "f1168d63"
  }
 }

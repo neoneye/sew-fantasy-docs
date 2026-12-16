@@ -1,0 +1,249 @@
+{
+ "id": "turnoutpants",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 11,
+  "steps": 12,
+  "machines": 5,
+  "cloths": 3,
+  "buy": "400 cm off the roll in 3 cloths",
+  "seam": 2433.035765028994,
+  "thread": 212.29656827268272,
+  "sewMin": 88.73509202269,
+  "cutMin": 100,
+  "level": "Advanced",
+  "weight": 712
+ },
+ "notions": [
+  "Fly zip: one zip about 13 cm long",
+  "1 × button, 1.5 cm across",
+  "Iron-on interfacing for waistband: about 400 cm²",
+  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Five-thread safety stitch",
+   "stitch": "516"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Buttonhole machine",
+   "stitch": "304"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Seat seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Set the zip into the fly",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front rise below the fly",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Five-thread safety stitch (stitch 516, 2 needles, 5 threads)"
+  },
+  {
+   "name": "Sew on the cargo pockets",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Buttonhole in the waistband",
+   "machine": "Buttonhole machine (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the button",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Sew on the reflective tape",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Cargo pocket, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Cargo pocket, right",
+   "cloth": 0
+  },
+  {
+   "name": "Waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Reflective tape round the left leg, shin",
+   "cloth": 1
+  },
+  {
+   "name": "Reflective tape round the right leg, shin",
+   "cloth": 1
+  },
+  {
+   "name": "Brace, left",
+   "cloth": 2
+  },
+  {
+   "name": "Brace, right",
+   "cloth": 2
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton duck canvas, solid colour",
+   "cid": "canvas",
+   "colour": "#b8955a",
+   "kind": "woven",
+   "weight": 400,
+   "stretch": 0,
+   "note": "A heavy, close plain weave of thick cotton yarns, as in workwear and sails. It wears in pale at the edges and folds, and is sewn with a jeans needle and heavy thread.",
+   "main": true,
+   "buy": 220,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 15574,
+   "buyText": "220 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "cargoL",
+    "frontR",
+    "backR",
+    "cargoR",
+    "band"
+   ]
+  },
+  {
+   "text": "Reflective cloth, triple trim: silver between lime stripes (placement print)",
+   "cid": "reflective",
+   "colour": "#c9ccd2",
+   "kind": "woven",
+   "weight": 160,
+   "stretch": 0,
+   "note": "A cloth coated with millions of tiny glass beads over an aluminium layer. Each bead sends light straight back to where it came from, so the cloth is dull grey by day and blazes white in headlamps or a camera flash.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 847,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "tapeLegL1",
+    "tapeLegR1"
+   ]
+  },
+  {
+   "text": "Cotton duck canvas, solid colour",
+   "cid": "canvas",
+   "colour": "#1a1a1c",
+   "kind": "woven",
+   "weight": 400,
+   "stretch": 0,
+   "note": "A heavy, close plain weave of thick cotton yarns, as in workwear and sails. It wears in pale at the edges and folds, and is sewn with a jeans needle and heavy thread.",
+   "main": false,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1877,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "braceL",
+    "braceR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "canvas",
+   "print": "solid",
+   "colour": "#b8955a",
+   "ids": [
+    "frontL",
+    "backL",
+    "cargoL",
+    "frontR",
+    "backR",
+    "cargoR",
+    "band"
+   ],
+   "slug": "canvas-solid-b8955a"
+  },
+  {
+   "cloth": "reflective",
+   "print": "tripletrim",
+   "colour": "#c9ccd2",
+   "ids": [
+    "tapeLegL1",
+    "tapeLegR1"
+   ],
+   "slug": "reflective-tripletrim-c9ccd2"
+  },
+  {
+   "cloth": "canvas",
+   "print": "solid",
+   "colour": "#1a1a1c",
+   "ids": [
+    "braceL",
+    "braceR"
+   ],
+   "slug": "canvas-solid-1a1a1c"
+  }
+ ],
+ "fp": "dcb62929"
+}

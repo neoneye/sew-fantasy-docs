@@ -1,12 +1,12 @@
 ---
-description: "All 341 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 351 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 341 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 351 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -105,6 +105,8 @@ All 341 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Orange hi-vis railway coverall](../garment/hiviscoverall.md) | Fluorescent polyester | `hiviscoverall` |
+| [Yellow hi-vis bib overalls](../garment/hivisbib.md) | Fluorescent polyester | `hivisbib` |
 | [Chrome catsuit](../garment/chromesuit.md) | Metallic lycra | `chromesuit` |
 | [Black catsuit with a neon grid](../garment/gridsuit.md) | Shiny spandex | `gridsuit` |
 | [Purple one-legged catsuit](../garment/onelegsuit.md) | Shiny spandex | `onelegsuit` |
@@ -158,6 +160,7 @@ All 341 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Neon orange hi-vis hoodie](../garment/hivishoodie.md) | Sweatshirt fleece | `hivishoodie` |
 | [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
 | [Silk brocade waistcoat, gilt buttons](../garment/waistcoat.md) | Glossy satin | `waistcoat` |
 | [White lawn shirtwaist, black ribbon bow](../garment/shirtwaist1900.md) | Cotton batiste | `shirtwaist1900` |
@@ -348,6 +351,8 @@ All 341 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Firefighter's turnout trousers with braces](../garment/turnoutpants.md) | Cotton duck canvas | `turnoutpants` |
+| [Orange hi-vis work trousers](../garment/hivistrousers.md) | Fluorescent polyester | `hivistrousers` |
 | [Grey check trousers, straps under the foot](../garment/straptrousers.md) | Flannel | `straptrousers` |
 | [Bloomer costume: short dress over Turkish trousers](../garment/bloomercostume.md) | Cotton batiste | `bloomercostume` |
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
@@ -413,6 +418,10 @@ All 341 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Yellow hi-vis vest](../garment/hivisvest.md) | Fluorescent polyester | `hivisvest` |
+| [Paramedic's jacket, yellow and green](../garment/paramedicjacket.md) | Fluorescent polyester | `paramedicjacket` |
+| [Traffic officer's hi-vis jacket with a check band](../garment/checkbandjacket.md) | Fluorescent polyester | `checkbandjacket` |
+| [Firefighter's turnout coat](../garment/turnoutcoat.md) | Cotton duck canvas | `turnoutcoat` |
 | [Silk brocade waistcoat, gilt buttons](../garment/waistcoat.md) | Glossy satin | `waistcoat` |
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
 | [Grey flannel sack suit, four buttons](../garment/sacksuit.md) | Flannel | `sacksuit` |
@@ -466,6 +475,8 @@ All 341 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Orange hi-vis parka with a hood](../garment/hivisparka.md) | Fluorescent polyester | `hivisparka` |
+| [Firefighter's turnout coat](../garment/turnoutcoat.md) | Cotton duck canvas | `turnoutcoat` |
 | [Black wool frock coat, knee length](../garment/frockcoat.md) | Wool coating | `frockcoat` |
 | [Linen motoring duster, ankle length](../garment/dustercoat.md) | Linen | `dustercoat` |
 | [Rust-brown storm coat, collar up](../garment/stormcoat.md) | Waxed cotton | `stormcoat` |
@@ -496,6 +507,16 @@ All 341 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Brown duck-canvas overalls](../garment/canvasoveralls.md) | Cotton duck canvas | `canvasoveralls` |
 | [Chambray work shirt](../garment/chambrayshirt.md) | Chambray | `chambrayshirt` |
 | [Hi-vis bomber jacket](../garment/hivisjacket.md) | Fluorescent polyester | `hivisjacket` |
+| [Yellow hi-vis vest](../garment/hivisvest.md) | Fluorescent polyester | `hivisvest` |
+| [Orange hi-vis parka with a hood](../garment/hivisparka.md) | Fluorescent polyester | `hivisparka` |
+| [Paramedic's jacket, yellow and green](../garment/paramedicjacket.md) | Fluorescent polyester | `paramedicjacket` |
+| [Traffic officer's hi-vis jacket with a check band](../garment/checkbandjacket.md) | Fluorescent polyester | `checkbandjacket` |
+| [Firefighter's turnout coat](../garment/turnoutcoat.md) | Cotton duck canvas | `turnoutcoat` |
+| [Firefighter's turnout trousers with braces](../garment/turnoutpants.md) | Cotton duck canvas | `turnoutpants` |
+| [Orange hi-vis work trousers](../garment/hivistrousers.md) | Fluorescent polyester | `hivistrousers` |
+| [Orange hi-vis railway coverall](../garment/hiviscoverall.md) | Fluorescent polyester | `hiviscoverall` |
+| [Yellow hi-vis bib overalls](../garment/hivisbib.md) | Fluorescent polyester | `hivisbib` |
+| [Neon orange hi-vis hoodie](../garment/hivishoodie.md) | Sweatshirt fleece | `hivishoodie` |
 | [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
 | [White belted uniform dress](../garment/uniformbelt.md) | Chino twill | `uniformbelt` |
 | [White officer coat dress](../garment/uniformcoat.md) | Chino twill | `uniformcoat` |

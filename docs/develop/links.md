@@ -51,10 +51,23 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `necklacec` | its colour, six hex digits |
 | `navel` | from [the list of navel jewellery](../guide/shoes.md#navel) |
 | `navelc` | its colour, six hex digits |
-| `hair` | `none`, `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s` |
-| `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback` |
+| `bracelet` | from [the list of bracelets](../guide/shoes.md#bracelet) |
+| `braceletc` | its colour, six hex digits |
+| `braceleton` | `left` (without it), `right`, `both` |
+| `gloves` | from [the list of gloves](../guide/shoes.md#gloves) |
+| `glovec` | their colour, six hex digits |
+| `belt` | from [the list of belts](../guide/shoes.md#belt) |
+| `beltc` | its colour, six hex digits |
+| `socks` | from [the list of socks](../guide/shoes.md#socks) |
+| `sockc` | their colour, six hex digits |
+| `scarf` | from [the list of scarves and shawls](../guide/shoes.md#scarf-and-shawl) |
+| `scarfc` | its colour, six hex digits |
+| `hair` | `none`, or a style from [the hair tables](../guide/shoes.md#hair): `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s`, and the styles of 1850 to 1950 (`bandeaux1850s` … `ducktail1940s`) |
+| `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback`, and the cuts of 1850 to 1950, each given in [the hair tables](../guide/shoes.md#hair) (`bandeaux` … `ducktail`) |
+| `hairlen`, `haircurl`, `hairvol` | the Hair sliders: length 3 to 75, curl and volume 0 to 100 (%) |
+| `hairmix` | how the two colours are used: `one`, `split` (at the parting), `tips`, `streaks` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |
-| `backdrop` | `charcoal`, `greybrown`, `cloud`, `slate`, `teal`, `midnight`, `blush` |
+| `backdrop` | `none` (the plain studio, without it), `charcoal`, `greybrown`, `cloud`, `slate`, `teal`, `midnight`, `blush`, `canvas`, `oxblood`, `rose`, `seventies`, `portrait`, `tiedye`, `velvet`, `medallion`, `bouquet`, `regency`, `stage`, `haze`; see [the Studio page](../guide/studio.md) |
 | `dress` | `0` takes the garment off on the Model page |
 | `mode` | `stand` shows it on a dress form |
 | `xray` | `robot` for the robot mannequin, anything else for the skeleton |

@@ -1,12 +1,12 @@
 ---
-description: "All 351 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 361 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 351 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 361 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -105,6 +105,8 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Sage-green flight suit](../garment/flightsuit.md) | Chino twill | `flightsuit` |
+| [Red pit crew coverall with white bands](../garment/pitcrewsuit.md) | Chino twill | `pitcrewsuit` |
 | [Orange hi-vis railway coverall](../garment/hiviscoverall.md) | Fluorescent polyester | `hiviscoverall` |
 | [Yellow hi-vis bib overalls](../garment/hivisbib.md) | Fluorescent polyester | `hivisbib` |
 | [Chrome catsuit](../garment/chromesuit.md) | Metallic lycra | `chromesuit` |
@@ -160,6 +162,7 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
 | [Neon orange hi-vis hoodie](../garment/hivishoodie.md) | Sweatshirt fleece | `hivishoodie` |
 | [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
 | [Silk brocade waistcoat, gilt buttons](../garment/waistcoat.md) | Glossy satin | `waistcoat` |
@@ -211,6 +214,8 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black-and-white striped referee shirt](../garment/refereeshirt.md) | Cotton poplin | `refereeshirt` |
+| [Camouflage combat uniform](../garment/camouniform.md) | Chino twill | `camouniform` |
 | [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
 | [White lawn shirtwaist, black ribbon bow](../garment/shirtwaist1900.md) | Cotton batiste | `shirtwaist1900` |
 | [Grey sweater vest over a white shirt](../garment/vestovershirt.md) | Fine wool knit | `vestovershirt` |
@@ -230,6 +235,7 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Nurse's pale blue uniform dress](../garment/nursedress.md) | Cotton poplin | `nursedress` |
 | [Bloomer costume: short dress over Turkish trousers](../garment/bloomercostume.md) | Cotton batiste | `bloomercostume` |
 | [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
 | [White lawn tea gown, ruffled V](../garment/teagown.md) | Cotton batiste | `teagown` |
@@ -351,6 +357,9 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
+| [Camouflage combat uniform](../garment/camouniform.md) | Chino twill | `camouniform` |
+| [Houndstooth chef trousers](../garment/cheftrousers.md) | Chino twill | `cheftrousers` |
 | [Firefighter's turnout trousers with braces](../garment/turnoutpants.md) | Cotton duck canvas | `turnoutpants` |
 | [Orange hi-vis work trousers](../garment/hivistrousers.md) | Fluorescent polyester | `hivistrousers` |
 | [Grey check trousers, straps under the foot](../garment/straptrousers.md) | Flannel | `straptrousers` |
@@ -418,6 +427,8 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Airline captain's jacket, four gold rings](../garment/pilotjacket.md) | Wool gabardine | `pilotjacket` |
+| [Black security bomber with silver tape](../garment/securitybomber.md) | Nylon taffeta | `securitybomber` |
 | [Yellow hi-vis vest](../garment/hivisvest.md) | Fluorescent polyester | `hivisvest` |
 | [Paramedic's jacket, yellow and green](../garment/paramedicjacket.md) | Fluorescent polyester | `paramedicjacket` |
 | [Traffic officer's hi-vis jacket with a check band](../garment/checkbandjacket.md) | Fluorescent polyester | `checkbandjacket` |
@@ -475,6 +486,7 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Doctor's white lab coat](../garment/labcoat.md) | Chino twill | `labcoat` |
 | [Orange hi-vis parka with a hood](../garment/hivisparka.md) | Fluorescent polyester | `hivisparka` |
 | [Firefighter's turnout coat](../garment/turnoutcoat.md) | Cotton duck canvas | `turnoutcoat` |
 | [Black wool frock coat, knee length](../garment/frockcoat.md) | Wool coating | `frockcoat` |
@@ -517,6 +529,16 @@ All 351 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Orange hi-vis railway coverall](../garment/hiviscoverall.md) | Fluorescent polyester | `hiviscoverall` |
 | [Yellow hi-vis bib overalls](../garment/hivisbib.md) | Fluorescent polyester | `hivisbib` |
 | [Neon orange hi-vis hoodie](../garment/hivishoodie.md) | Sweatshirt fleece | `hivishoodie` |
+| [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
+| [Doctor's white lab coat](../garment/labcoat.md) | Chino twill | `labcoat` |
+| [Airline captain's jacket, four gold rings](../garment/pilotjacket.md) | Wool gabardine | `pilotjacket` |
+| [Sage-green flight suit](../garment/flightsuit.md) | Chino twill | `flightsuit` |
+| [Red pit crew coverall with white bands](../garment/pitcrewsuit.md) | Chino twill | `pitcrewsuit` |
+| [Camouflage combat uniform](../garment/camouniform.md) | Chino twill | `camouniform` |
+| [Nurse's pale blue uniform dress](../garment/nursedress.md) | Cotton poplin | `nursedress` |
+| [Black security bomber with silver tape](../garment/securitybomber.md) | Nylon taffeta | `securitybomber` |
+| [Black-and-white striped referee shirt](../garment/refereeshirt.md) | Cotton poplin | `refereeshirt` |
+| [Houndstooth chef trousers](../garment/cheftrousers.md) | Chino twill | `cheftrousers` |
 | [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
 | [White belted uniform dress](../garment/uniformbelt.md) | Chino twill | `uniformbelt` |
 | [White officer coat dress](../garment/uniformcoat.md) | Chino twill | `uniformcoat` |

@@ -1,0 +1,174 @@
+{
+ "id": "scrubs",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 11,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "270 cm of 150 cm wide",
+  "seam": 1330.7773973999442,
+  "thread": 154.13177313812872,
+  "sewMin": 61.84267839395167,
+  "cutMin": 68,
+  "level": "Intermediate",
+  "weight": 242
+ },
+ "notions": [
+  "Wide elastic for the trouser elastic waistband, 4.9 cm wide: 87 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Iron-on interfacing for trouser elastic waistband: about 500 cm²",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front and back rise seams (trousers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam (trousers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams (trousers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband (trousers)",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems (trousers)",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Trouser front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Trouser elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Tunic front",
+   "cloth": 0
+  },
+  {
+   "name": "Tunic back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton poplin, solid colour",
+   "cid": "poplin",
+   "colour": "#2f8f8a",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": true,
+   "buy": 270,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 21048,
+   "buyText": "270 cm of 150 cm wide",
+   "ids": [
+    "legFrontL",
+    "legBackL",
+    "legFrontR",
+    "legBackR",
+    "band",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "poplin",
+   "print": "solid",
+   "colour": "#2f8f8a",
+   "ids": [
+    "legFrontL",
+    "legBackL",
+    "legFrontR",
+    "legBackR",
+    "band",
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "poplin-solid-2f8f8a"
+  }
+ ],
+ "fp": "a605a4d8"
+}

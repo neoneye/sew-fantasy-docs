@@ -350,7 +350,17 @@
   "hivistrousers": "1:654e91b3",
   "hiviscoverall": "1:4bbdedd8",
   "hivisbib": "1:9b77cb96",
-  "hivishoodie": "1:91a27914"
+  "hivishoodie": "1:91a27914",
+  "scrubs": "1:a605a4d8",
+  "labcoat": "1:80cd1849",
+  "pilotjacket": "1:7d592a8e",
+  "flightsuit": "1:d16cf1a3",
+  "pitcrewsuit": "1:9e730a3",
+  "camouniform": "1:ca1b6658",
+  "nursedress": "1:49587272",
+  "securitybomber": "1:afee4f3e",
+  "refereeshirt": "1:b747288a",
+  "cheftrousers": "1:e3ef2468"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -889,6 +899,17 @@
   "reflective-tripletrim-c9ccd2": "5c76c985",
   "canvas-solid-1a1a1c": "8b644f68",
   "sweat-solid-ff5a14": "d73ec07e",
-  "ribknit-solid-ff5a14": "f1168d63"
+  "ribknit-solid-ff5a14": "f1168d63",
+  "poplin-solid-2f8f8a": "b3c3f570",
+  "chino-solid-f6f6f3": "6679f861",
+  "gabardine-solid-1c2340": "763767d0",
+  "lame-solid-d3a536": "8aa03abd",
+  "chino-solid-6b7556": "34f6b831",
+  "chino-solid-c8161d": "5c11300b",
+  "chino-solid-f2f2f0": "bbfa9c94",
+  "poplin-solid-a8c6e4": "c1b97a04",
+  "nylontaffeta-hivistape-17171a": "6ce64e4",
+  "poplin-refstripe-141416": "400ca450",
+  "chino-houndstooth-18181a": "eccd83fc"
  }
 }

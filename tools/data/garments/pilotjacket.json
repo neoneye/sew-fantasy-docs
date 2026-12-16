@@ -1,0 +1,223 @@
+{
+ "id": "pilotjacket",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 10,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "180 cm off the roll in 2 cloths",
+  "seam": 1203.5505649589886,
+  "thread": 54.22027130526932,
+  "sewMin": 61.74526384589041,
+  "cutMin": 88,
+  "level": "Advanced",
+  "weight": 298
+ },
+ "notions": [
+  "6 × metal button or ornament, 1.8 cm across",
+  "Iron-on interfacing for mandarin collar, front placket: about 1100 cm²",
+  "Sewing thread: about 60 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the front placket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  },
+  {
+   "name": "Sew on the gold rings",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Mandarin collar",
+   "cloth": 0
+  },
+  {
+   "name": "Front placket",
+   "cloth": 0
+  },
+  {
+   "name": "Gold braid round the left sleeve, ring 1",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the left sleeve, ring 2",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the left sleeve, ring 3",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the left sleeve, ring 4",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the right sleeve, ring 1",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the right sleeve, ring 2",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the right sleeve, ring 3",
+   "cloth": 1
+  },
+  {
+   "name": "Gold braid round the right sleeve, ring 4",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Wool gabardine, solid colour",
+   "cid": "gabardine",
+   "colour": "#1c2340",
+   "kind": "woven",
+   "weight": 270,
+   "stretch": 4,
+   "note": "A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 10771,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "placket"
+   ]
+  },
+  {
+   "text": "Metallic satin (lamé), solid colour",
+   "cid": "lame",
+   "colour": "#d3a536",
+   "kind": "woven",
+   "weight": 120,
+   "stretch": 0,
+   "note": "Satin with a metallised thread in the weft, so its face shines like foil. It frays badly, creases sharply and shows every needle mark.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 625,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "tapeArmL1",
+    "tapeArmL2",
+    "tapeArmL3",
+    "tapeArmL4",
+    "tapeArmR1",
+    "tapeArmR2",
+    "tapeArmR3",
+    "tapeArmR4"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gabardine",
+   "print": "solid",
+   "colour": "#1c2340",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "placket"
+   ],
+   "slug": "gabardine-solid-1c2340"
+  },
+  {
+   "cloth": "lame",
+   "print": "solid",
+   "colour": "#d3a536",
+   "ids": [
+    "tapeArmL1",
+    "tapeArmL2",
+    "tapeArmL3",
+    "tapeArmL4",
+    "tapeArmR1",
+    "tapeArmR2",
+    "tapeArmR3",
+    "tapeArmR4"
+   ],
+   "slug": "lame-solid-d3a536"
+  }
+ ],
+ "fp": "7d592a8e"
+}

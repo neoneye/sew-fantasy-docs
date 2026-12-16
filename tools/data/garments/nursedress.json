@@ -1,0 +1,144 @@
+{
+ "id": "nursedress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "140 cm of 150 cm wide",
+  "seam": 964.5588873416328,
+  "thread": 57.078338069588185,
+  "sewMin": 50.17784737243387,
+  "cutMin": 49,
+  "level": "Intermediate",
+  "weight": 132
+ },
+ "notions": [
+  "4 × dark button, 1.6 cm across",
+  "Iron-on interfacing for mandarin collar, front placket: about 500 cm²",
+  "Sewing thread: about 60 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Button sewer",
+   "stitch": "101"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Overlock the raw edges",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the stand collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Left side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Right side and underarm seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem the skirt and sleeves",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Make the front placket",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the buttons",
+   "machine": "Button sewer (stitch 101, 1 needle, 1 thread)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Mandarin collar",
+   "cloth": 0
+  },
+  {
+   "name": "Front placket",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton poplin, solid colour",
+   "cid": "poplin",
+   "colour": "#a8c6e4",
+   "kind": "woven",
+   "weight": 115,
+   "stretch": 0,
+   "note": "Tight plain weave with a fine crosswise rib: the classic shirting.",
+   "main": true,
+   "buy": 140,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 11466,
+   "buyText": "140 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "placket"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "poplin",
+   "print": "solid",
+   "colour": "#a8c6e4",
+   "ids": [
+    "front",
+    "back",
+    "sleeveL",
+    "sleeveR",
+    "collar",
+    "placket"
+   ],
+   "slug": "poplin-solid-a8c6e4"
+  }
+ ],
+ "fp": "49587272"
+}

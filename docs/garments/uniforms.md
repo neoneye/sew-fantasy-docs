@@ -128,6 +128,72 @@ The half-zip hoodie in neon orange sweatshirting, with one band round the chest 
 Not made: the reflective lettering on backs, the radio loops and badge holders, the knee pads of turnout trousers,
 helmets, boots and breathing sets.
 
+## Hospital, airline, armed forces, racing, kitchen, sport and security
+
+Ten more, made from the blocks the uniforms above use.
+
+### Teal hospital scrubs
+
+A loose V-neck tunic with short sleeves, worn over trousers with an elastic waist, both in teal poplin.
+
+[Its page](../garment/scrubs.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=scrubs)
+
+### Doctor's white lab coat
+
+To the knee, buttoned down the front, with a collar and long sleeves.
+
+[Its page](../garment/labcoat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=labcoat)
+
+### Airline captain's jacket, four gold rings
+
+Navy, double-breasted, with gilt buttons and rings of gold braid round each cuff. A slider sets the rank: four rings for a captain, three for a first officer, fewer for a second officer or a cadet. The rings are laid on the sleeve the way the hi-vis tape is.
+
+[Its page](../garment/pilotjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pilotjacket)
+
+### Sage-green flight suit
+
+The tailored coverall in sage-green twill, with a front zip.
+
+[Its page](../garment/flightsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flightsuit)
+
+### Red pit crew coverall with white bands
+
+The same coverall in red, with bands of white twill round the chest, the arms and the legs.
+
+[Its page](../garment/pitcrewsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pitcrewsuit)
+
+### Camouflage combat uniform
+
+The patrol uniform in camouflage: a shirt with flapped chest pockets and shoulder straps, and straight trousers with belt loops.
+
+[Its page](../garment/camouniform.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camouniform)
+
+### Nurse's pale blue uniform dress
+
+A buttoned dress with a stand collar, short sleeves and a little flare to the skirt.
+
+[Its page](../garment/nursedress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=nursedress)
+
+### Black security bomber with silver tape
+
+The hi-vis bomber in black nylon, with its two bands of silver tape.
+
+[Its page](../garment/securitybomber.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=securitybomber)
+
+### Black-and-white striped referee shirt
+
+The poplin shirt with short sleeves, in a new print of even black and white stripes.
+
+[Its page](../garment/refereeshirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=refereeshirt)
+
+### Houndstooth chef trousers
+
+Loose trousers with an elastic waist and a drawstring, in small black-and-white houndstooth.
+
+[Its page](../garment/cheftrousers.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cheftrousers)
+
+Not made: name badges, stethoscopes, wings and caps, the zipped pockets of a flight suit, the sponsors' patches on a pit crew suit, and a referee's whistle.
+
 ## Prison uniforms
 
 After reference photos, with two prints: *Broad bands, across* and *Ticking stripes, lengthwise*.

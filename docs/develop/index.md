@@ -127,6 +127,7 @@ In the order they are joined:
 | `parts/ui-03b-hair-old.js` | hairstyles from 1850 to 1920, and the ropes, buns and ringlets they are built from |
 | `parts/ui-03c-hair-1920.js` | hairstyles from 1920 to 1950 |
 | `parts/ui-03d-hair-1950.js` | hairstyles from 1950 to 1980, and the ponytail's tail |
+| `parts/ui-03e-hair-punk.js` | punk and goth hairstyles, and spikes of hair |
 | `parts/ui-04-shoes.js` | shoes and feet |
 | `parts/ui-04b-headwear.js` | hats, face covers and glasses |
 | `parts/ui-04c-makeup.js` | lipstick |

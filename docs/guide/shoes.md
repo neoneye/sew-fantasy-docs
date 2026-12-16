@@ -12,7 +12,7 @@ which puts on another item from it, picked at random.
 
 ## Hair
 
-The figure is hairless or has one of forty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
+The figure is hairless or has one of fifty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
 bun, feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
 mop-top, a rounded 1970s afro, a 1980s flat-top, a 1980s mullet and a slicked-back 1980s cut. Two colours are used as one
 colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume. In a link these are `&hair=`
@@ -79,9 +79,31 @@ the flip is; for the poodle cut Curl is how round each curl stands, and for the 
 Otherwise Length is how long the hair is or how far down it comes, Volume how full, and Curl its waves. Under a hat the
 ponytail's tail is left off.
 
+Ten more are punk and goth: punk shaved, spiked and dyed it from 1976, goth backcombed it or wore it long and black from
+about 1980, and the 1990s added the cybergoths' buns and the riot grrrls' bunches:
+
+| Style | What it looks like | In a link, `&hair=` | Its cut, `&haircut=` |
+|---|---|---|---|
+| Mohawk, punk 1980s | the sides shaved, a strip from forehead to nape standing up in a tall fin, its top cut into spikes, dyed red at the tips | `mohawk1980s` | `mohawk` |
+| Liberty spikes, punk 1980s | long stiff cones standing out all round the head, dyed green at the tips | `liberty1980s` | `liberty` |
+| Spiky crop, punk 1977 | short, bleached and gelled up into small spikes all over | `spiky1977` | `spiky` |
+| Chelsea cut, punk late 1970s | cropped close over the crown, a fringe on the forehead and wisps in front of the ears and at the nape | `chelsea1970s` | `chelsea` |
+| Deathhawk, goth 1980s | the sides shaved, a wide strip down the middle backcombed into a big, matt, ragged crest | `deathhawk1980s` | `deathhawk` |
+| Backcombed bird's nest, goth 1980s | black, teased all over into a big ragged mass standing out round the head, tufts sticking out | `birdsnest1980s` | `birdsnest` |
+| Long and black, blunt fringe, goth | long, straight and black, a heavy fringe cut straight across at the brows | `gothfringe1980s` | `gothfringe` |
+| Crimped, goth 1980s | long, crimped into fine zigzag waves from the roots, parted in the middle, standing out full | `crimped1980s` | `crimped` |
+| Two buns, cybergoth 1990s | parted in the middle and twisted up into two round buns high on the head, neon streaks | `spacebuns1990s` | `spacebuns` |
+| Bunches, riot grrrl 1990s | parted in the middle, two bunches tied low behind the ears, a short fringe, pink at the tips | `bunches1990s` | `bunches` |
+
+For the mohawk and the deathhawk Length is how high the crest stands, Volume how wide the strip is, and Curl how deep the
+spikes are cut or how ragged the crest is; for liberty spikes and the spiky crop Length is how long the spikes are, and Curl
+how uneven or how sharp; for the bird's nest Volume is its size and Length how far the tufts stick out; for the Chelsea cut
+Length is the fringe and the wisps and Volume the crop; for the buns Length is their size and Volume how high they stand;
+for the bunches as for the ponytail. Under a hat the crests are pressed flat, and the buns, the bunches and any spike that would go through it are left off.
+
 Each style comes with its own cut, which can be changed: loose, feathered layers (`&haircut=shag`), slicked back into a bun
 (`&haircut=slick`), a side parting with short back and sides, a mop-top, an afro, a flat-top, a mullet, slicked straight
-back, or one of the cuts of 1850 to 1980 in the tables above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
+back, or one of the cuts in the tables above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
 wispy fringe cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from
 the hairline with a parting in front and wound into a knot low on the back of the head, where Length sets the size of the
 knot and Volume how far the hair stands off the scalp.

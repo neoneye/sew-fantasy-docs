@@ -32,6 +32,11 @@ and cloth come with it. On Sew the steps go back to the first, on Export the doc
 beside each takes it off; the last garment cannot be taken off. The bar is on every page with the figure, Customize, Sew
 and Export included, and not in saved pictures.
 
+**All**, first in the bar and lit at first, stands for the whole look. With it lit, **Randomize** on Cloth → Lab dresses
+the figure in a new outfit, and the Lab lists what was changed on every garment. With a garment lit instead, Randomize
+changes only that one, for another top, bottom, coat or all-in-one. All is not on Customize, Sew and Export, which work
+on one garment: there the chosen one is lit.
+
 ## How they are worn
 
 Each garment lies over the ones under it: a shirt's sleeves inside a jacket's, a T-shirt over the waistband of shorts, a

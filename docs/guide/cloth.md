@@ -10,8 +10,11 @@ Three subtabs: **Lab** draws a garment at random, **Categories** lists them all,
 
 ![The Lab with a grey check tiered dress](../images/lab.jpg)
 
-**Randomize** (or the space bar) picks another garment. It starts from the garment as designed and changes it as far as four
-sliders let it:
+**Randomize** (or the space bar) picks what the figure wears. With **All** lit in the bar over the view (as it is at
+first), it makes a new outfit: a garment from the whole catalogue, then what it needs to dress the figure (a bottom for a
+top, a top for a bottom, a dress or a top and a bottom under a coat), and now and then a jacket or coat over it all. With
+one garment of the look lit instead, it changes only that one, for another worn in the same place (see
+[Wearing a look](look.md)). Each garment starts from its design and is changed as far as four sliders let it:
 
 - **Temperature**: how far each change goes and how likely it is. At 0 there are none. At 1 every fit slider lands anywhere
   in its range and every piece may get its own random fabric. In between, each slider moves that share of the way to a

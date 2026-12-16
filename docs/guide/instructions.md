@@ -44,7 +44,8 @@ another program to read. It holds:
   waistband step removed) and checks each is caught;
 - the figure it is drafted for (measurements and heights from the floor) and every option with its value, default and
   range;
-- a gallery of the garment in six poses;
+- a gallery of the garment in six poses. Its pictures, and the one at the top, show the garment alone on the bare
+  figure: the hair, shoes, headwear, glasses, makeup, jewellery and accessories chosen on the page are left out;
 - what to buy: each different cloth in the garment with its own cutting plan, length to buy and weight (leather by area
   of skin, a piece the size of a hand as a remnant); thread, zips, buttons, elastic, interfacing; the tools, and what to
   do before cutting, chosen for every cloth used: needles, pins or clips, washing, and matching stripes;

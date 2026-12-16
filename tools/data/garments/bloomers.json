@@ -1,0 +1,139 @@
+{
+ "id": "bloomers",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 5,
+  "machines": 1,
+  "cloths": 1,
+  "buy": "160 cm of 150 cm wide",
+  "seam": 437.69214216982994,
+  "thread": 12.255379980755238,
+  "sewMin": 27.232500483134608,
+  "cutMin": 55,
+  "level": "Beginner",
+  "weight": 64
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 1.6 cm wide: 83 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow elastic, 6 to 10 mm wide: about 102 cm (nine tenths of the 114 cm of edge it goes on), plus 10 cm to spare",
+  "Iron-on interfacing for elastic waistband: about 200 cm²",
+  "Sewing thread: about 20 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Gather the frills on to the legs",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Frill of the leg, front left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill of the leg, back left",
+   "cloth": 0
+  },
+  {
+   "name": "Frill of the leg, front right",
+   "cloth": 0
+  },
+  {
+   "name": "Frill of the leg, back right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton batiste, solid colour",
+   "cid": "batiste",
+   "colour": "#f2cbd0",
+   "kind": "woven",
+   "weight": 75,
+   "stretch": 0,
+   "note": "A fine, soft plain weave of combed cotton: the cloth of fine underwear and christening gowns. It is sewn with a fine needle and a short stitch, and the seams are felled or French.",
+   "main": true,
+   "buy": 160,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8498,
+   "buyText": "160 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "edgeFL",
+    "edgeBL",
+    "edgeFR",
+    "edgeBR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "batiste",
+   "print": "solid",
+   "colour": "#f2cbd0",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "edgeFL",
+    "edgeBL",
+    "edgeFR",
+    "edgeBR"
+   ],
+   "slug": "batiste-solid-f2cbd0"
+  }
+ ],
+ "fp": "883280f4"
+}

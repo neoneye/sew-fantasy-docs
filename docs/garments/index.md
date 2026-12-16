@@ -1,12 +1,12 @@
 ---
-description: "All 339 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 341 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 339 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 341 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -135,6 +135,8 @@ All 339 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
 | [White cotton petticoat, two flounces](../garment/petticoat.md) | Cotton batiste | `petticoat` |
 | [White cotton drawers, lace at the knee](../garment/drawers1900.md) | Cotton batiste | `drawers1900` |
+| [Peach silk French knickers, lace at the hem](../garment/frenchknickers.md) | Glossy satin | `frenchknickers` |
+| [Pink cotton bloomers, frilled above the knee](../garment/bloomers.md) | Cotton batiste | `bloomers` |
 | [White lawn tea gown, ruffled V](../garment/teagown.md) | Cotton batiste | `teagown` |
 | [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
 | [White combinations, cotton lace](../garment/combinations.md) | Cotton batiste | `combinations` |
@@ -321,6 +323,8 @@ All 339 garments, in the groups of **Cloth → Categories**. A garment can be in
 |---|---|---|
 | [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
 | [White cotton drawers, lace at the knee](../garment/drawers1900.md) | Cotton batiste | `drawers1900` |
+| [Peach silk French knickers, lace at the hem](../garment/frenchknickers.md) | Glossy satin | `frenchknickers` |
+| [Pink cotton bloomers, frilled above the knee](../garment/bloomers.md) | Cotton batiste | `bloomers` |
 | [Black boxers](../garment/boxers.md) | Cotton jersey | `boxers` |
 | [Khaki chino shorts](../garment/chinoshorts.md) | Chino twill | `chinoshorts` |
 | [Light-wash denim shorts with turn-ups](../garment/cuffeddenimshorts.md) | Stretch denim | `cuffeddenimshorts` |

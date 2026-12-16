@@ -12,14 +12,33 @@ which puts on another item from it, picked at random.
 
 ## Hair
 
-The figure is hairless or has one of eleven styles: two-tone long, black curls, brown waves, a blonde slicked-back bun,
-feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
+The figure is hairless or has one of twenty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
+bun, feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
 mop-top, a rounded 1970s afro, a 1980s flat-top, a 1980s mullet and a slicked-back 1980s cut. Two colours are used as one
 colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume.
 
+Ten more are from 1850 to 1920, when women's hair was long but pinned up, and men's short, parted and oiled:
+
+| Style | What it looks like | In a link, `&hair=` | Its cut, `&haircut=` |
+|---|---|---|---|
+| Centre-parted 1850s, low chignon | parted in the middle, smooth on top, looped down over each ear and back to a coiled bun low on the nape | `bandeaux1850s` | `bandeaux` |
+| Ringlets 1860s | parted in the middle, a small bun behind, long sausage curls hanging from behind the ears | `ringlets1860s` | `ringlets` |
+| Curled fringe, high knot 1880s | a short fringe frizzed with hot tongs, the rest drawn up smooth to a knot high on the back of the head | `frizz1880s` | `frizz` |
+| Gibson girl pompadour 1890s | swept up from the face all round into one big soft roll, twisted into a topknot on the crown | `gibson1890s` | `gibson` |
+| Marcel waves, low bun 1910s | parted at the side, in deep regular waves over the ears, back to a low wide bun | `marcel1910s` | `marcel` |
+| Coils over the ears, about 1920 | parted in the middle, the long hair plaited and wound into a flat coil over each ear | `earphones1920` | `earphones` |
+| Bobbed 1920 | cut level with the jaw, parted at the side, no fringe, in finger waves | `bob1920` | `bob` |
+| Men's oiled side parting 1860s | parted at the side and oiled, full over the tops of the ears, curls brushed forward at the temples | `oiled1860s` | `oiled` |
+| Men's centre parting 1900s | parted in the middle and combed flat to both sides, short back and sides | `centre1900s` | `centrepart` |
+| Undercut 1910s | back and sides clipped close up to the temples, the long top slicked back from a side parting | `undercut1910s` | `undercut` |
+
+For the pinned-up styles Length sets the size of the bun, the coils or the ringlets, Volume how full the hair round the
+face is, and Curl its waves, frizz or how tightly the ringlets coil; for the bob Length is how far down it comes. Ringlets
+hang under gravity as the head turns and nods, and lie on the neck and shoulders. Under a hat the buns are left off.
+
 Each style comes with its own cut, which can be changed: loose, feathered layers (`&haircut=shag`), slicked back into a bun
-(`&haircut=slick`), a side parting with short back and sides, a mop-top, an afro, a flat-top, a mullet, or slicked straight
-back. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
+(`&haircut=slick`), a side parting with short back and sides, a mop-top, an afro, a flat-top, a mullet, slicked straight
+back, or one of the cuts of 1850 to 1920 in the table above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
 wispy fringe cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from
 the hairline with a parting in front and wound into a knot low on the back of the head, where Length sets the size of the
 knot and Volume how far the hair stands off the scalp.

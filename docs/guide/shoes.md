@@ -12,7 +12,7 @@ which puts on another item from it, picked at random.
 
 ## Hair
 
-The figure is hairless or has one of twenty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
+The figure is hairless or has one of thirty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
 bun, feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
 mop-top, a rounded 1970s afro, a 1980s flat-top, a 1980s mullet and a slicked-back 1980s cut. Two colours are used as one
 colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume.
@@ -36,9 +36,28 @@ For the pinned-up styles Length sets the size of the bun, the coils or the ringl
 face is, and Curl its waves, frizz or how tightly the ringlets coil; for the bob Length is how far down it comes. Ringlets
 hang under gravity as the head turns and nods, and lie on the neck and shoulders. Under a hat the buns are left off.
 
+Ten more are from 1920 to 1950, when women cut their hair short, then set it in waves and curls, then grew it to the
+shoulders and rolled it, and men's stayed short at the back and sides:
+
+| Style | What it looks like | In a link, `&hair=` | Its cut, `&haircut=` |
+|---|---|---|---|
+| Eton crop with kiss curls 1920s | as short as a man's, parted at the side and brilliantined flat, a curl lying flat on each cheek | `eton1920s` | `eton` |
+| Dutch bob with a fringe 1920s | one sleek length, a blunt fringe at the brows, level with the jaw at the sides, shorter behind | `dutch1920s` | `dutch` |
+| Waved set with pin curls 1930s | short, parted at the side, in deep waves close to the head, two rows of flat pin curls at the nape | `set1930s` | `set30s` |
+| Platinum waves to the shoulders 1930s | parted deep at the side, no fringe, soft waves all the way down to the shoulders | `siren1930s` | `siren` |
+| Victory rolls 1940s | a big roll on each side of a parting on top, the rest to the collar, the ends turned under in a roll | `victory1940s` | `victory` |
+| Pageboy, ends turned under 1940s | smooth from a side parting to the shoulders, the ends all round turned under in one roll | `pageboy1940s` | `pageboy` |
+| Men's patent-leather parting 1920s | parted at the side and plastered flat so it shines like a shoe, short back and sides | `patent1920s` | `patent` |
+| Men's side parting with a wave 1930s | short back and sides, the top longer and set in a wave rising from the parting | `wave1930s` | `wave30s` |
+| Crew cut 1940s | the top cropped short so it stands up, a little longer in front, the sides clipped close | `crew1940s` | `crew` |
+| Quiff and ducktail, late 1940s | a high greased quiff in front, the sides combed back to meet in a line down the back of the head | `ducktail1940s` | `ducktail` |
+
+Here Length sets the size of the pin curls or the kiss curls, or how far down a bob, a pageboy or the waves come; Volume
+the rolls on top or the quiff; and Curl the waves or the roll the ends are turned under in.
+
 Each style comes with its own cut, which can be changed: loose, feathered layers (`&haircut=shag`), slicked back into a bun
 (`&haircut=slick`), a side parting with short back and sides, a mop-top, an afro, a flat-top, a mullet, slicked straight
-back, or one of the cuts of 1850 to 1920 in the table above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
+back, or one of the cuts of 1850 to 1950 in the tables above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
 wispy fringe cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from
 the hairline with a parting in front and wound into a knot low on the back of the head, where Length sets the size of the
 knot and Volume how far the hair stands off the scalp.

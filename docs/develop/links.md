@@ -62,8 +62,8 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 | `sockc` | their colour, six hex digits |
 | `scarf` | from [the list of scarves and shawls](../guide/shoes.md#scarf-and-shawl) |
 | `scarfc` | its colour, six hex digits |
-| `hair` | `none`, or a style from [the hair tables](../guide/shoes.md#hair): `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s`, and the styles of 1850 to 1950 (`bandeaux1850s` … `ducktail1940s`) |
-| `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback`, and the cuts of 1850 to 1950, each given in [the hair tables](../guide/shoes.md#hair) (`bandeaux` … `ducktail`) |
+| `hair` | `none`, or a style from [the hair tables](../guide/shoes.md#hair): `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s`, `slick80s`, and the styles of 1850 to 1980 (`bandeaux1850s` … `collar1970s`) |
+| `haircut` | `loose`, `shag`, `slick`, `ivy`, `moptop`, `afro`, `flattop`, `mullet`, `slickback`, and the cuts of 1850 to 1980, each given in [the hair tables](../guide/shoes.md#hair) (`bandeaux` … `collar70s`) |
 | `hairlen`, `haircurl`, `hairvol` | the Hair sliders: length 3 to 75, curl and volume 0 to 100 (%) |
 | `hairmix` | how the two colours are used: `one`, `split` (at the parting), `tips`, `streaks` |
 | `skin` | `ivory`, `fair`, `tan`, `brown`, `deep`, `white`, `grey`, `black`, `chrome`, `gold`, `rose`, `bronze`, `gunmetal` |

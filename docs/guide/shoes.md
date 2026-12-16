@@ -12,7 +12,7 @@ which puts on another item from it, picked at random.
 
 ## Hair
 
-The figure is hairless or has one of thirty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
+The figure is hairless or has one of forty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
 bun, feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
 mop-top, a rounded 1970s afro, a 1980s flat-top, a 1980s mullet and a slicked-back 1980s cut. Two colours are used as one
 colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume. In a link these are `&hair=`
@@ -57,9 +57,31 @@ shoulders and rolled it, and men's stayed short at the back and sides:
 Here Length sets the size of the pin curls or the kiss curls, or how far down a bob, a pageboy or the waves come; Volume
 the rolls on top or the quiff; and Curl the waves or the roll the ends are turned under in.
 
+Ten more are from 1950 to 1980, when women's hair was curled short or tied up, then teased high, then cut short again or
+grown long and straight, and men's went from greased quiffs to hair over the ears:
+
+| Style | What it looks like | In a link, `&hair=` | Its cut, `&haircut=` |
+|---|---|---|---|
+| Poodle cut 1950s | short and permed into tight curls all over, higher on top, close at the nape | `poodle1950s` | `poodle` |
+| High ponytail with a fringe 1950s | brushed smooth up to a tie high on the back of the head, a short fringe, the tail's end turned up | `ponytail1950s` | `ponytail` |
+| Beehive 1960s | teased and smoothed into a tall dome on top of the head, swept up from the face, round on top | `beehive1960s` | `beehive` |
+| Bouffant with a flip 1960s | full at the crown, parted at the side in front, to the jaw, the ends all round flipped up and out | `flip1960s` | `flip` |
+| Pixie crop 1960s | very short over the ears and at the nape, a little longer on top, a wispy fringe from a side parting | `pixie1960s` | `pixie` |
+| Long and straight, centre parting 1970s | long, straight and sleek, parted in the middle, hanging past the shoulders | `straight1970s` | `straight70s` |
+| Wedge cut 1970s | short, full and rounded, the ears half covered, cut in close at the nape, a fringe swept across | `wedge1970s` | `wedge` |
+| Men's pompadour 1950s | the front combed up and back into a high quiff, the sides shorter and greased back | `pompadour1950s` | `pompadour` |
+| Men's Caesar cut 1950s | short and one length all over, combed forward from the crown into a short straight fringe | `caesar1950s` | `caesar` |
+| Men's collar-length, centre parting 1970s | parted in the middle, full at the sides, over the ears and down to the collar | `collar1970s` | `collar70s` |
+
+Their sliders: for the ponytail Length is how long the tail is, Volume how thick and Curl how far its end turns up; for the
+beehive Length is how tall it stands and Volume how wide; for the flip Volume is how high the crown stands and Curl how big
+the flip is; for the poodle cut Curl is how round each curl stands, and for the pompadour Volume is how high the quiff is.
+Otherwise Length is how long the hair is or how far down it comes, Volume how full, and Curl its waves. Under a hat the
+ponytail's tail is left off.
+
 Each style comes with its own cut, which can be changed: loose, feathered layers (`&haircut=shag`), slicked back into a bun
 (`&haircut=slick`), a side parting with short back and sides, a mop-top, an afro, a flat-top, a mullet, slicked straight
-back, or one of the cuts of 1850 to 1950 in the tables above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
+back, or one of the cuts of 1850 to 1980 in the tables above. Feathered layers are cut shorter at the crown, which stands fuller, with the temples swept back off the face and a
 wispy fringe cut at the brows; only the back reaches the full Length, and the ends are ragged. The bun is combed flat from
 the hairline with a parting in front and wound into a knot low on the back of the head, where Length sets the size of the
 knot and Volume how far the hair stands off the scalp.

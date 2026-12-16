@@ -39,4 +39,5 @@ in the studio (not at the cutting table or on the sewing line) and is in the sav
 the cloth, without the black disc.
 
 In a link: `&backdrop=` with `charcoal`, `greybrown`, `cloud`, `slate`, `teal`, `midnight`, `blush`, `canvas`, `oxblood`,
-`rose`, `seventies`, `portrait`, `tiedye`, `velvet`, `medallion`, `bouquet` or `regency`.
+`rose`, `seventies`, `portrait`, `tiedye`, `velvet`, `medallion`, `bouquet`, `regency`, `stage` (Smoke on a dark stage) or
+`haze` (Blue haze, light from above); without it, or with `none`, Plain studio.

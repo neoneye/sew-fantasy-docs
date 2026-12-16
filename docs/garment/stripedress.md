@@ -11,7 +11,7 @@ image: media/garments/stripedress.jpg
 
 ![Striped prison dress, worn on the Sew Fantasy mannequin](../media/garments/stripedress.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses and uniforms and workwear in Sew Fantasy, made of navy chino twill (broad bands). It is cut as 6 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Dresses* and *Uniforms and workwear*, made of navy chino twill (broad bands). It is cut as 6 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripedress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=stripedress){ .md-button }
 

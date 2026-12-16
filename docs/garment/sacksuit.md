@@ -11,7 +11,7 @@ image: media/garments/sacksuit.jpg
 
 ![Grey flannel sack suit, four buttons, worn on the Sew Fantasy mannequin](../media/garments/sacksuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers, jackets, two-piece sets and the 1900s in Sew Fantasy, made of olive flannel (mélange). It is cut as 27 pattern pieces and sewn in 24 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets*, *Two-piece sets* and *The 1900s*, made of olive flannel (mélange). It is cut as 27 pattern pieces and sewn in 24 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sacksuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=sacksuit){ .md-button }
 

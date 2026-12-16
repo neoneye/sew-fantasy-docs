@@ -11,7 +11,7 @@ image: media/garments/heartset.jpg
 
 ![White rib set, lace and hearts, worn on the Sew Fantasy mannequin](../media/garments/heartset.jpg){ .sf-pic width="450" height="600" }
 
-One of the bikinis, lingerie and corsets and two-piece sets in Sew Fantasy, made of white fine rib and pink swim tricot (edging lace). It is cut as 38 pattern pieces and sewn in 6 steps on 3 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Bikinis*, *Lingerie and corsets* and *Two-piece sets*, made of white fine rib and pink swim tricot (edging lace). It is cut as 38 pattern pieces and sewn in 6 steps on 3 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=heartset){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=heartset){ .md-button }
 

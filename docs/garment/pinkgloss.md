@@ -1,5 +1,5 @@
 ---
-description: "Pink glossy racer swimsuit: beige glossy tricot. 4 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink glossy racer swimsuit: pale pink glossy tricot. 4 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/pinkgloss.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/pinkgloss.jpg
 
 ![Pink glossy racer swimsuit, worn on the Sew Fantasy mannequin](../media/garments/pinkgloss.jpg){ .sf-pic width="450" height="600" }
 
-One of the swimsuits in Sew Fantasy, made of beige glossy tricot. It is cut as 4 pattern pieces and sewn in 8 steps on 4 kinds of machine; the sewing is for the intermediate level.
+One of the swimsuits in Sew Fantasy, made of pale pink glossy tricot. It is cut as 4 pattern pieces and sewn in 8 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkgloss){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=pinkgloss){ .md-button }
 
@@ -25,7 +25,7 @@ One of the swimsuits in Sew Fantasy, made of beige glossy tricot. It is cut as 4
 
 <div markdown>
 
-**Glossy tricot, solid colour**, beige  
+**Glossy tricot, solid colour**, pale pink  
 A knit, about 200 g/m², stretches 75 %. Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.  
 To buy: 90 cm of 150 cm wide, about **USD&nbsp;14 / EUR&nbsp;12**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex)
@@ -43,7 +43,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Pink+glossy+racer+swimsuit) · [Etsy](https://www.etsy.com/search?q=Pink+glossy+racer+swimsuit) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pink+glossy+racer+swimsuit) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pink+glossy+racer+swimsuit) |
-| The cloth: glossy tricot | [Amazon](https://www.amazon.com/s?k=beige+glossy+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=beige+glossy+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=beige+glossy+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=beige+glossy+tricot+fabric) |
+| The cloth: glossy tricot | [Amazon](https://www.amazon.com/s?k=pale+pink+glossy+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=pale+pink+glossy+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pale+pink+glossy+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pale+pink+glossy+tricot+fabric) |
 
 ## How it is made
 

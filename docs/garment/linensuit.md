@@ -11,7 +11,7 @@ image: media/garments/linensuit.jpg
 
 ![Pale aqua linen suit, sleeves pushed up, jumper round the shoulders, worn on the Sew Fantasy mannequin](../media/garments/linensuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers and jackets in Sew Fantasy, made of mint linen and pink fine-gauge knit. It is cut as 33 pattern pieces and sewn in 25 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers* and *Jackets*, made of mint linen and pink fine-gauge knit. It is cut as 33 pattern pieces and sewn in 25 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=linensuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=linensuit){ .md-button }
 

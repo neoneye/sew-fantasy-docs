@@ -11,7 +11,7 @@ image: media/garments/collardress.jpg
 
 ![Electric-blue lamé dress, high collar, shoulders built out, worn on the Sew Fantasy mannequin](../media/garments/collardress.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses and retro-future in Sew Fantasy, made of blue metallic satin. It is cut as 5 pattern pieces and sewn in 8 steps on 2 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Dresses* and *Retro-future*, made of blue metallic satin. It is cut as 5 pattern pieces and sewn in 8 steps on 2 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=collardress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=collardress){ .md-button }
 

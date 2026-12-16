@@ -11,7 +11,7 @@ image: media/garments/frockcoat.jpg
 
 ![Black wool frock coat, knee length, worn on the Sew Fantasy mannequin](../media/garments/frockcoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the coats and the 1850s in Sew Fantasy, made of black wool coating. It is cut as 15 pattern pieces and sewn in 13 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Coats* and *The 1850s*, made of black wool coating. It is cut as 15 pattern pieces and sewn in 13 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=frockcoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=frockcoat){ .md-button }
 

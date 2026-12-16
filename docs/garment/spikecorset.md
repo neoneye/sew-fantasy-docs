@@ -11,7 +11,7 @@ image: media/garments/spikecorset.jpg
 
 ![Black halter corset with spikes, worn on the Sew Fantasy mannequin](../media/garments/spikecorset.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tops in Sew Fantasy, made of black matt coated stretch and black satin. It is cut as 22 pattern pieces and sewn in 9 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Tops*, made of black matt coated stretch and black satin. It is cut as 22 pattern pieces and sewn in 9 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=spikecorset){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=spikecorset){ .md-button }
 

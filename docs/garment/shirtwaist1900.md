@@ -11,7 +11,7 @@ image: media/garments/shirtwaist1900.jpg
 
 ![White lawn shirtwaist, black ribbon bow, worn on the Sew Fantasy mannequin](../media/garments/shirtwaist1900.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops, shirts and the 1900s in Sew Fantasy, made of white cotton batiste and black satin. It is cut as 14 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Tops*, *Shirts* and *The 1900s*, made of white cotton batiste and black satin. It is cut as 14 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shirtwaist1900){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=shirtwaist1900){ .md-button }
 

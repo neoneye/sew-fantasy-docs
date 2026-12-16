@@ -11,7 +11,7 @@ image: media/garments/citycoat.jpg
 
 ![Long vinyl coat printed with city lights, worn on the Sew Fantasy mannequin](../media/garments/citycoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the coats and retro-future in Sew Fantasy, made of black wet-look vinyl (city lights at night). It is cut as 7 pattern pieces and sewn in 9 steps on 2 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Coats* and *Retro-future*, made of black wet-look vinyl (city lights at night). It is cut as 7 pattern pieces and sewn in 9 steps on 2 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=citycoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=citycoat){ .md-button }
 

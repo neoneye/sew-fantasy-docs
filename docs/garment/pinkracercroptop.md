@@ -1,5 +1,5 @@
 ---
-description: "Pink glossy racer-back crop top: pink glossy tricot. 5 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink glossy racer-back crop top: peach glossy tricot. 5 pattern pieces, about USD 14 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/pinkracercroptop.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/pinkracercroptop.jpg
 
 ![Pink glossy racer-back crop top, worn on the Sew Fantasy mannequin](../media/garments/pinkracercroptop.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops in Sew Fantasy, made of pink glossy tricot. It is cut as 5 pattern pieces and sewn in 4 steps on 2 kinds of machine; the sewing is for the beginner level.
+One of the tops in Sew Fantasy, made of peach glossy tricot. It is cut as 5 pattern pieces and sewn in 4 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkracercroptop){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=pinkracercroptop){ .md-button }
 
@@ -25,7 +25,7 @@ One of the tops in Sew Fantasy, made of pink glossy tricot. It is cut as 5 patte
 
 <div markdown>
 
-**Glossy tricot, solid colour**, pink  
+**Glossy tricot, solid colour**, peach  
 A knit, about 200 g/m², stretches 75 %. Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.  
 To buy: 90 cm of 150 cm wide, about **USD&nbsp;14 / EUR&nbsp;12**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex)
@@ -43,7 +43,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Pink+glossy+racer-back+crop+top) · [Etsy](https://www.etsy.com/search?q=Pink+glossy+racer-back+crop+top) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pink+glossy+racer-back+crop+top) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pink+glossy+racer-back+crop+top) |
-| The cloth: glossy tricot | [Amazon](https://www.amazon.com/s?k=pink+glossy+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=pink+glossy+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+glossy+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+glossy+tricot+fabric) |
+| The cloth: glossy tricot | [Amazon](https://www.amazon.com/s?k=peach+glossy+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=peach+glossy+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=peach+glossy+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=peach+glossy+tricot+fabric) |
 
 ## How it is made
 

@@ -11,7 +11,7 @@ image: media/garments/execsuit.jpg
 
 ![Gunmetal power suit over a black stand-collar top, worn on the Sew Fantasy mannequin](../media/garments/execsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers, jackets, two-piece sets and retro-future in Sew Fantasy, made of brown two-tone mohair suiting and black ribbed moulded rubber. It is cut as 33 pattern pieces and sewn in 32 steps on 9 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets*, *Two-piece sets* and *Retro-future*, made of brown two-tone mohair suiting and black ribbed moulded rubber. It is cut as 33 pattern pieces and sewn in 32 steps on 9 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=execsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=execsuit){ .md-button }
 

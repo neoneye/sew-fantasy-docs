@@ -11,7 +11,7 @@ image: media/garments/uniformbelt.jpg
 
 ![White belted uniform dress, worn on the Sew Fantasy mannequin](../media/garments/uniformbelt.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses and uniforms and workwear in Sew Fantasy, made of white chino twill and black faux leather. It is cut as 10 pattern pieces and sewn in 9 steps on 2 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Dresses* and *Uniforms and workwear*, made of white chino twill and black faux leather. It is cut as 10 pattern pieces and sewn in 9 steps on 2 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformbelt){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=uniformbelt){ .md-button }
 

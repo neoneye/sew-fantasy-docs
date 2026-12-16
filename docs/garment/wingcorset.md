@@ -11,7 +11,7 @@ image: media/garments/wingcorset.jpg
 
 ![Holographic corset with wings, worn on the Sew Fantasy mannequin](../media/garments/wingcorset.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tops in Sew Fantasy, made of cream crinkled holographic foil and white swim tricot. It is cut as 23 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Tops*, made of cream crinkled holographic foil and white swim tricot. It is cut as 23 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wingcorset){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=wingcorset){ .md-button }
 

@@ -11,7 +11,7 @@ image: media/garments/stormcoat.jpg
 
 ![Rust-brown storm coat, collar up, worn on the Sew Fantasy mannequin](../media/garments/stormcoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the coats and retro-future in Sew Fantasy, made of brown waxed cotton and black leather. It is cut as 9 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Coats* and *Retro-future*, made of brown waxed cotton and black leather. It is cut as 9 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stormcoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=stormcoat){ .md-button }
 

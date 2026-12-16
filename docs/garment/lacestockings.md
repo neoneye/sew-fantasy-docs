@@ -11,7 +11,7 @@ image: media/garments/lacestockings.jpg
 
 ![Lace stockings, worn on the Sew Fantasy mannequin](../media/garments/lacestockings.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tights and stockings in Sew Fantasy, made of black hosiery net (floral lace net) and black hosiery net (lace). It is cut as 4 pattern pieces and sewn in 3 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Tights and stockings*, made of black hosiery net (floral lace net) and black hosiery net (lace). It is cut as 4 pattern pieces and sewn in 3 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacestockings){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=lacestockings){ .md-button }
 

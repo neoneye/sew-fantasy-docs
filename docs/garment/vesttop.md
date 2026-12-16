@@ -11,7 +11,7 @@ image: media/garments/vesttop.jpg
 
 ![Leather zip vest, worn on the Sew Fantasy mannequin](../media/garments/vesttop.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops and jackets in Sew Fantasy, made of black faux leather. It is cut as 4 pattern pieces and sewn in 6 steps on 1 kind of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Tops* and *Jackets*, made of black faux leather. It is cut as 4 pattern pieces and sewn in 6 steps on 1 kind of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vesttop){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=vesttop){ .md-button }
 

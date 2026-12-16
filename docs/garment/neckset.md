@@ -11,7 +11,7 @@ image: media/garments/neckset.jpg
 
 ![Silver two-piece, high neck, worn on the Sew Fantasy mannequin](../media/garments/neckset.jpg){ .sf-pic width="450" height="600" }
 
-One of the bikinis and two-piece sets in Sew Fantasy, made of cream metallic lycra. It is cut as 6 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Bikinis* and *Two-piece sets*, made of cream metallic lycra. It is cut as 6 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neckset){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=neckset){ .md-button }
 

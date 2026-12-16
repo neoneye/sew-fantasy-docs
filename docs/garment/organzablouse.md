@@ -11,7 +11,7 @@ image: media/garments/organzablouse.jpg
 
 ![Mint organza blouse, worn on the Sew Fantasy mannequin](../media/garments/organzablouse.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops and shirts in Sew Fantasy, made of mint silk organza. It is cut as 10 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Tops* and *Shirts*, made of mint silk organza. It is cut as 10 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=organzablouse){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=organzablouse){ .md-button }
 

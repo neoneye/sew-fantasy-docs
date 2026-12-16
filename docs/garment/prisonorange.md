@@ -11,7 +11,7 @@ image: media/garments/prisonorange.jpg
 
 ![Orange prison coverall, worn on the Sew Fantasy mannequin](../media/garments/prisonorange.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits and uniforms and workwear in Sew Fantasy, made of orange chino twill. It is cut as 9 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Uniforms and workwear*, made of orange chino twill. It is cut as 9 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=prisonorange){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=prisonorange){ .md-button }
 

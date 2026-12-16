@@ -11,7 +11,7 @@ image: media/garments/shellsuit.jpg
 
 ![Purple, turquoise and pink shell suit, worn on the Sew Fantasy mannequin](../media/garments/shellsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers and jackets in Sew Fantasy, made of purple nylon taffeta, red nylon taffeta, teal nylon taffeta, purple ribbed wool knit and black nylon taffeta. It is cut as 32 pattern pieces and sewn in 19 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers* and *Jackets*, made of purple nylon taffeta, red nylon taffeta, teal nylon taffeta, purple ribbed wool knit and black nylon taffeta. It is cut as 32 pattern pieces and sewn in 19 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shellsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=shellsuit){ .md-button }
 

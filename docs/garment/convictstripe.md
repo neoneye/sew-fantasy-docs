@@ -11,7 +11,7 @@ image: media/garments/convictstripe.jpg
 
 ![Black-and-white striped jacket and trousers, worn on the Sew Fantasy mannequin](../media/garments/convictstripe.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers, jackets, uniforms and workwear and two-piece sets in Sew Fantasy, made of navy chino twill (broad bands). It is cut as 11 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets*, *Uniforms and workwear* and *Two-piece sets*, made of navy chino twill (broad bands). It is cut as 11 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=convictstripe){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=convictstripe){ .md-button }
 

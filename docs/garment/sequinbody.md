@@ -11,7 +11,7 @@ image: media/garments/sequinbody.jpg
 
 ![Sequin bustier bodysuit, worn on the Sew Fantasy mannequin](../media/garments/sequinbody.jpg){ .sf-pic width="450" height="600" }
 
-One of the bodysuits and lingerie and corsets in Sew Fantasy, made of silver sequin mesh, black swim tricot and black hosiery net (fishnet). It is cut as 10 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Bodysuits* and *Lingerie and corsets*, made of silver sequin mesh, black swim tricot and black hosiery net (fishnet). It is cut as 10 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequinbody){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=sequinbody){ .md-button }
 

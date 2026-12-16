@@ -11,7 +11,7 @@ image: media/garments/redfoilbody.jpg
 
 ![Red foil and mesh bodysuit, worn on the Sew Fantasy mannequin](../media/garments/redfoilbody.jpg){ .sf-pic width="450" height="600" }
 
-One of the bodysuits and lingerie and corsets in Sew Fantasy, made of red foil-coated stretch, red swim tricot, red foil-coated stretch (mesh insets) and red hosiery net (fishnet). It is cut as 15 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Bodysuits* and *Lingerie and corsets*, made of red foil-coated stretch, red swim tricot, red foil-coated stretch (mesh insets) and red hosiery net (fishnet). It is cut as 15 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redfoilbody){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=redfoilbody){ .md-button }
 

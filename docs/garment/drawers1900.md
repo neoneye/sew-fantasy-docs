@@ -11,7 +11,7 @@ image: media/garments/drawers1900.jpg
 
 ![White cotton drawers, lace at the knee, worn on the Sew Fantasy mannequin](../media/garments/drawers1900.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets, shorts and the 1900s in Sew Fantasy, made of white cotton batiste and white hosiery net (guipure flowers). It is cut as 17 pattern pieces and sewn in 6 steps on 2 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets*, *Shorts* and *The 1900s*, made of white cotton batiste and white hosiery net (guipure flowers). It is cut as 17 pattern pieces and sewn in 6 steps on 2 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=drawers1900){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=drawers1900){ .md-button }
 

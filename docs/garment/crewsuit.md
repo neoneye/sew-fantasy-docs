@@ -11,7 +11,7 @@ image: media/garments/crewsuit.jpg
 
 ![Silver quilted crew coverall, worn on the Sew Fantasy mannequin](../media/garments/crewsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits, uniforms and workwear and retro-future in Sew Fantasy, made of silver metallised quilted nylon. It is cut as 9 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Catsuits and jumpsuits*, *Uniforms and workwear* and *Retro-future*, made of silver metallised quilted nylon. It is cut as 9 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=crewsuit){ .md-button }
 

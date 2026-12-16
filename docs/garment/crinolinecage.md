@@ -11,7 +11,7 @@ image: media/garments/crinolinecage.jpg
 
 ![Crinoline cage, steel hoops on tapes, worn on the Sew Fantasy mannequin](../media/garments/crinolinecage.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and the 1850s in Sew Fantasy, made of cream cotton batiste and silver satin. It is cut as 26 pattern pieces and sewn in 4 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *The 1850s*, made of cream cotton batiste and silver satin. It is cut as 26 pattern pieces and sewn in 4 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crinolinecage){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=crinolinecage){ .md-button }
 

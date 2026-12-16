@@ -11,7 +11,7 @@ image: media/garments/mylarcoat.jpg
 
 ![Silver Mylar raincoat, worn on the Sew Fantasy mannequin](../media/garments/mylarcoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the coats and retro-future in Sew Fantasy, made of silver metallised film and silver wet-look vinyl. It is cut as 7 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Coats* and *Retro-future*, made of silver metallised film and silver wet-look vinyl. It is cut as 7 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mylarcoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=mylarcoat){ .md-button }
 

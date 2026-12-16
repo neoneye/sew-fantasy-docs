@@ -11,7 +11,7 @@ image: media/garments/camisole.jpg
 
 ![White camisole, lace yoke, worn on the Sew Fantasy mannequin](../media/garments/camisole.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tops in Sew Fantasy, made of white cotton batiste, white hosiery net (fine flowered lace), light blue satin and white hosiery net (guipure flowers). It is cut as 21 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Tops*, made of white cotton batiste, white hosiery net (fine flowered lace), light blue satin and white hosiery net (guipure flowers). It is cut as 21 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=camisole){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=camisole){ .md-button }
 

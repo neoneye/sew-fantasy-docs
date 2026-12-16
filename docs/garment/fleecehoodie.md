@@ -11,7 +11,7 @@ image: media/garments/fleecehoodie.jpg
 
 ![Forest-green fleece half-zip, worn on the Sew Fantasy mannequin](../media/garments/fleecehoodie.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops and jackets in Sew Fantasy, made of green polar fleece, green ribbed wool knit and black polar fleece. It is cut as 14 pattern pieces and sewn in 13 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Tops* and *Jackets*, made of green polar fleece, green ribbed wool knit and black polar fleece. It is cut as 14 pattern pieces and sewn in 13 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fleecehoodie){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=fleecehoodie){ .md-button }
 

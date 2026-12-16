@@ -11,7 +11,7 @@ image: media/garments/silkgown.jpg
 
 ![Ivory silk gown, ruffled neck, worn on the Sew Fantasy mannequin](../media/garments/silkgown.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and dresses in Sew Fantasy, made of cream viscose crepe and cream satin. It is cut as 23 pattern pieces and sewn in 10 steps on 2 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Dresses*, made of cream viscose crepe and cream satin. It is cut as 23 pattern pieces and sewn in 10 steps on 2 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silkgown){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=silkgown){ .md-button }
 

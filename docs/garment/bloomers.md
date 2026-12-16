@@ -1,5 +1,5 @@
 ---
-description: "Pink cotton bloomers, frilled above the knee: cream cotton batiste. 9 pattern pieces, about USD 22 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink cotton bloomers, frilled above the knee: pale pink cotton batiste. 9 pattern pieces, about USD 22 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bloomers.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/bloomers.jpg
 
 ![Pink cotton bloomers, frilled above the knee, worn on the Sew Fantasy mannequin](../media/garments/bloomers.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and shorts in Sew Fantasy, made of cream cotton batiste. It is cut as 9 pattern pieces and sewn in 5 steps on 1 kind of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Shorts*, made of pale pink cotton batiste. It is cut as 9 pattern pieces and sewn in 5 steps on 1 kind of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bloomers){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bloomers){ .md-button }
 
@@ -25,7 +25,7 @@ One of the lingerie and corsets and shorts in Sew Fantasy, made of cream cotton 
 
 <div markdown>
 
-**Cotton batiste, solid colour**, cream  
+**Cotton batiste, solid colour**, pale pink  
 A woven cloth, about 75 g/m², no stretch. A fine, soft plain weave of combed cotton: the cloth of fine underwear and christening gowns. It is sewn with a fine needle and a short stitch, and the seams are felled or French.  
 To buy: 160 cm of 150 cm wide, about **USD&nbsp;22 / EUR&nbsp;19**.  
 Wikipedia: [Batiste](https://en.wikipedia.org/wiki/Batiste)
@@ -42,8 +42,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 | Look for | Search in |
 |---|---|
-| Something like it | [Amazon](https://www.amazon.com/s?k=Pink+cotton+bloomers+frilled+above+the+knee) · [Etsy](https://www.etsy.com/search?q=Pink+cotton+bloomers+frilled+above+the+knee) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pink+cotton+bloomers+frilled+above+the+knee) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pink+cotton+bloomers+frilled+above+the+knee) |
-| The cloth: cotton batiste | [Amazon](https://www.amazon.com/s?k=cream+cotton+batiste+fabric) · [Etsy](https://www.etsy.com/search?q=cream+cotton+batiste+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=cream+cotton+batiste+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=cream+cotton+batiste+fabric) |
+| Something like it | [Amazon](https://www.amazon.com/s?k=frilled+cotton+bloomers) · [Etsy](https://www.etsy.com/search?q=frilled+cotton+bloomers) · [eBay](https://www.ebay.com/sch/i.html?_nkw=frilled+cotton+bloomers) · [Google Shopping](https://www.google.com/search?tbm=shop&q=frilled+cotton+bloomers) |
+| The cloth: cotton batiste | [Amazon](https://www.amazon.com/s?k=pale+pink+cotton+batiste+fabric) · [Etsy](https://www.etsy.com/search?q=pale+pink+cotton+batiste+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pale+pink+cotton+batiste+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pale+pink+cotton+batiste+fabric) |
 
 ## How it is made
 

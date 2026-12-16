@@ -1,5 +1,5 @@
 ---
-description: "Black and leopard monokini: black swim tricot and beige swim tricot (leopard). 11 pattern pieces, about USD 24 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Black and leopard monokini: black swim tricot and pale pink swim tricot (leopard). 11 pattern pieces, about USD 24 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/leopardblock.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/leopardblock.jpg
 
 ![Black and leopard monokini, worn on the Sew Fantasy mannequin](../media/garments/leopardblock.jpg){ .sf-pic width="450" height="600" }
 
-One of the monokinis in Sew Fantasy, made of black swim tricot and beige swim tricot (leopard). It is cut as 11 pattern pieces and sewn in 8 steps on 4 kinds of machine; the sewing is for the beginner level.
+One of the monokinis in Sew Fantasy, made of black swim tricot and pale pink swim tricot (leopard). It is cut as 11 pattern pieces and sewn in 8 steps on 4 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leopardblock){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=leopardblock){ .md-button }
 
@@ -40,7 +40,7 @@ Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Span
 
 <div markdown>
 
-**Swim tricot, leopard**, beige  
+**Swim tricot, leopard**, pale pink  
 A knit, about 190 g/m², stretches 80 %. Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.  
 To buy: 70 cm of 150 cm wide, about **USD&nbsp;11 / EUR&nbsp;9**.  
 Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Spandex](https://en.wikipedia.org/wiki/Spandex) · [Animal print](https://en.wikipedia.org/wiki/Animal_print)
@@ -59,7 +59,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Black+and+leopard+monokini) · [Etsy](https://www.etsy.com/search?q=Black+and+leopard+monokini) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Black+and+leopard+monokini) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Black+and+leopard+monokini) |
 | The cloth: swim tricot | [Amazon](https://www.amazon.com/s?k=black+swim+tricot+fabric) · [Etsy](https://www.etsy.com/search?q=black+swim+tricot+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=black+swim+tricot+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=black+swim+tricot+fabric) |
-| The cloth: swim tricot (leopard) | [Amazon](https://www.amazon.com/s?k=beige+swim+tricot+leopard+fabric) · [Etsy](https://www.etsy.com/search?q=beige+swim+tricot+leopard+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=beige+swim+tricot+leopard+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=beige+swim+tricot+leopard+fabric) |
+| The cloth: swim tricot (leopard) | [Amazon](https://www.amazon.com/s?k=pale+pink+swim+tricot+leopard+fabric) · [Etsy](https://www.etsy.com/search?q=pale+pink+swim+tricot+leopard+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pale+pink+swim+tricot+leopard+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pale+pink+swim+tricot+leopard+fabric) |
 
 ## How it is made
 

@@ -11,7 +11,7 @@ image: media/garments/chemise1850.jpg
 
 ![Linen chemise, short sleeves, to the knee, worn on the Sew Fantasy mannequin](../media/garments/chemise1850.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets, dresses and the 1850s in Sew Fantasy, made of cream linen. It is cut as 7 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets*, *Dresses* and *The 1850s*, made of cream linen. It is cut as 7 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chemise1850){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=chemise1850){ .md-button }
 

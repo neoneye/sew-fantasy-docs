@@ -11,7 +11,7 @@ image: media/garments/vestovershirt.jpg
 
 ![Grey sweater vest over a white shirt, worn on the Sew Fantasy mannequin](../media/garments/vestovershirt.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops, shirts and the 1990s in Sew Fantasy, made of grey fine wool knit, white oxford and grey ribbed wool knit. It is cut as 17 pattern pieces and sewn in 16 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Tops*, *Shirts* and *The 1990s*, made of grey fine wool knit, white oxford and grey ribbed wool knit. It is cut as 17 pattern pieces and sewn in 16 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=vestovershirt){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=vestovershirt){ .md-button }
 

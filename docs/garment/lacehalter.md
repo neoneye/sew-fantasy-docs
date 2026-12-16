@@ -11,7 +11,7 @@ image: media/garments/lacehalter.jpg
 
 ![Heart-lace halter teddy, worn on the Sew Fantasy mannequin](../media/garments/lacehalter.jpg){ .sf-pic width="450" height="600" }
 
-One of the bodysuits and lingerie and corsets in Sew Fantasy, made of black hosiery net (heart lace) and red swim tricot. It is cut as 8 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Bodysuits* and *Lingerie and corsets*, made of black hosiery net (heart lace) and red swim tricot. It is cut as 8 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacehalter){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=lacehalter){ .md-button }
 

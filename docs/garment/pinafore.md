@@ -11,7 +11,7 @@ image: media/garments/pinafore.jpg
 
 ![Denim pinafore dress over a white T-shirt, worn on the Sew Fantasy mannequin](../media/garments/pinafore.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses and the 1990s in Sew Fantasy, made of blue denim and white cotton jersey. It is cut as 13 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Dresses* and *The 1990s*, made of blue denim and white cotton jersey. It is cut as 13 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinafore){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=pinafore){ .md-button }
 

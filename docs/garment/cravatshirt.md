@@ -11,7 +11,7 @@ image: media/garments/cravatshirt.jpg
 
 ![White linen shirt, black silk cravat, worn on the Sew Fantasy mannequin](../media/garments/cravatshirt.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops, shirts and the 1850s in Sew Fantasy, made of white linen and black satin. It is cut as 14 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Tops*, *Shirts* and *The 1850s*, made of white linen and black satin. It is cut as 14 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cravatshirt){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=cravatshirt){ .md-button }
 

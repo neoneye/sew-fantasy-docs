@@ -11,7 +11,7 @@ image: media/garments/walkingskirt.jpg
 
 ![Navy serge walking skirt, ankle length, worn on the Sew Fantasy mannequin](../media/garments/walkingskirt.jpg){ .sf-pic width="450" height="600" }
 
-One of the skirts and the 1900s in Sew Fantasy, made of navy wool gabardine. It is cut as 4 pattern pieces and sewn in 5 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Skirts* and *The 1900s*, made of navy wool gabardine. It is cut as 4 pattern pieces and sewn in 5 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=walkingskirt){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=walkingskirt){ .md-button }
 

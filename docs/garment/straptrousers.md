@@ -11,7 +11,7 @@ image: media/garments/straptrousers.jpg
 
 ![Grey check trousers, straps under the foot, worn on the Sew Fantasy mannequin](../media/garments/straptrousers.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers and the 1850s in Sew Fantasy, made of grey flannel (small plaid). It is cut as 5 pattern pieces and sewn in 10 steps on 5 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Trousers* and *The 1850s*, made of grey flannel (small plaid). It is cut as 5 pattern pieces and sewn in 10 steps on 5 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=straptrousers){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=straptrousers){ .md-button }
 

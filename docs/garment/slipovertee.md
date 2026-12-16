@@ -11,7 +11,7 @@ image: media/garments/slipovertee.jpg
 
 ![Black satin slip dress over a white T-shirt, worn on the Sew Fantasy mannequin](../media/garments/slipovertee.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses and the 1990s in Sew Fantasy, made of black satin and white cotton jersey. It is cut as 9 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Dresses* and *The 1990s*, made of black satin and white cotton jersey. It is cut as 9 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=slipovertee){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=slipovertee){ .md-button }
 

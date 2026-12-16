@@ -1,5 +1,5 @@
 ---
-description: "Peach silk French knickers, lace at the hem: beige glossy satin and cream hosiery net (fine flowered lace). 9 pattern pieces, about USD 45 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Peach silk French knickers, lace at the hem: peach glossy satin and cream hosiery net (fine flowered lace). 9 pattern pieces, about USD 45 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/frenchknickers.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/frenchknickers.jpg
 
 ![Peach silk French knickers, lace at the hem, worn on the Sew Fantasy mannequin](../media/garments/frenchknickers.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and shorts in Sew Fantasy, made of beige glossy satin and cream hosiery net (fine flowered lace). It is cut as 9 pattern pieces and sewn in 5 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Shorts*, made of peach glossy satin and cream hosiery net (fine flowered lace). It is cut as 9 pattern pieces and sewn in 5 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=frenchknickers){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=frenchknickers){ .md-button }
 
@@ -25,7 +25,7 @@ One of the lingerie and corsets and shorts in Sew Fantasy, made of beige glossy 
 
 <div markdown>
 
-**Glossy satin, solid colour**, beige  
+**Glossy satin, solid colour**, peach  
 A woven cloth, about 120 g/m², stretches 8 %. A close satin of fine, bright filament with a little elastane: its long floats all lie one way and throw back light like a still pool, in broad soft streaks.  
 To buy: 110 cm of 150 cm wide, about **USD&nbsp;39 / EUR&nbsp;34**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
@@ -57,8 +57,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 | Look for | Search in |
 |---|---|
-| Something like it | [Amazon](https://www.amazon.com/s?k=Peach+silk+French+knickers+lace+at+the+hem) · [Etsy](https://www.etsy.com/search?q=Peach+silk+French+knickers+lace+at+the+hem) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Peach+silk+French+knickers+lace+at+the+hem) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Peach+silk+French+knickers+lace+at+the+hem) |
-| The cloth: glossy satin | [Amazon](https://www.amazon.com/s?k=beige+glossy+satin+fabric) · [Etsy](https://www.etsy.com/search?q=beige+glossy+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=beige+glossy+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=beige+glossy+satin+fabric) |
+| Something like it | [Amazon](https://www.amazon.com/s?k=silk+french+knickers+lace+trim) · [Etsy](https://www.etsy.com/search?q=silk+french+knickers+lace+trim) · [eBay](https://www.ebay.com/sch/i.html?_nkw=silk+french+knickers+lace+trim) · [Google Shopping](https://www.google.com/search?tbm=shop&q=silk+french+knickers+lace+trim) |
+| The cloth: glossy satin | [Amazon](https://www.amazon.com/s?k=peach+glossy+satin+fabric) · [Etsy](https://www.etsy.com/search?q=peach+glossy+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=peach+glossy+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=peach+glossy+satin+fabric) |
 | The cloth: hosiery net (fine flowered lace) | [Amazon](https://www.amazon.com/s?k=cream+hosiery+net+fine+flowered+lace+fabric) · [Etsy](https://www.etsy.com/search?q=cream+hosiery+net+fine+flowered+lace+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=cream+hosiery+net+fine+flowered+lace+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=cream+hosiery+net+fine+flowered+lace+fabric) |
 
 ## How it is made

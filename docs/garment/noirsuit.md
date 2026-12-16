@@ -11,7 +11,7 @@ image: media/garments/noirsuit.jpg
 
 ![Black wide-shouldered suit, fur collar, narrow skirt, worn on the Sew Fantasy mannequin](../media/garments/noirsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the skirts, jackets, two-piece sets and retro-future in Sew Fantasy, made of black wool gabardine and black long faux fur. It is cut as 19 pattern pieces and sewn in 18 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Skirts*, *Jackets*, *Two-piece sets* and *Retro-future*, made of black wool gabardine and black long faux fur. It is cut as 19 pattern pieces and sewn in 18 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=noirsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=noirsuit){ .md-button }
 

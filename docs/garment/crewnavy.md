@@ -11,7 +11,7 @@ image: media/garments/crewnavy.jpg
 
 ![Navy crew suit, worn on the Sew Fantasy mannequin](../media/garments/crewnavy.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits and uniforms and workwear in Sew Fantasy, made of navy cotton jersey. It is cut as 10 pattern pieces and sewn in 12 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Uniforms and workwear*, made of navy cotton jersey. It is cut as 10 pattern pieces and sewn in 12 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crewnavy){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=crewnavy){ .md-button }
 

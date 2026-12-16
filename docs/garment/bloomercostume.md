@@ -11,7 +11,7 @@ image: media/garments/bloomercostume.jpg
 
 ![Bloomer costume: short dress over Turkish trousers, worn on the Sew Fantasy mannequin](../media/garments/bloomercostume.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses, trousers and the 1850s in Sew Fantasy, made of blue cotton batiste (floral) and cream cotton batiste. It is cut as 16 pattern pieces and sewn in 19 steps on 7 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Dresses*, *Trousers* and *The 1850s*, made of blue cotton batiste (floral) and cream cotton batiste. It is cut as 16 pattern pieces and sewn in 19 steps on 7 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bloomercostume){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bloomercostume){ .md-button }
 

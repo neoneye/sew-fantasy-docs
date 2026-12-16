@@ -11,7 +11,7 @@ image: media/garments/chromesuit.jpg
 
 ![Chrome catsuit, worn on the Sew Fantasy mannequin](../media/garments/chromesuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits and retro-future in Sew Fantasy, made of silver metallic lycra. It is cut as 9 pattern pieces and sewn in 11 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Retro-future*, made of silver metallic lycra. It is cut as 9 pattern pieces and sewn in 11 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chromesuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=chromesuit){ .md-button }
 

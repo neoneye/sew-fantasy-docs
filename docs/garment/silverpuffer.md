@@ -11,7 +11,7 @@ image: media/garments/silverpuffer.jpg
 
 ![Silver quilted coat with hood, worn on the Sew Fantasy mannequin](../media/garments/silverpuffer.jpg){ .sf-pic width="450" height="600" }
 
-One of the coats and retro-future in Sew Fantasy, made of silver metallised quilted nylon. It is cut as 9 pattern pieces and sewn in 11 steps on 2 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Coats* and *Retro-future*, made of silver metallised quilted nylon. It is cut as 9 pattern pieces and sewn in 11 steps on 2 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=silverpuffer){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=silverpuffer){ .md-button }
 

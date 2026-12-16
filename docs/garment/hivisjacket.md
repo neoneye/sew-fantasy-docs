@@ -11,7 +11,7 @@ image: media/garments/hivisjacket.jpg
 
 ![Hi-vis bomber jacket, worn on the Sew Fantasy mannequin](../media/garments/hivisjacket.jpg){ .sf-pic width="450" height="600" }
 
-One of the jackets and uniforms and workwear in Sew Fantasy, made of yellow fluorescent polyester (reflective tape bands). It is cut as 8 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets* and *Uniforms and workwear*, made of yellow fluorescent polyester (reflective tape bands). It is cut as 8 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hivisjacket){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=hivisjacket){ .md-button }
 

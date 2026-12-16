@@ -11,7 +11,7 @@ image: media/garments/leathercostume.jpg
 
 ![Black leather jacket and trousers, worn on the Sew Fantasy mannequin](../media/garments/leathercostume.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers, jackets and two-piece sets in Sew Fantasy, made of black smooth nappa leather and red satin. It is cut as 28 pattern pieces and sewn in 27 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets* and *Two-piece sets*, made of black smooth nappa leather and red satin. It is cut as 28 pattern pieces and sewn in 27 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=leathercostume){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=leathercostume){ .md-button }
 

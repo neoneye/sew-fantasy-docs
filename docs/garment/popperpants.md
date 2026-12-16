@@ -11,7 +11,7 @@ image: media/garments/popperpants.jpg
 
 ![Navy popper track pants, white side stripes, worn on the Sew Fantasy mannequin](../media/garments/popperpants.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers and the 1990s in Sew Fantasy, made of navy satin lycra and white glossy tricot. It is cut as 7 pattern pieces and sewn in 7 steps on 3 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Trousers* and *The 1990s*, made of navy satin lycra and white glossy tricot. It is cut as 7 pattern pieces and sewn in 7 steps on 3 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=popperpants){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=popperpants){ .md-button }
 

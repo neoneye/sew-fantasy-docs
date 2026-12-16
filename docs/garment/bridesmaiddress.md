@@ -1,5 +1,5 @@
 ---
-description: "Peach satin bridesmaid dress: beige satin and pink satin. 15 pattern pieces, about USD 35 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Peach satin bridesmaid dress: peach satin and pink satin. 15 pattern pieces, about USD 35 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bridesmaiddress.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/bridesmaiddress.jpg
 
 ![Peach satin bridesmaid dress, worn on the Sew Fantasy mannequin](../media/garments/bridesmaiddress.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses in Sew Fantasy, made of beige satin and pink satin. It is cut as 15 pattern pieces and sewn in 11 steps on 1 kind of machine; the sewing is for the intermediate level.
+One of the dresses in Sew Fantasy, made of peach satin and pink satin. It is cut as 15 pattern pieces and sewn in 11 steps on 1 kind of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bridesmaiddress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bridesmaiddress){ .md-button }
 
@@ -25,7 +25,7 @@ One of the dresses in Sew Fantasy, made of beige satin and pink satin. It is cut
 
 <div markdown>
 
-**Satin, solid colour**, beige  
+**Satin, solid colour**, peach  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
 To buy: 250 cm of 150 cm wide, about **USD&nbsp;25 / EUR&nbsp;22**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
@@ -58,7 +58,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Peach+satin+bridesmaid+dress) · [Etsy](https://www.etsy.com/search?q=Peach+satin+bridesmaid+dress) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Peach+satin+bridesmaid+dress) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Peach+satin+bridesmaid+dress) |
-| The cloth: satin | [Amazon](https://www.amazon.com/s?k=beige+satin+fabric) · [Etsy](https://www.etsy.com/search?q=beige+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=beige+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=beige+satin+fabric) |
+| The cloth: satin | [Amazon](https://www.amazon.com/s?k=peach+satin+fabric) · [Etsy](https://www.etsy.com/search?q=peach+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=peach+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=peach+satin+fabric) |
 | The cloth: satin | [Amazon](https://www.amazon.com/s?k=pink+satin+fabric) · [Etsy](https://www.etsy.com/search?q=pink+satin+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+satin+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+satin+fabric) |
 
 ## How it is made

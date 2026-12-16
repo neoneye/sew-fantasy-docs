@@ -11,7 +11,7 @@ image: media/garments/canvasoveralls.jpg
 
 ![Brown duck-canvas overalls, worn on the Sew Fantasy mannequin](../media/garments/canvasoveralls.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits, trousers and uniforms and workwear in Sew Fantasy, made of brown cotton duck canvas. It is cut as 16 pattern pieces and sewn in 19 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Catsuits and jumpsuits*, *Trousers* and *Uniforms and workwear*, made of brown cotton duck canvas. It is cut as 16 pattern pieces and sewn in 19 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=canvasoveralls){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=canvasoveralls){ .md-button }
 

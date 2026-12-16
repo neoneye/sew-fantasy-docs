@@ -11,7 +11,7 @@ image: media/garments/crocsuit.jpg
 
 ![Crocodile jacket with leather trousers, worn on the Sew Fantasy mannequin](../media/garments/crocsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers, jackets and two-piece sets in Sew Fantasy, made of red crocodile-embossed leather, burgundy smooth nappa leather and burgundy crocodile-embossed leather. It is cut as 22 pattern pieces and sewn in 22 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets* and *Two-piece sets*, made of red crocodile-embossed leather, burgundy smooth nappa leather and burgundy crocodile-embossed leather. It is cut as 22 pattern pieces and sewn in 22 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=crocsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=crocsuit){ .md-button }
 

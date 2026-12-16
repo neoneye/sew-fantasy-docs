@@ -11,7 +11,7 @@ image: media/garments/sidetunic.jpg
 
 ![Petrol-blue side-fastened tunic and trousers, red piping, worn on the Sew Fantasy mannequin](../media/garments/sidetunic.jpg){ .sf-pic width="450" height="600" }
 
-One of the jackets, uniforms and workwear, two-piece sets and retro-future in Sew Fantasy, made of blue wool gabardine and red satin. It is cut as 19 pattern pieces and sewn in 21 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets*, *Uniforms and workwear*, *Two-piece sets* and *Retro-future*, made of blue wool gabardine and red satin. It is cut as 19 pattern pieces and sewn in 21 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sidetunic){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=sidetunic){ .md-button }
 

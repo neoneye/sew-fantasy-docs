@@ -11,7 +11,7 @@ image: media/garments/hazmat.jpg
 
 ![Hazmat suit, worn on the Sew Fantasy mannequin](../media/garments/hazmat.jpg){ .sf-pic width="450" height="600" }
 
-One of the catsuits and jumpsuits, uniforms and workwear and retro-future in Sew Fantasy, made of yellow coated barrier cloth. It is cut as 9 pattern pieces and sewn in 11 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Catsuits and jumpsuits*, *Uniforms and workwear* and *Retro-future*, made of yellow coated barrier cloth. It is cut as 9 pattern pieces and sewn in 11 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hazmat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=hazmat){ .md-button }
 

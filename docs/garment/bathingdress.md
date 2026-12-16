@@ -11,7 +11,7 @@ image: media/garments/bathingdress.jpg
 
 ![Navy wool bathing dress over bloomers, white bands, worn on the Sew Fantasy mannequin](../media/garments/bathingdress.jpg){ .sf-pic width="450" height="600" }
 
-One of the swimsuits, dresses and the 1900s in Sew Fantasy, made of navy cotton jersey and white fine rib. It is cut as 14 pattern pieces and sewn in 15 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Swimsuits*, *Dresses* and *The 1900s*, made of navy cotton jersey and white fine rib. It is cut as 14 pattern pieces and sewn in 15 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bathingdress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bathingdress){ .md-button }
 

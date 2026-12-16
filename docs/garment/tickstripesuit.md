@@ -11,7 +11,7 @@ image: media/garments/tickstripesuit.jpg
 
 ![Blue ticking-stripe jacket and trousers, worn on the Sew Fantasy mannequin](../media/garments/tickstripesuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers, jackets, uniforms and workwear and two-piece sets in Sew Fantasy, made of grey chino twill (ticking stripes). It is cut as 11 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets*, *Uniforms and workwear* and *Two-piece sets*, made of grey chino twill (ticking stripes). It is cut as 11 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tickstripesuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=tickstripesuit){ .md-button }
 

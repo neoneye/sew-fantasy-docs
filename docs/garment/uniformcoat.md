@@ -11,7 +11,7 @@ image: media/garments/uniformcoat.jpg
 
 ![White officer coat dress, worn on the Sew Fantasy mannequin](../media/garments/uniformcoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses, coats and uniforms and workwear in Sew Fantasy, made of white chino twill, black chino twill and red chino twill. It is cut as 10 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Dresses*, *Coats* and *Uniforms and workwear*, made of white chino twill, black chino twill and red chino twill. It is cut as 10 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=uniformcoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=uniformcoat){ .md-button }
 

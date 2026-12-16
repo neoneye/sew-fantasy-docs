@@ -11,7 +11,7 @@ image: media/garments/baggyjeans.jpg
 
 ![Light-wash baggy skater jeans, worn on the Sew Fantasy mannequin](../media/garments/baggyjeans.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers and the 1990s in Sew Fantasy, made of grey denim. It is cut as 14 pattern pieces and sewn in 13 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers* and *The 1990s*, made of grey denim. It is cut as 14 pattern pieces and sewn in 13 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=baggyjeans){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=baggyjeans){ .md-button }
 

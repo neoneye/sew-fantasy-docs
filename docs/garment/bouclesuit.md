@@ -11,7 +11,7 @@ image: media/garments/bouclesuit.jpg
 
 ![Pink bouclé suit, worn on the Sew Fantasy mannequin](../media/garments/bouclesuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the skirts, jackets and two-piece sets in Sew Fantasy, made of pink bouclé tweed (multicoloured tweed flecks). It is cut as 9 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Skirts*, *Jackets* and *Two-piece sets*, made of pink bouclé tweed (multicoloured tweed flecks). It is cut as 9 pattern pieces and sewn in 14 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bouclesuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bouclesuit){ .md-button }
 

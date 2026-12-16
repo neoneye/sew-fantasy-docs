@@ -11,7 +11,7 @@ image: media/garments/fishnets.jpg
 
 ![Fishnet tights, worn on the Sew Fantasy mannequin](../media/garments/fishnets.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tights and stockings in Sew Fantasy, made of black hosiery net (fishnet) and black hosiery net. It is cut as 3 pattern pieces and sewn in 4 steps on 1 kind of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Tights and stockings*, made of black hosiery net (fishnet) and black hosiery net. It is cut as 3 pattern pieces and sewn in 4 steps on 1 kind of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=fishnets){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=fishnets){ .md-button }
 

@@ -11,7 +11,7 @@ image: media/garments/teagown.jpg
 
 ![White lawn tea gown, ruffled V, worn on the Sew Fantasy mannequin](../media/garments/teagown.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets, dresses and the 1900s in Sew Fantasy, made of white cotton batiste and white satin. It is cut as 23 pattern pieces and sewn in 10 steps on 2 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets*, *Dresses* and *The 1900s*, made of white cotton batiste and white satin. It is cut as 23 pattern pieces and sewn in 10 steps on 2 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=teagown){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=teagown){ .md-button }
 

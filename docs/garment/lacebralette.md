@@ -1,5 +1,5 @@
 ---
-description: "Pink bralette, lace back: pink cotton jersey (mélange), pink hosiery net (picot loops), pink hosiery net (guipure flowers) and pink satin. 10 pattern pieces, about USD 17 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink bralette, lace back: peach cotton jersey (mélange), peach hosiery net (picot loops), peach hosiery net (guipure flowers) and peach satin. 10 pattern pieces, about USD 17 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/lacebralette.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/lacebralette.jpg
 
 ![Pink bralette, lace back, worn on the Sew Fantasy mannequin](../media/garments/lacebralette.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets and tops in Sew Fantasy, made of pink cotton jersey (mélange), pink hosiery net (picot loops), pink hosiery net (guipure flowers) and pink satin. It is cut as 10 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Lingerie and corsets* and *Tops*, made of peach cotton jersey (mélange), peach hosiery net (picot loops), peach hosiery net (guipure flowers) and peach satin. It is cut as 10 pattern pieces and sewn in 7 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacebralette){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=lacebralette){ .md-button }
 
@@ -25,7 +25,7 @@ One of the lingerie and corsets and tops in Sew Fantasy, made of pink cotton jer
 
 <div markdown>
 
-**Cotton jersey, mélange (heather)**, pink  
+**Cotton jersey, mélange (heather)**, peach  
 A knit, about 160 g/m², stretches 35 %. Single knit, the T-shirt fabric: columns of little V-shaped loops.  
 To buy: 50 cm of 150 cm wide, about **USD&nbsp;6 / EUR&nbsp;5**.  
 Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [Cotton](https://en.wikipedia.org/wiki/Cotton) · [Heather (fabric)](https://en.wikipedia.org/wiki/Heather_(fabric))
@@ -40,7 +40,7 @@ Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [
 
 <div markdown>
 
-**Hosiery net, picot loops**, pink  
+**Hosiery net, picot loops**, peach  
 A knit, about 60 g/m², stretches 120 %. A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).  
 To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
 Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://en.wikipedia.org/wiki/Nylon) · [Picot](https://en.wikipedia.org/wiki/Picot)
@@ -55,7 +55,7 @@ Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://e
 
 <div markdown>
 
-**Hosiery net, guipure flowers**, pink  
+**Hosiery net, guipure flowers**, peach  
 A knit, about 60 g/m², stretches 120 %. A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).  
 To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
 Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://en.wikipedia.org/wiki/Nylon) · [Guipure](https://en.wikipedia.org/wiki/Guipure)
@@ -70,7 +70,7 @@ Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://e
 
 <div markdown>
 
-**Satin, solid colour**, pink  
+**Satin, solid colour**, peach  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
 To buy: a remnant at least 6.3 cm × 8.2 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
@@ -88,9 +88,9 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Pink+bralette+lace+back) · [Etsy](https://www.etsy.com/search?q=Pink+bralette+lace+back) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pink+bralette+lace+back) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pink+bralette+lace+back) |
-| The cloth: cotton jersey (mélange) | [Amazon](https://www.amazon.com/s?k=pink+cotton+jersey+m%C3%A9lange+fabric) · [Etsy](https://www.etsy.com/search?q=pink+cotton+jersey+m%C3%A9lange+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+cotton+jersey+m%C3%A9lange+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+cotton+jersey+m%C3%A9lange+fabric) |
-| The cloth: hosiery net (picot loops) | [Amazon](https://www.amazon.com/s?k=pink+hosiery+net+picot+loops+fabric) · [Etsy](https://www.etsy.com/search?q=pink+hosiery+net+picot+loops+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+hosiery+net+picot+loops+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+hosiery+net+picot+loops+fabric) |
-| The cloth: hosiery net (guipure flowers) | [Amazon](https://www.amazon.com/s?k=pink+hosiery+net+guipure+flowers+fabric) · [Etsy](https://www.etsy.com/search?q=pink+hosiery+net+guipure+flowers+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+hosiery+net+guipure+flowers+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+hosiery+net+guipure+flowers+fabric) |
+| The cloth: cotton jersey (mélange) | [Amazon](https://www.amazon.com/s?k=peach+cotton+jersey+m%C3%A9lange+fabric) · [Etsy](https://www.etsy.com/search?q=peach+cotton+jersey+m%C3%A9lange+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=peach+cotton+jersey+m%C3%A9lange+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=peach+cotton+jersey+m%C3%A9lange+fabric) |
+| The cloth: hosiery net (picot loops) | [Amazon](https://www.amazon.com/s?k=peach+hosiery+net+picot+loops+fabric) · [Etsy](https://www.etsy.com/search?q=peach+hosiery+net+picot+loops+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=peach+hosiery+net+picot+loops+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=peach+hosiery+net+picot+loops+fabric) |
+| The cloth: hosiery net (guipure flowers) | [Amazon](https://www.amazon.com/s?k=peach+hosiery+net+guipure+flowers+fabric) · [Etsy](https://www.etsy.com/search?q=peach+hosiery+net+guipure+flowers+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=peach+hosiery+net+guipure+flowers+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=peach+hosiery+net+guipure+flowers+fabric) |
 
 ## How it is made
 

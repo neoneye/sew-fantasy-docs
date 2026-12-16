@@ -11,7 +11,7 @@ image: media/garments/hankytop.jpg
 
 ![Pale blue satin handkerchief top, lace edge, worn on the Sew Fantasy mannequin](../media/garments/hankytop.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops and the 1990s in Sew Fantasy, made of light blue satin, white clear PVC film and grey hosiery net (edging lace). It is cut as 5 pattern pieces and sewn in 4 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Tops* and *The 1990s*, made of light blue satin, white clear PVC film and grey hosiery net (edging lace). It is cut as 5 pattern pieces and sewn in 4 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=hankytop){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=hankytop){ .md-button }
 

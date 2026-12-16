@@ -11,7 +11,7 @@ image: media/garments/petticoat.jpg
 
 ![White cotton petticoat, two flounces, worn on the Sew Fantasy mannequin](../media/garments/petticoat.jpg){ .sf-pic width="450" height="600" }
 
-One of the lingerie and corsets, skirts and the 1900s in Sew Fantasy, made of white cotton batiste. It is cut as 6 pattern pieces and sewn in 6 steps on 3 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Lingerie and corsets*, *Skirts* and *The 1900s*, made of white cotton batiste. It is cut as 6 pattern pieces and sewn in 6 steps on 3 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=petticoat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=petticoat){ .md-button }
 

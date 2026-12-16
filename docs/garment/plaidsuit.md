@@ -11,7 +11,7 @@ image: media/garments/plaidsuit.jpg
 
 ![Burgundy plaid skirt suit, white knee socks, worn on the Sew Fantasy mannequin](../media/garments/plaidsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the skirts, jackets, two-piece sets and the 1990s in Sew Fantasy, made of burgundy flannel (tartan) and white fine rib. It is cut as 13 pattern pieces and sewn in 17 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Skirts*, *Jackets*, *Two-piece sets* and *The 1990s*, made of burgundy flannel (tartan) and white fine rib. It is cut as 13 pattern pieces and sewn in 17 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plaidsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=plaidsuit){ .md-button }
 

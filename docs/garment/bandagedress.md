@@ -11,7 +11,7 @@ image: media/garments/bandagedress.jpg
 
 ![Red bandage dress, strapless, worn on the Sew Fantasy mannequin](../media/garments/bandagedress.jpg){ .sf-pic width="450" height="600" }
 
-One of the dresses and the 1990s in Sew Fantasy, made of red ponte jersey. It is cut as 18 pattern pieces and sewn in 4 steps on 3 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Dresses* and *The 1990s*, made of red ponte jersey. It is cut as 18 pattern pieces and sewn in 4 steps on 3 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bandagedress){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=bandagedress){ .md-button }
 

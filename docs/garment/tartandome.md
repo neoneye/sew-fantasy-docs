@@ -11,7 +11,7 @@ image: media/garments/tartandome.jpg
 
 ![Tartan silk dome skirt over a crinoline, worn on the Sew Fantasy mannequin](../media/garments/tartandome.jpg){ .sf-pic width="450" height="600" }
 
-One of the skirts and the 1850s in Sew Fantasy, made of navy shot silk taffeta (tartan), silver satin and cream cotton batiste. It is cut as 34 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Skirts* and *The 1850s*, made of navy shot silk taffeta (tartan), silver satin and cream cotton batiste. It is cut as 34 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=tartandome){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=tartandome){ .md-button }
 

@@ -11,7 +11,7 @@ image: media/garments/stripebathing.jpg
 
 ![Striped wool bathing suit, knee legs, worn on the Sew Fantasy mannequin](../media/garments/stripebathing.jpg){ .sf-pic width="450" height="600" }
 
-One of the swimsuits, rompers and unitards and the 1900s in Sew Fantasy, made of navy cotton jersey (breton stripes). It is cut as 9 pattern pieces and sewn in 10 steps on 2 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Swimsuits*, *Rompers and unitards* and *The 1900s*, made of navy cotton jersey (breton stripes). It is cut as 9 pattern pieces and sewn in 10 steps on 2 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stripebathing){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=stripebathing){ .md-button }
 

@@ -1,5 +1,5 @@
 ---
-description: "Pale pink oxford shirt: beige oxford. 10 pattern pieces, about USD 17 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pale pink oxford shirt: pale pink oxford. 10 pattern pieces, about USD 17 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/oxfordshirt.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/oxfordshirt.jpg
 
 ![Pale pink oxford shirt, worn on the Sew Fantasy mannequin](../media/garments/oxfordshirt.jpg){ .sf-pic width="450" height="600" }
 
-One of the shirts in Sew Fantasy, made of beige oxford. It is cut as 10 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
+One of the shirts in Sew Fantasy, made of pale pink oxford. It is cut as 10 pattern pieces and sewn in 11 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=oxfordshirt){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=oxfordshirt){ .md-button }
 
@@ -25,7 +25,7 @@ One of the shirts in Sew Fantasy, made of beige oxford. It is cut as 10 pattern 
 
 <div markdown>
 
-**Oxford, solid colour**, beige  
+**Oxford, solid colour**, pale pink  
 A woven cloth, about 150 g/m², no stretch. Basket weave, coloured warp and white weft give its speckled look.  
 To buy: 140 cm of 150 cm wide, about **USD&nbsp;17 / EUR&nbsp;15**.  
 Wikipedia: [Oxford (cloth)](https://en.wikipedia.org/wiki/Oxford_(cloth))
@@ -43,7 +43,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 | Look for | Search in |
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Pale+pink+oxford+shirt) · [Etsy](https://www.etsy.com/search?q=Pale+pink+oxford+shirt) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Pale+pink+oxford+shirt) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Pale+pink+oxford+shirt) |
-| The cloth: oxford | [Amazon](https://www.amazon.com/s?k=beige+oxford+fabric) · [Etsy](https://www.etsy.com/search?q=beige+oxford+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=beige+oxford+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=beige+oxford+fabric) |
+| The cloth: oxford | [Amazon](https://www.amazon.com/s?k=pale+pink+oxford+fabric) · [Etsy](https://www.etsy.com/search?q=pale+pink+oxford+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pale+pink+oxford+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pale+pink+oxford+fabric) |
 
 ## How it is made
 

@@ -11,7 +11,7 @@ image: media/garments/ringertee.jpg
 
 ![White ringer baby tee, worn on the Sew Fantasy mannequin](../media/garments/ringertee.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops and the 1990s in Sew Fantasy, made of white cotton jersey and red fine rib. It is cut as 7 pattern pieces and sewn in 7 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Tops* and *The 1990s*, made of white cotton jersey and red fine rib. It is cut as 7 pattern pieces and sewn in 7 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ringertee){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=ringertee){ .md-button }
 

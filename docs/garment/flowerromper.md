@@ -1,5 +1,5 @@
 ---
-description: "Floral sequin romper: pink sequin mesh (in rows) and cream satin lycra. 15 pattern pieces, about USD 54 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Floral sequin romper: pink sequin mesh (in rows) and pale pink satin lycra. 15 pattern pieces, about USD 54 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/flowerromper.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/flowerromper.jpg
 
 ![Floral sequin romper, worn on the Sew Fantasy mannequin](../media/garments/flowerromper.jpg){ .sf-pic width="450" height="600" }
 
-One of the rompers and unitards in Sew Fantasy, made of pink sequin mesh (in rows) and cream satin lycra. It is cut as 15 pattern pieces and sewn in 13 steps on 3 kinds of machine; the sewing is for the advanced level.
+One of the rompers and unitards in Sew Fantasy, made of pink sequin mesh (in rows) and pale pink satin lycra. It is cut as 15 pattern pieces and sewn in 13 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=flowerromper){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=flowerromper){ .md-button }
 
@@ -40,7 +40,7 @@ Wikipedia: [Sequin](https://en.wikipedia.org/wiki/Sequin) · [Embroidery](https:
 
 <div markdown>
 
-**Satin lycra, solid colour**, cream  
+**Satin lycra, solid colour**, pale pink  
 A knit, about 210 g/m², stretches 70 %. Warp-knitted nylon and elastane whose long, bright floats all lie one way on the face, so it has the broad, soft shine of satin and still stretches both ways.  
 To buy: a remnant at least 92 cm × 6.5 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex) · [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting)
@@ -59,7 +59,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 |---|---|
 | Something like it | [Amazon](https://www.amazon.com/s?k=Floral+sequin+romper) · [Etsy](https://www.etsy.com/search?q=Floral+sequin+romper) · [eBay](https://www.ebay.com/sch/i.html?_nkw=Floral+sequin+romper) · [Google Shopping](https://www.google.com/search?tbm=shop&q=Floral+sequin+romper) |
 | The cloth: sequin mesh (in rows) | [Amazon](https://www.amazon.com/s?k=pink+sequin+mesh%2C+in+rows+embroidered+flowers+fabric) · [Etsy](https://www.etsy.com/search?q=pink+sequin+mesh%2C+in+rows+embroidered+flowers+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pink+sequin+mesh%2C+in+rows+embroidered+flowers+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pink+sequin+mesh%2C+in+rows+embroidered+flowers+fabric) |
-| The cloth: satin lycra | [Amazon](https://www.amazon.com/s?k=cream+satin+lycra+fabric) · [Etsy](https://www.etsy.com/search?q=cream+satin+lycra+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=cream+satin+lycra+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=cream+satin+lycra+fabric) |
+| The cloth: satin lycra | [Amazon](https://www.amazon.com/s?k=pale+pink+satin+lycra+fabric) · [Etsy](https://www.etsy.com/search?q=pale+pink+satin+lycra+fabric) · [eBay](https://www.ebay.com/sch/i.html?_nkw=pale+pink+satin+lycra+fabric) · [Google Shopping](https://www.google.com/search?tbm=shop&q=pale+pink+satin+lycra+fabric) |
 
 ## How it is made
 

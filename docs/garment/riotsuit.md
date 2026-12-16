@@ -11,7 +11,7 @@ image: media/garments/riotsuit.jpg
 
 ![Black patrol uniform under a padded vest and arm guards, worn on the Sew Fantasy mannequin](../media/garments/riotsuit.jpg){ .sf-pic width="450" height="600" }
 
-One of the uniforms and workwear, two-piece sets and retro-future in Sew Fantasy, made of black chino twill, navy hexagon-padded jersey, black satin and brown ribbed wool knit. It is cut as 39 pattern pieces and sewn in 33 steps on 7 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Uniforms and workwear*, *Two-piece sets* and *Retro-future*, made of black chino twill, navy hexagon-padded jersey, black satin and brown ribbed wool knit. It is cut as 39 pattern pieces and sewn in 33 steps on 7 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=riotsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=riotsuit){ .md-button }
 

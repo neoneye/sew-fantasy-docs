@@ -15,7 +15,9 @@ which puts on another item from it, picked at random.
 The figure is hairless or has one of thirty-one styles: two-tone long, black curls, brown waves, a blonde slicked-back
 bun, feathered 1980s layers, and men's short cuts from each decade's best-known looks: a side-parted 1960s cut, a mod 1960s
 mop-top, a rounded 1970s afro, a 1980s flat-top, a 1980s mullet and a slicked-back 1980s cut. Two colours are used as one
-colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume.
+colour, split at the parting, on the tips or as streaks. Sliders set length, curl and volume. In a link these are `&hair=`
+with `twotone`, `curls`, `waves`, `slick`, `shag80s`, `ivy60s`, `mop60s`, `afro70s`, `flattop80s`, `mullet80s` and
+`slick80s`, in that order, and `none` for hairless.
 
 Ten more are from 1850 to 1920, when women's hair was long but pinned up, and men's short, parted and oiled:
 
@@ -428,8 +430,9 @@ fingertip, so it bends with the fingers however the pose curls them. Under the p
 
 - **Shape**, the outline of the free end: Round, Square, Squoval (a square with rounded corners), Oval, Almond, Stiletto (a
   sharp point) or Coffin (narrowing in straight to a flat end). The longer the nail, the more of it the tapering shapes take.
+  In a link `&nailshape=`, with `round`, `square`, `squoval`, `oval` (the default), `almond`, `stiletto` or `coffin`.
 - **Length past the fingertip**, 0 to 30 mm, for the middle finger; the others are in proportion to their width. The free edge
-  curves down a little as it goes, as a nail does.
+  curves down a little as it goes, as a nail does. In a link `&naillen=`, in millimetres.
 
 **Colour** changes the polish's colour (for the French manicure and the ombré, the colour on the nail bed; for the glitter, the
 colour under the flakes). **Randomize** picks a polish, a shape and a length. The x-ray leaves the nails off.
@@ -452,8 +455,8 @@ colour under the flakes). **Randomize** picks a polish, a shape and a length. Th
 ## Toenails
 
 **Toenails** is a card of its own, so the toes can have another polish than the fingers. It has the same polishes (in a link
-`&toenails=`, with "None: plain toes" for `none`), the same **Shape** buttons, a **Colour**, and a **Length past the toe**
-of 0 to 15 mm for the big toe, the other toes in proportion; **Randomize** picks all three, mostly short. Each nail lies on
+`&toenails=`, with "None: plain toes" for `none`), the same **Shape** buttons (`&toenailshape=`, square by default), a **Colour**, and a **Length past the toe**
+of 0 to 15 mm for the big toe (`&toenaillen=`), the other toes in proportion; **Randomize** picks all three, mostly short. Each nail lies on
 the top of its toe and follows it over the start of its rounded tip, so it bends with the foot in heels and in a crouch.
 The toenails show on bare feet and in sandals, flip-flops and slides; closed shoes and boots hide them, and an opaque
 stocking's foot covers them. The x-ray leaves them off.

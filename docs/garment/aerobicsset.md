@@ -11,7 +11,7 @@ image: media/garments/aerobicsset.jpg
 
 ![Pink aerobics leotard, blue tights, leg warmers and sweatbands, worn on the Sew Fantasy mannequin](../media/garments/aerobicsset.jpg){ .sf-pic width="450" height="600" }
 
-One of the bodysuits in Sew Fantasy, made of red shiny spandex, teal shiny spandex, yellow ribbed wool knit, yellow terry towelling and yellow shiny elastic ribbon. It is cut as 13 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Bodysuits* and *The 1980s*, made of red shiny spandex, teal shiny spandex, yellow ribbed wool knit, yellow terry towelling and yellow shiny elastic ribbon. It is cut as 13 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=aerobicsset){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=aerobicsset){ .md-button }
 
@@ -137,6 +137,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Bodysuits. Wikipedia: [Bodysuit](https://en.wikipedia.org/wiki/Bodysuit)
+- In **Cloth → Categories** under Bodysuits and The 1980s. Wikipedia: [Bodysuit](https://en.wikipedia.org/wiki/Bodysuit) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Bodysuits, catsuits and jumpsuits](../garments/bodysuits.md).
 - Its id is `aerobicsset`: a link with `?g=aerobicsset` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

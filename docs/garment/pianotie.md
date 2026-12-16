@@ -11,7 +11,7 @@ image: media/garments/pianotie.jpg
 
 ![Black shirt with a piano-key tie, worn on the Sew Fantasy mannequin](../media/garments/pianotie.jpg){ .sf-pic width="450" height="600" }
 
-One of the shirts in Sew Fantasy, made of black cotton poplin, white satin (piano keys) and white satin. It is cut as 12 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Shirts* and *The 1980s*, made of black cotton poplin, white satin (piano keys) and white satin. It is cut as 12 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pianotie){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=pianotie){ .md-button }
 
@@ -106,6 +106,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Shirts. Wikipedia: [Shirt](https://en.wikipedia.org/wiki/Shirt)
+- In **Cloth → Categories** under Shirts and The 1980s. Wikipedia: [Shirt](https://en.wikipedia.org/wiki/Shirt) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Tops and shirts](../garments/tops.md).
 - Its id is `pianotie`: a link with `?g=pianotie` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

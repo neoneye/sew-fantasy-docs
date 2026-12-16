@@ -353,6 +353,72 @@ alike, so either can be worn on top.
 
 [Its page](../garment/chefjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=chefjacket)
 
+## Miami, the 1980s
+
+Pastel linen, jackets worn open with the sleeves pushed up over a T-shirt, loose trousers, camp-collar and aloha shirts, a high-cut swimsuit and a belted jumpsuit. Most are blocks the list already has, cut in the colours of the look. All of them, with the pale aqua linen suit above and the rest of the decade, are in the group *The 1980s*.
+
+### White linen suit over a pink T-shirt, sleeves pushed up
+
+The look of a mid-1980s police show set in Miami: an easy white linen suit, its jacket worn open with the sleeves pushed up the forearm, over a pastel pink T-shirt tucked into the trousers. No tie, no shirt. The T-shirt's sleeves are short caps under the jacket's, where they cannot be seen.
+
+[Its page](../garment/whitesuittee.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=whitesuittee)
+
+### Lilac linen blazer, sleeves pushed up
+
+The same jacket on its own, in lilac.
+
+[Its page](../garment/lilacblazer.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lilacblazer)
+
+### Pastel pink T-shirt
+
+The T-shirt to wear under it, on its own: short sleeves and a crew neck in pink jersey.
+
+[Its page](../garment/pastelpinktee.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pastelpinktee)
+
+### High-waisted mint linen trousers
+
+Loose linen trousers on the natural waist, with belt loops, in mint.
+
+[Its page](../garment/minttrousers.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=minttrousers)
+
+### Turquoise camp-collar shirt
+
+The aloha shirt's cut, short sleeves, a flat collar and a straight hem worn out, in plain turquoise rayon.
+
+[Its page](../garment/campshirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=campshirt)
+
+### Pink hibiscus aloha shirt
+
+The hibiscus aloha shirt on a pink ground.
+
+[Its page](../garment/pinkaloha.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkaloha)
+
+### Neon pink high-cut swimsuit
+
+The tank swimsuit cut high on the leg, as the 1980s wore it, in neon pink.
+
+[Its page](../garment/neonswimsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neonswimsuit)
+
+### Peach double-breasted linen blazer, padded shoulders
+
+The power-shoulder blazer in peach linen.
+
+[Its page](../garment/peachblazer.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=peachblazer)
+
+### Pale pink belted crepe jumpsuit
+
+The belted jumpsuit with a pointed collar, in pale pink crepe.
+
+[Its page](../garment/pinkjumpsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkjumpsuit)
+
+### White linen shorts
+
+Chino shorts in white linen, to the middle of the thigh.
+
+[Its page](../garment/whiteshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=whiteshorts)
+
+Not made: loafers worn without socks, sunglasses, and a pastel jumper tied round the shoulders on any of them but the aqua suit.
+
 ## The future, as the 1980s drew it
 
 The films of the 1980s dressed the future in what the decade already wore, pushed further: long coats with the collar up,

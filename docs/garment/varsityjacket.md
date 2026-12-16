@@ -11,7 +11,7 @@ image: media/garments/varsityjacket.jpg
 
 ![Red varsity jacket, cream leather sleeves, worn on the Sew Fantasy mannequin](../media/garments/varsityjacket.jpg){ .sf-pic width="450" height="600" }
 
-One of the jackets in Sew Fantasy, made of burgundy wool coating, cream leather and burgundy ribbed wool knit (paired stripes). It is cut as 29 pattern pieces and sewn in 11 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets* and *The 1980s*, made of burgundy wool coating, cream leather and burgundy ribbed wool knit (paired stripes). It is cut as 29 pattern pieces and sewn in 11 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=varsityjacket){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=varsityjacket){ .md-button }
 
@@ -106,6 +106,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Jackets. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Jackets and The 1980s. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Jackets and coats](../garments/jackets.md).
 - Its id is `varsityjacket`: a link with `?g=varsityjacket` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

@@ -11,7 +11,7 @@ image: media/garments/plumwindbreaker.jpg
 
 ![Plum windbreaker, silver chevron yoke, worn on the Sew Fantasy mannequin](../media/garments/plumwindbreaker.jpg){ .sf-pic width="450" height="600" }
 
-One of the jackets in Sew Fantasy, made of navy nylon taffeta, lilac nylon taffeta, navy ribbed wool knit and black nylon taffeta. It is cut as 25 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets* and *The 1980s*, made of navy nylon taffeta, lilac nylon taffeta, navy ribbed wool knit and black nylon taffeta. It is cut as 25 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=plumwindbreaker){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=plumwindbreaker){ .md-button }
 
@@ -126,5 +126,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Jackets. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Jackets and The 1980s. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Its id is `plumwindbreaker`: a link with `?g=plumwindbreaker` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

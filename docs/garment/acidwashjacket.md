@@ -11,7 +11,7 @@ image: media/garments/acidwashjacket.jpg
 
 ![Acid-wash denim trucker jacket, worn on the Sew Fantasy mannequin](../media/garments/acidwashjacket.jpg){ .sf-pic width="450" height="600" }
 
-One of the jackets in Sew Fantasy, made of blue denim (acid wash). It is cut as 14 pattern pieces and sewn in 14 steps on 4 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets* and *The 1980s*, made of blue denim (acid wash). It is cut as 14 pattern pieces and sewn in 14 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=acidwashjacket){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=acidwashjacket){ .md-button }
 
@@ -77,6 +77,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Jackets. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Jackets and The 1980s. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Jackets and coats](../garments/jackets.md).
 - Its id is `acidwashjacket`: a link with `?g=acidwashjacket` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

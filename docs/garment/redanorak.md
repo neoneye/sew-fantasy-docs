@@ -11,7 +11,7 @@ image: media/garments/redanorak.jpg
 
 ![Red half-zip anorak, striped chest band, worn on the Sew Fantasy mannequin](../media/garments/redanorak.jpg){ .sf-pic width="450" height="600" }
 
-One of the jackets in Sew Fantasy, made of red nylon taffeta, cream nylon taffeta, blue nylon taffeta and white nylon taffeta. It is cut as 30 pattern pieces and sewn in 16 steps on 2 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets* and *The 1980s*, made of red nylon taffeta, cream nylon taffeta, blue nylon taffeta and white nylon taffeta. It is cut as 30 pattern pieces and sewn in 16 steps on 2 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redanorak){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=redanorak){ .md-button }
 
@@ -130,5 +130,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Jackets. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Jackets and The 1980s. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Its id is `redanorak`: a link with `?g=redanorak` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

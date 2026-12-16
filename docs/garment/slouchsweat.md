@@ -11,7 +11,7 @@ image: media/garments/slouchsweat.jpg
 
 ![Grey cut-neck slouchy sweatshirt, worn on the Sew Fantasy mannequin](../media/garments/slouchsweat.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops in Sew Fantasy, made of lilac sweatshirt fleece (mélange) and lilac ribbed wool knit (mélange). It is cut as 10 pattern pieces and sewn in 6 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Tops* and *The 1980s*, made of lilac sweatshirt fleece (mélange) and lilac ribbed wool knit (mélange). It is cut as 10 pattern pieces and sewn in 6 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=slouchsweat){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=slouchsweat){ .md-button }
 
@@ -82,6 +82,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Tops. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing))
+- In **Cloth → Categories** under Tops and The 1980s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing)) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Tops and shirts](../garments/tops.md).
 - Its id is `slouchsweat`: a link with `?g=slouchsweat` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

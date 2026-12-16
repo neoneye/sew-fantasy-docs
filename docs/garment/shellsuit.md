@@ -11,7 +11,7 @@ image: media/garments/shellsuit.jpg
 
 ![Purple, turquoise and pink shell suit, worn on the Sew Fantasy mannequin](../media/garments/shellsuit.jpg){ .sf-pic width="450" height="600" }
 
-A garment in Sew Fantasy, in *Trousers* and *Jackets*, made of purple nylon taffeta, red nylon taffeta, teal nylon taffeta, purple ribbed wool knit and black nylon taffeta. It is cut as 32 pattern pieces and sewn in 19 steps on 5 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers*, *Jackets* and *The 1980s*, made of purple nylon taffeta, red nylon taffeta, teal nylon taffeta, purple ribbed wool knit and black nylon taffeta. It is cut as 32 pattern pieces and sewn in 19 steps on 5 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=shellsuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=shellsuit){ .md-button }
 
@@ -149,6 +149,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Trousers and Jackets. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Trousers, Jackets and The 1980s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Jackets and coats](../garments/jackets.md).
 - Its id is `shellsuit`: a link with `?g=shellsuit` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

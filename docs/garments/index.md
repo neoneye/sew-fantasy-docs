@@ -1,17 +1,18 @@
 ---
-description: "All 361 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 371 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 361 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 371 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Neon pink high-cut swimsuit](../garment/neonswimsuit.md) | Swim tricot | `neonswimsuit` |
 | [Navy wool bathing dress over bloomers, white bands](../garment/bathingdress.md) | Cotton jersey | `bathingdress` |
 | [Striped wool bathing suit, knee legs](../garment/stripebathing.md) | Cotton jersey | `stripebathing` |
 | [Black neoprene wetsuit](../garment/wetsuit.md) | Neoprene | `wetsuit` |
@@ -105,6 +106,7 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pale pink belted crepe jumpsuit](../garment/pinkjumpsuit.md) | Viscose crepe | `pinkjumpsuit` |
 | [Sage-green flight suit](../garment/flightsuit.md) | Chino twill | `flightsuit` |
 | [Red pit crew coverall with white bands](../garment/pitcrewsuit.md) | Chino twill | `pitcrewsuit` |
 | [Orange hi-vis railway coverall](../garment/hiviscoverall.md) | Fluorescent polyester | `hiviscoverall` |
@@ -162,6 +164,7 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pastel pink T-shirt](../garment/pastelpinktee.md) | Cotton jersey | `pastelpinktee` |
 | [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
 | [Neon orange hi-vis hoodie](../garment/hivishoodie.md) | Sweatshirt fleece | `hivishoodie` |
 | [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
@@ -214,6 +217,8 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Turquoise camp-collar shirt](../garment/campshirt.md) | Rayon challis | `campshirt` |
+| [Pink hibiscus aloha shirt](../garment/pinkaloha.md) | Rayon challis | `pinkaloha` |
 | [Black-and-white striped referee shirt](../garment/refereeshirt.md) | Cotton poplin | `refereeshirt` |
 | [Camouflage combat uniform](../garment/camouniform.md) | Chino twill | `camouniform` |
 | [White linen shirt, black silk cravat](../garment/cravatshirt.md) | Linen | `cravatshirt` |
@@ -330,6 +335,7 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White linen shorts](../garment/whiteshorts.md) | Linen | `whiteshorts` |
 | [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
 | [White cotton drawers, lace at the knee](../garment/drawers1900.md) | Cotton batiste | `drawers1900` |
 | [Peach silk French knickers, lace at the hem](../garment/frenchknickers.md) | Glossy satin | `frenchknickers` |
@@ -357,6 +363,8 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
+| [High-waisted mint linen trousers](../garment/minttrousers.md) | Linen | `minttrousers` |
 | [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
 | [Camouflage combat uniform](../garment/camouniform.md) | Chino twill | `camouniform` |
 | [Houndstooth chef trousers](../garment/cheftrousers.md) | Chino twill | `cheftrousers` |
@@ -427,6 +435,9 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
+| [Lilac linen blazer, sleeves pushed up](../garment/lilacblazer.md) | Linen | `lilacblazer` |
+| [Peach double-breasted linen blazer, padded shoulders](../garment/peachblazer.md) | Linen | `peachblazer` |
 | [Airline captain's jacket, four gold rings](../garment/pilotjacket.md) | Wool gabardine | `pilotjacket` |
 | [Black security bomber with silver tape](../garment/securitybomber.md) | Nylon taffeta | `securitybomber` |
 | [Yellow hi-vis vest](../garment/hivisvest.md) | Fluorescent polyester | `hivisvest` |
@@ -554,6 +565,7 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
 | [Grey flannel sack suit, four buttons](../garment/sacksuit.md) | Flannel | `sacksuit` |
 | [Burgundy plaid skirt suit, white knee socks](../garment/plaidsuit.md) | Flannel | `plaidsuit` |
@@ -602,6 +614,38 @@ All 361 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
 | [Grey flannel sack suit, four buttons](../garment/sacksuit.md) | Flannel | `sacksuit` |
 | [Linen motoring duster, ankle length](../garment/dustercoat.md) | Linen | `dustercoat` |
+
+## The 1980s
+
+| Garment | Cloth as designed | Id |
+|---|---|---|
+| [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
+| [Lilac linen blazer, sleeves pushed up](../garment/lilacblazer.md) | Linen | `lilacblazer` |
+| [Pastel pink T-shirt](../garment/pastelpinktee.md) | Cotton jersey | `pastelpinktee` |
+| [High-waisted mint linen trousers](../garment/minttrousers.md) | Linen | `minttrousers` |
+| [Turquoise camp-collar shirt](../garment/campshirt.md) | Rayon challis | `campshirt` |
+| [Pink hibiscus aloha shirt](../garment/pinkaloha.md) | Rayon challis | `pinkaloha` |
+| [Neon pink high-cut swimsuit](../garment/neonswimsuit.md) | Swim tricot | `neonswimsuit` |
+| [Peach double-breasted linen blazer, padded shoulders](../garment/peachblazer.md) | Linen | `peachblazer` |
+| [Pale pink belted crepe jumpsuit](../garment/pinkjumpsuit.md) | Viscose crepe | `pinkjumpsuit` |
+| [White linen shorts](../garment/whiteshorts.md) | Linen | `whiteshorts` |
+| [Pale aqua linen suit, sleeves pushed up, jumper round the shoulders](../garment/linensuit.md) | Linen | `linensuit` |
+| [Fuchsia power-shoulder blazer](../garment/powerblazer.md) | Wool gabardine | `powerblazer` |
+| [Acid-wash high-waisted tapered jeans](../garment/acidwashjeans.md) | Denim | `acidwashjeans` |
+| [Acid-wash denim trucker jacket](../garment/acidwashjacket.md) | Denim | `acidwashjacket` |
+| [Plum windbreaker, silver chevron yoke](../garment/plumwindbreaker.md) | Nylon taffeta | `plumwindbreaker` |
+| [Red half-zip anorak, striped chest band](../garment/redanorak.md) | Nylon taffeta | `redanorak` |
+| [Navy quilted work vest](../garment/navyworkvest.md) | Channel-quilted nylon | `navyworkvest` |
+| [Black stirrup pants](../garment/stirruppants.md) | Ponte jersey | `stirruppants` |
+| [Red varsity jacket, cream leather sleeves](../garment/varsityjacket.md) | Wool coating | `varsityjacket` |
+| [Grey cut-neck slouchy sweatshirt](../garment/slouchsweat.md) | Sweatshirt fleece | `slouchsweat` |
+| [Pink aerobics leotard, blue tights, leg warmers and sweatbands](../garment/aerobicsset.md) | Shiny spandex | `aerobicsset` |
+| [Royal blue taffeta puffball prom dress, lace gloves](../garment/promdress.md) | Shot silk taffeta | `promdress` |
+| [Purple, turquoise and pink shell suit](../garment/shellsuit.md) | Nylon taffeta | `shellsuit` |
+| [Memphis ra-ra skirt over black leggings, rubber bangles](../garment/raraskirt.md) | Cotton poplin | `raraskirt` |
+| [Pink zebra leotard over cycling shorts, slouch socks and bum bag](../garment/leotardshorts.md) | Shiny spandex | `leotardshorts` |
+| [Stonewashed ankle-zip jeans](../garment/zipjeans.md) | Denim | `zipjeans` |
+| [Black shirt with a piano-key tie](../garment/pianotie.md) | Cotton poplin | `pianotie` |
 
 ## The 1990s
 

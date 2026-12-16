@@ -11,7 +11,7 @@ image: media/garments/zipjeans.jpg
 
 ![Stonewashed ankle-zip jeans, worn on the Sew Fantasy mannequin](../media/garments/zipjeans.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers in Sew Fantasy, made of grey denim. It is cut as 14 pattern pieces and sewn in 14 steps on 6 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Trousers* and *The 1980s*, made of grey denim. It is cut as 14 pattern pieces and sewn in 14 steps on 6 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=zipjeans){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=zipjeans){ .md-button }
 
@@ -79,6 +79,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Trousers. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers)
+- In **Cloth → Categories** under Trousers and The 1980s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Shorts, leggings and trousers](../garments/trousers.md).
 - Its id is `zipjeans`: a link with `?g=zipjeans` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

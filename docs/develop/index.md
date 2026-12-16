@@ -109,7 +109,8 @@ In the order they are joined:
 | `parts/shared-08zl-eighteen-fifties.js` | the 1850s: crinoline cage, dome skirts, chemise, Bloomer costume, waistcoat |
 | `parts/shared-08zm-gloves.js` | gloves, drafted on the posed hand |
 | `parts/shared-08zn-knickers.js` | French knickers and bloomers |
-| `parts/shared-08zo-hivis.js` | hi-vis and emergency uniforms, rings of reflective tape |
+| `parts/shared-08zo-hivis.js` | hi-vis and emergency uniforms, rings of reflective tape; ten more uniforms |
+| `parts/shared-08zp-miami.js` | Miami, the 1980s: a linen suit over a T-shirt, a blazer with its sleeves pushed up |
 | `parts/shared-09a-garments.js` | the garment catalogue: every garment, with its fit sliders |
 | `parts/shared-09b-cloths.js` | cloths and the list of prints |
 | `parts/shared-09c-categories.js` | product and texture groups, and the cloths of each garment; after a change of cloths the test says what the table should hold |

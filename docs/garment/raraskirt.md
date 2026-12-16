@@ -11,7 +11,7 @@ image: media/garments/raraskirt.jpg
 
 ![Memphis ra-ra skirt over black leggings, rubber bangles, worn on the Sew Fantasy mannequin](../media/garments/raraskirt.jpg){ .sf-pic width="450" height="600" }
 
-One of the skirts in Sew Fantasy, made of white cotton poplin (memphis confetti), black cotton jersey, red latex sheet, teal latex sheet, yellow latex sheet and black latex sheet. It is cut as 17 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Skirts* and *The 1980s*, made of white cotton poplin (memphis confetti), black cotton jersey, red latex sheet, teal latex sheet, yellow latex sheet and black latex sheet. It is cut as 17 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=raraskirt){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=raraskirt){ .md-button }
 
@@ -167,6 +167,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Skirts. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt)
+- In **Cloth → Categories** under Skirts and The 1980s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Skirts](../garments/skirts.md).
 - Its id is `raraskirt`: a link with `?g=raraskirt` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

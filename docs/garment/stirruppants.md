@@ -11,7 +11,7 @@ image: media/garments/stirruppants.jpg
 
 ![Black stirrup pants, worn on the Sew Fantasy mannequin](../media/garments/stirruppants.jpg){ .sf-pic width="450" height="600" }
 
-One of the trousers in Sew Fantasy, made of black ponte jersey. It is cut as 5 pattern pieces and sewn in 6 steps on 2 kinds of machine; the sewing is for the beginner level.
+A garment in Sew Fantasy, in *Trousers* and *The 1980s*, made of black ponte jersey. It is cut as 5 pattern pieces and sewn in 6 steps on 2 kinds of machine; the sewing is for the beginner level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stirruppants){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=stirruppants){ .md-button }
 
@@ -67,6 +67,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Trousers. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers)
+- In **Cloth → Categories** under Trousers and The 1980s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [1980s in fashion](https://en.wikipedia.org/wiki/1980s_in_fashion)
 - Described with others like it on [Shorts, leggings and trousers](../garments/trousers.md).
 - Its id is `stirruppants`: a link with `?g=stirruppants` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

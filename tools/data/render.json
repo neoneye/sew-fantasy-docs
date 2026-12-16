@@ -360,7 +360,17 @@
   "nursedress": "1:49587272",
   "securitybomber": "1:afee4f3e",
   "refereeshirt": "1:b747288a",
-  "cheftrousers": "1:e3ef2468"
+  "cheftrousers": "1:e3ef2468",
+  "whitesuittee": "1:419e90f1",
+  "lilacblazer": "1:571adbc4",
+  "pastelpinktee": "1:a5052a90",
+  "minttrousers": "1:90a8b78a",
+  "campshirt": "1:e6efc136",
+  "pinkaloha": "1:461fa1ed",
+  "neonswimsuit": "1:70d1db81",
+  "pinkjumpsuit": "1:781d5a9c",
+  "whiteshorts": "1:1c1ca96a",
+  "peachblazer": "1:f6a76910"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -910,6 +920,15 @@
   "poplin-solid-a8c6e4": "c1b97a04",
   "nylontaffeta-hivistape-17171a": "6ce64e4",
   "poplin-refstripe-141416": "400ca450",
-  "chino-houndstooth-18181a": "eccd83fc"
+  "chino-houndstooth-18181a": "eccd83fc",
+  "jersey-solid-f6a9c4": "1cc961fe",
+  "linen-solid-f3f1ea": "250c5f6d",
+  "linen-solid-c7b3de": "f1acc85b",
+  "linen-solid-b5e3cf": "641a6825",
+  "rayon-solid-3cc3c0": "546a2bdf",
+  "rayon-hibiscus-f07aa8": "8aa02d3a",
+  "tricot-solid-ff2e8f": "2510245a",
+  "crepe-solid-f2c4cf": "981b95ae",
+  "linen-solid-f6bfa0": "e83e596e"
  }
 }

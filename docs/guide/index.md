@@ -14,7 +14,7 @@ the house button left of the steps comes back. Go through the steps in any order
 | [Model](model.md) | the figure: measurements, head, legs, bust and finish |
 | [Pose](pose.md) | arms, elbows, feet and head |
 | [Accessories](shoes.md) | what the figure wears on its head and feet: hair, hats, face covers, glasses, eyes, eyebrows, makeup, face details, facial hair, jewellery, navel jewellery, nails, toenails and shoes |
-| [Cloth](cloth.md) | the garment, and the cloth of every piece |
+| [Cloth](cloth.md) | the garment, and the cloth of every piece; with a top, a bottom and a jacket, [a whole look](look.md) |
 | [Finished](finished.md) | the garment on the figure, the sewing line, and the [instructions](instructions.md) |
 
 ![The Pose page: the mannequin in a red vinyl dress with its arms out](../images/pose.jpg)

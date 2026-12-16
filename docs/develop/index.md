@@ -115,6 +115,7 @@ In the order they are joined:
 | `parts/shared-09b-cloths.js` | cloths and the list of prints |
 | `parts/shared-09c-categories.js` | product and texture groups, and the cloths of each garment; after a change of cloths the test says what the table should hold |
 | `parts/shared-09d-lab.js` | the Lab's Randomize: how badly a cloth suits a garment, and a random look within the limits |
+| `parts/shared-09e-look.js` | the look: the garments worn at once, by slot (top, bottom, over or all-in-one), as data |
 | `parts/shared-10-prints-cloth.js` | how prints, weaves and embossed leathers are drawn |
 | `parts/shared-11-machines.js` | sewing machines, stitch geometry, seam types |
 | `parts/shared-12-tests.js` | the tests `node test.mjs` runs |
@@ -141,9 +142,11 @@ In the order they are joined:
 | `parts/ui-04i-wear.js` | belts, socks, scarves and shawls |
 | `parts/ui-05-materials-skeleton.js` | reflections and relief maps, the dress-form stand, the figure, the x-ray skeleton |
 | `parts/ui-06-pieces.js` | cloth textures, pieces as meshes, stitching, cutting table, cameras, labels |
+| `parts/ui-06b-look.js` | the other garments of the look on the figure, each laid clear of the ones under it |
 | `parts/ui-07-controls.js` | every panel and control |
 | `parts/ui-07b-grab.js` | taking hold of the figure on the Pose page |
 | `parts/ui-07c-handles.js` | handles on the Pose page |
+| `parts/ui-07d-look.js` | the look on the page: choosing and taking off a garment, the bar of the garments worn |
 | `parts/ui-08-loop.js` | resizing, pose animation, the frame loop |
 | `parts/ui-09b-document.js` | the instructions on the page: their gallery, saving, printing, picture export |
 | `parts/ui-09d-pattern.js` | the page's order, and saving the pattern as PDF or DXF |

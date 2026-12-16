@@ -84,5 +84,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Tops and The 1990s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing))
+- In **Cloth → Categories** under Tops and The 1990s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing)) · [1990s in fashion](https://en.wikipedia.org/wiki/1990s_in_fashion)
 - Its id is `ringertee`: a link with `?g=ringertee` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

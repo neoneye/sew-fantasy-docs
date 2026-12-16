@@ -66,5 +66,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Skirts and The 1900s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt)
+- In **Cloth → Categories** under Skirts and The 1900s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt) · [1900s in fashion](https://en.wikipedia.org/wiki/1900s_in_fashion)
 - Its id is `walkingskirt`: a link with `?g=walkingskirt` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

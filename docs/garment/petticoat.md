@@ -67,5 +67,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Lingerie and corsets, Skirts and The 1900s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Skirt](https://en.wikipedia.org/wiki/Skirt)
+- In **Cloth → Categories** under Lingerie and corsets, Skirts and The 1900s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Skirt](https://en.wikipedia.org/wiki/Skirt) · [1900s in fashion](https://en.wikipedia.org/wiki/1900s_in_fashion)
 - Its id is `petticoat`: a link with `?g=petticoat` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

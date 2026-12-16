@@ -104,7 +104,9 @@
   "lurex": 18,
   "crushedvelvet": 16,
   "herringbone": 40,
-  "tricot": 16
+  "tricot": 16,
+  "nylontaffeta": 10,
+  "channelquilt": 20
  },
  "perSquareMetre": {
   "leather": 70,

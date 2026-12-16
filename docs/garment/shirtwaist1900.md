@@ -90,5 +90,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Tops, Shirts and The 1900s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing)) · [Shirt](https://en.wikipedia.org/wiki/Shirt)
+- In **Cloth → Categories** under Tops, Shirts and The 1900s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing)) · [Shirt](https://en.wikipedia.org/wiki/Shirt) · [1900s in fashion](https://en.wikipedia.org/wiki/1900s_in_fashion)
 - Its id is `shirtwaist1900`: a link with `?g=shirtwaist1900` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

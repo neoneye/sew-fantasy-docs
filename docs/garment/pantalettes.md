@@ -85,5 +85,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Lingerie and corsets, Shorts and The 1850s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Shorts](https://en.wikipedia.org/wiki/Shorts)
+- In **Cloth → Categories** under Lingerie and corsets, Shorts and The 1850s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Shorts](https://en.wikipedia.org/wiki/Shorts) · [1850s in fashion](https://en.wikipedia.org/wiki/1850s_in_fashion)
 - Its id is `pantalettes`: a link with `?g=pantalettes` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

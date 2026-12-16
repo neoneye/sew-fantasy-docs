@@ -96,5 +96,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Skirts, Jackets, Two-piece sets and The 1990s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt) · [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Skirts, Jackets, Two-piece sets and The 1990s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt) · [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1990s in fashion](https://en.wikipedia.org/wiki/1990s_in_fashion)
 - Its id is `plaidsuit`: a link with `?g=plaidsuit` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

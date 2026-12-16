@@ -76,5 +76,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Trousers and The 1990s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers)
+- In **Cloth → Categories** under Trousers and The 1990s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [1990s in fashion](https://en.wikipedia.org/wiki/1990s_in_fashion)
 - Its id is `baggyjeans`: a link with `?g=baggyjeans` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

@@ -76,5 +76,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Coats and The 1850s. Wikipedia: [Coat](https://en.wikipedia.org/wiki/Coat)
+- In **Cloth → Categories** under Coats and The 1850s. Wikipedia: [Coat](https://en.wikipedia.org/wiki/Coat) · [1850s in fashion](https://en.wikipedia.org/wiki/1850s_in_fashion)
 - Its id is `frockcoat`: a link with `?g=frockcoat` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

@@ -92,5 +92,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Dresses and The 1990s. Wikipedia: [Dress](https://en.wikipedia.org/wiki/Dress)
+- In **Cloth → Categories** under Dresses and The 1990s. Wikipedia: [Dress](https://en.wikipedia.org/wiki/Dress) · [1990s in fashion](https://en.wikipedia.org/wiki/1990s_in_fashion)
 - Its id is `pinafore`: a link with `?g=pinafore` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

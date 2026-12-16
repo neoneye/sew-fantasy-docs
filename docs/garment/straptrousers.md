@@ -73,5 +73,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Trousers and The 1850s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers)
+- In **Cloth → Categories** under Trousers and The 1850s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [1850s in fashion](https://en.wikipedia.org/wiki/1850s_in_fashion)
 - Its id is `straptrousers`: a link with `?g=straptrousers` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

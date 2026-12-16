@@ -1,5 +1,5 @@
 ---
-description: "Purple, turquoise and pink shell suit: purple nylon taffeta, red nylon taffeta, teal nylon taffeta, purple ribbed wool knit and black nylon taffeta. 32 pattern pieces. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Purple, turquoise and pink shell suit: purple nylon taffeta, red nylon taffeta, teal nylon taffeta, purple ribbed wool knit and black nylon taffeta. 32 pattern pieces, about USD 44 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/shellsuit.jpg
 ---
 
@@ -27,7 +27,8 @@ A garment in Sew Fantasy, in *Trousers* and *Jackets*, made of purple nylon taff
 
 **Nylon taffeta, solid colour**, purple  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 250 cm of 150 cm wide.  
+To buy: 250 cm of 150 cm wide, about **USD&nbsp;25 / EUR&nbsp;22**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -41,7 +42,8 @@ To buy: 250 cm of 150 cm wide.
 
 **Nylon taffeta, solid colour**, red  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 50 cm of 150 cm wide.  
+To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -55,7 +57,8 @@ To buy: 50 cm of 150 cm wide.
 
 **Nylon taffeta, solid colour**, teal  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 50 cm of 150 cm wide.  
+To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -84,11 +87,14 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 **Nylon taffeta, solid colour**, black  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: a remnant at least 7.4 cm × 27 cm.  
+To buy: a remnant at least 7.4 cm × 27 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
 </div>
+
+**The cloths in all: about USD&nbsp;44 / EUR&nbsp;38**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

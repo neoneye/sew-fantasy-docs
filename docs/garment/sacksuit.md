@@ -89,5 +89,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Trousers, Jackets, Two-piece sets and The 1900s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [Jacket](https://en.wikipedia.org/wiki/Jacket)
+- In **Cloth → Categories** under Trousers, Jackets, Two-piece sets and The 1900s. Wikipedia: [Trousers](https://en.wikipedia.org/wiki/Trousers) · [Jacket](https://en.wikipedia.org/wiki/Jacket) · [1900s in fashion](https://en.wikipedia.org/wiki/1900s_in_fashion)
 - Its id is `sacksuit`: a link with `?g=sacksuit` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

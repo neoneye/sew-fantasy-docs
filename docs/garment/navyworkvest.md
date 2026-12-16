@@ -1,5 +1,5 @@
 ---
-description: "Navy quilted work vest: navy channel-quilted nylon, navy satin and brown ribbed wool knit. 8 pattern pieces. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Navy quilted work vest: navy channel-quilted nylon, navy satin and brown ribbed wool knit. 8 pattern pieces, about USD 31 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/navyworkvest.jpg
 ---
 
@@ -27,7 +27,8 @@ A garment in Sew Fantasy, in *Jackets* and *Uniforms and workwear*, made of navy
 
 **Channel-quilted nylon, solid colour**, navy  
 A woven cloth, about 230 g/m², no stretch. A shiny nylon taffeta, a sheet of polyester wadding and a nylon lining, stitched through together in straight channels about 8 cm apart. The stitching pulls the layers in, so each channel stands up as a soft ridge.  
-To buy: 110 cm of 150 cm wide.  
+To buy: 110 cm of 150 cm wide, about **USD&nbsp;22 / EUR&nbsp;19**.  
+Wikipedia: [Quilting](https://en.wikipedia.org/wiki/Quilting) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -62,6 +63,8 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 </div>
 
 </div>
+
+**The cloths in all: about USD&nbsp;31 / EUR&nbsp;27**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

@@ -71,5 +71,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Lingerie and corsets, Dresses and The 1850s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Dress](https://en.wikipedia.org/wiki/Dress)
+- In **Cloth → Categories** under Lingerie and corsets, Dresses and The 1850s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Dress](https://en.wikipedia.org/wiki/Dress) · [1850s in fashion](https://en.wikipedia.org/wiki/1850s_in_fashion)
 - Its id is `chemise1850`: a link with `?g=chemise1850` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

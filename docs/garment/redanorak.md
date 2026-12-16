@@ -1,5 +1,5 @@
 ---
-description: "Red half-zip anorak, striped chest band: red nylon taffeta, cream nylon taffeta, blue nylon taffeta and white nylon taffeta. 30 pattern pieces. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Red half-zip anorak, striped chest band: red nylon taffeta, cream nylon taffeta, blue nylon taffeta and white nylon taffeta. 30 pattern pieces, about USD 25 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/redanorak.jpg
 ---
 
@@ -27,7 +27,8 @@ One of the jackets in Sew Fantasy, made of red nylon taffeta, cream nylon taffet
 
 **Nylon taffeta, solid colour**, red  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 160 cm of 150 cm wide.  
+To buy: 160 cm of 150 cm wide, about **USD&nbsp;16 / EUR&nbsp;14**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -41,7 +42,8 @@ To buy: 160 cm of 150 cm wide.
 
 **Nylon taffeta, solid colour**, cream  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 40 cm of 150 cm wide.  
+To buy: 40 cm of 150 cm wide, about **USD&nbsp;4 / EUR&nbsp;3**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -55,7 +57,8 @@ To buy: 40 cm of 150 cm wide.
 
 **Nylon taffeta, solid colour**, blue  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 40 cm of 150 cm wide.  
+To buy: 40 cm of 150 cm wide, about **USD&nbsp;4 / EUR&nbsp;3**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
@@ -69,11 +72,14 @@ To buy: 40 cm of 150 cm wide.
 
 **Nylon taffeta, solid colour**, white  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: a remnant at least 14 cm × 28 cm.  
+To buy: a remnant at least 14 cm × 28 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
 </div>
+
+**The cloths in all: about USD&nbsp;25 / EUR&nbsp;22**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

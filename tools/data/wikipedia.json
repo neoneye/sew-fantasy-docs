@@ -395,6 +395,14 @@
   ],
   "hexpad": [
    "Padding"
+  ],
+  "nylontaffeta": [
+   "Taffeta",
+   "Nylon"
+  ],
+  "channelquilt": [
+   "Quilting",
+   "Nylon"
   ]
  },
  "prints": {
@@ -691,6 +699,15 @@
   "Retro-future": [
    "Retrofuturism",
    "Cyberpunk"
+  ],
+  "The 1850s": [
+   "1850s in fashion"
+  ],
+  "The 1900s": [
+   "1900s in fashion"
+  ],
+  "The 1990s": [
+   "1990s in fashion"
   ]
  }
 }

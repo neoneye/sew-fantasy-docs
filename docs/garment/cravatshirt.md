@@ -90,5 +90,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Tops, Shirts and The 1850s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing)) · [Shirt](https://en.wikipedia.org/wiki/Shirt)
+- In **Cloth → Categories** under Tops, Shirts and The 1850s. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing)) · [Shirt](https://en.wikipedia.org/wiki/Shirt) · [1850s in fashion](https://en.wikipedia.org/wiki/1850s_in_fashion)
 - Its id is `cravatshirt`: a link with `?g=cravatshirt` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

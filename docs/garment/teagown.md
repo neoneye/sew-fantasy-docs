@@ -88,5 +88,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Lingerie and corsets, Dresses and The 1900s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Dress](https://en.wikipedia.org/wiki/Dress)
+- In **Cloth → Categories** under Lingerie and corsets, Dresses and The 1900s. Wikipedia: [Lingerie](https://en.wikipedia.org/wiki/Lingerie) · [Corset](https://en.wikipedia.org/wiki/Corset) · [Dress](https://en.wikipedia.org/wiki/Dress) · [1900s in fashion](https://en.wikipedia.org/wiki/1900s_in_fashion)
 - Its id is `teagown`: a link with `?g=teagown` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

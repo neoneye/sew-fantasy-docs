@@ -1,5 +1,5 @@
 ---
-description: "Plum shell-suit trousers: navy nylon taffeta. 7 pattern pieces. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Plum shell-suit trousers: navy nylon taffeta. 7 pattern pieces, about USD 20 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/shellpants.jpg
 ---
 
@@ -27,11 +27,14 @@ One of the trousers in Sew Fantasy, made of navy nylon taffeta. It is cut as 7 p
 
 **Nylon taffeta, solid colour**, navy  
 A woven cloth, about 65 g/m², no stretch. A thin, close plain weave of bright nylon filament, calendered (pressed between hot rollers) so its face is smooth and shiny, as in the windbreakers and anoraks of the 1980s. It crumples into soft creases that catch the light, rustles, and keeps out wind but not much rain. Pins and unpicked stitches leave holes, so it is clipped and sewn with a fine needle.  
-To buy: 200 cm of 150 cm wide.  
+To buy: 200 cm of 150 cm wide, about **USD&nbsp;20 / EUR&nbsp;17**.  
+Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Nylon](https://en.wikipedia.org/wiki/Nylon)
 
 </div>
 
 </div>
+
+**The cloth in all: about USD&nbsp;20 / EUR&nbsp;17**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

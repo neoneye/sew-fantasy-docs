@@ -71,5 +71,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Swimsuits, Rompers and unitards and The 1900s. Wikipedia: [Swimsuit](https://en.wikipedia.org/wiki/Swimsuit) · [Romper suit](https://en.wikipedia.org/wiki/Romper_suit) · [Unitard](https://en.wikipedia.org/wiki/Unitard)
+- In **Cloth → Categories** under Swimsuits, Rompers and unitards and The 1900s. Wikipedia: [Swimsuit](https://en.wikipedia.org/wiki/Swimsuit) · [Romper suit](https://en.wikipedia.org/wiki/Romper_suit) · [Unitard](https://en.wikipedia.org/wiki/Unitard) · [1900s in fashion](https://en.wikipedia.org/wiki/1900s_in_fashion)
 - Its id is `stripebathing`: a link with `?g=stripebathing` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

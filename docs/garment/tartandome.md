@@ -104,5 +104,5 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Skirts and The 1850s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt)
+- In **Cloth → Categories** under Skirts and The 1850s. Wikipedia: [Skirt](https://en.wikipedia.org/wiki/Skirt) · [1850s in fashion](https://en.wikipedia.org/wiki/1850s_in_fashion)
 - Its id is `tartandome`: a link with `?g=tartandome` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

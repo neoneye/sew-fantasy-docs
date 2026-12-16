@@ -62,6 +62,7 @@ In the order they are joined:
 | `parts/body.html` | the page's markup: header, side panels, canvas |
 | `parts/shared-01-body.js` | test harness, small helpers, measurements, figures and the body model |
 | `parts/shared-01b-shoulder.js` | the rounded join of arm and torso |
+| `parts/shared-01c-hand.js` | the hand's fingers |
 | `parts/shared-02-shell-pieces.js` | the garment shell, charts, and how one pattern piece is built and unrolled |
 | `parts/shared-03-drafting-trousers.js` | shared drafting blocks; trousers, jeans, shorts |
 | `parts/shared-04-shirt-dress.js` | hosiery, shirt, dress, slip dress, skirt, tops, halter dress |
@@ -74,7 +75,40 @@ In the order they are joined:
 | `parts/shared-08d-shorts.js` | suede shorts with zip pockets, high-waisted faux-leather shorts, mesh-panel brief |
 | `parts/shared-08e-ladder.js` | folds at ankles and wrists, two ladder-back catsuits, silver leggings |
 | `parts/shared-08f-sets.js` | lace edging, white rib set, silver high-neck set, knit dress |
+| `parts/shared-08g-tutu.js` | tulle skirt with a frilled hem |
+| `parts/shared-08h-reddresses.js` | two red dresses |
+| `parts/shared-08i-corset.js` | holographic corset with wings |
+| `parts/shared-08j-jackets.js` | cropped shiny bomber, printed satin shirt |
+| `parts/shared-08k-minis.js` | two mini dresses: strapless and ruched, a draped halter over a ruched skirt |
+| `parts/shared-08l-romper.js` | sequin romper |
+| `parts/shared-08m-tee.js` | T-shirt with cap sleeves |
+| `parts/shared-08n-cardigan.js` | cropped cardigan |
+| `parts/shared-08o-overalls.js` | denim overalls |
+| `parts/shared-08p-sheerhalter.js` | bows of tape; see-through beach dress |
+| `parts/shared-08q-tierdress.js` | check dress in tiers with puff sleeves |
+| `parts/shared-08r-bardot.js` | off-the-shoulder ruffled dress |
 | `parts/shared-08s-leathers.js` | two biker jackets, red zip jacket, leather rider trousers |
+| `parts/shared-08t-knits-velvet.js` | dresses in velvet, lace and knitting |
+| `parts/shared-08u-coats-hoodie.js` | band jacket with braid, faux-fur coats, hoodie, jumpers |
+| `parts/shared-08v-lace-corduroy.js` | lace brief with tulle drapes, corduroy skirt |
+| `parts/shared-08w-wool-knit.js` | fur-collar coat, belted leather jacket, wool jacket, mohair and other knits, trousers |
+| `parts/shared-08x-old-linen.js` | gathered frills; lace camisole, voile chemisette, silk gown, combinations, trench coat |
+| `parts/shared-08y-spikes.js` | halter corset set with spikes |
+| `parts/shared-08z-costumes.js` | black leather costume, gold lamé jacket and other costumes |
+| `parts/shared-08za-seventies.js` | 1970s catalogue outfits in rust corduroy and a stone plaid |
+| `parts/shared-08zf-oringdress.js` | cut-out mini dress |
+| `parts/shared-08zb-windbreakers.js` | two 1980s nylon jackets with hoods |
+| `parts/shared-08zc-trackjacket.js` | 1980s track jacket |
+| `parts/shared-08zd-workvest.js` | 1980s quilted work vest |
+| `parts/shared-08ze-laceshorts.js` | wet-look shorts laced up the back |
+| `parts/shared-08zg-trucker.js` | 1980s denim trucker jacket |
+| `parts/shared-08zh-eighties.js` | more of the 1980s, from a varsity jacket; a garment worn over another (`wornOver`) |
+| `parts/shared-08zi-future.js` | the future as the 1980s drew it: long coats, clear rainwear, padding and chrome |
+| `parts/shared-08zj-nineties.js` | the 1990s |
+| `parts/shared-08zk-nineteen-hundreds.js` | the 1900s: walking skirt, shirtwaist, drawers, bathing dress, Norfolk suit |
+| `parts/shared-08zl-eighteen-fifties.js` | the 1850s: crinoline cage, dome skirts, chemise, Bloomer costume, waistcoat |
+| `parts/shared-08zm-gloves.js` | gloves, drafted on the posed hand |
+| `parts/shared-08zn-knickers.js` | French knickers and bloomers |
 | `parts/shared-09a-garments.js` | the garment catalogue: every garment, with its fit sliders |
 | `parts/shared-09b-cloths.js` | cloths and the list of prints |
 | `parts/shared-09c-categories.js` | product and texture groups, and the cloths of each garment; after a change of cloths the test says what the table should hold |
@@ -90,14 +124,27 @@ In the order they are joined:
 | `parts/ui-01-machine.js` | the 3D close-up of a sewing machine |
 | `parts/ui-02-scene.js` | page state, renderer, scene, studio backdrop |
 | `parts/ui-03-figure.js` | mesh helpers, mannequin finishes, head, hair, hands |
+| `parts/ui-03b-hair-old.js` | hairstyles from 1850 to 1920, and the ropes, buns and ringlets they are built from |
+| `parts/ui-03c-hair-1920.js` | hairstyles from 1920 to 1950 |
 | `parts/ui-04-shoes.js` | shoes and feet |
+| `parts/ui-04b-headwear.js` | hats, face covers and glasses |
+| `parts/ui-04c-makeup.js` | lipstick |
+| `parts/ui-04d-eyes.js` | eyes, eyebrows, eyeshadow and eyeliner |
+| `parts/ui-04e-nails.js` | nails and toenails |
+| `parts/ui-04f-face.js` | blush, contour and highlighter; face details; facial hair |
+| `parts/ui-04g-jewellery.js` | earrings, piercings, necklaces, navel jewellery, bracelets |
+| `parts/ui-04h-gloves.js` | the Gloves card |
+| `parts/ui-04i-wear.js` | belts, socks, scarves and shawls |
 | `parts/ui-05-materials-skeleton.js` | reflections and relief maps, the dress-form stand, the figure, the x-ray skeleton |
 | `parts/ui-06-pieces.js` | cloth textures, pieces as meshes, stitching, cutting table, cameras, labels |
 | `parts/ui-07-controls.js` | every panel and control |
+| `parts/ui-07b-grab.js` | taking hold of the figure on the Pose page |
+| `parts/ui-07c-handles.js` | handles on the Pose page |
 | `parts/ui-08-loop.js` | resizing, pose animation, the frame loop |
 | `parts/ui-09b-document.js` | the instructions on the page: their gallery, saving, printing, picture export |
 | `parts/ui-09d-pattern.js` | the page's order, and saving the pattern as PDF or DXF |
 | `parts/ui-09c-picture.js` | generated pictures, with the local server |
+| `parts/ui-09e-swatch.js` | a swatch of one fabric hanging in folds |
 | `parts/ui-10-start.js` | start-up and URL parameters |
 
 The `shared-*` files together are one `<script>`, and the `ui-*` files together are one `<script type="module">`. A part

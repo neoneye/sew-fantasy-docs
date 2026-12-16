@@ -1,7 +1,8 @@
-// Writes the pages that are lists taken from the page itself: every garment and every cloth.
+// Writes the pages that are lists taken from the page itself: every garment and every cloth, and the counts of them on
+// the front page.
 //
 //   node tools/tables.mjs [path to sew-fantasy, default ../sew-fantasy]
-import { writeFileSync } from "node:fs";
+import { writeFileSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 
@@ -33,4 +34,7 @@ const other = C.filter(([, c]) => !kinds.some(([k]) => k === c.kind));
 if (other.length) { md += `\n## Others\n\n| Cloth | Weight | Stretch | About it | Id |\n|---|---|---|---|---|\n`; for (const [id, c] of other) md += `| ${cell(c.name)} | ${c.weight} g | ${c.stretch} % | ${cell(c.note || "")} | \`${id}\` |\n`; }
 md += `\n## Prints\n\n${Object.entries(SF.PRINTS).map(([id, p]) => `${cell(p.name)} (\`${id}\`)`).join(", ")}.\n`;
 writeFileSync("docs/garments/cloths.md", md);
+// the counts on the front page, which is written by hand
+const home = "docs/index.md", nP = Object.keys(SF.PRINTS).length;
+writeFileSync(home, readFileSync(home, "utf8").replace(/A mannequin, \d+ garments/, `A mannequin, ${ids.length} garments`).replace(/\[All \d+\]\(garments\/index\.md\)/, `[All ${ids.length}](garments/index.md)`).replace(/\[\d+ cloths and \d+ prints\]\(garments\/cloths\.md\)/, `[${C.length} cloths and ${nP} prints](garments/cloths.md)`));
 console.log(`${ids.length} garments, ${C.length} cloths, ${Object.keys(SF.PRINTS).length} prints`);

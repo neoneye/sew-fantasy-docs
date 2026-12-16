@@ -1,0 +1,183 @@
+{
+ "id": "turquoisebandage",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 4,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "70 cm of 150 cm wide",
+  "seam": 941.5790362393763,
+  "thread": 152.52542904226775,
+  "sewMin": 38.956215312054304,
+  "cutMin": 72,
+  "level": "Beginner",
+  "weight": 179
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 73 cm (nine tenths of the 81 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 160 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the bands",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Elastic into the top edge",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front band 1",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 1",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 2",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 2",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 3",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 3",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 4",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 4",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 5",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 5",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 6",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 6",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 7",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 7",
+   "cloth": 0
+  },
+  {
+   "name": "Front band 8",
+   "cloth": 0
+  },
+  {
+   "name": "Back band 8",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Ponte jersey, solid colour",
+   "cid": "ponte",
+   "colour": "#1fbfbd",
+   "kind": "knit",
+   "weight": 330,
+   "stretch": 25,
+   "note": "A firm, smooth double knit with some stretch both ways. It does not curl, hardly creases and hangs like a woven cloth, so trousers are made of it.",
+   "main": true,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5415,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "bandF1",
+    "bandB1",
+    "bandF2",
+    "bandB2",
+    "bandF3",
+    "bandB3",
+    "bandF4",
+    "bandB4",
+    "bandF5",
+    "bandB5",
+    "bandF6",
+    "bandB6",
+    "bandF7",
+    "bandB7",
+    "bandF8",
+    "bandB8"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "ponte",
+   "print": "solid",
+   "colour": "#1fbfbd",
+   "ids": [
+    "bandF1",
+    "bandB1",
+    "bandF2",
+    "bandB2",
+    "bandF3",
+    "bandB3",
+    "bandF4",
+    "bandB4",
+    "bandF5",
+    "bandB5",
+    "bandF6",
+    "bandB6",
+    "bandF7",
+    "bandB7",
+    "bandF8",
+    "bandB8"
+   ],
+   "slug": "ponte-solid-1fbfbd"
+  }
+ ],
+ "fp": "fc1bb7d3"
+}

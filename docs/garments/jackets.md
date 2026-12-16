@@ -419,6 +419,68 @@ Chino shorts in white linen, to the middle of the thigh.
 
 Not made: loafers worn without socks, sunglasses, and a pastel jumper tied round the shoulders on any of them but the aqua suit.
 
+Ten more in the same colours:
+
+### Powder blue linen suit over a white T-shirt, sleeves pushed up
+
+The white suit's cut in powder blue, over a white T-shirt.
+
+[Its page](../garment/bluesuittee.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=bluesuittee)
+
+### Pink silk shirt
+
+The poplin shirt cut in pink silk satin, long sleeves.
+
+[Its page](../garment/pinksilkshirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinksilkshirt)
+
+### Mint-striped T-shirt
+
+Stripes of mint across a white ground.
+
+[Its page](../garment/mintstripetee.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=mintstripetee)
+
+### Sunset-striped T-shirt
+
+A new print, *Sunset bands, across*: pink, orange, yellow, purple and turquoise in turn.
+
+[Its page](../garment/sunsettee.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sunsettee)
+
+### Neon green ruched bikini
+
+The ruched bikini in neon green.
+
+[Its page](../garment/neonbikini.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neonbikini)
+
+### Turquoise one-shoulder swimsuit
+
+The one-shoulder swimsuit with its cut-outs and rings, in turquoise.
+
+[Its page](../garment/turquoiseshoulder.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=turquoiseshoulder)
+
+### Peach batwing jumper
+
+The batwing jumper, plain peach.
+
+[Its page](../garment/peachbatwing.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=peachbatwing)
+
+### Turquoise bandage mini dress, strapless
+
+The strapless bandage dress, shorter, in turquoise.
+
+[Its page](../garment/turquoisebandage.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=turquoisebandage)
+
+### Neon yellow sweatshirt slipped off one shoulder
+
+The wide-necked sweatshirt worn off one shoulder, in neon yellow.
+
+[Its page](../garment/neonoffshoulder.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=neonoffshoulder)
+
+### Pastel pink linen shorts
+
+Shorts to the middle of the thigh in pink linen.
+
+[Its page](../garment/pinkshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pinkshorts)
+
 ## The future, as the 1980s drew it
 
 The films of the 1980s dressed the future in what the decade already wore, pushed further: long coats with the collar up,

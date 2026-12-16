@@ -370,7 +370,17 @@
   "neonswimsuit": "1:70d1db81",
   "pinkjumpsuit": "1:781d5a9c",
   "whiteshorts": "1:1c1ca96a",
-  "peachblazer": "1:f6a76910"
+  "peachblazer": "1:f6a76910",
+  "bluesuittee": "1:f9b2607a",
+  "pinksilkshirt": "1:b61cebba",
+  "mintstripetee": "1:cb44600",
+  "sunsettee": "1:8da5e3fb",
+  "neonbikini": "1:a3f3569e",
+  "turquoiseshoulder": "1:3bd31ea0",
+  "peachbatwing": "1:d2f02e9b",
+  "turquoisebandage": "1:fc1bb7d3",
+  "neonoffshoulder": "1:fb819378",
+  "pinkshorts": "1:484b5686"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -929,6 +939,19 @@
   "rayon-hibiscus-f07aa8": "8aa02d3a",
   "tricot-solid-ff2e8f": "2510245a",
   "crepe-solid-f2c4cf": "981b95ae",
-  "linen-solid-f6bfa0": "e83e596e"
+  "linen-solid-f6bfa0": "e83e596e",
+  "jersey-solid-f6f6f2": "20e827f7",
+  "linen-solid-a9c9ea": "aa8db971",
+  "silksatin-solid-f4b3c6": "f7c02401",
+  "jersey-breton-5fc9ad": "a5a49dcd",
+  "jersey-sunset-3cc3c0": "85bb4669",
+  "tricot-solid-86f23a": "d429b973",
+  "crinkle-solid-22c4c0": "a6c24597",
+  "fineknit-solid-f8b597": "5ad097c4",
+  "ribknit-solid-f8b597": "df92b363",
+  "ponte-solid-1fbfbd": "4dc0f6e4",
+  "sweat-solid-e6fa3c": "67cb5c4b",
+  "ribknit-melange-e6fa3c": "f6bc7f10",
+  "linen-solid-f5b7c7": "4a93308d"
  }
 }

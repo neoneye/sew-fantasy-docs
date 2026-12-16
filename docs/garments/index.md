@@ -1,17 +1,18 @@
 ---
-description: "All 371 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 381 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 371 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 381 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Turquoise one-shoulder swimsuit](../garment/turquoiseshoulder.md) | Crinkle swim cloth | `turquoiseshoulder` |
 | [Neon pink high-cut swimsuit](../garment/neonswimsuit.md) | Swim tricot | `neonswimsuit` |
 | [Navy wool bathing dress over bloomers, white bands](../garment/bathingdress.md) | Cotton jersey | `bathingdress` |
 | [Striped wool bathing suit, knee legs](../garment/stripebathing.md) | Cotton jersey | `stripebathing` |
@@ -63,6 +64,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Neon green ruched bikini](../garment/neonbikini.md) | Swim tricot | `neonbikini` |
 | [Green gingham bikini](../garment/ginghambikini.md) | Swim tricot | `ginghambikini` |
 | [Yellow polka-dot halter bikini](../garment/polkadotbikini.md) | Swim tricot | `polkadotbikini` |
 | [Striped bikini](../garment/stripebikini.md) | Swim tricot | `stripebikini` |
@@ -164,6 +166,10 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Mint-striped T-shirt](../garment/mintstripetee.md) | Cotton jersey | `mintstripetee` |
+| [Sunset-striped T-shirt](../garment/sunsettee.md) | Cotton jersey | `sunsettee` |
+| [Peach batwing jumper](../garment/peachbatwing.md) | Fine-gauge knit | `peachbatwing` |
+| [Neon yellow sweatshirt slipped off one shoulder](../garment/neonoffshoulder.md) | Sweatshirt fleece | `neonoffshoulder` |
 | [Pastel pink T-shirt](../garment/pastelpinktee.md) | Cotton jersey | `pastelpinktee` |
 | [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
 | [Neon orange hi-vis hoodie](../garment/hivishoodie.md) | Sweatshirt fleece | `hivishoodie` |
@@ -217,6 +223,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink silk shirt](../garment/pinksilkshirt.md) | Glossy satin | `pinksilkshirt` |
 | [Turquoise camp-collar shirt](../garment/campshirt.md) | Rayon challis | `campshirt` |
 | [Pink hibiscus aloha shirt](../garment/pinkaloha.md) | Rayon challis | `pinkaloha` |
 | [Black-and-white striped referee shirt](../garment/refereeshirt.md) | Cotton poplin | `refereeshirt` |
@@ -240,6 +247,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Turquoise bandage mini dress, strapless](../garment/turquoisebandage.md) | Ponte jersey | `turquoisebandage` |
 | [Nurse's pale blue uniform dress](../garment/nursedress.md) | Cotton poplin | `nursedress` |
 | [Bloomer costume: short dress over Turkish trousers](../garment/bloomercostume.md) | Cotton batiste | `bloomercostume` |
 | [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
@@ -335,6 +343,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pastel pink linen shorts](../garment/pinkshorts.md) | Linen | `pinkshorts` |
 | [White linen shorts](../garment/whiteshorts.md) | Linen | `whiteshorts` |
 | [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
 | [White cotton drawers, lace at the knee](../garment/drawers1900.md) | Cotton batiste | `drawers1900` |
@@ -363,6 +372,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Powder blue linen suit over a white T-shirt, sleeves pushed up](../garment/bluesuittee.md) | Linen | `bluesuittee` |
 | [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
 | [High-waisted mint linen trousers](../garment/minttrousers.md) | Linen | `minttrousers` |
 | [Teal hospital scrubs](../garment/scrubs.md) | Cotton poplin | `scrubs` |
@@ -435,6 +445,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Powder blue linen suit over a white T-shirt, sleeves pushed up](../garment/bluesuittee.md) | Linen | `bluesuittee` |
 | [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
 | [Lilac linen blazer, sleeves pushed up](../garment/lilacblazer.md) | Linen | `lilacblazer` |
 | [Peach double-breasted linen blazer, padded shoulders](../garment/peachblazer.md) | Linen | `peachblazer` |
@@ -565,6 +576,7 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Powder blue linen suit over a white T-shirt, sleeves pushed up](../garment/bluesuittee.md) | Linen | `bluesuittee` |
 | [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
 | [Tweed belted jacket and knickerbockers, wool socks](../garment/norfolksuit.md) | Herringbone tweed | `norfolksuit` |
 | [Grey flannel sack suit, four buttons](../garment/sacksuit.md) | Flannel | `sacksuit` |
@@ -619,6 +631,16 @@ All 371 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Powder blue linen suit over a white T-shirt, sleeves pushed up](../garment/bluesuittee.md) | Linen | `bluesuittee` |
+| [Pink silk shirt](../garment/pinksilkshirt.md) | Glossy satin | `pinksilkshirt` |
+| [Mint-striped T-shirt](../garment/mintstripetee.md) | Cotton jersey | `mintstripetee` |
+| [Sunset-striped T-shirt](../garment/sunsettee.md) | Cotton jersey | `sunsettee` |
+| [Neon green ruched bikini](../garment/neonbikini.md) | Swim tricot | `neonbikini` |
+| [Turquoise one-shoulder swimsuit](../garment/turquoiseshoulder.md) | Crinkle swim cloth | `turquoiseshoulder` |
+| [Peach batwing jumper](../garment/peachbatwing.md) | Fine-gauge knit | `peachbatwing` |
+| [Turquoise bandage mini dress, strapless](../garment/turquoisebandage.md) | Ponte jersey | `turquoisebandage` |
+| [Neon yellow sweatshirt slipped off one shoulder](../garment/neonoffshoulder.md) | Sweatshirt fleece | `neonoffshoulder` |
+| [Pastel pink linen shorts](../garment/pinkshorts.md) | Linen | `pinkshorts` |
 | [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
 | [Lilac linen blazer, sleeves pushed up](../garment/lilacblazer.md) | Linen | `lilacblazer` |
 | [Pastel pink T-shirt](../garment/pastelpinktee.md) | Cotton jersey | `pastelpinktee` |

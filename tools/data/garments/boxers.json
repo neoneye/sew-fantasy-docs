@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 498.63074289446183,
-  "thread": 87.71744830057011,
-  "sewMin": 27.214681645361587,
+  "seam": 500.4042275576325,
+  "thread": 88.01894071556688,
+  "sewMin": 27.246603682327112,
   "cutMin": 56,
   "level": "Beginner",
   "weight": 78
@@ -150,5 +150,5 @@
    "slug": "ponte-solid-333338"
   }
  ],
- "fp": "72bd29d7"
+ "fp": "eecd86fd"
 }

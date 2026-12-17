@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "130 cm of 150 cm wide",
-  "seam": 1097.847985996719,
-  "thread": 179.1688180140564,
-  "sewMin": 63.72103106956916,
+  "seam": 1097.8259384269124,
+  "thread": 179.16506992718928,
+  "sewMin": 63.723318487775224,
   "cutMin": 65,
   "level": "Advanced",
   "weight": 363
@@ -193,5 +193,5 @@
    "slug": "terry-solid-2f8f8a"
   }
  ],
- "fp": "475cc999"
+ "fp": "88cbe74b"
 }

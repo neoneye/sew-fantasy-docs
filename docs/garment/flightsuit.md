@@ -1,5 +1,5 @@
 ---
-description: "Sage-green flight suit: olive chino twill. 9 pattern pieces, about USD 35 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Sage-green flight suit: olive chino twill. 9 pattern pieces, about USD 36 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/flightsuit.jpg
 ---
 
@@ -27,14 +27,14 @@ A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Uniforms and workwear
 
 **Chino twill, solid colour**, olive  
 A woven cloth, about 260 g/m², no stretch. A fine, steep cotton twill, dyed after weaving.  
-To buy: 250 cm of 150 cm wide, about **USD&nbsp;35 / EUR&nbsp;30**.  
+To buy: 260 cm of 150 cm wide, about **USD&nbsp;36 / EUR&nbsp;31**.  
 Wikipedia: [Chino cloth](https://en.wikipedia.org/wiki/Chino_cloth)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;35 / EUR&nbsp;30**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;36 / EUR&nbsp;31**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

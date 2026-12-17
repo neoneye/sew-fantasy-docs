@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "230 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1539.2910198984127,
-  "thread": 257.0055482021069,
-  "sewMin": 79.5233702963613,
+  "seam": 1539.2718451496476,
+  "thread": 257.0022884948169,
+  "sewMin": 79.5227820432975,
   "cutMin": 83,
   "level": "Advanced",
   "weight": 296
@@ -239,5 +239,5 @@
    "slug": "finerib-solid-f3f2ee"
   }
  ],
- "fp": "8b233fdb"
+ "fp": "794dfa39"
 }

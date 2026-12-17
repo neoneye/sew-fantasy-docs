@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "100 cm off the roll in 2 cloths",
-  "seam": 458.6113831444589,
-  "thread": 59.34304178048245,
-  "sewMin": 30.34503388321832,
+  "seam": 458.6141654266913,
+  "thread": 59.343514768461944,
+  "sewMin": 30.345073763867482,
   "cutMin": 70,
   "level": "Beginner",
   "weight": 266
@@ -178,5 +178,5 @@
    "slug": "ribknit-melange-9c8577"
   }
  ],
- "fp": "38fd9df6"
+ "fp": "8b8ba896"
 }

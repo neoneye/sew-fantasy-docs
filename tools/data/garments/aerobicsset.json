@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 5,
   "buy": "320 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1541.9089131377982,
-  "thread": 193.6852947618299,
-  "sewMin": 75.3767900292302,
+  "seam": 1541.8932567506426,
+  "thread": 193.68263317601344,
+  "sewMin": 75.37668332146669,
   "cutMin": 120,
   "level": "Advanced",
   "weight": 328
@@ -184,7 +184,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7564,
+   "area": 7565,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -310,5 +310,5 @@
    "slug": "terry-solid-f2d21f"
   }
  ],
- "fp": "b85a4170"
+ "fp": "d2c28438"
 }

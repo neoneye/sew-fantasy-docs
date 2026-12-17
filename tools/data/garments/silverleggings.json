@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 511.5315429523255,
-  "thread": 87.85211685784176,
-  "sewMin": 28.49977872909865,
+  "seam": 511.5419190069198,
+  "thread": 87.85388078712279,
+  "sewMin": 28.499874916231022,
   "cutMin": 42,
   "level": "Beginner",
   "weight": 159
@@ -113,5 +113,5 @@
    "slug": "crackfoil-solid-c9ccd2"
   }
  ],
- "fp": "32581529"
+ "fp": "f8a7ac89"
 }

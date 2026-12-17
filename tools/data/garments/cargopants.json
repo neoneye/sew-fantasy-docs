@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 932.5206794626874,
-  "thread": 127.43804898133641,
-  "sewMin": 46.99056094152525,
+  "seam": 932.5627817682846,
+  "thread": 127.4452063732879,
+  "sewMin": 46.99238280265218,
   "cutMin": 62,
   "level": "Beginner",
   "weight": 176
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15283,
+   "area": 15289,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,5 +154,5 @@
    "slug": "poplin-solid-5f6652"
   }
  ],
- "fp": "b358d830"
+ "fp": "bee39e22"
 }

@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 2,
   "buy": "0.56 m² of leather, 1 small remnant",
-  "seam": 456.7815502344145,
-  "thread": 13.139883406563605,
-  "sewMin": 36.560626567247624,
+  "seam": 457.54800922343816,
+  "thread": 13.161344258256268,
+  "sewMin": 36.59155641811894,
   "cutMin": 53,
   "level": "Intermediate",
-  "weight": 182
+  "weight": 183
  },
  "notions": [
   "Pocket zip, left: one zip about 11 cm long",
@@ -121,8 +121,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.5568521371211128,
-   "area": 4283,
+   "skin": 0.5572026263400086,
+   "area": 4286,
    "buyText": "0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 42 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -183,5 +183,5 @@
    "slug": "satin-solid-dcc3a0"
   }
  ],
- "fp": "d45fa2"
+ "fp": "aac386be"
 }

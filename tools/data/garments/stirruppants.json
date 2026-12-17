@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 567.1383476777285,
-  "thread": 97.42006520608713,
-  "sewMin": 32.816603140535115,
+  "seam": 567.1397814747952,
+  "thread": 97.4203089515885,
+  "sewMin": 32.816348212923884,
   "cutMin": 44,
   "level": "Beginner",
   "weight": 334
@@ -91,7 +91,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10115,
+   "area": 10114,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -117,5 +117,5 @@
    "slug": "ponte-solid-1b1b20"
   }
  ],
- "fp": "51016955"
+ "fp": "352e0f61"
 }

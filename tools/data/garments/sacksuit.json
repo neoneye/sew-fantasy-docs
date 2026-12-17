@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "330 cm of 150 cm wide",
-  "seam": 2832.6802379396695,
-  "thread": 231.4603747536605,
-  "sewMin": 172.87265300670947,
+  "seam": 2832.2558508940656,
+  "thread": 231.26147318485732,
+  "sewMin": 172.92326584786218,
   "cutMin": 124,
   "level": "Advanced",
   "weight": 509
@@ -271,7 +271,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29927,
+   "area": 29948,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -341,5 +341,5 @@
    "slug": "flannel-melange-5f6066"
   }
  ],
- "fp": "237dbc44"
+ "fp": "b3b6a15a"
 }

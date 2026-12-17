@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "270 cm of 150 cm wide",
-  "seam": 1512.0879265421872,
-  "thread": 163.76167422051347,
-  "sewMin": 83.71050033474022,
+  "seam": 1513.2760062563939,
+  "thread": 163.96364777394842,
+  "sewMin": 83.75656145760883,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 602
@@ -161,7 +161,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23143,
+   "area": 23150,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -199,5 +199,5 @@
    "slug": "chino-bandstripe-2b2d36"
   }
  ],
- "fp": "8f0eb92a"
+ "fp": "bcc89892"
 }

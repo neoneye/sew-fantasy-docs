@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 289.3213687508313,
-  "thread": 49.184632687641326,
-  "sewMin": 18.48322917511703,
+  "seam": 289.2627283001424,
+  "thread": 49.1746638110242,
+  "sewMin": 18.482423373559268,
   "cutMin": 36,
   "level": "Beginner",
   "weight": 81
@@ -71,7 +71,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6714,
+   "area": 6715,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -93,5 +93,5 @@
    "slug": "lurex-solid-6a3a86"
   }
  ],
- "fp": "22a93df9"
+ "fp": "51a7fc4b"
 }

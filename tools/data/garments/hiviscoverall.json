@@ -6,19 +6,19 @@
   "steps": 12,
   "machines": 4,
   "cloths": 2,
-  "buy": "380 cm off the roll in 2 cloths",
-  "seam": 2245.763776105915,
-  "thread": 209.84176234260678,
-  "sewMin": 86.86808195105917,
+  "buy": "390 cm off the roll in 2 cloths",
+  "seam": 2247.214401496869,
+  "thread": 210.08836862092204,
+  "sewMin": 86.92452049694981,
   "cutMin": 116,
   "level": "Advanced",
-  "weight": 457
+  "weight": 458
  },
  "notions": [
   "Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)",
   "Front zip: one zip about 50 cm long",
   "Iron-on interfacing for collar: about 600 cm²",
-  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
+  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
   {
@@ -176,13 +176,13 @@
    "stretch": 0,
    "note": "A polyester dyed with fluorescent dyes, which turn ultraviolet light into visible yellow-green, so the cloth looks brighter than white in daylight. Work jackets in it carry strips of retroreflective tape, glass beads that throw light straight back to where it came from.",
    "main": true,
-   "buy": 250,
+   "buy": 260,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22225,
-   "buyText": "250 cm of 150 cm wide",
+   "area": 22251,
+   "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -262,5 +262,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "b52a363e"
+ "fp": "835264c8"
 }

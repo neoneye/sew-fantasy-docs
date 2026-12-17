@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 439.7038972158724,
-  "thread": 77.21605982300352,
-  "sewMin": 23.336895343305596,
+  "seam": 439.742241602633,
+  "thread": 77.22260057365804,
+  "sewMin": 23.339858942141703,
   "cutMin": 38,
   "level": "Beginner",
   "weight": 60
@@ -113,5 +113,5 @@
    "slug": "jersey-solid-b9cde8"
   }
  ],
- "fp": "8028c29a"
+ "fp": "bec40134"
 }

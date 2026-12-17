@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 2,
   "buy": "400 cm off the roll in 2 cloths",
-  "seam": 2857.6283820258004,
-  "thread": 229.09127634689017,
-  "sewMin": 166.51585834383806,
+  "seam": 2857.2037315362977,
+  "thread": 228.89233154617526,
+  "sewMin": 166.56646759350627,
   "cutMin": 159,
   "level": "Advanced",
-  "weight": 618
+  "weight": 619
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -299,7 +299,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 30007,
+   "area": 30028,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -408,5 +408,5 @@
    "slug": "fineknit-solid-f4a7c0"
   }
  ],
- "fp": "15a7f13d"
+ "fp": "9bd83b4b"
 }

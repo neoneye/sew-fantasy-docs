@@ -1,5 +1,5 @@
 ---
-description: "Black leather rider trousers: black smooth nappa leather. 22 pattern pieces, about USD 163 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Black leather rider trousers: black smooth nappa leather. 22 pattern pieces, about USD 164 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/riderpants.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the trousers in Sew Fantasy, made of black smooth nappa leather. It is cu
 
 **Smooth nappa leather, solid colour**, black  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 1.72 m² of skin (about 19 sq ft), in skins with a clear area of at least 42 cm × 92 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;163 / EUR&nbsp;140**.  
+To buy: 1.72 m² of skin (about 19 sq ft), in skins with a clear area of at least 42 cm × 92 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;164 / EUR&nbsp;141**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;163 / EUR&nbsp;140**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;164 / EUR&nbsp;141**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

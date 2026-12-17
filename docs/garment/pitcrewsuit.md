@@ -1,5 +1,5 @@
 ---
-description: "Red pit crew coverall with white bands: red chino twill and white chino twill. 14 pattern pieces, about USD 53 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Red pit crew coverall with white bands: red chino twill and white chino twill. 14 pattern pieces, about USD 54 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/pitcrewsuit.jpg
 ---
 
@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Uniforms and workwear
 
 **Chino twill, solid colour**, red  
 A woven cloth, about 260 g/m², no stretch. A fine, steep cotton twill, dyed after weaving.  
-To buy: 250 cm of 150 cm wide, about **USD&nbsp;35 / EUR&nbsp;30**.  
+To buy: 260 cm of 150 cm wide, about **USD&nbsp;36 / EUR&nbsp;31**.  
 Wikipedia: [Chino cloth](https://en.wikipedia.org/wiki/Chino_cloth)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Chino cloth](https://en.wikipedia.org/wiki/Chino_cloth)
 
 </div>
 
-**The cloths in all: about USD&nbsp;53 / EUR&nbsp;46**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;54 / EUR&nbsp;46**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

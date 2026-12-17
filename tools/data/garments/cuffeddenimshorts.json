@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 1380.2863112587606,
-  "thread": 68.55791582340976,
-  "sewMin": 100.49699684068018,
+  "seam": 1380.5125976091945,
+  "thread": 68.50282500422641,
+  "sewMin": 100.50410325598546,
   "cutMin": 72,
   "level": "Advanced",
   "weight": 242
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7120,
+   "area": 7124,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -237,5 +237,5 @@
    "slug": "stretchdenim-solid-a9c3de"
   }
  ],
- "fp": "fcf245eb"
+ "fp": "ecddbb6f"
 }

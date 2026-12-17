@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "290 cm off the roll in 2 cloths",
-  "seam": 1671.0300156703454,
-  "thread": 225.7870971843802,
-  "sewMin": 78.4539514906058,
+  "seam": 1671.0275920436045,
+  "thread": 225.78668516783424,
+  "sewMin": 78.45348813180793,
   "cutMin": 79,
   "level": "Advanced",
   "weight": 232
@@ -212,5 +212,5 @@
    "slug": "jersey-solid-17171c"
   }
  ],
- "fp": "b9bc17e6"
+ "fp": "403e9fe6"
 }

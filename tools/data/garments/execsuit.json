@@ -7,9 +7,9 @@
   "machines": 9,
   "cloths": 2,
   "buy": "520 cm off the roll in 2 cloths",
-  "seam": 4383.9737956737545,
-  "thread": 426.19754045905773,
-  "sewMin": 229.66882133026758,
+  "seam": 4383.2495770564965,
+  "thread": 426.1292557217682,
+  "sewMin": 229.69192762385734,
   "cutMin": 169,
   "level": "Advanced",
   "weight": 1476
@@ -342,7 +342,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 31826,
+   "area": 31840,
    "buyText": "350 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -451,5 +451,5 @@
    "slug": "tonic-solid-4a5058"
   }
  ],
- "fp": "e579d106"
+ "fp": "5cd8440"
 }

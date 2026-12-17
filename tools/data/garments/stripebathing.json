@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "130 cm of 150 cm wide",
-  "seam": 815.1155390081914,
-  "thread": 142.25519778759548,
-  "sewMin": 49.91756958367846,
+  "seam": 815.1128953223262,
+  "thread": 142.25474836099838,
+  "sewMin": 49.91707988380735,
   "cutMin": 56,
   "level": "Intermediate",
   "weight": 151
@@ -157,5 +157,5 @@
    "slug": "jersey-breton-1f2c5c"
   }
  ],
- "fp": "f87379b3"
+ "fp": "a3e0a725"
 }

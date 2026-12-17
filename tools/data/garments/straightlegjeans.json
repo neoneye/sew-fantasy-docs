@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1904.7581357073275,
-  "thread": 118.4035813860448,
-  "sewMin": 111.9196618608284,
+  "seam": 1910.1696220337255,
+  "thread": 118.77446705961846,
+  "sewMin": 112.07389311511795,
   "cutMin": 73,
   "level": "Advanced",
   "weight": 495
@@ -173,7 +173,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12369,
+   "area": 12378,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -217,5 +217,5 @@
    "slug": "denim-solid-3a5378"
   }
  ],
- "fp": "9aacf47d"
+ "fp": "8858f4ad"
 }

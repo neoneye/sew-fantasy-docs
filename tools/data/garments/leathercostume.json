@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 2,
   "buy": "80 cm off the roll in 1 cloth, 2.83 m² of leather",
-  "seam": 2950.489707290232,
-  "thread": 94.51371180412647,
-  "sewMin": 187.3600612809376,
+  "seam": 2954.041169457426,
+  "thread": 94.61315274480789,
+  "sewMin": 187.4424040346903,
   "cutMin": 139,
   "level": "Advanced",
   "weight": 1143
@@ -282,8 +282,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 2.828349492285893,
-   "area": 21757,
+   "skin": 2.829619895075807,
+   "area": 21766,
    "buyText": "2.83 m² of skin (about 31 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "legFrontL",
@@ -382,5 +382,5 @@
    "slug": "satin-solid-c4161f"
   }
  ],
- "fp": "e9dac5d4"
+ "fp": "75dd296"
 }

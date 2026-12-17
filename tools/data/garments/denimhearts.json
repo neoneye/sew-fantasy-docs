@@ -7,9 +7,9 @@
   "machines": 7,
   "cloths": 2,
   "buy": "110 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1382.8919250092094,
-  "thread": 127.37882419046001,
-  "sewMin": 97.16616924601811,
+  "seam": 1382.4285742489674,
+  "thread": 127.33712262203825,
+  "sewMin": 97.15348481465857,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 157
@@ -261,5 +261,5 @@
    "slug": "jersey-solid-c4dbf0"
   }
  ],
- "fp": "179ae266"
+ "fp": "63fbf9aa"
 }

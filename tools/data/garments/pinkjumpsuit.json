@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "260 cm of 150 cm wide",
-  "seam": 1475.5009463241352,
-  "thread": 189.05702924132396,
-  "sewMin": 72.98411824201466,
+  "seam": 1476.8594688295614,
+  "thread": 189.28797806587073,
+  "sewMin": 73.03732567727575,
   "cutMin": 70,
   "level": "Advanced",
-  "weight": 275
+  "weight": 276
  },
  "notions": [
   "Front zip: one zip about 45 cm long",
@@ -145,7 +145,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21175,
+   "area": 21199,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -181,5 +181,5 @@
    "slug": "crepe-solid-f2c4cf"
   }
  ],
- "fp": "7a64a408"
+ "fp": "b8ce3980"
 }

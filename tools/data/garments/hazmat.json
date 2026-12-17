@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "310 cm of 150 cm wide",
-  "seam": 1305.829065827083,
-  "thread": 203.65159712929656,
-  "sewMin": 65.10679922364325,
+  "seam": 1306.1287906091698,
+  "thread": 203.70255038039826,
+  "sewMin": 65.11635653227773,
   "cutMin": 72,
   "level": "Advanced",
   "weight": 684
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28490,
+   "area": 28514,
    "buyText": "310 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -174,5 +174,5 @@
    "slug": "coated-solid-f0c31c"
   }
  ],
- "fp": "904b4c92"
+ "fp": "72bcf8ba"
 }

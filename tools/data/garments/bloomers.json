@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 1,
   "buy": "160 cm of 150 cm wide",
-  "seam": 436.060530417485,
-  "thread": 12.209694851689578,
-  "sewMin": 27.177142565931447,
+  "seam": 436.05666760796487,
+  "thread": 12.209586693023015,
+  "sewMin": 27.176421544218794,
   "cutMin": 55,
   "level": "Beginner",
   "weight": 64
@@ -101,7 +101,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8494,
+   "area": 8493,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -135,5 +135,5 @@
    "slug": "batiste-solid-f2cbd0"
   }
  ],
- "fp": "b99feb1c"
+ "fp": "9c6b31ec"
 }

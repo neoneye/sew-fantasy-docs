@@ -6,13 +6,13 @@
   "steps": 12,
   "machines": 4,
   "cloths": 2,
-  "buy": "380 cm off the roll in 2 cloths",
-  "seam": 1767.3794295669422,
-  "thread": 196.44700063951555,
-  "sewMin": 78.36347134592187,
+  "buy": "390 cm off the roll in 2 cloths",
+  "seam": 1768.8300549578967,
+  "thread": 196.6936069178308,
+  "sewMin": 78.41990989181251,
   "cutMin": 100,
   "level": "Advanced",
-  "weight": 618
+  "weight": 619
  },
  "notions": [
   "Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)",
@@ -156,13 +156,13 @@
    "stretch": 0,
    "note": "A fine, steep cotton twill, dyed after weaving.",
    "main": true,
-   "buy": 250,
+   "buy": 260,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22225,
-   "buyText": "250 cm of 150 cm wide",
+   "area": 22251,
+   "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -232,5 +232,5 @@
    "slug": "chino-solid-f2f2f0"
   }
  ],
- "fp": "950c0255"
+ "fp": "544065f3"
 }

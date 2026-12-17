@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 541.7146226052292,
-  "thread": 93.04877141917798,
-  "sewMin": 29.50888045770109,
+  "seam": 542.894389446244,
+  "thread": 93.24933177430046,
+  "sewMin": 29.535942994633395,
   "cutMin": 43,
   "level": "Beginner",
   "weight": 243
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9016,
+   "area": 9018,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "holo-solid-0d0d10"
   }
  ],
- "fp": "3988f168"
+ "fp": "b9016a"
 }

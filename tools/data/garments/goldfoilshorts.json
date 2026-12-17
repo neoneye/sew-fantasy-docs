@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 686.4835389308565,
-  "thread": 55.822707754672365,
-  "sewMin": 44.52752596161418,
+  "seam": 686.4964106415845,
+  "thread": 55.82449558386604,
+  "sewMin": 44.52770791010589,
   "cutMin": 38,
   "level": "Advanced",
   "weight": 87
@@ -146,5 +146,5 @@
    "slug": "foil-solid-d9ab3c"
   }
  ],
- "fp": "417f4699"
+ "fp": "664491c7"
 }

@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 444.31218260937555,
-  "thread": 77.67220459427759,
-  "sewMin": 23.9873286843743,
+  "seam": 445.02204216014525,
+  "thread": 77.79288066356875,
+  "sewMin": 24.00870969627178,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 153
@@ -113,5 +113,5 @@
    "slug": "pu-solid-7b4326"
   }
  ],
- "fp": "dc241b06"
+ "fp": "45897f60"
 }

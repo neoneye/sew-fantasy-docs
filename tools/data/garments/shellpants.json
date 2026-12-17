@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 703.8431056757149,
-  "thread": 114.36062842362742,
-  "sewMin": 40.62618968521135,
+  "seam": 705.0950817043655,
+  "thread": 114.57346432942452,
+  "sewMin": 40.674515222018805,
   "cutMin": 54,
   "level": "Beginner",
   "weight": 85
@@ -104,7 +104,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13074,
+   "area": 13080,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -134,5 +134,5 @@
    "slug": "nylontaffeta-solid-3b2433"
   }
  ],
- "fp": "502d39b"
+ "fp": "ec614259"
 }

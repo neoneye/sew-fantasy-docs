@@ -1,5 +1,5 @@
 ---
-description: "Chrome catsuit: silver metallic lycra. 9 pattern pieces, about USD 32 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Chrome catsuit: silver metallic lycra. 9 pattern pieces, about USD 40 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/chromesuit.jpg
 ---
 
@@ -27,14 +27,14 @@ A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Retro-future*, made o
 
 **Metallic lycra, solid colour**, silver  
 A knit, about 210 g/m², stretches 65 %. Swim tricot printed all over with fine aluminium flake, so its colour is that of the metal. The flakes lie a little askew, which spreads the reflections into a soft sheen: bright where the light falls, dark grey where it does not. Chlorine and rubbing wear the flakes off.  
-To buy: 160 cm of 150 cm wide, about **USD&nbsp;32 / EUR&nbsp;28**.  
+To buy: 200 cm of 150 cm wide, about **USD&nbsp;40 / EUR&nbsp;34**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;32 / EUR&nbsp;28**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;40 / EUR&nbsp;34**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 2,
   "buy": "0.56 m² of leather, 1 small remnant",
-  "seam": 456.16819099207936,
-  "thread": 13.122709347778219,
-  "sewMin": 36.53474978344259,
+  "seam": 456.7815502344145,
+  "thread": 13.139883406563605,
+  "sewMin": 36.560626567247624,
   "cutMin": 53,
   "level": "Intermediate",
   "weight": 182
@@ -121,9 +121,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.5554434438064958,
-   "area": 4273,
-   "buyText": "0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 41 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 0.5568521371211128,
+   "area": 4283,
+   "buyText": "0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 42 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "sideL",
@@ -148,7 +148,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 228,
+   "area": 232,
    "buyText": "A remnant at least 29 cm × 8.8 cm",
    "ids": [
     "weltL",
@@ -183,5 +183,5 @@
    "slug": "satin-solid-dcc3a0"
   }
  ],
- "fp": "9a818ec2"
+ "fp": "d45fa2"
 }

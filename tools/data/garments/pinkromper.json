@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 758.4512378424316,
-  "thread": 132.23969437696638,
-  "sewMin": 48.34456428575341,
+  "seam": 758.474208092099,
+  "thread": 132.243391633942,
+  "sewMin": 48.346712503939614,
   "cutMin": 55,
   "level": "Advanced",
   "weight": 50
@@ -123,7 +123,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8270,
+   "area": 8269,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -157,5 +157,5 @@
    "slug": "net-diamondnet-ff2a8d"
   }
  ],
- "fp": "ae2a3727"
+ "fp": "14c8fb35"
 }

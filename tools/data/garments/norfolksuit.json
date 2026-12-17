@@ -7,9 +7,9 @@
   "machines": 8,
   "cloths": 2,
   "buy": "400 cm off the roll in 2 cloths",
-  "seam": 3760.0553691226824,
-  "thread": 222.37310412058275,
-  "sewMin": 175.71112392991637,
+  "seam": 3746.6971940892977,
+  "thread": 220.29168343978742,
+  "sewMin": 175.49914444467365,
   "cutMin": 143,
   "level": "Advanced",
   "weight": 1391
@@ -292,7 +292,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28634,
+   "area": 28630,
    "buyText": "340 cm of 150 cm wide",
    "ids": [
     "knFrontL",
@@ -389,5 +389,5 @@
    "slug": "herringbone-solid-5a4c3a"
   }
  ],
- "fp": "1492e946"
+ "fp": "fa745f8a"
 }

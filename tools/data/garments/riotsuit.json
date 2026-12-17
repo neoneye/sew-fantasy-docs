@@ -6,10 +6,10 @@
   "steps": 33,
   "machines": 7,
   "cloths": 4,
-  "buy": "470 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 3570.267783464108,
-  "thread": 309.88358418725096,
-  "sewMin": 239.65611798334672,
+  "buy": "480 cm off the roll in 3 cloths, 1 small remnant",
+  "seam": 3556.338627233842,
+  "thread": 307.7533834807846,
+  "sewMin": 239.43483043413974,
   "cutMin": 201,
   "level": "Advanced",
   "weight": 1111
@@ -357,13 +357,13 @@
    "stretch": 0,
    "note": "A fine, steep cotton twill, dyed after weaving.",
    "main": true,
-   "buy": 280,
+   "buy": 290,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 25092,
-   "buyText": "280 cm of 150 cm wide",
+   "area": 25088,
+   "buyText": "290 cm of 150 cm wide",
    "ids": [
     "legFrontL",
     "backL",
@@ -537,5 +537,5 @@
    "slug": "ribknit-solid-4a4c52"
   }
  ],
- "fp": "1a0fd1af"
+ "fp": "e190cfcb"
 }

@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "210 cm of 150 cm wide",
-  "seam": 727.7437549680826,
-  "thread": 118.55163576008647,
-  "sewMin": 41.24522642063193,
+  "seam": 726.0688026179581,
+  "thread": 118.26689392147745,
+  "sewMin": 41.21194949028142,
   "cutMin": 55,
   "level": "Beginner",
   "weight": 365
@@ -104,7 +104,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14036,
+   "area": 14035,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -134,5 +134,5 @@
    "slug": "chino-houndstooth-18181a"
   }
  ],
- "fp": "e3ef2468"
+ "fp": "b1e0734"
 }

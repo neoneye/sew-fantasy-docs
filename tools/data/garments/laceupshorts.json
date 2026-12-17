@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 4,
   "buy": "160 cm off the roll in 2 cloths, 2 small remnants",
-  "seam": 901.9364754123914,
-  "thread": 86.75425105989277,
-  "sewMin": 162.99475384139583,
+  "seam": 915.9241009145976,
+  "thread": 88.6291655527746,
+  "sewMin": 163.2932949200689,
   "cutMin": 100,
   "level": "Advanced",
   "weight": 110
@@ -170,7 +170,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2859,
+   "area": 2870,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -305,5 +305,5 @@
    "slug": "pu-solid-141416"
   }
  ],
- "fp": "32ef9752"
+ "fp": "1392fd36"
 }

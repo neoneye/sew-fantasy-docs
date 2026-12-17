@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 2648.547626837287,
-  "thread": 239.7772424128655,
-  "sewMin": 150.2010827315959,
+  "seam": 2640.860381523051,
+  "thread": 238.7287737193647,
+  "sewMin": 150.1549892985618,
   "cutMin": 115,
   "level": "Advanced",
   "weight": 652
@@ -226,7 +226,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 24058,
+   "area": 24060,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -307,5 +307,5 @@
    "slug": "satin-solid-d8262c"
   }
  ],
- "fp": "f10f2f62"
+ "fp": "17b58592"
 }

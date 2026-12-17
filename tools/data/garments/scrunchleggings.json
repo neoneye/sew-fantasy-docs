@@ -6,10 +6,10 @@
   "steps": 6,
   "machines": 3,
   "cloths": 1,
-  "buy": "100 cm of 150 cm wide",
-  "seam": 528.633754421014,
-  "thread": 89.01194987140573,
-  "sewMin": 30.202025950308926,
+  "buy": "170 cm of 150 cm wide",
+  "seam": 526.6895075885627,
+  "thread": 88.73436164243594,
+  "sewMin": 30.200314027039326,
   "cutMin": 43,
   "level": "Beginner",
   "weight": 137
@@ -91,13 +91,13 @@
    "stretch": 35,
    "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
    "main": true,
-   "buy": 100,
+   "buy": 170,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8575,
-   "buyText": "100 cm of 150 cm wide",
+   "area": 8574,
+   "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -122,5 +122,5 @@
    "slug": "jersey-solid-8a9460"
   }
  ],
- "fp": "c95e2ae7"
+ "fp": "ae9045e9"
 }

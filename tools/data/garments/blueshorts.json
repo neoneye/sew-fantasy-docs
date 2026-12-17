@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 435.43840052656566,
-  "thread": 76.61888843532104,
-  "sewMin": 22.945709815175,
+  "seam": 439.8082303737459,
+  "thread": 77.40778801455761,
+  "sewMin": 23.03827349238768,
   "cutMin": 38,
   "level": "Beginner",
   "weight": 65
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3268,
+   "area": 3266,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "spandex-solid-0097cd"
   }
  ],
- "fp": "37b8f1f3"
+ "fp": "5333f8ad"
 }

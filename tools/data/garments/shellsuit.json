@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 5,
   "buy": "380 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1782.3623326606362,
-  "thread": 189.9208215521959,
-  "sewMin": 111.48725522267073,
+  "seam": 1780.0673849511584,
+  "thread": 189.53068042421845,
+  "sewMin": 111.41467015756821,
   "cutMin": 188,
   "level": "Advanced",
   "weight": 220
@@ -270,7 +270,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21166,
+   "area": 21165,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -458,5 +458,5 @@
    "slug": "nylontaffeta-solid-2a1822"
   }
  ],
- "fp": "efaa7ec2"
+ "fp": "82301d42"
 }

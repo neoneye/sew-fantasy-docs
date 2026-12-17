@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 7,
   "buy": "240 cm off the roll in 2 cloths, 5 small remnants",
-  "seam": 1595.421389807882,
-  "thread": 215.57663287037212,
-  "sewMin": 58.29466076871945,
+  "seam": 1595.4757965461413,
+  "thread": 215.58608226685388,
+  "sewMin": 58.29715196015091,
   "cutMin": 114,
   "level": "Intermediate",
   "weight": 218
@@ -198,7 +198,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9053,
+   "area": 9052,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -385,5 +385,5 @@
    "slug": "latex-solid-c8f51e"
   }
  ],
- "fp": "8b0d0ce0"
+ "fp": "f5761552"
 }

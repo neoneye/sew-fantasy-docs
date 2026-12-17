@@ -1,5 +1,5 @@
 ---
-description: "Black latex catsuit: black latex sheet. 9 pattern pieces, about USD 72 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Black latex catsuit: black latex sheet. 9 pattern pieces, about USD 90 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/latexsuit.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the catsuits and jumpsuits in Sew Fantasy, made of black latex sheet. It 
 
 **Latex sheet, solid colour**, black  
 A knit, about 300 g/m², stretches 90 %. Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.  
-To buy: 160 cm of 150 cm wide, about **USD&nbsp;72 / EUR&nbsp;62**.  
+To buy: 200 cm of 150 cm wide, about **USD&nbsp;90 / EUR&nbsp;77**.  
 Wikipedia: [Latex clothing](https://en.wikipedia.org/wiki/Latex_clothing)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;72 / EUR&nbsp;62**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;90 / EUR&nbsp;77**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

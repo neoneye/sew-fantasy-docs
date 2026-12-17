@@ -1,5 +1,5 @@
 ---
-description: "Grey flannel sack suit, four buttons: olive flannel (mélange). 27 pattern pieces, about USD 36 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Grey flannel sack suit, four buttons: olive flannel (mélange). 27 pattern pieces, about USD 43 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/sacksuit.jpg
 ---
 
@@ -27,14 +27,14 @@ A garment in Sew Fantasy, in *Trousers*, *Jackets*, *Two-piece sets* and *The 19
 
 **Flannel, mélange (heather)**, olive  
 A woven cloth, about 170 g/m², no stretch. A soft twill brushed until the weave almost disappears.  
-To buy: 280 cm of 150 cm wide, about **USD&nbsp;36 / EUR&nbsp;31**.  
+To buy: 330 cm of 150 cm wide, about **USD&nbsp;43 / EUR&nbsp;37**.  
 Wikipedia: [Flannel](https://en.wikipedia.org/wiki/Flannel) · [Heather (fabric)](https://en.wikipedia.org/wiki/Heather_(fabric))
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;36 / EUR&nbsp;31**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;43 / EUR&nbsp;37**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

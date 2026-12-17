@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1162.4345394016482,
-  "thread": 166.28396126748441,
-  "sewMin": 62.31063931431115,
+  "seam": 1160.8211397577393,
+  "thread": 166.00968330894642,
+  "sewMin": 62.31822660463422,
   "cutMin": 60,
   "level": "Advanced",
   "weight": 354
@@ -166,5 +166,5 @@
    "slug": "vinyl-solid-b5121f"
   }
  ],
- "fp": "51d51f90"
+ "fp": "97c3efae"
 }

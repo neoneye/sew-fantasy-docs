@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 430.51682349648763,
-  "thread": 75.52562321855869,
-  "sewMin": 23.177878674704154,
+  "seam": 430.4550775240562,
+  "thread": 75.51489879538389,
+  "sewMin": 23.181205818336267,
   "cutMin": 38,
   "level": "Beginner",
   "weight": 72
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3768,
+   "area": 3766,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "tricot-rainbow-ff7fb6"
   }
  ],
- "fp": "171a4e83"
+ "fp": "2d0d0127"
 }

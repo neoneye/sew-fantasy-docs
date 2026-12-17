@@ -7,9 +7,9 @@
   "machines": 7,
   "cloths": 3,
   "buy": "240 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 2037.4873203528412,
-  "thread": 119.98012579860622,
-  "sewMin": 127.74248558507668,
+  "seam": 2033.2369571764286,
+  "thread": 119.1541908846213,
+  "sewMin": 127.64858316600795,
   "cutMin": 117,
   "level": "Advanced",
   "weight": 400
@@ -223,7 +223,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5967,
+   "area": 5964,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "band",
@@ -249,7 +249,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8901,
+   "area": 8900,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontDL",
@@ -337,5 +337,5 @@
    "slug": "chino-solid-2c2c31"
   }
  ],
- "fp": "5d2e855"
+ "fp": "cb55807"
 }

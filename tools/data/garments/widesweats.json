@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "190 cm of 150 cm wide",
-  "seam": 659.0730427970345,
-  "thread": 114.31941417108669,
-  "sewMin": 31.5995539516265,
+  "seam": 658.1353636167732,
+  "thread": 114.1600087473649,
+  "sewMin": 31.57442674937984,
   "cutMin": 46,
   "level": "Beginner",
   "weight": 182
@@ -113,5 +113,5 @@
    "slug": "jersey-melange-a9adb6"
   }
  ],
- "fp": "b0b2e416"
+ "fp": "ed3a1e36"
 }

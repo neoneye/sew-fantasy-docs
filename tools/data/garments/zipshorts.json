@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 474.47895026306855,
-  "thread": 78.21270695848008,
-  "sewMin": 26.454174651649453,
+  "seam": 474.3011156728851,
+  "thread": 78.1822789315209,
+  "sewMin": 26.45209425483156,
   "cutMin": 38,
   "level": "Intermediate",
   "weight": 115
@@ -96,7 +96,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3596,
+   "area": 3594,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -122,5 +122,5 @@
    "slug": "pu-solid-141418"
   }
  ],
- "fp": "e0f9f3f4"
+ "fp": "c5b16fcc"
 }

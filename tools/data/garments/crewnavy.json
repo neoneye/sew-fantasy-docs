@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1092.1249194904956,
-  "thread": 174.35702487145656,
-  "sewMin": 63.48030469528023,
+  "seam": 1090.5115198465867,
+  "thread": 174.08274691291857,
+  "sewMin": 63.48789198560329,
   "cutMin": 63,
   "level": "Advanced",
   "weight": 220
@@ -176,5 +176,5 @@
    "slug": "jersey-solid-1a2438"
   }
  ],
- "fp": "cb603616"
+ "fp": "6537f320"
 }

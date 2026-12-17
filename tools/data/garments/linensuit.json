@@ -6,10 +6,10 @@
   "steps": 25,
   "machines": 6,
   "cloths": 2,
-  "buy": "350 cm off the roll in 2 cloths",
-  "seam": 2863.025154721832,
-  "thread": 229.80480375628787,
-  "sewMin": 166.53089173928828,
+  "buy": "400 cm off the roll in 2 cloths",
+  "seam": 2857.6283820258004,
+  "thread": 229.09127634689017,
+  "sewMin": 166.51585834383806,
   "cutMin": 159,
   "level": "Advanced",
   "weight": 618
@@ -294,13 +294,13 @@
    "stretch": 0,
    "note": "Plain weave of flax; the uneven yarn shows as slubs.",
    "main": true,
-   "buy": 280,
+   "buy": 330,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 30005,
-   "buyText": "280 cm of 150 cm wide",
+   "area": 30007,
+   "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
     "backL",
@@ -408,5 +408,5 @@
    "slug": "fineknit-solid-f4a7c0"
   }
  ],
- "fp": "5f535b61"
+ "fp": "15a7f13d"
 }

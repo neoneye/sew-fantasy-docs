@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "210 cm of 150 cm wide",
-  "seam": 1743.5695745257217,
-  "thread": 196.26310645680687,
-  "sewMin": 92.83626199169896,
+  "seam": 1733.9184937189907,
+  "thread": 194.89354718763664,
+  "sewMin": 92.7281521324701,
   "cutMin": 69,
   "level": "Intermediate",
   "weight": 245
@@ -197,5 +197,5 @@
    "slug": "linen-solid-b5e3cf"
   }
  ],
- "fp": "90a8b78a"
+ "fp": "582944f0"
 }

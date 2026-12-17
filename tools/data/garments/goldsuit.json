@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "290 cm off the roll in 2 cloths",
-  "seam": 1923.9136456894034,
-  "thread": 198.82313023318702,
-  "sewMin": 84.5346313098484,
+  "seam": 1922.3002460454943,
+  "thread": 198.54885227464902,
+  "sewMin": 84.54221860017145,
   "cutMin": 114,
   "level": "Advanced",
   "weight": 372
@@ -275,5 +275,5 @@
    "slug": "smoothfoil-solid-d9ab3c"
   }
  ],
- "fp": "ea1a46ec"
+ "fp": "59181faa"
 }

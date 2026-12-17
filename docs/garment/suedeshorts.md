@@ -27,7 +27,7 @@ One of the shorts in Sew Fantasy, made of beige suede and beige satin. It is cut
 
 **Suede, solid colour**, beige  
 Leather, about 420 g/m², no stretch. The flesh side of a hide, buffed to a short, soft nap (or a microfibre cloth finished to look like it). The nap lies one way and is darker against it, so handling leaves light and dark patches, and every piece has to be cut the same way round.  
-To buy: 0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 41 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;42 / EUR&nbsp;36**.  
+To buy: 0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 42 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;42 / EUR&nbsp;36**.  
 Wikipedia: [Suede](https://en.wikipedia.org/wiki/Suede)
 
 </div>

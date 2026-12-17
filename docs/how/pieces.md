@@ -11,6 +11,11 @@ Crotch curves, armholes and sleeve heads come out of the measurements, and the t
 prints follow the grain and mismatch at seams as real cloth does. Swimwear is cut 14 % narrower than the body (negative
 ease).
 
+The legs of trousers, leggings and shorts are matched as a careful cutter would. Above the crotch they are measured from
+the centre front and centre back seams, which run straight down the grain, so stripes run straight down beside them and
+checks meet across them; the shaping of the hips goes into the side seams, where a stripe runs out at the seam. Tights
+are knitted as a tube with no side seam, so there the print stretches over the hips instead.
+
 ## Cloths that shimmer
 
 **Holographic vinyl** and **iridescent foil** carry a thin clear film, and light reflected from its top and bottom

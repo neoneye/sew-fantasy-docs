@@ -6,10 +6,10 @@
   "steps": 24,
   "machines": 6,
   "cloths": 1,
-  "buy": "280 cm of 150 cm wide",
-  "seam": 2838.076913147668,
-  "thread": 232.1738882159764,
-  "sewMin": 172.88768541440285,
+  "buy": "330 cm of 150 cm wide",
+  "seam": 2832.6802379396695,
+  "thread": 231.4603747536605,
+  "sewMin": 172.87265300670947,
   "cutMin": 124,
   "level": "Advanced",
   "weight": 509
@@ -266,13 +266,13 @@
    "stretch": 0,
    "note": "A soft twill brushed until the weave almost disappears.",
    "main": true,
-   "buy": 280,
+   "buy": 330,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29925,
-   "buyText": "280 cm of 150 cm wide",
+   "area": 29927,
+   "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
     "backL",
@@ -341,5 +341,5 @@
    "slug": "flannel-melange-5f6066"
   }
  ],
- "fp": "9ce51252"
+ "fp": "237dbc44"
 }

@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Uniforms and workwear*, *Two-piece sets* and *Retr
 
 **Chino twill, solid colour**, black  
 A woven cloth, about 260 g/m², no stretch. A fine, steep cotton twill, dyed after weaving.  
-To buy: 280 cm of 150 cm wide, about **USD&nbsp;39 / EUR&nbsp;34**.  
+To buy: 290 cm of 150 cm wide, about **USD&nbsp;41 / EUR&nbsp;35**.  
 Wikipedia: [Chino cloth](https://en.wikipedia.org/wiki/Chino_cloth)
 
 </div>

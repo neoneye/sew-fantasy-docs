@@ -1,5 +1,5 @@
 ---
-description: "Black catsuit with a neon grid: black shiny spandex (laser grid). 9 pattern pieces, about USD 29 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Black catsuit with a neon grid: black shiny spandex (laser grid). 9 pattern pieces, about USD 36 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/gridsuit.jpg
 ---
 
@@ -27,14 +27,14 @@ A garment in Sew Fantasy, in *Catsuits and jumpsuits* and *Retro-future*, made o
 
 **Shiny spandex, laser grid**, black  
 A knit, about 200 g/m², stretches 90 %. A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.  
-To buy: 160 cm of 150 cm wide, about **USD&nbsp;29 / EUR&nbsp;25**.  
+To buy: 200 cm of 150 cm wide, about **USD&nbsp;36 / EUR&nbsp;31**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;29 / EUR&nbsp;25**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;36 / EUR&nbsp;31**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

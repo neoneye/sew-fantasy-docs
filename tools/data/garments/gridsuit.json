@@ -6,10 +6,10 @@
   "steps": 11,
   "machines": 3,
   "cloths": 1,
-  "buy": "160 cm of 150 cm wide",
-  "seam": 1149.0277276972924,
-  "thread": 163.93438647063184,
-  "sewMin": 61.913182216343785,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 1147.4804471183015,
+  "thread": 163.67134873974157,
+  "sewMin": 61.921045531143385,
   "cutMin": 60,
   "level": "Advanced",
   "weight": 265
@@ -127,13 +127,13 @@
    "stretch": 90,
    "note": "A close warp knit of bright nylon filament with about a fifth elastane, of the kind dancewear and swimwear are made of. The filament is three-sided, so it throws light back like a small mirror, but through its own dye: the shine is soft, has the colour of the cloth, and turns deeper where the cloth turns away. Being so thin and stretchy, it draws into fine creases across the body.",
    "main": true,
-   "buy": 160,
+   "buy": 200,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
    "area": 13237,
-   "buyText": "160 cm of 150 cm wide",
+   "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -166,5 +166,5 @@
    "slug": "spandex-lasergrid-120a2a"
   }
  ],
- "fp": "f112f2b4"
+ "fp": "5912a0ee"
 }

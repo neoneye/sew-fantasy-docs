@@ -7,9 +7,9 @@
   "machines": 7,
   "cloths": 2,
   "buy": "110 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1381.87369791166,
-  "thread": 128.03214799718404,
-  "sewMin": 97.26211878838336,
+  "seam": 1382.8919250092094,
+  "thread": 127.37882419046001,
+  "sewMin": 97.16616924601811,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 157
@@ -186,7 +186,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4274,
+   "area": 4266,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -261,5 +261,5 @@
    "slug": "jersey-solid-c4dbf0"
   }
  ],
- "fp": "3e01dec6"
+ "fp": "179ae266"
 }

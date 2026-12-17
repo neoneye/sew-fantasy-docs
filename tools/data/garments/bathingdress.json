@@ -6,10 +6,10 @@
   "steps": 15,
   "machines": 3,
   "cloths": 2,
-  "buy": "220 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1540.6404531101862,
-  "thread": 257.23503577349214,
-  "sewMin": 79.56686008116377,
+  "buy": "230 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 1539.2910198984127,
+  "thread": 257.0055482021069,
+  "sewMin": 79.5233702963613,
   "cutMin": 83,
   "level": "Advanced",
   "weight": 296
@@ -163,13 +163,13 @@
    "stretch": 35,
    "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
    "main": true,
-   "buy": 220,
+   "buy": 230,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17729,
-   "buyText": "220 cm of 150 cm wide",
+   "area": 17727,
+   "buyText": "230 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -239,5 +239,5 @@
    "slug": "finerib-solid-f3f2ee"
   }
  ],
- "fp": "e1fb914f"
+ "fp": "8b233fdb"
 }

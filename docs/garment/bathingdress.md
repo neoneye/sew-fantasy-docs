@@ -1,5 +1,5 @@
 ---
-description: "Navy wool bathing dress over bloomers, white bands: navy cotton jersey and white fine rib. 14 pattern pieces, about USD 27 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Navy wool bathing dress over bloomers, white bands: navy cotton jersey and white fine rib. 14 pattern pieces, about USD 29 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bathingdress.jpg
 ---
 
@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Swimsuits*, *Dresses* and *The 1900s*, made of nav
 
 **Cotton jersey, solid colour**, navy  
 A knit, about 160 g/m², stretches 35 %. Single knit, the T-shirt fabric: columns of little V-shaped loops.  
-To buy: 220 cm of 150 cm wide, about **USD&nbsp;26 / EUR&nbsp;22**.  
+To buy: 230 cm of 150 cm wide, about **USD&nbsp;28 / EUR&nbsp;24**.  
 Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [Cotton](https://en.wikipedia.org/wiki/Cotton)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 </div>
 
-**The cloths in all: about USD&nbsp;27 / EUR&nbsp;23**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;29 / EUR&nbsp;25**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

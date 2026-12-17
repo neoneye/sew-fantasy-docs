@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "330 cm off the roll in 2 cloths",
-  "seam": 840.1064953928332,
-  "thread": 94.61411324797258,
-  "sewMin": 38.75308329049109,
+  "seam": 838.470114637687,
+  "thread": 93.95369096985243,
+  "sewMin": 38.71826209795463,
   "cutMin": 72,
   "level": "Beginner",
   "weight": 326
@@ -162,5 +162,5 @@
    "slug": "poplin-solid-5c4638"
   }
  ],
- "fp": "894aa1ee"
+ "fp": "2b1e0a38"
 }

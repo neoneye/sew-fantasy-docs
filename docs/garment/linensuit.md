@@ -1,5 +1,5 @@
 ---
-description: "Pale aqua linen suit, sleeves pushed up, jumper round the shoulders: mint linen and pink fine-gauge knit. 33 pattern pieces, about USD 76 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pale aqua linen suit, sleeves pushed up, jumper round the shoulders: mint linen and pink fine-gauge knit. 33 pattern pieces, about USD 87 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/linensuit.jpg
 ---
 
@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Trousers*, *Jackets* and *The 1980s*, made of mint
 
 **Linen, solid colour**, mint  
 A woven cloth, about 180 g/m², no stretch. Plain weave of flax; the uneven yarn shows as slubs.  
-To buy: 280 cm of 150 cm wide, about **USD&nbsp;62 / EUR&nbsp;53**.  
+To buy: 330 cm of 150 cm wide, about **USD&nbsp;73 / EUR&nbsp;63**.  
 Wikipedia: [Linen](https://en.wikipedia.org/wiki/Linen)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Knitting](https://en.wikipedia.org/wiki/Knitting)
 
 </div>
 
-**The cloths in all: about USD&nbsp;76 / EUR&nbsp;65**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;87 / EUR&nbsp;75**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

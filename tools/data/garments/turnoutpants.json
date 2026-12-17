@@ -7,18 +7,18 @@
   "machines": 5,
   "cloths": 3,
   "buy": "400 cm off the roll in 3 cloths",
-  "seam": 2433.035765028994,
-  "thread": 212.29656827268272,
-  "sewMin": 88.73509202269,
+  "seam": 2416.862908332351,
+  "thread": 209.9157650896041,
+  "sewMin": 88.48662277613889,
   "cutMin": 100,
   "level": "Advanced",
-  "weight": 712
+  "weight": 711
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
   "1 × button, 1.5 cm across",
   "Iron-on interfacing for waistband: about 400 cm²",
-  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
   {
@@ -153,7 +153,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15574,
+   "area": 15569,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -245,5 +245,5 @@
    "slug": "canvas-solid-1a1a1c"
   }
  ],
- "fp": "dcb62929"
+ "fp": "a7938b5d"
 }

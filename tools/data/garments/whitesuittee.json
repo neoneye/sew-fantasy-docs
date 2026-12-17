@@ -7,9 +7,9 @@
   "machines": 8,
   "cloths": 2,
   "buy": "410 cm off the roll in 2 cloths",
-  "seam": 3419.6804609378705,
-  "thread": 320.94405905265535,
-  "sewMin": 195.8706435842364,
+  "seam": 3414.283530995637,
+  "thread": 320.23050952841606,
+  "sewMin": 195.85560856303366,
   "cutMin": 160,
   "level": "Advanced",
   "weight": 671
@@ -325,7 +325,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 32981,
+   "area": 32984,
    "buyText": "340 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -432,5 +432,5 @@
    "slug": "linen-solid-f3f1ea"
   }
  ],
- "fp": "419e90f1"
+ "fp": "770241c7"
 }

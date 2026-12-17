@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "380 cm off the roll in 2 cloths",
-  "seam": 2249.7376241632624,
-  "thread": 210.51731643743761,
-  "sewMin": 86.99987680401426,
+  "seam": 2245.763776105915,
+  "thread": 209.84176234260678,
+  "sewMin": 86.86808195105917,
   "cutMin": 116,
   "level": "Advanced",
   "weight": 457
@@ -18,7 +18,7 @@
   "Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)",
   "Front zip: one zip about 50 cm long",
   "Iron-on interfacing for collar: about 600 cm²",
-  "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
+  "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
   {
@@ -181,7 +181,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22230,
+   "area": 22225,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -262,5 +262,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "4bbdedd8"
+ "fp": "b52a363e"
 }

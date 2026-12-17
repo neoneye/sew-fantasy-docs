@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 5,
   "buy": "320 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1541.9089168208513,
-  "thread": 193.6852953879489,
-  "sewMin": 75.3767901794018,
+  "seam": 1541.9089131377982,
+  "thread": 193.6852947618299,
+  "sewMin": 75.3767900292302,
   "cutMin": 120,
   "level": "Advanced",
   "weight": 328

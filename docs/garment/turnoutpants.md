@@ -99,7 +99,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Fly zip: one zip about 13 cm long
 - 1 × button, 1.5 cm across
 - Iron-on interfacing for waistband: about 400 cm²
-- Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=turnoutpants), made by the app for any figure.
 

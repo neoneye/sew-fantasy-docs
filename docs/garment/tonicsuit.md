@@ -1,5 +1,5 @@
 ---
-description: "Two-tone tonic suit: navy two-tone mohair suiting. 27 pattern pieces, about USD 149 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Two-tone tonic suit: navy two-tone mohair suiting. 27 pattern pieces, about USD 176 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/tonicsuit.jpg
 ---
 
@@ -27,14 +27,14 @@ A garment in Sew Fantasy, in *Trousers*, *Jackets* and *Two-piece sets*, made of
 
 **Two-tone mohair suiting (tonic), solid colour**, navy  
 A woven cloth, about 260 g/m², no stretch. A fine worsted of wool and mohair woven with a warp of one colour and a weft of another. The mohair has a lustre, so the cloth shows one colour face on and the other at a slant, and changes as the wearer moves: the suiting of the 1960s mods.  
-To buy: 270 cm of 150 cm wide, about **USD&nbsp;149 / EUR&nbsp;128**.  
+To buy: 320 cm of 150 cm wide, about **USD&nbsp;176 / EUR&nbsp;151**.  
 Wikipedia: [Mohair](https://en.wikipedia.org/wiki/Mohair) · [Worsted](https://en.wikipedia.org/wiki/Worsted)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;149 / EUR&nbsp;128**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;176 / EUR&nbsp;151**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

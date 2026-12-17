@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "150 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 877.7368098803402,
-  "thread": 139.99376638248225,
-  "sewMin": 59.839366932745364,
+  "seam": 877.7113027249047,
+  "thread": 139.98907880129508,
+  "sewMin": 59.842631110355455,
   "cutMin": 77,
   "level": "Advanced",
   "weight": 238
@@ -164,7 +164,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8929,
+   "area": 8927,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -237,5 +237,5 @@
    "slug": "satinlycra-solid-f6cfc2"
   }
  ],
- "fp": "72a6e0db"
+ "fp": "ddbf8743"
 }

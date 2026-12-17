@@ -6,10 +6,10 @@
   "steps": 12,
   "machines": 4,
   "cloths": 1,
-  "buy": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 42 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
-  "seam": 1688.6397650908125,
-  "thread": 51.98191342254276,
-  "sewMin": 93.2650250018847,
+  "buy": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 43 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+  "seam": 1693.2775125004516,
+  "thread": 52.11177035001265,
+  "sewMin": 93.33429461190116,
   "cutMin": 67,
   "level": "Advanced",
   "weight": 612
@@ -151,9 +151,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.5306774048853637,
-   "area": 11774,
-   "buyText": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 42 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.5302198479057574,
+   "area": 11771,
+   "buyText": "1.53 m² of skin (about 17 sq ft), in skins with a clear area of at least 43 cm × 94 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "backL",
@@ -192,5 +192,5 @@
    "slug": "nappa-solid-151517"
   }
  ],
- "fp": "abac9fc4"
+ "fp": "ae90f4b8"
 }

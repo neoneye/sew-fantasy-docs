@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "270 cm of 150 cm wide",
-  "seam": 1514.4073857046824,
-  "thread": 164.15598233838793,
-  "sewMin": 83.77028664958546,
+  "seam": 1512.0879265421872,
+  "thread": 163.76167422051347,
+  "sewMin": 83.71050033474022,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 602
@@ -161,7 +161,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23144,
+   "area": 23143,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -199,5 +199,5 @@
    "slug": "chino-tickstripe-5d76a6"
   }
  ],
- "fp": "eb748ee6"
+ "fp": "d901fb88"
 }

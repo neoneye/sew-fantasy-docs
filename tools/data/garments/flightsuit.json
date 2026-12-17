@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "250 cm of 150 cm wide",
-  "seam": 1275.599324450128,
-  "thread": 183.24144404546985,
-  "sewMin": 67.18186258689188,
+  "seam": 1271.6254763927805,
+  "thread": 182.56588995063902,
+  "sewMin": 67.05006773393677,
   "cutMin": 69,
   "level": "Advanced",
   "weight": 578
@@ -137,7 +137,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22230,
+   "area": 22225,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -171,5 +171,5 @@
    "slug": "chino-solid-6b7556"
   }
  ],
- "fp": "d16cf1a3"
+ "fp": "29fb1d59"
 }

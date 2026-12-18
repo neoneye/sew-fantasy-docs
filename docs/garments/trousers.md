@@ -19,7 +19,7 @@ waistband).
 | Rainbow shorts | swim tricot, rainbow tie-dye | as the hot shorts |
 | Black zip-front shorts (`zipshorts`) | faux leather | as the hot shorts, with a plain waistband open at the front and an exposed metal zip down to below the hip |
 | Striped knit shorts (`knitshorts`) | textured wool knit in shell-stitch stripes, ribbed wool | deep ribbed waistband; deep ribbed cuffs, worn turned up or down (`cuffs` in the fit settings; the flat piece is the same); one rounded patch pocket on the right hip with a ribbed mouth and rim |
-| Beige suede shorts, zip pockets (`suedeshorts`) | suede (new) | low waistband, no fly; the pockets open in a seam near the side, darts in the back, two zipped pockets with brass teeth, a concealed zip in the left side, a deep hem held by one row of pale stitches |
+| Beige suede shorts, zip pockets (`suedeshorts`) | suede (new) | low waistband, no fly; the pockets open in a seam near the side, darts in the back, two zipped pockets with brass teeth, a concealed zip in the left side, a deep hem held by one row of long stitches |
 | Beige faux-leather shorts (`creamshorts`) | matt coated stretch | high waist, topstitched waistband, long darts in the back, a concealed zip in the left side, soft creases out from the crotch |
 | Black high-waisted brief (`meshbrief`) | swim tricot, sheer stretch mesh | a black middle and black hips with a mesh panel between, narrow binding round the legs and the waist |
 | Bike shorts | swim tricot, pink leopard | as the hot shorts, with a leg to mid-thigh |

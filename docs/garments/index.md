@@ -1,12 +1,12 @@
 ---
-description: "All 382 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 389 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 382 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 389 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -243,6 +243,8 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Red snap shirt](../garment/snapshirt.md) | Wet-look vinyl | `snapshirt` |
 | [Gold leopard satin shirt](../garment/goldleopard.md) | Metallic satin (lamé) | `goldleopard` |
 | [Navy patrol uniform](../garment/patrol.md) | Chino twill | `patrol` |
+| [Pale blue cabin crew shirt, short sleeves, and a navy skirt](../garment/cabincrewshirt.md) | Cotton poplin | `cabincrewshirt` |
+| [Navy cabin crew waistcoat and trousers, white shirt](../garment/cabincrewvest.md) | Wool gabardine | `cabincrewvest` |
 
 ## Dresses
 
@@ -310,6 +312,9 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Striped prison dress](../garment/stripedress.md) | Chino twill | `stripedress` |
 | [White belted uniform dress](../garment/uniformbelt.md) | Chino twill | `uniformbelt` |
 | [White officer coat dress](../garment/uniformcoat.md) | Chino twill | `uniformcoat` |
+| [Red cabin crew dress, belt and gilt buttons](../garment/cabincrewdress.md) | Viscose crepe | `cabincrewdress` |
+| [Plum cabin crew wrap dress](../garment/cabinwrapdress.md) | Viscose crepe | `cabinwrapdress` |
+| [Orange stewardess minidress (1970s)](../garment/stewardess70.md) | Viscose crepe | `stewardess70` |
 
 ## Skirts
 
@@ -339,6 +344,9 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Clear holographic circle skirt](../garment/holoskirt.md) | Holographic clear film | `holoskirt` |
 | [Gold mesh skirt](../garment/chainskirt.md) | Metal mesh | `chainskirt` |
 | [Dusty-pink tulle skirt, frilled hem](../garment/tutu.md) | Soft tulle | `tutu` |
+| [Navy cabin crew skirt suit, gold cuff rings, white top](../garment/cabincrewsuit.md) | Wool gabardine | `cabincrewsuit` |
+| [Pale blue cabin crew shirt, short sleeves, and a navy skirt](../garment/cabincrewshirt.md) | Cotton poplin | `cabincrewshirt` |
+| [Sky-blue stewardess suit, collarless jacket (1960s)](../garment/stewardess60.md) | Wool gabardine | `stewardess60` |
 
 ## Shorts
 
@@ -419,6 +427,7 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
 | [Black leather trousers, piped seams](../garment/costumepants.md) | Smooth nappa leather | `costumepants` |
 | [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
+| [Navy cabin crew waistcoat and trousers, white shirt](../garment/cabincrewvest.md) | Wool gabardine | `cabincrewvest` |
 
 ## Leggings
 
@@ -504,6 +513,9 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black leather jacket, collar up over red](../garment/costumejacket.md) | Smooth nappa leather | `costumejacket` |
 | [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
 | [Gold lamé jacket, rhinestone shawl collar](../garment/goldlame.md) | Metallic satin (lamé) | `goldlame` |
+| [Navy cabin crew skirt suit, gold cuff rings, white top](../garment/cabincrewsuit.md) | Wool gabardine | `cabincrewsuit` |
+| [Navy cabin crew waistcoat and trousers, white shirt](../garment/cabincrewvest.md) | Wool gabardine | `cabincrewvest` |
+| [Sky-blue stewardess suit, collarless jacket (1960s)](../garment/stewardess60.md) | Wool gabardine | `stewardess60` |
 
 ## Coats
 
@@ -572,6 +584,26 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
 | [Striped prison dress](../garment/stripedress.md) | Chino twill | `stripedress` |
 | [Hazmat suit](../garment/hazmat.md) | Coated barrier cloth | `hazmat` |
+| [Navy cabin crew skirt suit, gold cuff rings, white top](../garment/cabincrewsuit.md) | Wool gabardine | `cabincrewsuit` |
+| [Pale blue cabin crew shirt, short sleeves, and a navy skirt](../garment/cabincrewshirt.md) | Cotton poplin | `cabincrewshirt` |
+| [Navy cabin crew waistcoat and trousers, white shirt](../garment/cabincrewvest.md) | Wool gabardine | `cabincrewvest` |
+| [Red cabin crew dress, belt and gilt buttons](../garment/cabincrewdress.md) | Viscose crepe | `cabincrewdress` |
+| [Plum cabin crew wrap dress](../garment/cabinwrapdress.md) | Viscose crepe | `cabinwrapdress` |
+| [Sky-blue stewardess suit, collarless jacket (1960s)](../garment/stewardess60.md) | Wool gabardine | `stewardess60` |
+| [Orange stewardess minidress (1970s)](../garment/stewardess70.md) | Viscose crepe | `stewardess70` |
+
+## Cabin crew
+
+| Garment | Cloth as designed | Id |
+|---|---|---|
+| [Navy cabin crew skirt suit, gold cuff rings, white top](../garment/cabincrewsuit.md) | Wool gabardine | `cabincrewsuit` |
+| [Red cabin crew dress, belt and gilt buttons](../garment/cabincrewdress.md) | Viscose crepe | `cabincrewdress` |
+| [Plum cabin crew wrap dress](../garment/cabinwrapdress.md) | Viscose crepe | `cabinwrapdress` |
+| [Pale blue cabin crew shirt, short sleeves, and a navy skirt](../garment/cabincrewshirt.md) | Cotton poplin | `cabincrewshirt` |
+| [Navy cabin crew waistcoat and trousers, white shirt](../garment/cabincrewvest.md) | Wool gabardine | `cabincrewvest` |
+| [Sky-blue stewardess suit, collarless jacket (1960s)](../garment/stewardess60.md) | Wool gabardine | `stewardess60` |
+| [Orange stewardess minidress (1970s)](../garment/stewardess70.md) | Viscose crepe | `stewardess70` |
+| [Airline captain's jacket, four gold rings](../garment/pilotjacket.md) | Wool gabardine | `pilotjacket` |
 
 ## Two-piece sets
 
@@ -597,6 +629,10 @@ All 382 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black-and-white striped jacket and trousers](../garment/convictstripe.md) | Chino twill | `convictstripe` |
 | [Blue ticking-stripe jacket and trousers](../garment/tickstripesuit.md) | Chino twill | `tickstripesuit` |
 | [Black leather jacket and trousers](../garment/leathercostume.md) | Smooth nappa leather | `leathercostume` |
+| [Navy cabin crew skirt suit, gold cuff rings, white top](../garment/cabincrewsuit.md) | Wool gabardine | `cabincrewsuit` |
+| [Pale blue cabin crew shirt, short sleeves, and a navy skirt](../garment/cabincrewshirt.md) | Cotton poplin | `cabincrewshirt` |
+| [Navy cabin crew waistcoat and trousers, white shirt](../garment/cabincrewvest.md) | Wool gabardine | `cabincrewvest` |
+| [Sky-blue stewardess suit, collarless jacket (1960s)](../garment/stewardess60.md) | Wool gabardine | `stewardess60` |
 
 ## The 1850s
 

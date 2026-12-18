@@ -11,7 +11,7 @@ image: media/garments/pilotjacket.jpg
 
 ![Airline captain's jacket, four gold rings, worn on the Sew Fantasy mannequin](../media/garments/pilotjacket.jpg){ .sf-pic width="450" height="600" }
 
-A garment in Sew Fantasy, in *Jackets* and *Uniforms and workwear*, made of navy wool gabardine and gold metallic satin. It is cut as 14 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
+A garment in Sew Fantasy, in *Jackets*, *Uniforms and workwear* and *Cabin crew*, made of navy wool gabardine and gold metallic satin. It is cut as 14 pattern pieces and sewn in 10 steps on 3 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pilotjacket){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=pilotjacket){ .md-button }
 
@@ -88,6 +88,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Jackets and Uniforms and workwear. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket) · [Uniform](https://en.wikipedia.org/wiki/Uniform) · [Workwear](https://en.wikipedia.org/wiki/Workwear)
+- In **Cloth → Categories** under Jackets, Uniforms and workwear and Cabin crew. Wikipedia: [Jacket](https://en.wikipedia.org/wiki/Jacket) · [Uniform](https://en.wikipedia.org/wiki/Uniform) · [Workwear](https://en.wikipedia.org/wiki/Workwear)
 - Described with others like it on [Uniforms and workwear](../garments/uniforms.md).
 - Its id is `pilotjacket`: a link with `?g=pilotjacket` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

@@ -111,6 +111,8 @@ In the order they are joined:
 | `parts/shared-08zn-knickers.js` | French knickers and bloomers |
 | `parts/shared-08zo-hivis.js` | hi-vis and emergency uniforms, rings of reflective tape; ten more uniforms |
 | `parts/shared-08zp-miami.js` | Miami, the 1980s: a linen suit over a T-shirt, a blazer with its sleeves pushed up |
+| `parts/shared-08zq-crochet.js` | the crocheted bikini |
+| `parts/shared-08zr-cabincrew.js` | cabin crew uniforms: a skirt suit, a summer shirt and skirt, a waistcoat and trousers |
 | `parts/shared-09a-garments.js` | the garment catalogue: every garment, with its fit sliders |
 | `parts/shared-09b-cloths.js` | cloths and the list of prints |
 | `parts/shared-09c-categories.js` | product and texture groups, and the cloths of each garment; after a change of cloths the test says what the table should hold |

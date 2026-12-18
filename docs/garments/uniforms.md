@@ -194,6 +194,59 @@ Loose trousers with an elastic waist and a drawstring, in small black-and-white 
 
 Not made: name badges, stethoscopes, wings and caps, the zipped pockets of a flight suit, the sponsors' patches on a pit crew suit, and a referee's whistle.
 
+## Cabin crew
+
+What flight attendants have worn since the 1960s. No airline's own uniform is copied: these are the kinds of uniform,
+in colours of their own. They are in their own group, **Cabin crew**, on **Cloth → Categories**, together with the
+airline captain's jacket. Most are made of garments the catalogue already has, worn together, and each part is sewn in
+a thread that matches its own cloth.
+
+### Navy cabin crew skirt suit, gold cuff rings, white top
+
+A fitted jacket whose fronts part in a V below a low standing collar, with three gilt buttons, over a plain white top
+and a skirt to the knee. Rings of gold braid go round each cuff; a slider sets none, one or two (two for the purser).
+
+[Its page](../garment/cabincrewsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabincrewsuit)
+
+### Red cabin crew dress, belt and gilt buttons
+
+A buttoned dress in red crepe with a stand collar, sleeves to the elbow, gilt buttons and a navy belt.
+
+[Its page](../garment/cabincrewdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabincrewdress)
+
+### Plum cabin crew wrap dress
+
+The wrap dress in plum crepe, crossed high, with sleeves to the elbow.
+
+[Its page](../garment/cabinwrapdress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabinwrapdress)
+
+### Pale blue cabin crew shirt, short sleeves, and a navy skirt
+
+Summer service dress: a short-sleeved uniform shirt with a strap on each shoulder and flapped chest pockets, tucked
+into a navy skirt.
+
+[Its page](../garment/cabincrewshirt.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabincrewshirt)
+
+### Navy cabin crew waistcoat and trousers, white shirt
+
+For the service in flight, and for men as well as women: a waistcoat with gilt buttons and a satin back, and trousers
+of the same cloth, over a white shirt.
+
+[Its page](../garment/cabincrewvest.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=cabincrewvest)
+
+### Sky-blue stewardess suit, collarless jacket (1960s)
+
+The jet age: the short collarless jacket of the bouclé suit with gilt buttons and a skirt to the knee, in sky-blue
+gabardine.
+
+[Its page](../garment/stewardess60.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stewardess60)
+
+### Orange stewardess minidress (1970s)
+
+A short buttoned dress in orange crepe with a stand collar, short sleeves and a flared skirt.
+
+[Its page](../garment/stewardess70.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=stewardess70)
+
 ## Prison uniforms
 
 After reference photos, with two prints: *Broad bands, across* and *Ticking stripes, lengthwise*.

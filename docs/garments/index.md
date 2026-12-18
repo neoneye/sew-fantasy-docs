@@ -1,12 +1,12 @@
 ---
-description: "All 381 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 382 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 381 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 382 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -64,6 +64,7 @@ All 381 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Light blue crochet bikini](../garment/crochetbikini.md) | Cotton crochet | `crochetbikini` |
 | [Neon green ruched bikini](../garment/neonbikini.md) | Swim tricot | `neonbikini` |
 | [Green gingham bikini](../garment/ginghambikini.md) | Swim tricot | `ginghambikini` |
 | [Yellow polka-dot halter bikini](../garment/polkadotbikini.md) | Swim tricot | `polkadotbikini` |

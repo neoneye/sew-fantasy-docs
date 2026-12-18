@@ -1,0 +1,220 @@
+{
+ "id": "crochetbikini",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 14,
+  "steps": 6,
+  "machines": 0,
+  "cloths": 3,
+  "buy": "220 cm off the roll in 3 cloths",
+  "seam": 9.510588077309867,
+  "thread": 0.2662964661646763,
+  "sewMin": 9.201593320223395,
+  "cutMin": 93,
+  "level": "Beginner",
+  "weight": 118
+ },
+ "notions": [
+  "4 × wooden bead, 0.8 cm across",
+  "Sewing thread: about 10 m in all, so one 200 m reel"
+ ],
+ "machines": [],
+ "steps": [
+  {
+   "name": "Crochet the two cups",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Work the neck bands on to the cups",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Run the cord through the cups and bead the ends",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Crochet the bottom and join it at the crotch",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Join the sides",
+   "machine": "None: by hand"
+  },
+  {
+   "name": "Work the shell edging and the leg edges",
+   "machine": "None: by hand"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Bottom front",
+   "cloth": 0
+  },
+  {
+   "name": "Bottom back",
+   "cloth": 1
+  },
+  {
+   "name": "Cup, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, left",
+   "cloth": 2
+  },
+  {
+   "name": "Neck cord, left",
+   "cloth": 1
+  },
+  {
+   "name": "Cup, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck band, right",
+   "cloth": 2
+  },
+  {
+   "name": "Neck cord, right",
+   "cloth": 1
+  },
+  {
+   "name": "Under-bust cord",
+   "cloth": 1
+  },
+  {
+   "name": "End of the under-bust cord, left",
+   "cloth": 1
+  },
+  {
+   "name": "Loop of the bow, left",
+   "cloth": 1
+  },
+  {
+   "name": "End of the under-bust cord, right",
+   "cloth": 1
+  },
+  {
+   "name": "Loop of the bow, right",
+   "cloth": 1
+  },
+  {
+   "name": "Shell edging of the bottom",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton crochet, crochet flower motifs",
+   "cid": "cottoncrochet",
+   "colour": "#7fd0d2",
+   "kind": "knit",
+   "weight": 380,
+   "stretch": 20,
+   "note": "Not a cloth off a roll: mercerised cotton yarn worked with a hook, a loop at a time, straight into the shape of the piece. Open patterns are made by chaining over a gap. It gives a little, mostly across the rows, sags when wet and takes a long time to dry.",
+   "main": true,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 832,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "botF",
+    "cupL",
+    "cupR"
+   ]
+  },
+  {
+   "text": "Cotton crochet, crochet, close rows",
+   "cid": "cottoncrochet",
+   "colour": "#7fd0d2",
+   "kind": "knit",
+   "weight": 380,
+   "stretch": 20,
+   "note": "Not a cloth off a roll: mercerised cotton yarn worked with a hook, a loop at a time, straight into the shape of the piece. Open patterns are made by chaining over a gap. It gives a little, mostly across the rows, sags when wet and takes a long time to dry.",
+   "main": false,
+   "buy": 130,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1505,
+   "buyText": "130 cm of 150 cm wide",
+   "ids": [
+    "botB",
+    "cordNL",
+    "cordNR",
+    "band",
+    "cordBL",
+    "loopBL",
+    "cordBR",
+    "loopBR",
+    "edging"
+   ]
+  },
+  {
+   "text": "Cotton crochet, crochet mesh",
+   "cid": "cottoncrochet",
+   "colour": "#7fd0d2",
+   "kind": "knit",
+   "weight": 380,
+   "stretch": 20,
+   "note": "Not a cloth off a roll: mercerised cotton yarn worked with a hook, a loop at a time, straight into the shape of the piece. Open patterns are made by chaining over a gap. It gives a little, mostly across the rows, sags when wet and takes a long time to dry.",
+   "main": false,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 779,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "tieL",
+    "tieR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "cottoncrochet",
+   "print": "crochetflower",
+   "colour": "#7fd0d2",
+   "ids": [
+    "botF",
+    "cupL",
+    "cupR"
+   ],
+   "slug": "cottoncrochet-crochetflower-7fd0d2"
+  },
+  {
+   "cloth": "cottoncrochet",
+   "print": "crochetrows",
+   "colour": "#7fd0d2",
+   "ids": [
+    "botB",
+    "cordNL",
+    "cordNR",
+    "band",
+    "cordBL",
+    "loopBL",
+    "cordBR",
+    "loopBR",
+    "edging"
+   ],
+   "slug": "cottoncrochet-crochetrows-7fd0d2"
+  },
+  {
+   "cloth": "cottoncrochet",
+   "print": "crochetmesh",
+   "colour": "#7fd0d2",
+   "ids": [
+    "tieL",
+    "tieR"
+   ],
+   "slug": "cottoncrochet-crochetmesh-7fd0d2"
+  }
+ ],
+ "fp": "ec611e63"
+}

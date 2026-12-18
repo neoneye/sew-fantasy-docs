@@ -380,7 +380,8 @@
   "peachbatwing": "1:d2f02e9b",
   "turquoisebandage": "1:fc1bb7d3",
   "neonoffshoulder": "1:fb819378",
-  "pinkshorts": "1:111eb7e8"
+  "pinkshorts": "1:111eb7e8",
+  "crochetbikini": "1:ec611e63"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",
@@ -952,6 +953,9 @@
   "ponte-solid-1fbfbd": "4dc0f6e4",
   "sweat-solid-e6fa3c": "67cb5c4b",
   "ribknit-melange-e6fa3c": "f6bc7f10",
-  "linen-solid-f5b7c7": "4a93308d"
+  "linen-solid-f5b7c7": "4a93308d",
+  "cottoncrochet-crochetflower-7fd0d2": "b87bad65",
+  "cottoncrochet-crochetrows-7fd0d2": "8bc157f",
+  "cottoncrochet-crochetmesh-7fd0d2": "38ab7793"
  }
 }

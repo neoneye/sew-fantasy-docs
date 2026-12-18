@@ -569,6 +569,7 @@ and right arrow keys step through the shoes, wrapping round at the ends.
 | Silver glitter platform pumps | a high heel on a platform, a strap round the ankle | `glitterheels` |
 | Chunky boots | platform boots | `chunky` |
 | Black patent thigh-high boots | glossy and slim to high on the thigh, an almond toe, a stiletto heel, soft folds at the ankle and a zip up the inside | `thighboots` |
+| Black slouchy leather knee boots | soft black leather to below the knee that sags into folds round the ankle and creases across the instep, a round toe, a low block heel on a thick rubber sole with a ledge, a zip up the inside, and a band round the top with a small buttoned tab at the back | `slouchboots` |
 | Pink jelly sandals | moulded in one piece of clear pink plastic: a flat sole, a band over the toes and four straps over the foot | `jellies` |
 | White leather high-tops, pink laces | padded round the ankle on a thick white sole, laced in neon pink | `whitehightops` |
 | Grey suede pixie boots | soft and flat, a slightly pointed toe, the top of the shaft slouching round the ankle | `pixieboots` |

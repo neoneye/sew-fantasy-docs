@@ -91,6 +91,12 @@ first, its crop was copied, and the boots were cut off below the knee.
   who to show (*a woman, plus-size, about EU size 58 (US 28W)*), and the body comes before the outfit: a model knows what a
   size 58 looks like better than a girth in centimetres. And **Studio photo** asks for an unretouched photograph, not a fashion photograph, which
   called up a slim fashion model. A model may still not quite do it. The mannequin is the fit preview; a generated picture shows the style and the cloth.
+- **The colour of the skin is said.** When the mannequin's finish is a flesh tone (Fair, Tan, Brown, Deep brown, or a
+  colour of your own near them), the line that says who to show names it too: *a woman, slim, about EU size 38 (US 8),
+  with deep brown skin*. The views alone did not carry it: the prompt tells the model to leave out the mannequin's own
+  material, and a deep brown mannequin came back as a fair-skinned person in three pictures out of three; with these
+  words, brown in three out of three (Seedream 5.0 Flash). Nothing is said for matt ivory, white, grey, black or a metal:
+  no skin is meant by those, and the model chooses.
 - **The colours are kept.** Each cloth's colour is given in words as well as its code ("dark green (#3f6b4f)"), and so is
   the hair's, and the model is told that the colours and prints in the views are the true ones. A garment's name says the
   cloth and colour it was designed in, such as *Peach satin bridesmaid dress*: once its main cloth is changed, those words are

@@ -61,6 +61,36 @@ the photo's side hem is not cut.
 
 [Its page](../garment/holoshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=holoshorts)
 
+### Black faux leather shorts, studded turned-down waistband
+
+Low shorts in black faux leather, after the owner's photos. The waistband is a deep strip of the same cloth, folded
+double, sewn to the top of the shorts and turned down over them, so it hangs free over the hips. Three rows of domed
+metal studs run all the way round it, the middle row set between those of the other two. Sliders set the leg, how low
+the shorts sit, the depth of the band and the distance between the studs.
+
+[Its page](../garment/studshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=studshorts)
+
+### Black faux leather shorts, lace sides with studs
+
+High-waisted shorts in black faux leather, after the owner's photos. There is no side seam: a panel of black lace is
+let in on each side, a point under the waistband that widens to the leg, further behind the side than in front of it.
+Its lower edge is the scalloped edge of the lace and hangs a little below the hem. A row of round metal studs runs
+along each edge of the lace, on the coated cloth. Sliders set the leg, the rise of the hem at the side, the width of
+the lace in front and behind, how far it hangs below the hem and the distance between the studs.
+
+[Its page](../garment/lacesideshorts.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacesideshorts)
+
+### Pink satin knickers, flowered sides and lace
+
+Loose knickers in pink satin, after the owner's photos, on the draft of the French knickers. The front has a plain
+panel in the middle that narrows towards the crotch and a panel printed with red roses on each side of it; the back is
+plain. A strip of lace lies over each panel seam and each side seam, a wide lace with a scalloped edge is sewn on
+round the legs, the waist is gathered on an elastic, and a small satin bow sits at the centre front. Sliders set the
+leg, its width, the waist, how wide the middle panel is at the waist and at the leg, and the widths of the two laces.
+The print, *Red roses*, is new: red roses, each with a bud, dark leaves and a sprig of small blue flowers.
+
+[Its page](../garment/floralknickers.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=floralknickers)
+
 ## Leggings and flared pants
 
 Full-length, skin-tight knits on the same block as the hot shorts (overlock seams, elastic waistband, coverstitched

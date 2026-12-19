@@ -1,0 +1,185 @@
+{
+ "id": "strapplaysuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 13,
+  "steps": 9,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "130 cm of 150 cm wide",
+  "seam": 761.4930876862788,
+  "thread": 128.76909287110186,
+  "sewMin": 38.67171570138194,
+  "cutMin": 63,
+  "level": "Intermediate",
+  "weight": 187
+ },
+ "notions": [
+  "Wide elastic for the hip band, 3.1 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the hip band on at the centre front and back",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Make the bandeau",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Close the bands into rings",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew on the centre straps",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the slanting straps",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hip band",
+   "cloth": 0
+  },
+  {
+   "name": "Bandeau",
+   "cloth": 0
+  },
+  {
+   "name": "Waist band",
+   "cloth": 0
+  },
+  {
+   "name": "Collar",
+   "cloth": 0
+  },
+  {
+   "name": "Band over the arms",
+   "cloth": 0
+  },
+  {
+   "name": "Centre front strap",
+   "cloth": 0
+  },
+  {
+   "name": "Centre back strap",
+   "cloth": 0
+  },
+  {
+   "name": "Slanting strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Slanting strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Ponte jersey, solid colour",
+   "cid": "ponte",
+   "colour": "#fbfbf9",
+   "kind": "knit",
+   "weight": 330,
+   "stretch": 25,
+   "note": "A firm, smooth double knit with some stretch both ways. It does not curl, hardly creases and hangs like a woven cloth, so trousers are made of it.",
+   "main": true,
+   "buy": 130,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 5662,
+   "buyText": "130 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "bandeau",
+    "waist",
+    "collar",
+    "shoulder",
+    "stripF",
+    "stripB",
+    "diagL",
+    "diagR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "ponte",
+   "print": "solid",
+   "colour": "#fbfbf9",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "bandeau",
+    "waist",
+    "collar",
+    "shoulder",
+    "stripF",
+    "stripB",
+    "diagL",
+    "diagR"
+   ],
+   "slug": "ponte-solid-fbfbf9"
+  }
+ ],
+ "fp": "d35dcfbe"
+}

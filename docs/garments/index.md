@@ -1,12 +1,12 @@
 ---
-description: "All 399 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 404 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 399 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 404 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -97,6 +97,7 @@ All 399 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [White strap playsuit, bandeau and shorts](../garment/strapplaysuit.md) | Ponte jersey | `strapplaysuit` |
 | [Striped wool bathing suit, knee legs](../garment/stripebathing.md) | Cotton jersey | `stripebathing` |
 | [Teal terry-towelling romper](../garment/terryromper.md) | Terry towelling | `terryromper` |
 | [Floral sequin romper](../garment/flowerromper.md) | Sequin mesh, in rows | `flowerromper` |
@@ -109,6 +110,8 @@ All 399 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black shiny hooded jumpsuit, shirred waist](../garment/pvcjumpsuit.md) | Wet-look vinyl | `pvcjumpsuit` |
+| [White strap playsuit, bandeau and shorts](../garment/strapplaysuit.md) | Ponte jersey | `strapplaysuit` |
 | [Pale pink belted crepe jumpsuit](../garment/pinkjumpsuit.md) | Viscose crepe | `pinkjumpsuit` |
 | [Sage-green flight suit](../garment/flightsuit.md) | Chino twill | `flightsuit` |
 | [Red pit crew coverall with white bands](../garment/pitcrewsuit.md) | Chino twill | `pitcrewsuit` |
@@ -142,6 +145,7 @@ All 399 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Pink satin knickers, flowered sides and lace](../garment/floralknickers.md) | Satin | `floralknickers` |
 | [Crinoline cage, steel hoops on tapes](../garment/crinolinecage.md) | Cotton batiste | `crinolinecage` |
 | [White cotton pantalettes, lace at the hem](../garment/pantalettes.md) | Cotton batiste | `pantalettes` |
 | [Linen chemise, short sleeves, to the knee](../garment/chemise1850.md) | Linen | `chemise1850` |
@@ -387,6 +391,9 @@ All 399 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black zip-front shorts](../garment/zipshorts.md) | Faux leather | `zipshorts` |
 | [Striped knit shorts, ribbed cuffs](../garment/knitshorts.md) | Textured wool knit | `knitshorts` |
 | [Black high-waisted brief, mesh panels](../garment/meshbrief.md) | Swim tricot | `meshbrief` |
+| [Black faux leather shorts, studded turned-down waistband](../garment/studshorts.md) | Faux leather | `studshorts` |
+| [Black faux leather shorts, lace sides with studs](../garment/lacesideshorts.md) | Faux leather | `lacesideshorts` |
+| [Pink satin knickers, flowered sides and lace](../garment/floralknickers.md) | Satin | `floralknickers` |
 
 ## Trousers
 

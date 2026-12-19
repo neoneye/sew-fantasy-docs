@@ -183,6 +183,27 @@ width of the strip, the length of the string ends and how much of the back seam 
 
 [Its page](../garment/wetlookplaysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wetlookplaysuit)
 
+### White strap playsuit, bandeau and shorts
+
+A playsuit of straps in a firm white stretch cloth, after the owner's photos. It has low shorts, a strapless bandeau
+and a collar round the neck. One strap runs down the centre front from the collar to the shorts and one down the
+centre back. Across them lie a band over the tops of both arms, a short slanting strap from the centre front out to
+each side of the bandeau, and a band round the waist. The hip band of the shorts is joined to them in the middle
+only, front and back, so there is a slit between the two round each side. Sliders set the width of the straps, the
+shorts, the slit, the top of the bandeau, the height of the band over the arms, where the slanting straps end and the
+height of the collar. The photos show the same suit worn two ways; this is the one with the band over the arms.
+
+[Its page](../garment/strapplaysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=strapplaysuit)
+
+### Black shiny hooded jumpsuit, shirred waist
+
+A loose jumpsuit in black vinyl with a hood, after the owner's photos. The top blouses over a deep waistband drawn up
+by rows of elastic. The sleeves and the legs are full, and each is drawn in by an elastic at its end. One zip runs
+from the neck through the waistband to below the hip. The hood has a cord and is drawn lying on the back, not up.
+Sliders set the legs, the ease, the depth of the waistband, the length of the zip, the sleeves and the hood.
+
+[Its page](../garment/pvcjumpsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=pvcjumpsuit)
+
 ### Red and yellow mi-parti tunic and hose
 
 Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved

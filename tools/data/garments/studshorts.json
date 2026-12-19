@@ -1,0 +1,136 @@
+{
+ "id": "studshorts",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 6,
+  "steps": 7,
+  "machines": 3,
+  "cloths": 1,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 441.3274334972824,
+  "thread": 77.56679228397408,
+  "sewMin": 193.2161794681704,
+  "cutMin": 41,
+  "level": "Intermediate",
+  "weight": 116
+ },
+ "notions": [
+  "82 × press stud, 0.7 cm across",
+  "Wide elastic for the elastic waistband, 1.2 cm wide: 72 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Sewing thread: about 80 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Set the studs in the waistband",
+   "machine": "Button press"
+  },
+  {
+   "name": "Join the waistband into a ring",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the waistband on and turn it down",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Turned-down waistband",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Faux leather, solid colour",
+   "cid": "pu",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 320,
+   "stretch": 25,
+   "note": "A stretch knit coated with polyurethane and embossed with a leather grain. Like the foil cloth, every needle hole stays, so it is clipped, not pinned, and sewn with a longer stitch.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3626,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "fold"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "pu",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "band",
+    "fold"
+   ],
+   "slug": "pu-solid-141416"
+  }
+ ],
+ "fp": "b407a99b"
+}

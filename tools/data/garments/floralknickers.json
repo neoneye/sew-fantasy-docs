@@ -1,0 +1,275 @@
+{
+ "id": "floralknickers",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 20,
+  "steps": 8,
+  "machines": 2,
+  "cloths": 3,
+  "buy": "210 cm off the roll in 3 cloths",
+  "seam": 637.2447093160999,
+  "thread": 27.76455301746701,
+  "sewMin": 37.543645832850935,
+  "cutMin": 115,
+  "level": "Intermediate",
+  "weight": 59
+ },
+ "notions": [
+  "Wide elastic for the elastic waistband, 1.8 cm wide: 83 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
+  "Iron-on interfacing for elastic waistband: about 200 cm²",
+  "Sewing thread: about 30 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the flowered panels to the front",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the elastic waistband",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the lace over the seams",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew the lace on round the legs",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the bow",
+   "machine": "None: by hand"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, middle, left",
+   "cloth": 0
+  },
+  {
+   "name": "Flowered side panel, left",
+   "cloth": 2
+  },
+  {
+   "name": "Lace over the panel seam, left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace over the side seam, left",
+   "cloth": 1
+  },
+  {
+   "name": "Front, middle, right",
+   "cloth": 0
+  },
+  {
+   "name": "Flowered side panel, right",
+   "cloth": 2
+  },
+  {
+   "name": "Lace over the panel seam, right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace over the side seam, right",
+   "cloth": 1
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Elastic waistband",
+   "cloth": 0
+  },
+  {
+   "name": "Lace of the leg, front left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace of the leg, back left",
+   "cloth": 1
+  },
+  {
+   "name": "Lace of the leg, front right",
+   "cloth": 1
+  },
+  {
+   "name": "Lace of the leg, back right",
+   "cloth": 1
+  },
+  {
+   "name": "Bow, loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, end",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, loop",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, end",
+   "cloth": 0
+  },
+  {
+   "name": "Bow, knot",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#f6a9c8",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": true,
+   "buy": 110,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3354,
+   "buyText": "110 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "band",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR",
+    "bowKnot"
+   ]
+  },
+  {
+   "text": "Hosiery net, fine flowered lace",
+   "cid": "net",
+   "colour": "#f58fb8",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1664,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "stripPL",
+    "stripSL",
+    "stripPR",
+    "stripSR",
+    "edgeFL",
+    "edgeBL",
+    "edgeFR",
+    "edgeBR"
+   ]
+  },
+  {
+   "text": "Satin, red roses",
+   "cid": "satin",
+   "colour": "#f6a9c8",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 40,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1076,
+   "buyText": "40 cm of 150 cm wide",
+   "ids": [
+    "sideL",
+    "sideR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#f6a9c8",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR",
+    "band",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR",
+    "bowKnot"
+   ],
+   "slug": "satin-solid-f6a9c8"
+  },
+  {
+   "cloth": "satin",
+   "print": "redroses",
+   "colour": "#f6a9c8",
+   "ids": [
+    "sideL",
+    "sideR"
+   ],
+   "slug": "satin-redroses-f6a9c8"
+  },
+  {
+   "cloth": "net",
+   "print": "finelace",
+   "colour": "#f58fb8",
+   "ids": [
+    "stripPL",
+    "stripSL",
+    "stripPR",
+    "stripSR",
+    "edgeFL",
+    "edgeBL",
+    "edgeFR",
+    "edgeBR"
+   ],
+   "slug": "net-finelace-f58fb8"
+  }
+ ],
+ "fp": "b8d7f71c"
+}

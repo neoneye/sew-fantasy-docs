@@ -2,17 +2,17 @@
  "id": "strapplaysuit",
  "figure": "Woman M",
  "glance": {
-  "pieces": 12,
+  "pieces": 11,
   "steps": 9,
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 763.9490203231812,
-  "thread": 128.30636472085672,
-  "sewMin": 38.64446363194765,
-  "cutMin": 60,
+  "seam": 757.825161774072,
+  "thread": 128.13489668148168,
+  "sewMin": 38.535595035519044,
+  "cutMin": 57,
   "level": "Intermediate",
-  "weight": 175
+  "weight": 168
  },
  "notions": [
   "Wide elastic for the hip band, 3.1 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -62,7 +62,7 @@
    "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
   },
   {
-   "name": "Sew on the centre straps",
+   "name": "Sew on the centre strap",
    "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
   },
   {
@@ -108,10 +108,6 @@
    "cloth": 0
   },
   {
-   "name": "Centre back strap",
-   "cloth": 0
-  },
-  {
    "name": "Crossing strap, from the left of the bandeau",
    "cloth": 0
   },
@@ -135,7 +131,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5313,
+   "area": 5077,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -147,7 +143,6 @@
     "waist",
     "collar",
     "stripF",
-    "stripB",
     "diagL",
     "diagR"
    ]
@@ -168,12 +163,11 @@
     "waist",
     "collar",
     "stripF",
-    "stripB",
     "diagL",
     "diagR"
    ],
    "slug": "ponte-solid-fbfbf9"
   }
  ],
- "fp": "e1745abe"
+ "fp": "ecb72442"
 }

@@ -186,8 +186,8 @@ width of the strip, the length of the string ends and how much of the back seam 
 ### White strap playsuit, bandeau and shorts
 
 A playsuit of straps in a firm white stretch cloth, after the owner's photos. It has low shorts, a strapless bandeau
-and a collar round the neck. One strap runs down the centre front from the collar to the shorts and one down the
-centre back. Two more straps cross on the chest: each runs from the top of the bandeau on one side, up over the centre
+and a collar round the neck. One strap runs down the centre front from the collar to the shorts; the back has none,
+and the bandeau and the bands go round it on their own. Two more straps cross on the chest: each runs from the top of the bandeau on one side, up over the centre
 strap, to the collar on the other side of the neck. A band goes round the waist. The hip band of the shorts is joined
 to them in the middle only, front and back, so there is a slit between the two round each side. Sliders set the width
 of the straps, the shorts, the slit, the top of the bandeau, where the crossing straps meet the bandeau and the

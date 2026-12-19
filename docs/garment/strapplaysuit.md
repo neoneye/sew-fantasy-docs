@@ -1,5 +1,5 @@
 ---
-description: "White strap playsuit, bandeau and shorts: white ponte jersey. 12 pattern pieces, about USD 20 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "White strap playsuit, bandeau and shorts: white ponte jersey. 11 pattern pieces, about USD 20 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/strapplaysuit.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/strapplaysuit.jpg
 
 ![White strap playsuit, bandeau and shorts, worn on the Sew Fantasy mannequin](../media/garments/strapplaysuit.jpg){ .sf-pic width="450" height="600" }
 
-A garment in Sew Fantasy, in *Rompers and unitards* and *Catsuits and jumpsuits*, made of white ponte jersey. It is cut as 12 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Rompers and unitards* and *Catsuits and jumpsuits*, made of white ponte jersey. It is cut as 11 pattern pieces and sewn in 9 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=strapplaysuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=strapplaysuit){ .md-button }
 
@@ -45,7 +45,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 ## How it is made
 
-**The pieces:** Front leg, Back leg, Hip band, Bandeau, Waist band, Collar, Centre front strap, Centre back strap, Crossing strap, from the left of the bandeau, Crossing strap, from the right of the bandeau.
+**The pieces:** Front leg, Back leg, Hip band, Bandeau, Waist band, Collar, Centre front strap, Crossing strap, from the left of the bandeau, Crossing strap, from the right of the bandeau.
 
 **The steps:**
 
@@ -56,7 +56,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 5. Coverstitch the leg hems (coverstitch)
 6. Make the bandeau (four-thread overlock)
 7. Close the bands into rings (four-thread overlock)
-8. Sew on the centre straps (single-needle lockstitch)
+8. Sew on the centre strap (single-needle lockstitch)
 9. Sew on the crossing straps (single-needle lockstitch)
 
 **Also needed:**

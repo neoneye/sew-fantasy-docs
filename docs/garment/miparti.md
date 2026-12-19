@@ -11,7 +11,7 @@ image: media/garments/miparti.jpg
 
 ![Red and yellow mi-parti tunic and hose, worn on the Sew Fantasy mannequin](../media/garments/miparti.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops in Sew Fantasy, made of red cotton jersey and gold cotton jersey. It is cut as 15 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the intermediate level.
+One of the catsuits and jumpsuits in Sew Fantasy, made of red cotton jersey and gold cotton jersey. It is cut as 15 pattern pieces and sewn in 12 steps on 4 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=miparti){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=miparti){ .md-button }
 
@@ -89,6 +89,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Tops. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing))
+- In **Cloth → Categories** under Catsuits and jumpsuits. Wikipedia: [Catsuit](https://en.wikipedia.org/wiki/Catsuit) · [Jumpsuit](https://en.wikipedia.org/wiki/Jumpsuit)
 - Described with others like it on [Tops and shirts](../garments/tops.md).
 - Its id is `miparti`: a link with `?g=miparti` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

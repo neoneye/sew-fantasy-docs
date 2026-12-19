@@ -388,10 +388,3 @@ A close pink top with one long sleeve, on the right arm; the left shoulder and a
 there by a narrow strap. It is cut as a bodysuit and tucked into black leggings.
 
 [Its page](../garment/onesleeve.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onesleeve)
-
-### Red and yellow mi-parti tunic and hose
-
-Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved
-tunic, red on the wearer's left and yellow on the right, over hose that are the other way round.
-
-[Its page](../garment/miparti.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=miparti)

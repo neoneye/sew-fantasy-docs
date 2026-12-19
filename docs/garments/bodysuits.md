@@ -309,3 +309,10 @@ The zip-through catsuit in silver metallic lycra.
 The same catsuit in shiny spandex printed with the laser grid: lines of pink and blue light on near-black.
 
 [Its page](../garment/gridsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gridsuit)
+
+### Red and yellow mi-parti tunic and hose
+
+Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved
+tunic, red on the wearer's left and yellow on the right, over hose that are the other way round.
+
+[Its page](../garment/miparti.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=miparti)

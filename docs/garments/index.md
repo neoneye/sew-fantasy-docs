@@ -134,6 +134,7 @@ All 391 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Orange prison coverall](../garment/prisonorange.md) | Chino twill | `prisonorange` |
 | [Blue denim overalls](../garment/overalls.md) | Denim | `overalls` |
 | [Hazmat suit](../garment/hazmat.md) | Coated barrier cloth | `hazmat` |
+| [Red and yellow mi-parti tunic and hose](../garment/miparti.md) | Cotton jersey | `miparti` |
 
 ## Lingerie and corsets
 
@@ -183,7 +184,6 @@ All 391 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Pale blue satin handkerchief top, lace edge](../garment/hankytop.md) | Satin | `hankytop` |
 | [Pink sweatshirt slipped off one shoulder](../garment/offshouldersweat.md) | Sweatshirt fleece | `offshouldersweat` |
 | [Pink one-sleeve top with black leggings](../garment/onesleeve.md) | Cotton jersey | `onesleeve` |
-| [Red and yellow mi-parti tunic and hose](../garment/miparti.md) | Cotton jersey | `miparti` |
 | [Grey cut-neck slouchy sweatshirt](../garment/slouchsweat.md) | Sweatshirt fleece | `slouchsweat` |
 | [Laser-grid batwing jumper](../garment/batwingjumper.md) | Fine-gauge knit | `batwingjumper` |
 | [Red ski jumper with reindeer](../garment/skijumper.md) | Chunky knit (stocking stitch) | `skijumper` |

@@ -187,11 +187,11 @@ width of the strip, the length of the string ends and how much of the back seam 
 
 A playsuit of straps in a firm white stretch cloth, after the owner's photos. It has low shorts, a strapless bandeau
 and a collar round the neck. One strap runs down the centre front from the collar to the shorts and one down the
-centre back. Across them lie a band over the tops of both arms, a short slanting strap from the centre front out to
-each side of the bandeau, and a band round the waist. The hip band of the shorts is joined to them in the middle
-only, front and back, so there is a slit between the two round each side. Sliders set the width of the straps, the
-shorts, the slit, the top of the bandeau, the height of the band over the arms, where the slanting straps end and the
-height of the collar. The photos show the same suit worn two ways; this is the one with the band over the arms.
+centre back. Two more straps cross on the chest: each runs from the top of the bandeau on one side, up over the centre
+strap, to the collar on the other side of the neck. A band goes round the waist. The hip band of the shorts is joined
+to them in the middle only, front and back, so there is a slit between the two round each side. Sliders set the width
+of the straps, the shorts, the slit, the top of the bandeau, where the crossing straps meet the bandeau and the
+collar, and the height of the collar.
 
 [Its page](../garment/strapplaysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=strapplaysuit)
 

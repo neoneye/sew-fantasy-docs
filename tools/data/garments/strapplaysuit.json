@@ -2,17 +2,17 @@
  "id": "strapplaysuit",
  "figure": "Woman M",
  "glance": {
-  "pieces": 13,
+  "pieces": 12,
   "steps": 9,
   "machines": 3,
   "cloths": 1,
-  "buy": "130 cm of 150 cm wide",
-  "seam": 761.4930876862788,
-  "thread": 128.76909287110186,
-  "sewMin": 38.67171570138194,
-  "cutMin": 63,
+  "buy": "110 cm of 150 cm wide",
+  "seam": 763.9490203231812,
+  "thread": 128.30636472085672,
+  "sewMin": 38.64446363194765,
+  "cutMin": 60,
   "level": "Intermediate",
-  "weight": 187
+  "weight": 175
  },
  "notions": [
   "Wide elastic for the hip band, 3.1 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -66,7 +66,7 @@
    "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
   },
   {
-   "name": "Sew on the slanting straps",
+   "name": "Sew on the crossing straps",
    "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
   }
  ],
@@ -104,10 +104,6 @@
    "cloth": 0
   },
   {
-   "name": "Band over the arms",
-   "cloth": 0
-  },
-  {
    "name": "Centre front strap",
    "cloth": 0
   },
@@ -116,11 +112,11 @@
    "cloth": 0
   },
   {
-   "name": "Slanting strap, left",
+   "name": "Crossing strap, from the left of the bandeau",
    "cloth": 0
   },
   {
-   "name": "Slanting strap, right",
+   "name": "Crossing strap, from the right of the bandeau",
    "cloth": 0
   }
  ],
@@ -134,13 +130,13 @@
    "stretch": 25,
    "note": "A firm, smooth double knit with some stretch both ways. It does not curl, hardly creases and hangs like a woven cloth, so trousers are made of it.",
    "main": true,
-   "buy": 130,
+   "buy": 110,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5662,
-   "buyText": "130 cm of 150 cm wide",
+   "area": 5313,
+   "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -150,7 +146,6 @@
     "bandeau",
     "waist",
     "collar",
-    "shoulder",
     "stripF",
     "stripB",
     "diagL",
@@ -172,7 +167,6 @@
     "bandeau",
     "waist",
     "collar",
-    "shoulder",
     "stripF",
     "stripB",
     "diagL",
@@ -181,5 +175,5 @@
    "slug": "ponte-solid-fbfbf9"
   }
  ],
- "fp": "d35dcfbe"
+ "fp": "e1745abe"
 }

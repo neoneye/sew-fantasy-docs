@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 757.825161774072,
-  "thread": 128.13489668148168,
-  "sewMin": 38.535595035519044,
+  "seam": 757.824194351585,
+  "thread": 128.13473221965887,
+  "sewMin": 38.53553956581224,
   "cutMin": 57,
   "level": "Intermediate",
   "weight": 168
@@ -169,5 +169,5 @@
    "slug": "ponte-solid-fbfbf9"
   }
  ],
- "fp": "ecb72442"
+ "fp": "10999e71"
 }

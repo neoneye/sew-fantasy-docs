@@ -1,0 +1,154 @@
+{
+ "id": "ringtank",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 6,
+  "machines": 3,
+  "cloths": 2,
+  "buy": "50 cm off the roll in 1 cloth, 1 small remnant",
+  "seam": 289.76415748265794,
+  "thread": 51.83265501796866,
+  "sewMin": 33.155046630363096,
+  "cutMin": 40,
+  "level": "Beginner",
+  "weight": 34
+ },
+ "notions": [
+  "2 × metal ring, 1.8 cm across",
+  "4 × metal ring, 0.5 cm across",
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 2",
+  "Sewing thread: about 60 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Join the halves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the neck and the armholes",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Bind the hem",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Set the eyelets and the rings",
+   "machine": "Button press"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Hem binding",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#f4b4d0",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1945,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#ece6ee",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 0,
+   "width": 150,
+   "small": true,
+   "hide": false,
+   "skin": 0,
+   "area": 176,
+   "buyText": "A remnant at least 73 cm × 5.9 cm",
+   "ids": [
+    "bind"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#f4b4d0",
+   "ids": [
+    "frontL",
+    "frontR",
+    "backL",
+    "backR"
+   ],
+   "slug": "jersey-solid-f4b4d0"
+  },
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#ece6ee",
+   "ids": [
+    "bind"
+   ],
+   "slug": "jersey-solid-ece6ee"
+  }
+ ],
+ "fp": "16effc9a"
+}

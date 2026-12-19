@@ -1,12 +1,12 @@
 ---
-description: "All 398 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 399 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 398 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 399 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -198,6 +198,7 @@ All 398 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Wine-red faux leather halter top, laced back](../garment/redhalter.md) | Smooth nappa leather | `redhalter` |
 | [Black V-neck top, lace waist](../garment/lacewaisttop.md) | Cotton jersey | `lacewaisttop` |
 | [Pink mesh halter top, ribbon lacing and ring](../garment/lacedhalter.md) | Stretch mesh (sheer) | `lacedhalter` |
+| [Pink cropped tank top, bust rings](../garment/ringtank.md) | Cotton jersey | `ringtank` |
 | [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
 | [White voile chemisette](../garment/chemisette.md) | Cotton voile (sheer) | `chemisette` |
 | [Grey mohair sweater](../garment/mohairsweater.md) | Brushed mohair knit | `mohairsweater` |

@@ -292,6 +292,17 @@ the height of the collar. The top is also under Lingerie and corsets.
 
 [Its page](../garment/lacedhalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacedhalter)
 
+## Pink cropped tank top, bust rings
+
+A cropped tank top in pink jersey, after the owner's photos. It has a wide scoop neck in front and a deeper one
+behind, wide straps cut in one with the body that meet in a seam on the shoulder, and a hem that ends under the bust,
+bound in a paler cloth so that a thin line of it shows all the way round. Over each bust point two eyelets are set
+side by side, and a half ring of metal goes in at one and out at the other. The front and the back are each drafted
+in two halves. Sliders set the hem, the depth of the two necklines, the width of the straps and the width of the
+rings.
+
+[Its page](../garment/ringtank.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=ringtank)
+
 ## Salmon-pink tie-dye henley
 
 A long-sleeved henley in cotton jersey, after the owner's photos, printed with a crumpled tie-dye: soft salmon pink with

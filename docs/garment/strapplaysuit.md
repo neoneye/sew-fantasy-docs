@@ -1,5 +1,5 @@
 ---
-description: "White strap playsuit, bandeau and shorts: white ponte jersey. 9 pattern pieces, about USD 18 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "White strap playsuit, bandeau and shorts: white ponte jersey. 8 pattern pieces, about USD 18 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/strapplaysuit.jpg
 ---
 
@@ -11,7 +11,7 @@ image: media/garments/strapplaysuit.jpg
 
 ![White strap playsuit, bandeau and shorts, worn on the Sew Fantasy mannequin](../media/garments/strapplaysuit.jpg){ .sf-pic width="450" height="600" }
 
-A garment in Sew Fantasy, in *Rompers and unitards* and *Catsuits and jumpsuits*, made of white ponte jersey. It is cut as 9 pattern pieces and sewn in 8 steps on 3 kinds of machine; the sewing is for the intermediate level.
+A garment in Sew Fantasy, in *Rompers and unitards* and *Catsuits and jumpsuits*, made of white ponte jersey. It is cut as 8 pattern pieces and sewn in 8 steps on 3 kinds of machine; the sewing is for the intermediate level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=strapplaysuit){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=strapplaysuit){ .md-button }
 
@@ -45,14 +45,14 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 ## How it is made
 
-**The pieces:** Front leg, Back leg, Hip band, Bandeau, Waist band, Collar, Centre front strap.
+**The pieces:** Front leg, Back leg, Bandeau, Waist band, Collar, Centre front strap.
 
 **The steps:**
 
 1. Front and back rise seams (four-thread overlock)
 2. Inside leg seam (four-thread overlock)
 3. Side seams (four-thread overlock)
-4. Sew the hip band on at the centre front and back (four-thread overlock)
+4. Hem the top of the shorts (coverstitch)
 5. Coverstitch the leg hems (coverstitch)
 6. Make the bandeau (four-thread overlock)
 7. Close the bands into rings (four-thread overlock)
@@ -60,8 +60,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Wide elastic for the hip band, 3.1 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)
-- Sewing thread: about 130 m in all, so one 200 m reel
+- Elastic: steps 4, 6 call for it, but the model does not give its length. Measure it on the wearer.
+- Sewing thread: about 150 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=strapplaysuit), made by the app for any figure.
 

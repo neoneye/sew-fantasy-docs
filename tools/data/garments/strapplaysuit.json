@@ -2,21 +2,21 @@
  "id": "strapplaysuit",
  "figure": "Woman M",
  "glance": {
-  "pieces": 9,
+  "pieces": 8,
   "steps": 8,
   "machines": 3,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 740.7208831675944,
-  "thread": 127.65583950650714,
-  "sewMin": 35.731480700319075,
-  "cutMin": 51,
+  "seam": 857.2415087987414,
+  "thread": 149.13252921927335,
+  "sewMin": 38.18414010983822,
+  "cutMin": 47,
   "level": "Intermediate",
-  "weight": 158
+  "weight": 130
  },
  "notions": [
-  "Wide elastic for the hip band, 3.1 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Sewing thread: about 130 m in all, so one 200 m reel"
+  "Elastic: steps 4, 6 call for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 150 m in all, so one 200 m reel"
  ],
  "machines": [
   {
@@ -46,8 +46,8 @@
    "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
   },
   {
-   "name": "Sew the hip band on at the centre front and back",
-   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+   "name": "Hem the top of the shorts",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
   },
   {
    "name": "Coverstitch the leg hems",
@@ -84,10 +84,6 @@
    "cloth": 0
   },
   {
-   "name": "Hip band",
-   "cloth": 0
-  },
-  {
    "name": "Bandeau",
    "cloth": 0
   },
@@ -119,14 +115,13 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4793,
+   "area": 3948,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
     "frontR",
     "backR",
-    "band",
     "bandeau",
     "waist",
     "collar",
@@ -144,7 +139,6 @@
     "backL",
     "frontR",
     "backR",
-    "band",
     "bandeau",
     "waist",
     "collar",
@@ -153,5 +147,5 @@
    "slug": "ponte-solid-fbfbf9"
   }
  ],
- "fp": "234e4c32"
+ "fp": "f7918509"
 }

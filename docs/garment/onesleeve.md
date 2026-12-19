@@ -11,7 +11,7 @@ image: media/garments/onesleeve.jpg
 
 ![Pink one-sleeve top with black leggings, worn on the Sew Fantasy mannequin](../media/garments/onesleeve.jpg){ .sf-pic width="450" height="600" }
 
-One of the tops in Sew Fantasy, made of black cotton jersey and red cotton jersey. It is cut as 10 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
+One of the catsuits and jumpsuits in Sew Fantasy, made of black cotton jersey and red cotton jersey. It is cut as 10 pattern pieces and sewn in 13 steps on 4 kinds of machine; the sewing is for the advanced level.
 
 [Open it in Sew Fantasy](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onesleeve){ .md-button .md-button--primary } [Its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=onesleeve){ .md-button }
 
@@ -92,6 +92,6 @@ The pattern, the cutting layout and every step in detail are in [its sewing inst
 
 ## More
 
-- In **Cloth → Categories** under Tops. Wikipedia: [Top (clothing)](https://en.wikipedia.org/wiki/Top_(clothing))
-- Described with others like it on [Tops and shirts](../garments/tops.md).
+- In **Cloth → Categories** under Catsuits and jumpsuits. Wikipedia: [Catsuit](https://en.wikipedia.org/wiki/Catsuit) · [Jumpsuit](https://en.wikipedia.org/wiki/Jumpsuit)
+- Described with others like it on [Bodysuits, catsuits and jumpsuits](../garments/bodysuits.md).
 - Its id is `onesleeve`: a link with `?g=onesleeve` opens Sew Fantasy with it. All garments are in [the list](../garments/index.md).

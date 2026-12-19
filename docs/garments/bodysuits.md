@@ -172,6 +172,20 @@ Bodice and legs of the catsuits are cut apart and joined at the waist; the photo
 drawn, and neither is the centre front seam of the jersey one. Close-cut full-length legs have about two mesh rows to
 a centimetre, or the cloth gapes where the legs part.
 
+### Red and yellow mi-parti tunic and hose
+
+Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved
+tunic, red on the wearer's left and yellow on the right, over hose that are the other way round.
+
+[Its page](../garment/miparti.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=miparti)
+
+### Pink one-sleeve top with black leggings
+
+A close pink top with one long sleeve, on the right arm; the left shoulder and arm are bare, and the top is held
+there by a narrow strap. It is cut as a bodysuit and tucked into black leggings.
+
+[Its page](../garment/onesleeve.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onesleeve)
+
 ## Jumpsuits and overalls
 
 ### Camel twill belted jumpsuit, pointed collar
@@ -309,10 +323,3 @@ The zip-through catsuit in silver metallic lycra.
 The same catsuit in shiny spandex printed with the laser grid: lines of pink and blue light on near-black.
 
 [Its page](../garment/gridsuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gridsuit)
-
-### Red and yellow mi-parti tunic and hose
-
-Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved
-tunic, red on the wearer's left and yellow on the right, over hose that are the other way round.
-
-[Its page](../garment/miparti.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=miparti)

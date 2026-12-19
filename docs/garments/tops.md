@@ -381,10 +381,3 @@ The slouchy sweatshirt with its neck cut wider still, so that it has slid to one
 the sleeve on that side sits lower on the arm, while the left shoulder is covered.
 
 [Its page](../garment/offshouldersweat.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=offshouldersweat)
-
-### Pink one-sleeve top with black leggings
-
-A close pink top with one long sleeve, on the right arm; the left shoulder and arm are bare, and the top is held
-there by a narrow strap. It is cut as a bodysuit and tucked into black leggings.
-
-[Its page](../garment/onesleeve.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=onesleeve)

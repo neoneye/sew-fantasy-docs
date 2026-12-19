@@ -1,0 +1,125 @@
+{
+ "id": "floralsequingown",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 5,
+  "steps": 7,
+  "machines": 2,
+  "cloths": 1,
+  "buy": "180 cm of 150 cm wide",
+  "seam": 1508.4574552461638,
+  "thread": 120.56761269180953,
+  "sewMin": 52.846890489866524,
+  "cutMin": 49,
+  "level": "Intermediate",
+  "weight": 448
+ },
+ "notions": [
+  "Back zip: one zip about 25 cm long",
+  "Sewing thread: about 130 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Clear the seam allowances",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Centre back seam below the zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set in the back zip",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Face the necklines and armholes",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Attach the shoulder straps",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder strap, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Sequin mesh, faded roses",
+   "cid": "sequin",
+   "colour": "#c4d8cf",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 20,
+   "note": "A stretch mesh with small flat discs sewn on in overlapping rows. Each disc lies at its own slight angle, so they catch the light one at a time. Sequins in the seam allowance are removed before sewing.",
+   "main": true,
+   "buy": 180,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 14937,
+   "buyText": "180 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "backL",
+    "backR",
+    "strapL",
+    "strapR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "sequin",
+   "print": "fadedroses",
+   "colour": "#c4d8cf",
+   "ids": [
+    "front",
+    "backL",
+    "backR",
+    "strapL",
+    "strapR"
+   ],
+   "slug": "sequin-fadedroses-c4d8cf"
+  }
+ ],
+ "fp": "ef312dd3"
+}

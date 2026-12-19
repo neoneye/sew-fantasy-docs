@@ -1,12 +1,12 @@
 ---
-description: "All 394 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 398 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 394 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 398 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -311,6 +311,10 @@ All 394 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Red vinyl halter skater dress](../garment/skaterred.md) | Wet-look vinyl | `skaterred` |
 | [Pink vinyl dress](../garment/pinkvinyl.md) | Wet-look vinyl | `pinkvinyl` |
 | [Black sequin bell-sleeve dress](../garment/sequindress.md) | Sequin mesh | `sequindress` |
+| [Floral sequin maxi dress, V neck and V back](../garment/floralsequingown.md) | Sequin mesh | `floralsequingown` |
+| [Sage green sequin maxi dress, knotted back](../garment/sagesequingown.md) | Sequin mesh | `sagesequingown` |
+| [Teal dress hung with bead strands](../garment/beaddress.md) | Cotton jersey | `beaddress` |
+| [Burgundy mini dress, padded shoulders and keyhole](../garment/keyholeshoulder.md) | Ponte jersey | `keyholeshoulder` |
 | [Chainmail dress](../garment/chaindress.md) | Metal mesh | `chaindress` |
 | [Harlequin mesh dress](../garment/harlequindress.md) | Metal mesh | `harlequindress` |
 | [White knit dress, mock neck](../garment/knitdress.md) | Chunky knit (stocking stitch) | `knitdress` |

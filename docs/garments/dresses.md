@@ -96,6 +96,44 @@ sleeves that flare from the elbow to the wrist.
 
 [Its page](../garment/sequindress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sequindress)
 
+### Floral sequin maxi dress, V neck and V back
+
+A long close dress in sequin mesh printed with large faded roses, which opens out from the knee to the floor. The
+neckline is a deep V in front and a deeper one behind, down to the waist, with a zip in the centre back seam under
+it; bands of the same cloth carry the two Vs over the shoulders. Sliders set where the flare starts and how wide it
+is, and how deep each V goes. The print, *Faded roses*, is new.
+
+[Its page](../garment/floralsequingown.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=floralsequingown)
+
+### Sage green sequin maxi dress, knotted back
+
+The same long dress with a small V neck, a seam under the bust, and the sides cut away to the waist. The back is
+bare: the two shoulder bands run down it to a knot between the shoulder blades, and the top of the back skirt is
+drawn up into that knot. Sliders set how far the sides are cut away and how high the knot sits.
+
+[Its page](../garment/sagesequingown.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=sagesequingown)
+
+### Teal dress hung with bead strands
+
+A mid-calf dress whose front widens from a straight high neckline to the side seams at the waist, with the back
+bare above the waist. Thin cords run from the top corners over the shoulders, cross on the back and tie in a bow at
+the waist, and the hem curves up into an opening at the left side seam. The dress in the photos is fine mesh covered
+by several hundred strands of beads, with groups of gold ones; here the closest strands are a print (*Bead strands*,
+new) on jersey, and up to 48 loose ones (slider) hang in swags over it.
+
+[Its page](../garment/beaddress.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=beaddress)
+
+### Burgundy mini dress, padded shoulders and keyhole
+
+A short close dress with a stand collar, shoulder pads that end the shoulder in a square corner, and long sleeves
+that open out a little over the hand. The front bodice is two halves joined at three points only, with a large
+keyhole and a small one between them and a domed metal button at each point. Folds fan across the skirt front from
+the waist seam at the left; a zip and two darts shape the back. It is the uniform builder with its one-piece front
+cut into a skirt and two bodice halves. The folds are shown on the figure only: the skirt piece is drawn without
+the extra cloth they would take.
+
+[Its page](../garment/keyholeshoulder.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=keyholeshoulder)
+
 ### Red one-shoulder cut-out dress
 
 Cut away over the belly, the left side and the back, so top and skirt meet only at the right side; an opening over the

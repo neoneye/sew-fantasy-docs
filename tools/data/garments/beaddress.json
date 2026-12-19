@@ -1,0 +1,414 @@
+{
+ "id": "beaddress",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 39,
+  "steps": 5,
+  "machines": 5,
+  "cloths": 4,
+  "buy": "340 cm off the roll in 4 cloths",
+  "seam": 2948.6075537528036,
+  "thread": 173.5689241715222,
+  "sewMin": 162.90939342629892,
+  "cutMin": 192,
+  "level": "Beginner",
+  "weight": 251
+ },
+ "notions": [
+  "Elastic: step 2 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 180 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Three-thread overlock",
+   "stitch": "504"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the top edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Hem",
+   "machine": "Three-thread overlock (stitch 504, 1 needle, 3 threads)"
+  },
+  {
+   "name": "Hang the strands of beads",
+   "machine": "Button press"
+  },
+  {
+   "name": "Attach the cords and tie them",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder cord, left",
+   "cloth": 3
+  },
+  {
+   "name": "Shoulder cord, right",
+   "cloth": 3
+  },
+  {
+   "name": "Waist cord",
+   "cloth": 3
+  },
+  {
+   "name": "Bow, left loop",
+   "cloth": 3
+  },
+  {
+   "name": "Bow, left end",
+   "cloth": 3
+  },
+  {
+   "name": "Bow, right loop",
+   "cloth": 3
+  },
+  {
+   "name": "Bow, right end",
+   "cloth": 3
+  },
+  {
+   "name": "Bead strand 1",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 2",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 3",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 4",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 5",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 6",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 7",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 8",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 9",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 10",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 11",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 12",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 13",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 14",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 15",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 16",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 17",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 18",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 19",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 20",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 21",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 22",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 23",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 24",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 25",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 26",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 27",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 28",
+   "cloth": 2
+  },
+  {
+   "name": "Bead strand 29",
+   "cloth": 1
+  },
+  {
+   "name": "Bead strand 30",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, bead strands",
+   "cid": "jersey",
+   "colour": "#176a66",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 130,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8630,
+   "buyText": "130 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back"
+   ]
+  },
+  {
+   "text": "Sequin mesh, solid colour",
+   "cid": "sequin",
+   "colour": "#4fc2b1",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 20,
+   "note": "A stretch mesh with small flat discs sewn on in overlapping rows. Each disc lies at its own slight angle, so they catch the light one at a time. Sequins in the seam allowance are removed before sewing.",
+   "main": false,
+   "buy": 70,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2530,
+   "buyText": "70 cm of 150 cm wide",
+   "ids": [
+    "strand1",
+    "strand3",
+    "strand4",
+    "strand5",
+    "strand7",
+    "strand8",
+    "strand9",
+    "strand11",
+    "strand12",
+    "strand13",
+    "strand15",
+    "strand16",
+    "strand17",
+    "strand19",
+    "strand21",
+    "strand22",
+    "strand23",
+    "strand25",
+    "strand26",
+    "strand27",
+    "strand29",
+    "strand30"
+   ]
+  },
+  {
+   "text": "Sequin mesh, solid colour",
+   "cid": "sequin",
+   "colour": "#e6bb4a",
+   "kind": "knit",
+   "weight": 300,
+   "stretch": 20,
+   "note": "A stretch mesh with small flat discs sewn on in overlapping rows. Each disc lies at its own slight angle, so they catch the light one at a time. Sequins in the seam allowance are removed before sewing.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 992,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "strand2",
+    "strand6",
+    "strand10",
+    "strand14",
+    "strand18",
+    "strand20",
+    "strand24",
+    "strand28"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#176a66",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 667,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "cordL",
+    "cordR",
+    "cordW",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "beadswags",
+   "colour": "#176a66",
+   "ids": [
+    "front",
+    "back"
+   ],
+   "slug": "jersey-beadswags-176a66"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#176a66",
+   "ids": [
+    "cordL",
+    "cordR",
+    "cordW",
+    "bowLoopL",
+    "bowEndL",
+    "bowLoopR",
+    "bowEndR"
+   ],
+   "slug": "satin-solid-176a66"
+  },
+  {
+   "cloth": "sequin",
+   "print": "solid",
+   "colour": "#4fc2b1",
+   "ids": [
+    "strand1",
+    "strand3",
+    "strand4",
+    "strand5",
+    "strand7",
+    "strand8",
+    "strand9",
+    "strand11",
+    "strand12",
+    "strand13",
+    "strand15",
+    "strand16",
+    "strand17",
+    "strand19",
+    "strand21",
+    "strand22",
+    "strand23",
+    "strand25",
+    "strand26",
+    "strand27",
+    "strand29",
+    "strand30"
+   ],
+   "slug": "sequin-solid-4fc2b1"
+  },
+  {
+   "cloth": "sequin",
+   "print": "solid",
+   "colour": "#e6bb4a",
+   "ids": [
+    "strand2",
+    "strand6",
+    "strand10",
+    "strand14",
+    "strand18",
+    "strand20",
+    "strand24",
+    "strand28"
+   ],
+   "slug": "sequin-solid-e6bb4a"
+  }
+ ],
+ "fp": "6806fdc5"
+}

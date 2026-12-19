@@ -7,16 +7,16 @@
   "machines": 3,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 857.2415087987414,
-  "thread": 149.13252921927335,
-  "sewMin": 38.18414010983822,
-  "cutMin": 47,
+  "seam": 1137.9164326808227,
+  "thread": 195.92069988962632,
+  "sewMin": 42.86930563611705,
+  "cutMin": 48,
   "level": "Intermediate",
-  "weight": 130
+  "weight": 136
  },
  "notions": [
   "Elastic: steps 4, 6 call for it, but the model does not give its length. Measure it on the wearer.",
-  "Sewing thread: about 150 m in all, so one 200 m reel"
+  "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
   {
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3948,
+   "area": 4110,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -147,5 +147,5 @@
    "slug": "ponte-solid-fbfbf9"
   }
  ],
- "fp": "f7918509"
+ "fp": "82bdf3c8"
 }

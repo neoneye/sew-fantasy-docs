@@ -61,7 +61,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Elastic: steps 4, 6 call for it, but the model does not give its length. Measure it on the wearer.
-- Sewing thread: about 150 m in all, so one 200 m reel
+- Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=strapplaysuit), made by the app for any figure.
 

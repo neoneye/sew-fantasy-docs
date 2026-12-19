@@ -186,11 +186,12 @@ width of the strip, the length of the string ends and how much of the back seam 
 ### White strap playsuit, bandeau and shorts
 
 A playsuit of straps in a firm white stretch cloth, after the owner's photos. It has low shorts, a narrow strapless
-bandeau that ends above the fold under the bust, a band of the same height round the waist, and a collar round the
-neck. One strap runs down the centre front from the collar to the shorts; the back has none, and the bandeau and the
-waist band go round it on their own. Both are seamed at the centre front, where the strap covers the seam. The shorts
-have no waistband: their top is turned in over an elastic. Sliders set the width of the strap, the shorts, the top of
-the bandeau, the height of the bandeau and the waist band, and the height of the collar.
+bandeau that ends above the fold under the bust, a band round the waist, and a collar round the neck. One strap runs
+down the centre front from the collar to the shorts; the back has none, and the bandeau and the waist band go round it
+on their own. The bandeau, the waist band and the strap are all of one width, and the two bands have two rows of
+stitching along each edge. Both are seamed at the centre front, where the strap covers the seam. The shorts have no
+waistband: their top is turned in over an elastic. Sliders set the shorts, the top of the bandeau, the width of the
+bands and the strap, and the height of the collar.
 
 [Its page](../garment/strapplaysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=strapplaysuit)
 

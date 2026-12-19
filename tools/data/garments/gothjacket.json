@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 3,
   "buy": "270 cm off the roll in 3 cloths",
-  "seam": 1846.8587737970188,
-  "thread": 68.06858070136425,
-  "sewMin": 156.42287266278748,
+  "seam": 1875.3798423700168,
+  "thread": 68.86717062140819,
+  "sewMin": 156.929913881863,
   "cutMin": 131,
   "level": "Advanced",
-  "weight": 335
+  "weight": 338
  },
  "notions": [
   "Front zip: one zip about 50 cm long",
@@ -202,7 +202,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10105,
+   "area": 10182,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontRo",
@@ -320,5 +320,5 @@
    "slug": "satin-solid-0b0b0c"
   }
  ],
- "fp": "fd7fc67e"
+ "fp": "5c1f2e36"
 }

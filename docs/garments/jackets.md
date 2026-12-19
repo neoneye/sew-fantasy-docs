@@ -58,10 +58,11 @@ adds up the zips of a step that sets several.
 A short, close jacket in black faux leather, after the owner's photos. It has a tall stand collar, a zip down the
 front, padded shoulders that end in a point, seams from the shoulder to the hem in front and behind, and a front hem
 that runs down to a point at the zip. The centre fronts are a straight strip covered with black lace, and seven
-straps with buckles and eyelets lie across it, the top one round the collar. The sleeves flare over the hand; each
+straps with buckles and eyelets lie across it, the top one round the collar. The lower four run to the seam on
+one side two and two crosswise. The sleeves flare over the hand; each
 cuff has five pairs of eyelets up its outside, laced with a cord that is tied at the wrist and hangs in long ends.
 Sliders set the length, the point of the hem, the sleeve length, the flare of the cuffs, the shoulder pads, the collar
-height, the length of the cord ends and the ease. It is drafted with the uniform builder, which for it learned to
+height, the length of the cord ends, the slant of the crossed straps and the ease. It is drafted with the uniform builder, which for it learned to
 keep a front seam at one distance from the centre front all the way up.
 
 [Its page](../garment/gothjacket.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=gothjacket)

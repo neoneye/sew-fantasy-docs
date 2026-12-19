@@ -1,0 +1,180 @@
+{
+ "id": "lacewaisttop",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 9,
+  "steps": 8,
+  "machines": 2,
+  "cloths": 2,
+  "buy": "110 cm off the roll in 2 cloths",
+  "seam": 573.5290490650048,
+  "thread": 100.61015225695542,
+  "sewMin": 36.16691798859676,
+  "cutMin": 66,
+  "level": "Intermediate",
+  "weight": 58
+ },
+ "notions": [
+  "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 2",
+  "Sewing thread: about 110 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Sew the yokes to the fronts",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Shoulder seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Bind the neckline",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Set in the sleeves",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side and underarm seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Join the lace band into a ring",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Sew the band to the body",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Hem the band and the sleeves",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder yoke, left",
+   "cloth": 0
+  },
+  {
+   "name": "Shoulder yoke, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, left",
+   "cloth": 0
+  },
+  {
+   "name": "Sleeve, right",
+   "cloth": 0
+  },
+  {
+   "name": "Lace band, front",
+   "cloth": 1
+  },
+  {
+   "name": "Lace band, back",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#141416",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": true,
+   "buy": 80,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 3249,
+   "buyText": "80 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "frontR",
+    "yokeL",
+    "yokeR",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ]
+  },
+  {
+   "text": "Hosiery net, fine flowered lace",
+   "cid": "net",
+   "colour": "#0e0e10",
+   "kind": "knit",
+   "weight": 60,
+   "stretch": 120,
+   "note": "A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).",
+   "main": false,
+   "buy": 30,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 921,
+   "buyText": "30 cm of 150 cm wide",
+   "ids": [
+    "bandF",
+    "bandB"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#141416",
+   "ids": [
+    "frontL",
+    "frontR",
+    "yokeL",
+    "yokeR",
+    "back",
+    "sleeveL",
+    "sleeveR"
+   ],
+   "slug": "jersey-solid-141416"
+  },
+  {
+   "cloth": "net",
+   "print": "finelace",
+   "colour": "#0e0e10",
+   "ids": [
+    "bandF",
+    "bandB"
+   ],
+   "slug": "net-finelace-0e0e10"
+  }
+ ],
+ "fp": "756384a2"
+}

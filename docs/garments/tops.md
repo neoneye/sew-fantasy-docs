@@ -56,6 +56,16 @@ over the left under the bust. The photo ends there; the length is a guess (slide
 
 [Its page](../garment/wraptee.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wraptee)
 
+### Black V-neck top, lace waist
+
+A black jersey top with wide short sleeves, after the owner's photos. Its fronts meet in a deep V at the top of a
+see-through band of flowered black lace, which goes round the body from under the bust to a little below the waist.
+It is cut as the wrap-front tee, with the fronts not crossed. Sliders set where the hem is, the yoke seam and the
+length of the sleeves. The gathers of the body into the band are not drawn, and the sleeves are set in, where the
+photos show them cut in one with the body.
+
+[Its page](../garment/lacewaisttop.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacewaisttop)
+
 ### Green exposed-seam crop tee
 
 The **Green exposed-seam crop tee**, a short cap-sleeved top in sage rib jersey whose front hem dips to a point. Its
@@ -258,6 +268,17 @@ the sides of the cups; one slider sets their length, and a choice halves their n
 photos are not part of it.
 
 [Its page](../garment/spikecorset.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=spikecorset)
+
+## Wine-red faux leather halter top
+
+A halter top in wine-red faux leather, after the owner's photos, cut as the spike corset without its spikes. The
+neckline is a deep V from the halter down to the seam under the cups, with four hooks below it. The waist has panel
+seams, and its hem comes to a point on each front with a notch between them. The back is bare down to a band that is
+laced with wine-red satin ribbon through five eyelets a side. Sliders set how far the points reach below the waist,
+the point of the V, the gap at the lacing and the length of the lace's loops. The black lining of the photos is not
+drawn.
+
+[Its page](../garment/redhalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redhalter)
 
 ## Salmon-pink tie-dye henley
 

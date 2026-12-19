@@ -1,12 +1,12 @@
 ---
-description: "All 389 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 391 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 389 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 391 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -148,6 +148,7 @@ All 389 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Pink cotton bloomers, frilled above the knee](../garment/bloomers.md) | Cotton batiste | `bloomers` |
 | [White lawn tea gown, ruffled V](../garment/teagown.md) | Cotton batiste | `teagown` |
 | [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
+| [Wine-red faux leather halter top, laced back](../garment/redhalter.md) | Smooth nappa leather | `redhalter` |
 | [White combinations, cotton lace](../garment/combinations.md) | Cotton batiste | `combinations` |
 | [Ivory silk gown, ruffled neck](../garment/silkgown.md) | Viscose crepe | `silkgown` |
 | [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
@@ -192,6 +193,8 @@ All 389 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Forest-green fleece half-zip](../garment/fleecehoodie.md) | Polar fleece | `fleecehoodie` |
 | [Mint organza blouse](../garment/organzablouse.md) | Silk organza (sheer) | `organzablouse` |
 | [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
+| [Wine-red faux leather halter top, laced back](../garment/redhalter.md) | Smooth nappa leather | `redhalter` |
+| [Black V-neck top, lace waist](../garment/lacewaisttop.md) | Cotton jersey | `lacewaisttop` |
 | [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
 | [White voile chemisette](../garment/chemisette.md) | Cotton voile (sheer) | `chemisette` |
 | [Grey mohair sweater](../garment/mohairsweater.md) | Brushed mohair knit | `mohairsweater` |

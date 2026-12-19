@@ -172,6 +172,17 @@ Bodice and legs of the catsuits are cut apart and joined at the waist; the photo
 drawn, and neither is the centre front seam of the jersey one. Close-cut full-length legs have about two mesh rows to
 a centimetre, or the cloth gapes where the legs part.
 
+### Black wet-look halter catsuit, bare back
+
+A catsuit in black wet-look cloth, after the owner's photos. Low-rise leggings end above the ankle. The front is two
+triangles that tie behind the neck, plunge to the waist and narrow under the bust to one strip down the centre front,
+which is all that joins them to the leggings, so the waist is bare at both sides and the back is bare down to the hips.
+A string from the outer corner of each triangle ties in a bow across the back. The back seam of the leggings is
+gathered with elastic into short level folds. Sliders set the leg length, how high the leggings come, the height and
+width of the strip, the length of the string ends and how much of the back seam is gathered.
+
+[Its page](../garment/wetlookplaysuit.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=wetlookplaysuit)
+
 ### Red and yellow mi-parti tunic and hose
 
 Clothes divided down the middle in two colours, as jesters and pages wore in the Middle Ages: a close long-sleeved

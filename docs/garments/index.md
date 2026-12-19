@@ -1,12 +1,12 @@
 ---
-description: "All 391 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
+description: "All 394 garments in Sew Fantasy by category, each with a link that opens it on the 3D mannequin."
 ---
 
 # Every garment
 
 <!-- Written by tools/tables.mjs. Do not edit by hand. -->
 
-All 391 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
+All 394 garments, in the groups of **Cloth → Categories**. A garment can be in several groups. Click a name for its page: its picture, how its cloth shines, what the cloth costs and where to find one. The id is what a link to the app needs: `?g=` followed by it.
 
 ## Swimsuits
 
@@ -126,6 +126,7 @@ All 391 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Gold-shoulder suit](../garment/goldsuit.md) | Satin lycra | `goldsuit` |
 | [Black catsuit, ladder back](../garment/ladderjersey.md) | Cotton jersey | `ladderjersey` |
 | [Wet-look catsuit, ladder back](../garment/ladderwet.md) | Glossy tricot | `ladderwet` |
+| [Black wet-look halter catsuit, bare back](../garment/wetlookplaysuit.md) | Glossy tricot | `wetlookplaysuit` |
 | [Emerald sequin cross-halter jumpsuit](../garment/emeraldsequinsuit.md) | Sequin mesh | `emeraldsequinsuit` |
 | [Copper sequin plunge jumpsuit](../garment/discosuit.md) | Sequin mesh | `discosuit` |
 | [Camel twill belted jumpsuit, pointed collar](../garment/cameljumpsuit.md) | Chino twill | `cameljumpsuit` |
@@ -151,6 +152,7 @@ All 391 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [White lawn tea gown, ruffled V](../garment/teagown.md) | Cotton batiste | `teagown` |
 | [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
 | [Wine-red faux leather halter top, laced back](../garment/redhalter.md) | Smooth nappa leather | `redhalter` |
+| [Pink mesh halter top, ribbon lacing and ring](../garment/lacedhalter.md) | Stretch mesh (sheer) | `lacedhalter` |
 | [White combinations, cotton lace](../garment/combinations.md) | Cotton batiste | `combinations` |
 | [Ivory silk gown, ruffled neck](../garment/silkgown.md) | Viscose crepe | `silkgown` |
 | [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
@@ -195,6 +197,7 @@ All 391 garments, in the groups of **Cloth → Categories**. A garment can be in
 | [Black halter corset with spikes](../garment/spikecorset.md) | Matt coated stretch | `spikecorset` |
 | [Wine-red faux leather halter top, laced back](../garment/redhalter.md) | Smooth nappa leather | `redhalter` |
 | [Black V-neck top, lace waist](../garment/lacewaisttop.md) | Cotton jersey | `lacewaisttop` |
+| [Pink mesh halter top, ribbon lacing and ring](../garment/lacedhalter.md) | Stretch mesh (sheer) | `lacedhalter` |
 | [White camisole, lace yoke](../garment/camisole.md) | Cotton batiste | `camisole` |
 | [White voile chemisette](../garment/chemisette.md) | Cotton voile (sheer) | `chemisette` |
 | [Grey mohair sweater](../garment/mohairsweater.md) | Brushed mohair knit | `mohairsweater` |
@@ -458,6 +461,7 @@ All 391 garments, in the groups of **Cloth → Categories**. A garment can be in
 
 | Garment | Cloth as designed | Id |
 |---|---|---|
+| [Black faux leather jacket, buckled straps and laced cuffs](../garment/gothjacket.md) | Faux leather | `gothjacket` |
 | [Powder blue linen suit over a white T-shirt, sleeves pushed up](../garment/bluesuittee.md) | Linen | `bluesuittee` |
 | [White linen suit over a pink T-shirt, sleeves pushed up](../garment/whitesuittee.md) | Linen | `whitesuittee` |
 | [Lilac linen blazer, sleeves pushed up](../garment/lilacblazer.md) | Linen | `lilacblazer` |

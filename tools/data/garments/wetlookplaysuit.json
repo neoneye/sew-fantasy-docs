@@ -1,0 +1,171 @@
+{
+ "id": "wetlookplaysuit",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 10,
+  "steps": 9,
+  "machines": 4,
+  "cloths": 1,
+  "buy": "150 cm of 150 cm wide",
+  "seam": 1113.1764973194836,
+  "thread": 132.66521686856467,
+  "sewMin": 54.71341194899355,
+  "cutMin": 58,
+  "level": "Intermediate",
+  "weight": 178
+ },
+ "notions": [
+  "Narrow elastic, 6 to 10 mm wide: about 24 cm (nine tenths of the 27 cm of edge it goes on), plus 10 cm to spare",
+  "Sewing thread: about 140 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Zigzag lockstitch",
+   "stitch": "304"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  }
+ ],
+ "steps": [
+  {
+   "name": "Centre front seam of the halter",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Front and back rise seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Inside leg seam",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Gather the back seam with elastic",
+   "machine": "Zigzag lockstitch (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Coverstitch the leg hems",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Sew the halter to the leggings",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the edges over elastic",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the strings",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, left",
+   "cloth": 0
+  },
+  {
+   "name": "Front leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back leg, right",
+   "cloth": 0
+  },
+  {
+   "name": "Halter front, left",
+   "cloth": 0
+  },
+  {
+   "name": "Halter front, right",
+   "cloth": 0
+  },
+  {
+   "name": "Neck string, left",
+   "cloth": 0
+  },
+  {
+   "name": "Back string, left",
+   "cloth": 0
+  },
+  {
+   "name": "Neck string, right",
+   "cloth": 0
+  },
+  {
+   "name": "Back string, right",
+   "cloth": 0
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Glossy tricot, solid colour",
+   "cid": "gloss",
+   "colour": "#0e0e10",
+   "kind": "knit",
+   "weight": 200,
+   "stretch": 75,
+   "note": "Warp-knitted nylon and elastane with a calendered (hot-rolled) face that gives it a wet shine. Sewn exactly like swim tricot.",
+   "main": true,
+   "buy": 150,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 8920,
+   "buyText": "150 cm of 150 cm wide",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "bodL",
+    "bodR",
+    "tieL",
+    "stringL",
+    "tieR",
+    "stringR"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "gloss",
+   "print": "solid",
+   "colour": "#0e0e10",
+   "ids": [
+    "frontL",
+    "backL",
+    "frontR",
+    "backR",
+    "bodL",
+    "bodR",
+    "tieL",
+    "stringL",
+    "tieR",
+    "stringR"
+   ],
+   "slug": "gloss-solid-0e0e10"
+  }
+ ],
+ "fp": "d891874d"
+}

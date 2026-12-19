@@ -390,7 +390,10 @@
   "cabinwrapdress": "1:d62a0d3e",
   "cabincrewdress": "1:e6f6c71e",
   "redhalter": "1:ac4208f8",
-  "lacewaisttop": "1:756384a2"
+  "lacewaisttop": "1:756384a2",
+  "lacedhalter": "1:37e3ec0",
+  "wetlookplaysuit": "1:d891874d",
+  "gothjacket": "1:fd7fc67e"
  },
  "fabrics": {
   "denim-solid-3a5378": "b31c1e2f",

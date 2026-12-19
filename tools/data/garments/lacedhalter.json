@@ -1,0 +1,266 @@
+{
+ "id": "lacedhalter",
+ "figure": "Woman M",
+ "glance": {
+  "pieces": 16,
+  "steps": 8,
+  "machines": 5,
+  "cloths": 3,
+  "buy": "210 cm off the roll in 3 cloths",
+  "seam": 1707.2326500727725,
+  "thread": 81.9106385560506,
+  "sewMin": 87.14876188145686,
+  "cutMin": 101,
+  "level": "Advanced",
+  "weight": 64
+ },
+ "notions": [
+  "10 × metal ring, 0.9 cm across",
+  "1 × button, 1.2 cm across",
+  "1 × metal ring, 1.7 cm across",
+  "1 × metal ring, 4.8 cm across",
+  "40 × metal ring, 1 cm across",
+  "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
+  "Sewing thread: about 90 m in all, so one 200 m reel"
+ ],
+ "machines": [
+  {
+   "name": "Single-needle lockstitch",
+   "stitch": "301"
+  },
+  {
+   "name": "Bartacker",
+   "stitch": "304"
+  },
+  {
+   "name": "Four-thread overlock",
+   "stitch": "514"
+  },
+  {
+   "name": "Coverstitch",
+   "stitch": "406"
+  },
+  {
+   "name": "Button press",
+   "stitch": ""
+  }
+ ],
+ "steps": [
+  {
+   "name": "Lay the centre strip and the bindings on the front",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Sew on the D-rings",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Join the back to its band",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Side seams",
+   "machine": "Four-thread overlock (stitch 514, 2 needles, 4 threads)"
+  },
+  {
+   "name": "Turn the hem and the back edges",
+   "machine": "Coverstitch (stitch 406, 2 needles, 3 threads)"
+  },
+  {
+   "name": "Attach the collar",
+   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
+  },
+  {
+   "name": "Set the eyelets and hang the ring",
+   "machine": "Button press"
+  },
+  {
+   "name": "Lace the ribbons",
+   "machine": "Bartacker (stitch 304, 1 needle, 2 threads)"
+  }
+ ],
+ "pieces": [
+  {
+   "name": "Front",
+   "cloth": 0
+  },
+  {
+   "name": "Back",
+   "cloth": 0
+  },
+  {
+   "name": "Back band",
+   "cloth": 2
+  },
+  {
+   "name": "Centre strip",
+   "cloth": 2
+  },
+  {
+   "name": "Edge binding, left",
+   "cloth": 2
+  },
+  {
+   "name": "Edge binding, right",
+   "cloth": 2
+  },
+  {
+   "name": "Collar",
+   "cloth": 2
+  },
+  {
+   "name": "Loop for the ring",
+   "cloth": 2
+  },
+  {
+   "name": "Ribbon, left half, upper length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, left half, lower length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, left half, upper length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, left half, lower length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, right half, upper length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, right half, lower length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, right half, upper length",
+   "cloth": 1
+  },
+  {
+   "name": "Ribbon, right half, lower length",
+   "cloth": 1
+  }
+ ],
+ "cloths": [
+  {
+   "text": "Stretch mesh (sheer), solid colour",
+   "cid": "tulle",
+   "colour": "#f2a3bd",
+   "kind": "knit",
+   "weight": 80,
+   "stretch": 100,
+   "note": "A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.",
+   "main": true,
+   "buy": 50,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2088,
+   "buyText": "50 cm of 150 cm wide",
+   "ids": [
+    "front",
+    "back"
+   ]
+  },
+  {
+   "text": "Satin, solid colour",
+   "cid": "satin",
+   "colour": "#f2a3bd",
+   "kind": "woven",
+   "weight": 110,
+   "stretch": 0,
+   "note": "Long floating warp threads make the smooth, shiny face.",
+   "main": false,
+   "buy": 100,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 2495,
+   "buyText": "100 cm of 150 cm wide",
+   "ids": [
+    "ribbonL1a",
+    "ribbonL1b",
+    "ribbonL2a",
+    "ribbonL2b",
+    "ribbonR1a",
+    "ribbonR1b",
+    "ribbonR2a",
+    "ribbonR2b"
+   ]
+  },
+  {
+   "text": "Cotton jersey, solid colour",
+   "cid": "jersey",
+   "colour": "#f2a3bd",
+   "kind": "knit",
+   "weight": 160,
+   "stretch": 35,
+   "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
+   "main": false,
+   "buy": 60,
+   "width": 150,
+   "small": false,
+   "hide": false,
+   "skin": 0,
+   "area": 1235,
+   "buyText": "60 cm of 150 cm wide",
+   "ids": [
+    "backBand",
+    "strip",
+    "bindL",
+    "bindR",
+    "collar",
+    "loop"
+   ]
+  }
+ ],
+ "fabrics": [
+  {
+   "cloth": "tulle",
+   "print": "solid",
+   "colour": "#f2a3bd",
+   "ids": [
+    "front",
+    "back"
+   ],
+   "slug": "tulle-solid-f2a3bd"
+  },
+  {
+   "cloth": "jersey",
+   "print": "solid",
+   "colour": "#f2a3bd",
+   "ids": [
+    "backBand",
+    "strip",
+    "bindL",
+    "bindR",
+    "collar",
+    "loop"
+   ],
+   "slug": "jersey-solid-f2a3bd"
+  },
+  {
+   "cloth": "satin",
+   "print": "solid",
+   "colour": "#f2a3bd",
+   "ids": [
+    "ribbonL1a",
+    "ribbonL1b",
+    "ribbonL2a",
+    "ribbonL2b",
+    "ribbonR1a",
+    "ribbonR1b",
+    "ribbonR2a",
+    "ribbonR2b"
+   ],
+   "slug": "satin-solid-f2a3bd"
+  }
+ ],
+ "fp": "37e3ec0"
+}

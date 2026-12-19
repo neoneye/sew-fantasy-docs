@@ -280,6 +280,18 @@ drawn.
 
 [Its page](../garment/redhalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=redhalter)
 
+## Pink mesh halter top, ribbon lacing and ring
+
+A cropped halter top in see-through pink mesh, after the owner's photos. A jersey collar set with eyelets closes at
+the nape with a button. The front narrows from the side seams up to the collar; the back is mesh above a band of
+jersey. A jersey strip runs down the centre front and the front's slanting edges are bound with jersey, and these
+carry four columns of D-rings. On each half of the front, satin ribbon is laced crosswise from row to row between the
+rings at the strip and those at the edge. A large metal ring hangs from a small one under the collar. Sliders set the
+hem, the height of the back band, the number of rows of D-rings, the width of the ribbon, the size of the ring and
+the height of the collar. The top is also under Lingerie and corsets.
+
+[Its page](../garment/lacedhalter.md) · [Open it](https://neoneye.github.io/sew-fantasy/?stage=finished&g=lacedhalter)
+
 ## Salmon-pink tie-dye henley
 
 A long-sleeved henley in cotton jersey, after the owner's photos, printed with a crumpled tie-dye: soft salmon pink with

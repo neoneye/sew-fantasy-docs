@@ -2,17 +2,17 @@
  "id": "strapplaysuit",
  "figure": "Woman M",
  "glance": {
-  "pieces": 11,
-  "steps": 9,
+  "pieces": 9,
+  "steps": 8,
   "machines": 3,
   "cloths": 1,
-  "buy": "110 cm of 150 cm wide",
-  "seam": 757.824194351585,
-  "thread": 128.13473221965887,
-  "sewMin": 38.53553956581224,
-  "cutMin": 57,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 740.7208831675944,
+  "thread": 127.65583950650714,
+  "sewMin": 35.731480700319075,
+  "cutMin": 51,
   "level": "Intermediate",
-  "weight": 168
+  "weight": 158
  },
  "notions": [
   "Wide elastic for the hip band, 3.1 cm wide: 76 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -64,10 +64,6 @@
   {
    "name": "Sew on the centre strap",
    "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
-  },
-  {
-   "name": "Sew on the crossing straps",
-   "machine": "Single-needle lockstitch (stitch 301, 1 needle, 2 threads)"
   }
  ],
  "pieces": [
@@ -106,14 +102,6 @@
   {
    "name": "Centre front strap",
    "cloth": 0
-  },
-  {
-   "name": "Crossing strap, from the left of the bandeau",
-   "cloth": 0
-  },
-  {
-   "name": "Crossing strap, from the right of the bandeau",
-   "cloth": 0
   }
  ],
  "cloths": [
@@ -126,13 +114,13 @@
    "stretch": 25,
    "note": "A firm, smooth double knit with some stretch both ways. It does not curl, hardly creases and hangs like a woven cloth, so trousers are made of it.",
    "main": true,
-   "buy": 110,
+   "buy": 100,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5077,
-   "buyText": "110 cm of 150 cm wide",
+   "area": 4793,
+   "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
     "backL",
@@ -142,9 +130,7 @@
     "bandeau",
     "waist",
     "collar",
-    "stripF",
-    "diagL",
-    "diagR"
+    "stripF"
    ]
   }
  ],
@@ -162,12 +148,10 @@
     "bandeau",
     "waist",
     "collar",
-    "stripF",
-    "diagL",
-    "diagR"
+    "stripF"
    ],
    "slug": "ponte-solid-fbfbf9"
   }
  ],
- "fp": "10999e71"
+ "fp": "234e4c32"
 }

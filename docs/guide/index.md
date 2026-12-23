@@ -5,8 +5,9 @@ description: "A tour of Sew Fantasy's pages, from Home and Studio to Model, Pose
 # The tour
 
 The page has six steps, named in the header: **1 Studio**, **2 Model**, **3 Pose**, **4 Accessories**, **5 Cloth** and
-**6 Finished**. It opens on Home, which says what Sew Fantasy is, beside the figure; **Start** goes on to Studio, and
-the house button left of the steps comes back. Go through the steps in any order; nothing is lost on the way.
+**6 Finished**. It opens on Home, which says what Sew Fantasy is and lists
+[your mannequins and the examples](mannequins.md), beside the figure; **Start** goes on to Studio, and the house button
+left of the steps comes back. Go through the steps in any order; nothing is lost on the way.
 
 | Page | What it is for |
 |---|---|
@@ -34,7 +35,8 @@ its own view and comes back to where it was left, unless the garment changed. Th
 The figure, the Model and Pose sliders, hair, finish, backdrop, shoes, the garment and the Lab's settings are kept
 in the browser and restored on the next visit. So is the garment as it was left: its fit sliders, its cloth, print and
 colour, a fabric of its own on any piece, its thread, and after **Randomize** the Lab's list of what was changed. A value
-that no longer exists (a cloth or print since renamed) is left as designed. A [link](../develop/links.md) that names a
+that no longer exists (a cloth or print since renamed) is left as designed. That is the one mannequin on the page; to keep
+several, [save them](mannequins.md) under a name. A [link](../develop/links.md) that names a
 figure, shoe or garment uses that instead; one that names a garment shows it as designed.
 
 ## Randomize and Reset

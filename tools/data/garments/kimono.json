@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 4,
   "buy": "520 cm off the roll in 4 cloths",
-  "seam": 1586.7723508494933,
-  "thread": 95.32447614931105,
-  "sewMin": 57.621993224548966,
+  "seam": 1588.142446743844,
+  "thread": 95.40383754211183,
+  "sewMin": 57.70275698430005,
   "cutMin": 120,
   "level": "Advanced",
   "weight": 318
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 20830,
+   "area": 20873,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "front",
@@ -150,7 +150,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2605,
+   "area": 2603,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "obiF",
@@ -172,7 +172,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1261,
+   "area": 1268,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "collarL",
@@ -193,7 +193,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 409,
+   "area": 408,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "obiCord"
@@ -244,5 +244,5 @@
    "slug": "satin-solid-e8c860"
   }
  ],
- "fp": "9dc42b1e"
+ "fp": "c91cef55"
 }

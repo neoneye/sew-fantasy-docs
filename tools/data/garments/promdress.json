@@ -7,16 +7,16 @@
   "machines": 2,
   "cloths": 2,
   "buy": "190 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1149.2966884362875,
-  "thread": 36.00966928225639,
-  "sewMin": 69.22496157682605,
+  "seam": 1147.387778505168,
+  "thread": 36.02791762881921,
+  "sewMin": 69.2267486620952,
   "cutMin": 90,
   "level": "Advanced",
-  "weight": 264
+  "weight": 265
  },
  "notions": [
   "Back zip: one zip about 47 cm long",
-  "Narrow elastic, 6 to 10 mm wide: about 155 cm (nine tenths of the 172 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 156 cm (nine tenths of the 173 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for sleeve band, left, sleeve band, right: about 200 cm²",
   "Sewing thread: about 40 m in all, so one 200 m reel",
   "Thin lining or pocketing cloth: about 4700 cm²"
@@ -158,7 +158,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28816,
+   "area": 28857,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -191,8 +191,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 629,
-   "buyText": "A remnant at least 52 cm × 19 cm",
+   "area": 646,
+   "buyText": "A remnant at least 55 cm × 19 cm",
    "ids": [
     "gloveL",
     "gloveR"
@@ -233,5 +233,5 @@
    "slug": "tulle-lace-16161a"
   }
  ],
- "fp": "28aa3ec1"
+ "fp": "cf0060df"
 }

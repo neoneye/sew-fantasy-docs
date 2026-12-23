@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "190 cm off the roll in 2 cloths",
-  "seam": 1121.173244614406,
-  "thread": 101.17762064657492,
-  "sewMin": 49.47783032615598,
+  "seam": 1122.630646702151,
+  "thread": 101.42448256401602,
+  "sewMin": 49.52438779463599,
   "cutMin": 74,
   "level": "Intermediate",
   "weight": 176
@@ -135,7 +135,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5622,
+   "area": 5629,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -160,7 +160,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1149,
+   "area": 1142,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "strapL",
@@ -200,5 +200,5 @@
    "slug": "vinyl-solid-cf1f2e"
   }
  ],
- "fp": "5455d14c"
+ "fp": "84c00594"
 }

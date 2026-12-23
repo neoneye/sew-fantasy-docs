@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "390 cm off the roll in 2 cloths",
-  "seam": 1768.8300549578967,
-  "thread": 196.6936069178308,
-  "sewMin": 78.41990989181251,
+  "seam": 1775.3255220991207,
+  "thread": 196.89079463908942,
+  "sewMin": 78.56023481385506,
   "cutMin": 100,
   "level": "Advanced",
-  "weight": 619
+  "weight": 617
  },
  "notions": [
   "Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)",
@@ -161,7 +161,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22251,
+   "area": 22159,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1560,
+   "area": 1580,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "tapeBody1",
@@ -232,5 +232,5 @@
    "slug": "chino-solid-f2f2f0"
   }
  ],
- "fp": "544065f3"
+ "fp": "f7d267f0"
 }

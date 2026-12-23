@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 2,
   "buy": "290 cm off the roll in 2 cloths",
-  "seam": 1594.7899051380264,
-  "thread": 68.53427961153753,
-  "sewMin": 55.53525103963277,
+  "seam": 1596.9441967113921,
+  "thread": 68.64780726751272,
+  "sewMin": 55.575216010753216,
   "cutMin": 83,
   "level": "Advanced",
-  "weight": 555
+  "weight": 556
  },
  "notions": [
   "Front zip: one zip about 73 cm long",
@@ -128,7 +128,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12558,
+   "area": 12580,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -152,7 +152,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3273,
+   "area": 3274,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "tapeBody1",
@@ -193,5 +193,5 @@
    "slug": "reflective-tripletrim-c9ccd2"
   }
  ],
- "fp": "c060983f"
+ "fp": "6362ee34"
 }

@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 933.3179699405057,
-  "thread": 57.63150093771144,
-  "sewMin": 42.95613549302045,
+  "seam": 933.6891624302707,
+  "thread": 57.714058957844856,
+  "sewMin": 42.99517109769579,
   "cutMin": 50,
   "level": "Intermediate",
-  "weight": 996
+  "weight": 997
  },
  "notions": [
-  "Back zip: one zip about 48 cm long",
+  "Back zip: one zip about 49 cm long",
   "Sewing thread: about 60 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7112,
+   "area": 7122,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "discs-solid-d3d6dc"
   }
  ],
- "fp": "dd1e60e"
+ "fp": "a4c24108"
 }

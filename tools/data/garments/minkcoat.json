@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "260 cm of 150 cm wide",
-  "seam": 1100.4353733851758,
-  "thread": 30.81219045478492,
-  "sewMin": 53.887342436984675,
+  "seam": 1097.8805590795564,
+  "thread": 30.74065565422757,
+  "sewMin": 53.81255031707702,
   "cutMin": 68,
   "level": "Intermediate",
-  "weight": 2309
+  "weight": 2299
  },
  "notions": [
   "Sewing thread: about 40 m in all, so one 200 m reel",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28867,
+   "area": 28743,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -153,5 +153,5 @@
    "slug": "minkfur-solid-4a0b1b"
   }
  ],
- "fp": "f1ae2078"
+ "fp": "91e149b8"
 }

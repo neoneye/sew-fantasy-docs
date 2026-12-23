@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "290 cm off the roll in 2 cloths",
-  "seam": 1822.8822246896334,
-  "thread": 98.64070229130974,
-  "sewMin": 102.00996452562387,
+  "seam": 1821.6827885511307,
+  "thread": 98.60711807943164,
+  "sewMin": 101.99678276380396,
   "cutMin": 118,
   "level": "Beginner",
   "weight": 142
@@ -167,7 +167,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5712,
+   "area": 5709,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "tape1",
@@ -196,7 +196,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8991,
+   "area": 8983,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "hoop1a",
@@ -262,5 +262,5 @@
    "slug": "batiste-solid-ece6d8"
   }
  ],
- "fp": "bebdcb66"
+ "fp": "f9e871d2"
 }

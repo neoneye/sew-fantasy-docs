@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 997.4639414094923,
-  "thread": 146.00599345702676,
-  "sewMin": 79.92771768973392,
+  "seam": 999.4570925555307,
+  "thread": 146.4023721830463,
+  "sewMin": 80.00800087418058,
   "cutMin": 131,
   "level": "Advanced",
   "weight": 94
@@ -239,7 +239,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4716,
+   "area": 4700,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "vbindL",
@@ -282,7 +282,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 784,
+   "area": 802,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "vmeshL",
@@ -344,5 +344,5 @@
    "slug": "net-fishnet3-f8f8f6"
   }
  ],
- "fp": "d1b4b3c0"
+ "fp": "e7bfe637"
 }

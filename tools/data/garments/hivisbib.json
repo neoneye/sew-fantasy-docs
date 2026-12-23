@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 2,
   "buy": "260 cm off the roll in 2 cloths",
-  "seam": 2935.825516509023,
-  "thread": 163.95314137783794,
-  "sewMin": 157.42291484438087,
+  "seam": 2936.0764757883812,
+  "thread": 163.62647603131282,
+  "sewMin": 157.3753597325267,
   "cutMin": 110,
   "level": "Advanced",
   "weight": 313
@@ -227,7 +227,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16368,
+   "area": 16364,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -310,5 +310,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "91e261c"
+ "fp": "b29d6276"
 }

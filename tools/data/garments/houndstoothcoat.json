@@ -6,13 +6,13 @@
   "steps": 13,
   "machines": 3,
   "cloths": 1,
-  "buy": "320 cm of 150 cm wide",
-  "seam": 1751.8255289097906,
-  "thread": 53.55111480947414,
-  "sewMin": 96.313651512638,
+  "buy": "260 cm of 150 cm wide",
+  "seam": 1749.402867405814,
+  "thread": 53.4832802873628,
+  "sewMin": 96.26019446355534,
   "cutMin": 88,
   "level": "Advanced",
-  "weight": 1478
+  "weight": 1480
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -160,13 +160,13 @@
    "stretch": 2,
    "note": "A heavy woollen twill, fulled and brushed until the weave is closed, as in coats. It does not fray, can be steamed into shape, and is pressed with a cloth over it, or it turns shiny.",
    "main": true,
-   "buy": 320,
+   "buy": 260,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 30800,
-   "buyText": "320 cm of 150 cm wide",
+   "area": 30828,
+   "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
     "sideFL",
@@ -211,5 +211,5 @@
    "slug": "melton-houndstooth-4a3324"
   }
  ],
- "fp": "5a71ecc7"
+ "fp": "70d15d92"
 }

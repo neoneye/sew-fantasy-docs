@@ -62,7 +62,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Front zip: one zip about 62 cm long
+- Front zip: one zip about 61 cm long
 - Iron-on interfacing for mandarin collar: about 300 cm²
 - Sewing thread: about 60 m in all, so one 200 m reel
 

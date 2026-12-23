@@ -1,5 +1,5 @@
 ---
-description: "Wine-red faux leather halter top, laced back: burgundy smooth nappa leather and burgundy satin. 22 pattern pieces, about USD 37 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Wine-red faux leather halter top, laced back: burgundy smooth nappa leather and burgundy satin. 22 pattern pieces, about USD 36 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/redhalter.jpg
 ---
 
@@ -25,7 +25,7 @@ A garment in Sew Fantasy, in *Lingerie and corsets* and *Tops*, made of burgundy
 
 **Smooth nappa leather, solid colour**, burgundy  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 0.31 m² of skin (about 4 sq ft), in skins with a clear area of at least 22 cm × 40 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;30 / EUR&nbsp;26**.  
+To buy: 0.31 m² of skin (about 4 sq ft), in skins with a clear area of at least 21 cm × 40 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;29 / EUR&nbsp;25**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
@@ -45,7 +45,7 @@ Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
 
 </div>
 
-**The cloths in all: about USD&nbsp;37 / EUR&nbsp;32**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;36 / EUR&nbsp;31**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

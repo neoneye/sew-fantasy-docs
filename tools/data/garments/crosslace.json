@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "80 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 940.6493394685345,
-  "thread": 81.31899995391912,
-  "sewMin": 66.21070663802402,
+  "seam": 939.3870195276181,
+  "thread": 81.33032176947546,
+  "sewMin": 66.20700728462847,
   "cutMin": 74,
   "level": "Intermediate",
   "weight": 109
@@ -152,7 +152,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5724,
+   "area": 5725,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -227,5 +227,5 @@
    "slug": "foil-solid-6d655c"
   }
  ],
- "fp": "15fcefbf"
+ "fp": "d6578dc3"
 }

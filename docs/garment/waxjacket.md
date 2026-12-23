@@ -1,5 +1,5 @@
 ---
-description: "Waxed cotton field jacket: brown waxed cotton and brown corduroy. 15 pattern pieces, about USD 57 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Waxed cotton field jacket: brown waxed cotton and brown corduroy. 15 pattern pieces, about USD 55 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/waxjacket.jpg
 ---
 
@@ -42,14 +42,14 @@ Wikipedia: [Waxed cotton](https://en.wikipedia.org/wiki/Waxed_cotton)
 
 **Corduroy, solid colour**, brown  
 A woven cloth, about 320 g/m², stretches 3 %. A cotton velvet whose pile is cut in rows along the cloth, the wales, with the bare ground showing between them. The pile leans one way, so every piece is cut with its top towards the same end of the cloth.  
-To buy: 100 cm of 150 cm wide, about **USD&nbsp;18 / EUR&nbsp;15**.  
+To buy: 90 cm of 150 cm wide, about **USD&nbsp;16 / EUR&nbsp;14**.  
 Wikipedia: [Corduroy](https://en.wikipedia.org/wiki/Corduroy)
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;57 / EUR&nbsp;49**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;55 / EUR&nbsp;47**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

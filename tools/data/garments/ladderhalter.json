@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "110 cm off the roll in 2 cloths",
-  "seam": 827.7348935221592,
-  "thread": 101.34409709268941,
-  "sewMin": 31.955652055907418,
+  "seam": 827.9110180170766,
+  "thread": 101.5575899169325,
+  "sewMin": 32.0016385546667,
   "cutMin": 55,
   "level": "Beginner",
   "weight": 38
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1842,
+   "area": 1838,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,5 +154,5 @@
    "slug": "tricot-mesh-f6f6f3"
   }
  ],
- "fp": "601ff5fa"
+ "fp": "91dd296a"
 }

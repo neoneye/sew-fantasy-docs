@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 3,
   "buy": "340 cm off the roll in 3 cloths",
-  "seam": 2677.0080735012334,
-  "thread": 262.8696981359546,
-  "sewMin": 139.06958916065165,
+  "seam": 2680.982532526144,
+  "thread": 263.2354644348933,
+  "sewMin": 139.13167192596077,
   "cutMin": 139,
   "level": "Advanced",
-  "weight": 544
+  "weight": 545
  },
  "notions": [
   "3 × metal button or ornament, 1.9 cm across",
@@ -254,7 +254,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17226,
+   "area": 17263,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "skirtYokeF",
@@ -289,7 +289,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4819,
+   "area": 4814,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "front",
@@ -313,7 +313,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 144,
+   "area": 148,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "tapeArmL1",
@@ -370,5 +370,5 @@
    "slug": "lame-solid-d3a536"
   }
  ],
- "fp": "81daa7d9"
+ "fp": "35be3fcb"
 }

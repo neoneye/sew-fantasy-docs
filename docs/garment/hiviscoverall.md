@@ -83,7 +83,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)
 - Front zip: one zip about 50 cm long
 - Iron-on interfacing for collar: about 600 cm²
-- Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=hiviscoverall), made by the app for any figure.
 

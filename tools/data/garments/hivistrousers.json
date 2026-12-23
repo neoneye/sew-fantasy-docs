@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 2,
   "buy": "270 cm off the roll in 2 cloths",
-  "seam": 2182.4226562495232,
-  "thread": 205.98769500827385,
-  "sewMin": 105.72535323138968,
+  "seam": 2176.438062491688,
+  "thread": 205.97859448260064,
+  "sewMin": 105.6378034929156,
   "cutMin": 103,
   "level": "Advanced",
-  "weight": 266
+  "weight": 264
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13826,
+   "area": 13707,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -222,7 +222,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1091,
+   "area": 1062,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "tapeLegL1",
@@ -268,5 +268,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "b87e1553"
+ "fp": "69d87a0e"
 }

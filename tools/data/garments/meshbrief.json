@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "50 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 381.9277011327584,
-  "thread": 66.15144357305331,
-  "sewMin": 31.02863782904882,
+  "seam": 381.7994493440033,
+  "thread": 66.12745465360064,
+  "sewMin": 31.02664038759246,
   "cutMin": 64,
   "level": "Intermediate",
   "weight": 48
@@ -131,7 +131,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2358,
+   "area": 2348,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "front",
@@ -161,7 +161,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 356,
+   "area": 363,
    "buyText": "A remnant at least 27 cm × 25 cm",
    "ids": [
     "meshL",
@@ -200,5 +200,5 @@
    "slug": "tulle-solid-141416"
   }
  ],
- "fp": "14978fe1"
+ "fp": "f999ca8a"
 }

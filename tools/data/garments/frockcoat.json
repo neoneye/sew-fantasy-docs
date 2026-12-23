@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "280 cm of 150 cm wide",
-  "seam": 1621.8152854005996,
-  "thread": 49.91082799121679,
-  "sewMin": 91.51028564417078,
+  "seam": 1590.1943933518062,
+  "thread": 49.02544301385057,
+  "sewMin": 90.93187098911932,
   "cutMin": 85,
   "level": "Advanced",
-  "weight": 1314
+  "weight": 1313
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 27382,
+   "area": 27351,
    "buyText": "280 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -211,5 +211,5 @@
    "slug": "melton-solid-1c1c20"
   }
  ],
- "fp": "fc45290d"
+ "fp": "2cd794e1"
 }

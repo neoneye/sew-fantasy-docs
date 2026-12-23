@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "160 cm of 150 cm wide",
-  "seam": 1144.9285740852717,
-  "thread": 36.558000074387614,
-  "sewMin": 76.85729869561676,
+  "seam": 1137.2929134344913,
+  "thread": 36.34420157616575,
+  "sewMin": 76.71292029586084,
   "cutMin": 77,
   "level": "Advanced",
-  "weight": 721
+  "weight": 720
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17169,
+   "area": 17145,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -211,5 +211,5 @@
    "slug": "herringbone-solid-5e5040"
   }
  ],
- "fp": "9db1bb2e"
+ "fp": "a7b26f06"
 }

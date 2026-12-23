@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 3,
   "buy": "190 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 724.4787050417838,
-  "thread": 34.275362435627954,
-  "sewMin": 39.150782334625134,
+  "seam": 722.8452253237157,
+  "thread": 34.17440759629548,
+  "sewMin": 39.11994269417107,
   "cutMin": 70,
   "level": "Intermediate",
   "weight": 206
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7901,
+   "area": 7881,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -157,7 +157,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 472,
+   "area": 470,
    "buyText": "A remnant at least 52 cm × 9.1 cm",
    "ids": [
     "collar"
@@ -198,5 +198,5 @@
    "slug": "ribknit-solid-4a4c52"
   }
  ],
- "fp": "34843110"
+ "fp": "6a7731c4"
 }

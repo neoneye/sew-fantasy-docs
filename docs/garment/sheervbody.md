@@ -95,8 +95,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Back zip: one zip about 53 cm long
-- Narrow elastic, 6 to 10 mm wide: about 238 cm (nine tenths of the 265 cm of edge it goes on), plus 10 cm to spare
+- Back zip: one zip about 54 cm long
+- Narrow elastic, 6 to 10 mm wide: about 239 cm (nine tenths of the 265 cm of edge it goes on), plus 10 cm to spare
 - Clear elastic, 6 to 8 mm wide: about 20 cm, for step 5
 - Sewing thread: about 310 m in all, so two 200 m reels, or cones for the overlocker
 

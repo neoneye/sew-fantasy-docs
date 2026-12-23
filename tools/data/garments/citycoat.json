@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 1,
   "buy": "270 cm of 150 cm wide",
-  "seam": 1333.0936983806796,
-  "thread": 85.24825679586338,
-  "sewMin": 51.042160511921516,
+  "seam": 1333.510205757762,
+  "thread": 85.30582272053357,
+  "sewMin": 51.0891187449961,
   "cutMin": 60,
   "level": "Advanced",
-  "weight": 492
+  "weight": 493
  },
  "notions": [
-  "Front zip: one zip about 62 cm long",
+  "Front zip: one zip about 61 cm long",
   "Sewing thread: about 90 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -111,7 +111,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 18931,
+   "area": 18978,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "front",
@@ -141,5 +141,5 @@
    "slug": "vinyl-citylights-0b0b16"
   }
  ],
- "fp": "ada5317f"
+ "fp": "86b9bd4a"
 }

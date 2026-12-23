@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "90 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1144.9757618618942,
-  "thread": 140.56973999570718,
-  "sewMin": 41.32161902786708,
+  "seam": 1143.8826036677706,
+  "thread": 140.49155590617917,
+  "sewMin": 41.28622206002311,
   "cutMin": 36,
   "level": "Beginner",
   "weight": 83
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3981,
+   "area": 3978,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -137,5 +137,5 @@
    "slug": "gloss-solid-16171e"
   }
  ],
- "fp": "e6621e"
+ "fp": "963aee66"
 }

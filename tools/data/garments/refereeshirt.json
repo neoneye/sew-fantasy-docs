@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "130 cm of 150 cm wide",
-  "seam": 861.7786085318257,
-  "thread": 67.96528412213993,
-  "sewMin": 75.43197634622774,
+  "seam": 857.6343278890282,
+  "thread": 67.82940622798438,
+  "sewMin": 75.35662249902033,
   "cutMin": 53,
   "level": "Advanced",
   "weight": 112
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9755,
+   "area": 9727,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -164,5 +164,5 @@
    "slug": "poplin-refstripe-141416"
   }
  ],
- "fp": "b747288a"
+ "fp": "ba930cc8"
 }

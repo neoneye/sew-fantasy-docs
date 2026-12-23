@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 1,
   "buy": "170 cm of 150 cm wide",
-  "seam": 984.4543914635535,
-  "thread": 59.679718892371014,
-  "sewMin": 42.266858045888675,
+  "seam": 985.0643554460152,
+  "thread": 59.73712100492067,
+  "sewMin": 42.31868155756801,
   "cutMin": 48,
   "level": "Advanced",
   "weight": 157
  },
  "notions": [
-  "Front zip: one zip about 62 cm long",
+  "Front zip: one zip about 61 cm long",
   "Iron-on interfacing for mandarin collar: about 300 cm²",
   "Sewing thread: about 60 m in all, so one 200 m reel"
  ],
@@ -100,7 +100,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13060,
+   "area": 13074,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "front",
@@ -126,5 +126,5 @@
    "slug": "lame-solid-1f4fd8"
   }
  ],
- "fp": "e77efe5a"
+ "fp": "471f82ef"
 }

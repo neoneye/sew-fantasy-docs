@@ -6,13 +6,13 @@
   "steps": 18,
   "machines": 6,
   "cloths": 2,
-  "buy": "180 cm off the roll in 2 cloths",
-  "seam": 1489.133393707397,
-  "thread": 172.3078380151433,
-  "sewMin": 122.19611575607462,
+  "buy": "190 cm off the roll in 2 cloths",
+  "seam": 1486.3069102376528,
+  "thread": 172.34726591676596,
+  "sewMin": 122.1493566920144,
   "cutMin": 99,
   "level": "Advanced",
-  "weight": 266
+  "weight": 267
  },
  "notions": [
   "2 × metal shank button, 1.2 cm across",
@@ -207,7 +207,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7813,
+   "area": 7794,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -234,13 +234,13 @@
    "stretch": 4,
    "note": "A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.",
    "main": false,
-   "buy": 70,
+   "buy": 80,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6538,
-   "buyText": "70 cm of 150 cm wide",
+   "area": 6571,
+   "buyText": "80 cm of 150 cm wide",
    "ids": [
     "skirtYokeF",
     "skirtYokeB",
@@ -284,5 +284,5 @@
    "slug": "gabardine-solid-1f2a4d"
   }
  ],
- "fp": "45406462"
+ "fp": "e08824d8"
 }

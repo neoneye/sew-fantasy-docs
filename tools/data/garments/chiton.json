@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "270 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1318.501143834655,
-  "thread": 152.2461787090981,
-  "sewMin": 57.1781016596121,
+  "seam": 1322.289432900082,
+  "thread": 152.88799573197105,
+  "sewMin": 57.245210898924384,
   "cutMin": 65,
   "level": "Intermediate",
   "weight": 102
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17353,
+   "area": 17418,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "bodiceF",
@@ -139,8 +139,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 524,
-   "buyText": "A remnant at least 96 cm × 9 cm",
+   "area": 525,
+   "buyText": "A remnant at least 96 cm × 9.1 cm",
    "ids": [
     "yokeF",
     "yokeB",
@@ -174,5 +174,5 @@
    "slug": "lame-solid-c9a544"
   }
  ],
- "fp": "da2eef0e"
+ "fp": "7133fc54"
 }

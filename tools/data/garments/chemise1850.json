@@ -6,13 +6,13 @@
   "steps": 9,
   "machines": 3,
   "cloths": 1,
-  "buy": "210 cm of 150 cm wide",
-  "seam": 1245.9863360405302,
-  "thread": 205.42077291619879,
-  "sewMin": 54.96012218076035,
-  "cutMin": 57,
+  "buy": "200 cm of 150 cm wide",
+  "seam": 1247.4953902617567,
+  "thread": 205.69012650083442,
+  "sewMin": 54.96361891569656,
+  "cutMin": 58,
   "level": "Intermediate",
-  "weight": 292
+  "weight": 293
  },
  "notions": [
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
@@ -111,13 +111,13 @@
    "stretch": 0,
    "note": "Plain weave of flax; the uneven yarn shows as slubs.",
    "main": true,
-   "buy": 210,
+   "buy": 200,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16246,
-   "buyText": "210 cm of 150 cm wide",
+   "area": 16285,
+   "buyText": "200 cm of 150 cm wide",
    "ids": [
     "front",
     "back",
@@ -146,5 +146,5 @@
    "slug": "linen-solid-f1ece0"
   }
  ],
- "fp": "8adcdcba"
+ "fp": "b2b0bbfc"
 }

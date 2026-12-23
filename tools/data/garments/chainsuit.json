@@ -6,17 +6,17 @@
   "steps": 7,
   "machines": 4,
   "cloths": 2,
-  "buy": "130 cm off the roll in 2 cloths",
-  "seam": 1251.8665984727793,
-  "thread": 139.67791682183025,
-  "sewMin": 44.411942609151254,
+  "buy": "140 cm off the roll in 2 cloths",
+  "seam": 1248.7841134546525,
+  "thread": 139.12053169172088,
+  "sewMin": 44.32350886129146,
   "cutMin": 58,
   "level": "Intermediate",
   "weight": 58
  },
  "notions": [
   "1 × metal ring, 3 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 271 cm (nine tenths of the 301 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 269 cm (nine tenths of the 299 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 140 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2276,
+   "area": 2264,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -132,13 +132,13 @@
    "stretch": 0,
    "note": "Thousands of small metal plates, each held to its neighbours by four rings. It drapes like heavy cloth but is not sewn through: panels are joined by opening rings with pliers, and cut with snips. The machine steps shown here are where a cloth lining and the straps are sewn.",
    "main": false,
-   "buy": 60,
+   "buy": 70,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 165,
-   "buyText": "60 cm of 150 cm wide",
+   "area": 169,
+   "buyText": "70 cm of 150 cm wide",
    "ids": [
     "chain"
    ]
@@ -169,5 +169,5 @@
    "slug": "chainmail-solid-d9b24a"
   }
  ],
- "fp": "48049fe7"
+ "fp": "2d7750fa"
 }

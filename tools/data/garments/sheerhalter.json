@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "230 cm of 150 cm wide",
-  "seam": 840.4998264746648,
-  "thread": 24.93399514129061,
-  "sewMin": 45.66759841623772,
+  "seam": 839.6502278422611,
+  "thread": 24.91020637958331,
+  "sewMin": 45.654055828535434,
   "cutMin": 67,
   "level": "Beginner",
   "weight": 75
@@ -118,7 +118,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13655,
+   "area": 13604,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -156,5 +156,5 @@
    "slug": "shimmervoile-solid-b39680"
   }
  ],
- "fp": "71c796a3"
+ "fp": "6755a1c6"
 }

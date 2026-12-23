@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 705.0950817043655,
-  "thread": 114.57346432942452,
-  "sewMin": 40.674515222018805,
+  "seam": 706.6539740422566,
+  "thread": 114.85180267041012,
+  "sewMin": 40.72775216550763,
   "cutMin": 54,
   "level": "Beginner",
   "weight": 85
  },
  "notions": [
-  "Wide elastic for the elastic waistband, 4.9 cm wide: 87 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 88 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Iron-on interfacing for elastic waistband: about 500 cm²",
   "Sewing thread: about 120 m in all, so one 200 m reel"
  ],
@@ -104,7 +104,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13080,
+   "area": 13090,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -134,5 +134,5 @@
    "slug": "nylontaffeta-solid-3b2433"
   }
  ],
- "fp": "ec614259"
+ "fp": "78c2f27"
 }

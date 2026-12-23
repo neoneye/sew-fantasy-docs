@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 3,
   "buy": "470 cm off the roll in 3 cloths",
-  "seam": 3227.6926798367276,
-  "thread": 290.5697279011194,
-  "sewMin": 218.4432891961468,
+  "seam": 3268.5425135677224,
+  "thread": 291.9383769910616,
+  "sewMin": 219.18882102052734,
   "cutMin": 151,
   "level": "Advanced",
-  "weight": 631
+  "weight": 628
  },
  "notions": [
   "Trousers: fly zip: one zip about 13 cm long",
@@ -274,7 +274,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17294,
+   "area": 17189,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -307,7 +307,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11953,
+   "area": 11929,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -336,7 +336,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2454,
+   "area": 2441,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "vestBack"
@@ -394,5 +394,5 @@
    "slug": "satin-solid-1a2140"
   }
  ],
- "fp": "2208805b"
+ "fp": "6c9714a6"
 }

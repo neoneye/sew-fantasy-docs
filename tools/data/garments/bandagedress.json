@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "70 cm of 150 cm wide",
-  "seam": 1050.3272336809068,
-  "thread": 170.9419434620443,
-  "sewMin": 43.05646766385922,
+  "seam": 1045.8844648732536,
+  "thread": 170.1747188317029,
+  "sewMin": 42.92613031517873,
   "cutMin": 79,
   "level": "Beginner",
-  "weight": 215
+  "weight": 214
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 73 cm (nine tenths of the 81 cm of edge it goes on), plus 10 cm to spare",
@@ -139,7 +139,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6517,
+   "area": 6493,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "bandF1",
@@ -191,5 +191,5 @@
    "slug": "ponte-solid-b3142a"
   }
  ],
- "fp": "b6fb6f03"
+ "fp": "62a43cc4"
 }

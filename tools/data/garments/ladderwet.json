@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "150 cm of 150 cm wide",
-  "seam": 904.642211939087,
-  "thread": 126.2038785055357,
-  "sewMin": 54.586704685152085,
+  "seam": 906.5837774126682,
+  "thread": 126.7059645612921,
+  "sewMin": 54.68409917654392,
   "cutMin": 75,
   "level": "Intermediate",
   "weight": 215
@@ -160,7 +160,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10774,
+   "area": 10765,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -206,5 +206,5 @@
    "slug": "gloss-solid-121214"
   }
  ],
- "fp": "def18048"
+ "fp": "79dbc9d2"
 }

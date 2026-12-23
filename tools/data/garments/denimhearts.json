@@ -7,9 +7,9 @@
   "machines": 7,
   "cloths": 2,
   "buy": "110 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1382.4285742489674,
-  "thread": 127.33712262203825,
-  "sewMin": 97.15348481465857,
+  "seam": 1385.4708939811967,
+  "thread": 127.52552429532858,
+  "sewMin": 97.21561976990932,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 157
@@ -186,7 +186,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4266,
+   "area": 4281,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -219,7 +219,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 727,
+   "area": 728,
    "buyText": "A remnant at least 146 cm × 8.5 cm",
    "ids": [
     "cuffL",
@@ -261,5 +261,5 @@
    "slug": "jersey-solid-c4dbf0"
   }
  ],
- "fp": "63fbf9aa"
+ "fp": "6828d1ed"
 }

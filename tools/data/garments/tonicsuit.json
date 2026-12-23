@@ -7,18 +7,18 @@
   "machines": 6,
   "cloths": 1,
   "buy": "320 cm of 150 cm wide",
-  "seam": 2833.2999026358984,
-  "thread": 229.8683586893758,
-  "sewMin": 168.09677411166948,
-  "cutMin": 124,
+  "seam": 2798.5859265520867,
+  "thread": 229.0557382532773,
+  "sewMin": 167.48201810960543,
+  "cutMin": 123,
   "level": "Advanced",
-  "weight": 748
+  "weight": 744
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
   "1 × button, 1.5 cm across",
   "3 × button, 2.3 cm across",
-  "Iron-on interfacing for waistband, collar: about 1300 cm²",
+  "Iron-on interfacing for waistband, collar: about 1200 cm²",
   "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 21500 cm²"
  ],
@@ -271,7 +271,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28760,
+   "area": 28616,
    "buyText": "320 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -341,5 +341,5 @@
    "slug": "tonic-solid-2b3550"
   }
  ],
- "fp": "f0677e9e"
+ "fp": "e16a5bd6"
 }

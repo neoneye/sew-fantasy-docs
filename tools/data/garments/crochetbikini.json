@@ -7,9 +7,9 @@
   "machines": 0,
   "cloths": 3,
   "buy": "220 cm off the roll in 3 cloths",
-  "seam": 9.510588077309867,
-  "thread": 0.2662964661646763,
-  "sewMin": 9.201593320223395,
+  "seam": 9.456520232572815,
+  "thread": 0.26478256651203885,
+  "sewMin": 9.199474168920048,
   "cutMin": 93,
   "level": "Beginner",
   "weight": 118
@@ -118,7 +118,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 832,
+   "area": 831,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "botF",
@@ -168,7 +168,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 779,
+   "area": 775,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "tieL",
@@ -216,5 +216,5 @@
    "slug": "cottoncrochet-crochetmesh-7fd0d2"
   }
  ],
- "fp": "ec611e63"
+ "fp": "f1ec861f"
 }

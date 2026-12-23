@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "170 cm of 150 cm wide",
-  "seam": 1485.0997269359668,
-  "thread": 251.11833201099986,
-  "sewMin": 68.66476831701432,
+  "seam": 1494.741436955753,
+  "thread": 252.42690933885402,
+  "sewMin": 68.88169914159741,
   "cutMin": 74,
   "level": "Advanced",
   "weight": 172
@@ -203,5 +203,5 @@
    "slug": "crepe-solid-5d2a5e"
   }
  ],
- "fp": "d62a0d3e"
+ "fp": "cf2cd2c1"
 }

@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 3,
   "buy": "290 cm off the roll in 3 cloths",
-  "seam": 1579.8478485535736,
-  "thread": 158.92337276224728,
-  "sewMin": 111.38093453767448,
+  "seam": 1575.7286606927833,
+  "thread": 158.73714626641583,
+  "sewMin": 111.30222333507797,
   "cutMin": 119,
   "level": "Advanced",
-  "weight": 454
+  "weight": 453
  },
  "notions": [
   "9 × button, 1.1 cm across",
@@ -193,7 +193,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5744,
+   "area": 5746,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "vestFront",
@@ -214,7 +214,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13809,
+   "area": 13771,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -243,7 +243,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1775,
+   "area": 1767,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "vestArmRibL",
@@ -297,5 +297,5 @@
    "slug": "ribknit-solid-7c7f86"
   }
  ],
- "fp": "468dd7a2"
+ "fp": "1ead966b"
 }

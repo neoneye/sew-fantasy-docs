@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "60 cm of 150 cm wide",
-  "seam": 524.7864382513194,
-  "thread": 57.46116472447958,
-  "sewMin": 26.288543393786853,
+  "seam": 522.6707423835547,
+  "thread": 57.35428296104151,
+  "sewMin": 26.28444465556157,
   "cutMin": 40,
   "level": "Beginner",
   "weight": 59
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2962,
+   "area": 2947,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -127,5 +127,5 @@
    "slug": "gloss-solid-f6f4ee"
   }
  ],
- "fp": "508a113b"
+ "fp": "f127499e"
 }

@@ -89,7 +89,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - 7 × button, 1.1 cm across
 - 2 × metal button or ornament, 1.2 cm across
 - 1 × belt buckle, to take a belt 3 cm wide
-- Iron-on interfacing for collar, front band, turned-back cuff, left, turned-back cuff, right, belt: about 1800 cm²
+- Iron-on interfacing for collar, front band, turned-back cuff, left, turned-back cuff, right, belt: about 1700 cm²
 - Sewing thread: about 120 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=plaidshirtdress), made by the app for any figure.

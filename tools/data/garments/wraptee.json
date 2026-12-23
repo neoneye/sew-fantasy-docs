@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 620.6606590961128,
-  "thread": 101.7563496860455,
-  "sewMin": 32.92373983238728,
+  "seam": 620.034384292402,
+  "thread": 101.4085010834502,
+  "sewMin": 32.91853216897655,
   "cutMin": 44,
   "level": "Intermediate",
-  "weight": 56
+  "weight": 55
  },
  "notions": [
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 2",
@@ -107,7 +107,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3477,
+   "area": 3463,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -137,5 +137,5 @@
    "slug": "jersey-solid-f5f6f7"
   }
  ],
- "fp": "591e7269"
+ "fp": "4464537f"
 }

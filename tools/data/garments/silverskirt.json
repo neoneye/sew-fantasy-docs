@@ -7,16 +7,16 @@
   "machines": 2,
   "cloths": 1,
   "buy": "50 cm of 150 cm wide",
-  "seam": 617.8418946040306,
-  "thread": 109.70161518837772,
-  "sewMin": 27.86849412608018,
+  "seam": 620.7706122851337,
+  "thread": 110.21883760141917,
+  "sewMin": 27.918063206089673,
   "cutMin": 35,
   "level": "Beginner",
-  "weight": 60
+  "weight": 61
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
-  "Sewing thread: about 110 m in all, so one 200 m reel"
+  "Sewing thread: about 120 m in all, so one 200 m reel"
  ],
  "machines": [
   {
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2879,
+   "area": 2899,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "foil-solid-c9ccd2"
   }
  ],
- "fp": "175c0fd2"
+ "fp": "76cbacaa"
 }

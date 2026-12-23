@@ -7,9 +7,9 @@
   "machines": 6,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 2627.1586476125385,
-  "thread": 155.31046904873637,
-  "sewMin": 149.4355038417767,
+  "seam": 2627.3932555735373,
+  "thread": 154.9833458652972,
+  "sewMin": 149.38765803981838,
   "cutMin": 82,
   "level": "Advanced",
   "weight": 655
@@ -207,7 +207,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16368,
+   "area": 16364,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -255,5 +255,5 @@
    "slug": "canvas-solid-7a5130"
   }
  ],
- "fp": "e2177d0a"
+ "fp": "14a3a780"
 }

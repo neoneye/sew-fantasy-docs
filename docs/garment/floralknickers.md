@@ -1,5 +1,5 @@
 ---
-description: "Pink satin knickers, flowered sides and lace: peach satin, pink hosiery net (fine flowered lace) and peach satin (red roses). 20 pattern pieces, about USD 21 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pink satin knickers, flowered sides and lace: peach satin, pink hosiery net (fine flowered lace) and peach satin (red roses). 20 pattern pieces, about USD 22 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/floralknickers.jpg
 ---
 
@@ -51,14 +51,14 @@ Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://e
 
 **Satin, red roses**, peach  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
-To buy: 40 cm of 150 cm wide, about **USD&nbsp;4 / EUR&nbsp;3**.  
+To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;21 / EUR&nbsp;18**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;22 / EUR&nbsp;19**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

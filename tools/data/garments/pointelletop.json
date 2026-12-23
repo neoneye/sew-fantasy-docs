@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 2,
   "buy": "170 cm off the roll in 2 cloths",
-  "seam": 477.4376920796141,
-  "thread": 85.67179134313746,
-  "sewMin": 57.76051258069367,
+  "seam": 476.4760139681132,
+  "thread": 85.50823996876046,
+  "sewMin": 57.734601497341714,
   "cutMin": 77,
   "level": "Beginner",
-  "weight": 155
+  "weight": 154
  },
  "notions": [
   "7 × button, 1 cm across",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5616,
+   "area": 5610,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 743,
+   "area": 740,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "edgeF",
@@ -199,5 +199,5 @@
    "slug": "ribknit-solid-17171a"
   }
  ],
- "fp": "39db1b4a"
+ "fp": "c96be47e"
 }

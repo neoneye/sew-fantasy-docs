@@ -7,9 +7,9 @@
   "machines": 7,
   "cloths": 2,
   "buy": "490 cm off the roll in 2 cloths",
-  "seam": 2899.6321187717426,
-  "thread": 396.7014926559897,
-  "sewMin": 121.25831978091374,
+  "seam": 2891.3876881952497,
+  "thread": 395.4419920871269,
+  "sewMin": 121.13098424471643,
   "cutMin": 115,
   "level": "Advanced",
   "weight": 243
@@ -209,7 +209,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 18904,
+   "area": 18949,
    "buyText": "290 cm of 150 cm wide",
    "ids": [
     "band",
@@ -240,7 +240,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13434,
+   "area": 13444,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -284,5 +284,5 @@
    "slug": "batiste-floral-5c6f9e"
   }
  ],
- "fp": "6e178011"
+ "fp": "a5a5b7f7"
 }

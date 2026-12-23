@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 1314.6520304642831,
-  "thread": 91.36578187792234,
-  "sewMin": 50.04721921338587,
+  "seam": 1315.743053026908,
+  "thread": 91.48485252881434,
+  "sewMin": 50.100969493859466,
   "cutMin": 57,
   "level": "Intermediate",
-  "weight": 172
+  "weight": 173
  },
  "notions": [
-  "Back zip: one zip about 49 cm long",
+  "Back zip: one zip about 50 cm long",
   "Sewing thread: about 100 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13260,
+   "area": 13293,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "crepe-floral-27324f"
   }
  ],
- "fp": "b0d94a25"
+ "fp": "6bcc848c"
 }

@@ -1,5 +1,5 @@
 ---
-description: "Black leather jacket and trousers: black smooth nappa leather and red satin. 28 pattern pieces, about USD 277 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Black leather jacket and trousers: black smooth nappa leather and red satin. 28 pattern pieces, about USD 275 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/leathercostume.jpg
 ---
 
@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Trousers*, *Jackets* and *Two-piece sets*, made of
 
 **Smooth nappa leather, solid colour**, black  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 2.83 m² of skin (about 31 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;269 / EUR&nbsp;231**.  
+To buy: 2.81 m² of skin (about 31 sq ft), in skins with a clear area of at least 51 cm × 97 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;267 / EUR&nbsp;230**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
 
 </div>
 
-**The cloths in all: about USD&nbsp;277 / EUR&nbsp;238**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;275 / EUR&nbsp;237**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

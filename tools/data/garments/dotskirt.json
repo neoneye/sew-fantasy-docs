@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 981.241774880043,
-  "thread": 112.76581499008563,
-  "sewMin": 25.649244373733247,
+  "seam": 984.0679139884969,
+  "thread": 113.12668439016912,
+  "sewMin": 25.696816644557423,
   "cutMin": 44,
   "level": "Beginner",
   "weight": 77
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 129 cm (nine tenths of the 144 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 130 cm (nine tenths of the 144 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 120 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5931,
+   "area": 5956,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -127,5 +127,5 @@
    "slug": "crepe-dots-e3222b"
   }
  ],
- "fp": "906070ed"
+ "fp": "fbf5add7"
 }

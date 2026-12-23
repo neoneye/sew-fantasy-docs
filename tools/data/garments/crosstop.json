@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "50 cm of 150 cm wide",
-  "seam": 315.85849412340207,
-  "thread": 55.36824067160819,
-  "sewMin": 17.34035155753388,
+  "seam": 315.5420838342406,
+  "thread": 55.31262656753765,
+  "sewMin": 17.339007020310344,
   "cutMin": 40,
   "level": "Beginner",
   "weight": 31
@@ -92,7 +92,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2367,
+   "area": 2358,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "crossL",
@@ -120,5 +120,5 @@
    "slug": "crepe-solid-f3efe4"
   }
  ],
- "fp": "d2173909"
+ "fp": "e9769100"
 }

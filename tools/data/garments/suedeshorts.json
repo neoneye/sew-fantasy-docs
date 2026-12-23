@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 2,
   "buy": "0.56 m² of leather, 1 small remnant",
-  "seam": 457.54800922343816,
-  "thread": 13.161344258256268,
-  "sewMin": 36.59155641811894,
+  "seam": 459.6593304451517,
+  "thread": 13.220461252464244,
+  "sewMin": 36.62999270400963,
   "cutMin": 53,
   "level": "Intermediate",
   "weight": 183
@@ -18,7 +18,7 @@
   "Pocket zip, left: one zip about 11 cm long",
   "Pocket zip, right: one zip about 11 cm long",
   "Side zip: one zip about 16 cm long",
-  "Wide elastic for the waistband, 4.4 cm wide: 82 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the waistband, 4.4 cm wide: 83 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Sewing thread: about 20 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -121,9 +121,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.5572026263400086,
-   "area": 4286,
-   "buyText": "0.56 m² of skin (about 6 sq ft), in skins with a clear area of at least 42 cm × 91 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 0.5576616327745236,
+   "area": 4290,
+   "buyText": "0.56 m² of skin (about 7 sq ft), in skins with a clear area of at least 43 cm × 92 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "sideL",
@@ -183,5 +183,5 @@
    "slug": "satin-solid-dcc3a0"
   }
  ],
- "fp": "aac386be"
+ "fp": "45ff25dc"
 }

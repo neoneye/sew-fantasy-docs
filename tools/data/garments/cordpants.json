@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "210 cm of 150 cm wide",
-  "seam": 2499.122361080672,
-  "thread": 218.33932300871058,
-  "sewMin": 120.80142780887326,
-  "cutMin": 75,
+  "seam": 2500.944661282684,
+  "thread": 218.5600172103788,
+  "sewMin": 120.85377622284243,
+  "cutMin": 74,
   "level": "Advanced",
-  "weight": 446
+  "weight": 442
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -178,7 +178,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13949,
+   "area": 13813,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -222,5 +222,5 @@
    "slug": "corduroy-solid-ad7a38"
   }
  ],
- "fp": "2c168109"
+ "fp": "2ab3ac43"
 }

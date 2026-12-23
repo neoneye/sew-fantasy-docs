@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "260 cm off the roll in 2 cloths",
-  "seam": 1160.4798019154366,
-  "thread": 63.061067861415765,
-  "sewMin": 59.67646128595329,
+  "seam": 1163.4544093214881,
+  "thread": 63.18887700965661,
+  "sewMin": 59.76299404293221,
   "cutMin": 68,
   "level": "Advanced",
   "weight": 178
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11934,
+   "area": 11957,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -146,7 +146,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 718,
+   "area": 717,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "belt"
@@ -178,5 +178,5 @@
    "slug": "pu-solid-1c2340"
   }
  ],
- "fp": "e6f6c71e"
+ "fp": "2f10b218"
 }

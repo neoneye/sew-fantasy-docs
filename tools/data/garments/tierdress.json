@@ -7,16 +7,16 @@
   "machines": 5,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 4062.232615930849,
-  "thread": 307.84238116203204,
-  "sewMin": 138.70409601686416,
+  "seam": 4063.2089656289954,
+  "thread": 307.4258888637675,
+  "sewMin": 138.66011706132628,
   "cutMin": 152,
   "level": "Advanced",
   "weight": 259
  },
  "notions": [
   "Shirring elastic (elastic thread) for the bobbin: about 9 m, so one 20 m reel",
-  "Narrow elastic, 6 to 10 mm wide: about 119 cm (nine tenths of the 133 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 120 cm (nine tenths of the 133 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 310 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
@@ -268,7 +268,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 19273,
+   "area": 19228,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "tier11",
@@ -312,7 +312,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3257,
+   "area": 3272,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "lace11",
@@ -377,5 +377,5 @@
    "slug": "poplin-ladderlace-6a6472"
   }
  ],
- "fp": "e3f4c547"
+ "fp": "d736b969"
 }

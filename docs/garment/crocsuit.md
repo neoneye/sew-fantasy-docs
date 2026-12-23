@@ -1,5 +1,5 @@
 ---
-description: "Crocodile jacket with leather trousers: red crocodile-embossed leather, burgundy smooth nappa leather and burgundy crocodile-embossed leather. 22 pattern pieces, about USD 253 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Crocodile jacket with leather trousers: red crocodile-embossed leather, burgundy smooth nappa leather and burgundy crocodile-embossed leather. 22 pattern pieces, about USD 254 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/crocsuit.jpg
 ---
 
@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Trousers*, *Jackets* and *Two-piece sets*, made of
 
 **Crocodile-embossed leather, solid colour**, red  
 Leather, about 720 g/m², no stretch. Cowhide pressed between heated plates that carry a crocodile skin: rows of large, nearly square tiles from the belly, shrinking to small rounded scales towards the flanks. The plate is taken from a real hide, so no two rows are alike. The tops of the scales take a glaze and rub paler with wear; the grooves stay dark.  
-To buy: 1.39 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;111 / EUR&nbsp;95**.  
+To buy: 1.40 m² of skin (about 16 sq ft), in skins with a clear area of at least 40 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;112 / EUR&nbsp;96**.  
 Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>
@@ -42,7 +42,7 @@ Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 **Smooth nappa leather, solid colour**, burgundy  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 1.46 m² of skin (about 16 sq ft), in skins with a clear area of at least 43 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;139 / EUR&nbsp;120**.  
+To buy: 1.46 m² of skin (about 16 sq ft), in skins with a clear area of at least 43 cm × 97 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;139 / EUR&nbsp;120**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
@@ -64,7 +64,7 @@ Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>
 
-**The cloths in all: about USD&nbsp;253 / EUR&nbsp;218**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;254 / EUR&nbsp;218**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

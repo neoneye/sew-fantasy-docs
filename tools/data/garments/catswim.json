@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "180 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 1159.3844444119695,
-  "thread": 142.49412142338596,
-  "sewMin": 41.53394926282217,
+  "seam": 1158.1254405573723,
+  "thread": 142.39412799302272,
+  "sewMin": 41.49533058336888,
   "cutMin": 51,
   "level": "Beginner",
   "weight": 77
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1837,
+   "area": 1842,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front"
@@ -128,7 +128,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2060,
+   "area": 2050,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "back"
@@ -164,5 +164,5 @@
    "slug": "tricot-solid-1f2f5c"
   }
  ],
- "fp": "cc764f24"
+ "fp": "61c94b35"
 }

@@ -6,13 +6,13 @@
   "steps": 12,
   "machines": 5,
   "cloths": 3,
-  "buy": "400 cm off the roll in 3 cloths",
-  "seam": 2415.6402889666533,
-  "thread": 209.62560237587047,
-  "sewMin": 88.53343009423091,
-  "cutMin": 100,
+  "buy": "390 cm off the roll in 3 cloths",
+  "seam": 2413.892029241103,
+  "thread": 209.75920861830906,
+  "sewMin": 88.51492063971492,
+  "cutMin": 99,
   "level": "Advanced",
-  "weight": 712
+  "weight": 707
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -153,7 +153,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15595,
+   "area": 15472,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -174,13 +174,13 @@
    "stretch": 0,
    "note": "A cloth coated with millions of tiny glass beads over an aluminium layer. Each bead sends light straight back to where it came from, so the cloth is dull grey by day and blazes white in headlamps or a camera flash.",
    "main": false,
-   "buy": 70,
+   "buy": 60,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 847,
-   "buyText": "70 cm of 150 cm wide",
+   "area": 834,
+   "buyText": "60 cm of 150 cm wide",
    "ids": [
     "tapeLegL1",
     "tapeLegR1"
@@ -245,5 +245,5 @@
    "slug": "canvas-solid-1a1a1c"
   }
  ],
- "fp": "22156365"
+ "fp": "d31b809f"
 }

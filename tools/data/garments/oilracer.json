@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1397.392299964249,
-  "thread": 159.8228019781778,
-  "sewMin": 52.81429597114098,
+  "seam": 1398.9875765062354,
+  "thread": 160.03850779030154,
+  "sewMin": 52.85440142912587,
   "cutMin": 41,
   "level": "Beginner",
   "weight": 76
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 282 cm (nine tenths of the 313 cm of edge it goes on), plus 10 cm to spare",
-  "Sewing thread: about 160 m in all, so one 200 m reel"
+  "Sewing thread: about 170 m in all, so one 200 m reel"
  ],
  "machines": [
   {
@@ -107,7 +107,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3784,
+   "area": 3790,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -135,5 +135,5 @@
    "slug": "filmlycra-oilbloom-3a2a52"
   }
  ],
- "fp": "3eb75ef0"
+ "fp": "22076d39"
 }

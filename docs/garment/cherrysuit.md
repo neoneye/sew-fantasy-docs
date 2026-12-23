@@ -79,7 +79,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Narrow elastic, 6 to 10 mm wide: about 413 cm (nine tenths of the 459 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 415 cm (nine tenths of the 461 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=cherrysuit), made by the app for any figure.

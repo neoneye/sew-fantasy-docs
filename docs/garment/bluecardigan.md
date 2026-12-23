@@ -57,7 +57,7 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 **Fine rib, solid colour**, olive  
 A knit, about 200 g/m², stretches 90 %. A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.  
-To buy: a remnant at least 111 cm × 12 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 110 cm × 12 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting))
 
 </div>

@@ -6,13 +6,13 @@
   "steps": 15,
   "machines": 4,
   "cloths": 2,
-  "buy": "80 cm off the roll in 1 cloth, 1.30 m² of leather",
-  "seam": 1257.2121947897806,
-  "thread": 42.401941454113846,
-  "sewMin": 94.02576666903644,
+  "buy": "80 cm off the roll in 1 cloth, 1.29 m² of leather",
+  "seam": 1255.7528016124904,
+  "thread": 42.36107844514973,
+  "sewMin": 94.02268639386321,
   "cutMin": 92,
   "level": "Advanced",
-  "weight": 531
+  "weight": 527
  },
  "notions": [
   "6 × dark button, 1.1 cm across",
@@ -180,9 +180,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.2981296443801364,
-   "area": 9986,
-   "buyText": "1.30 m² of skin (about 14 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.2898438610394751,
+   "area": 9922,
+   "buyText": "1.29 m² of skin (about 14 sq ft), in skins with a clear area of at least 51 cm × 97 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "frontR",
@@ -214,7 +214,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1044,
+   "area": 1039,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "collarLining",
@@ -256,5 +256,5 @@
    "slug": "satin-solid-c4161f"
   }
  ],
- "fp": "116ff552"
+ "fp": "2e23b051"
 }

@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 2,
   "buy": "1.81 m² of leather, 1 small remnant",
-  "seam": 1829.1686265586459,
-  "thread": 51.21672154364207,
-  "sewMin": 106.38922259297091,
+  "seam": 1825.6819827479917,
+  "thread": 51.11909551694376,
+  "sewMin": 106.31105911830868,
   "cutMin": 81,
   "level": "Advanced",
-  "weight": 754
+  "weight": 752
  },
  "notions": [
   "Collar zip: one zip about 46 cm long",
@@ -39,10 +39,10 @@
   "Hem band zip: one zip about 10 cm long",
   "Armhole zip: one zip about 55 cm long",
   "Upper arm zip: one zip about 8 cm long",
-  "Forearm zip: one zip about 18 cm long",
+  "Forearm zip: one zip about 19 cm long",
   "Armhole zip: one zip about 55 cm long",
   "Upper arm zip: one zip about 8 cm long",
-  "Forearm zip: one zip about 18 cm long",
+  "Forearm zip: one zip about 19 cm long",
   "10 × press stud, 1 cm across",
   "Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.",
   "Sewing thread: about 60 m in all, so one 200 m reel",
@@ -208,9 +208,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.8102831801103592,
-   "area": 13925,
-   "buyText": "1.81 m² of skin (about 20 sq ft), in skins with a clear area of at least 27 cm × 108 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.8052094808811814,
+   "area": 13886,
+   "buyText": "1.81 m² of skin (about 20 sq ft), in skins with a clear area of at least 27 cm × 107 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "frontR",
@@ -284,5 +284,5 @@
    "slug": "ringmesh-solid-c4c7cd"
   }
  ],
- "fp": "eb05e47c"
+ "fp": "8df238b3"
 }

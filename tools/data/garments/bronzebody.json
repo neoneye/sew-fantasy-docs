@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 1123.4035594912318,
-  "thread": 145.40718991541314,
-  "sewMin": 46.244421760480456,
+  "seam": 1127.0581515026856,
+  "thread": 145.94527416990752,
+  "sewMin": 46.333254216626756,
   "cutMin": 41,
   "level": "Intermediate",
   "weight": 132
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 180 cm (nine tenths of the 200 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 180 cm (nine tenths of the 201 cm of edge it goes on), plus 10 cm to spare",
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 3",
   "Sewing thread: about 150 m in all, so one 200 m reel"
  ],
@@ -100,7 +100,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6270,
+   "area": 6276,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "front",
@@ -126,5 +126,5 @@
    "slug": "holodot-holodots-b98a3e"
   }
  ],
- "fp": "bf9637f6"
+ "fp": "f18eb52d"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 5,
   "buy": "190 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 340.04751313676627,
-  "thread": 24.33795778496928,
-  "sewMin": 38.910099017033744,
+  "seam": 341.69689880719756,
+  "thread": 24.3931614060641,
+  "sewMin": 38.91036455529689,
   "cutMin": 178,
   "level": "Intermediate",
   "weight": 68
@@ -231,7 +231,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 745,
+   "area": 743,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "briefFL",
@@ -254,7 +254,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 961,
+   "area": 964,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "elasticF",
@@ -425,5 +425,5 @@
    "slug": "tulle-solid-f4f1ec"
   }
  ],
- "fp": "88cb900e"
+ "fp": "3941d12a"
 }

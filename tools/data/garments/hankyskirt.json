@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 854.4467244855093,
-  "thread": 152.08598905891694,
-  "sewMin": 33.115124426505915,
+  "seam": 856.2387667174826,
+  "thread": 152.40386168693337,
+  "sewMin": 33.166571529103145,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 29
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7142,
+   "area": 7216,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "chiffon-solid-1f8a8a"
   }
  ],
- "fp": "db6fface"
+ "fp": "95bf7594"
 }

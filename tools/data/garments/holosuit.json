@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1319.0524537162587,
-  "thread": 156.2402052449961,
-  "sewMin": 50.35350860074503,
+  "seam": 1319.4129846298515,
+  "thread": 156.2188308770927,
+  "sewMin": 50.34120696853969,
   "cutMin": 36,
   "level": "Intermediate",
   "weight": 89
@@ -105,7 +105,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4466,
+   "area": 4462,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -129,5 +129,5 @@
    "slug": "hololycra-solid-e39ccd"
   }
  ],
- "fp": "aa47c4a"
+ "fp": "286a9713"
 }

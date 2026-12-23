@@ -6,10 +6,10 @@
   "steps": 7,
   "machines": 3,
   "cloths": 1,
-  "buy": "50 cm of 150 cm wide",
-  "seam": 445.8550013758835,
-  "thread": 16.547008332370833,
-  "sewMin": 37.01045337322986,
+  "buy": "60 cm of 150 cm wide",
+  "seam": 443.37879871847406,
+  "thread": 16.431696999186393,
+  "sewMin": 36.994807874485545,
   "cutMin": 51,
   "level": "Beginner",
   "weight": 34
@@ -114,13 +114,13 @@
    "stretch": 80,
    "note": "Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.",
    "main": true,
-   "buy": 50,
+   "buy": 60,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1783,
-   "buyText": "50 cm of 150 cm wide",
+   "area": 1772,
+   "buyText": "60 cm of 150 cm wide",
    "ids": [
     "neckbL",
     "neckbR",
@@ -155,5 +155,5 @@
    "slug": "tricot-solid-f9f9f8"
   }
  ],
- "fp": "a7c8e30b"
+ "fp": "f6655622"
 }

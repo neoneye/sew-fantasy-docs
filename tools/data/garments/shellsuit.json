@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 5,
   "buy": "380 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1780.187793116046,
-  "thread": 189.55114981224932,
-  "sewMin": 111.41978018422174,
+  "seam": 1780.5608778692251,
+  "thread": 190.02023418376956,
+  "sewMin": 111.5111412160627,
   "cutMin": 188,
   "level": "Advanced",
   "weight": 220
@@ -19,10 +19,10 @@
   "Pocket zip, left: one zip about 13 cm long",
   "Pocket zip, right: one zip about 13 cm long",
   "2 × metal ring, 0.8 cm across",
-  "Wide elastic for the trouser elastic waistband, 4.9 cm wide: 87 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the trouser elastic waistband, 4.9 cm wide: 88 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
   "Iron-on interfacing for trouser elastic waistband: about 500 cm²",
-  "Sewing thread: about 190 m in all, so two 200 m reels, or cones for the overlocker",
+  "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 4000 cm²"
  ],
  "machines": [
@@ -270,7 +270,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21170,
+   "area": 21149,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -303,7 +303,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 888,
+   "area": 878,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontRL",
@@ -328,7 +328,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2386,
+   "area": 2390,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "yokeFL",
@@ -352,7 +352,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1428,
+   "area": 1435,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -376,7 +376,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 159,
+   "area": 158,
    "buyText": "A remnant at least 7.4 cm × 27 cm",
    "ids": [
     "cordL",
@@ -458,5 +458,5 @@
    "slug": "nylontaffeta-solid-2a1822"
   }
  ],
- "fp": "5fd759f0"
+ "fp": "6bcfb0"
 }

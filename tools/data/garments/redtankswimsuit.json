@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1126.0332267237793,
-  "thread": 124.82570866724674,
-  "sewMin": 45.23316978673264,
+  "seam": 1125.2200861003382,
+  "thread": 124.83658355281122,
+  "sewMin": 45.21747649784518,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 80
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 211 cm (nine tenths of the 234 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 211 cm (nine tenths of the 235 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -125,5 +125,5 @@
    "slug": "tricot-solid-c2264b"
   }
  ],
- "fp": "3fdafb10"
+ "fp": "849a418d"
 }

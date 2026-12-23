@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 525.1460409416308,
-  "thread": 82.98340866137403,
-  "sewMin": 29.701366661765114,
+  "seam": 525.618689287552,
+  "thread": 83.14076947575354,
+  "sewMin": 29.726938876018778,
   "cutMin": 36,
   "level": "Intermediate",
-  "weight": 112
+  "weight": 111
  },
  "notions": [
   "Front zip: one zip about 30 cm long",
@@ -100,7 +100,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4295,
+   "area": 4285,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -124,5 +124,5 @@
    "slug": "vinyl-solid-0e0e10"
   }
  ],
- "fp": "406f533a"
+ "fp": "4b038963"
 }

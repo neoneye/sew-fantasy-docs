@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 1479.4359784691471,
-  "thread": 116.84389452755413,
-  "sewMin": 53.49056390842112,
+  "seam": 1479.826632548955,
+  "thread": 116.90963181101543,
+  "sewMin": 53.51421209908353,
   "cutMin": 57,
   "level": "Intermediate",
-  "weight": 158
+  "weight": 159
  },
  "notions": [
   "Back zip: one zip about 48 cm long",
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13187,
+   "area": 13213,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "crystalnet-solid-d8bfa6"
   }
  ],
- "fp": "9bc4d383"
+ "fp": "838c86eb"
 }

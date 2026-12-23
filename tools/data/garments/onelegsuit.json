@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 1097.563090249727,
-  "thread": 155.75045156776173,
-  "sewMin": 59.15714888931874,
+  "seam": 1101.895780712425,
+  "thread": 156.24279870177003,
+  "sewMin": 59.27788459393576,
   "cutMin": 58,
   "level": "Advanced",
   "weight": 222
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11104,
+   "area": 11110,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -166,5 +166,5 @@
    "slug": "spandex-solid-6a2fb3"
   }
  ],
- "fp": "4828dc16"
+ "fp": "142d53a6"
 }

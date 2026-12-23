@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "240 cm off the roll in 3 cloths",
-  "seam": 514.7983431522721,
-  "thread": 31.186402124122445,
-  "sewMin": 77.53791470022344,
+  "seam": 514.7723847147861,
+  "thread": 31.17732567519004,
+  "sewMin": 77.54478591126698,
   "cutMin": 86,
   "level": "Intermediate",
   "weight": 24
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2100,
+   "area": 2099,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,7 +154,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 525,
+   "area": 524,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "tape",
@@ -178,7 +178,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1514,
+   "area": 1510,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "midL",
@@ -224,5 +224,5 @@
    "slug": "batiste-solid-f4f2ee"
   }
  ],
- "fp": "2b026657"
+ "fp": "2eb03cf6"
 }

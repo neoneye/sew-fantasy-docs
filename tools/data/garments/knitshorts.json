@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 2,
   "buy": "100 cm off the roll in 2 cloths",
-  "seam": 458.6141654266913,
-  "thread": 59.343514768461944,
-  "sewMin": 30.345073763867482,
+  "seam": 459.9918394328813,
+  "thread": 59.514497206880776,
+  "sewMin": 30.38614609772524,
   "cutMin": 70,
   "level": "Beginner",
-  "weight": 266
+  "weight": 267
  },
  "notions": [
-  "Wide elastic for the ribbed waistband, 7.9 cm wide: 70 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the ribbed waistband, 7.9 cm wide: 71 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Sewing thread: about 60 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2725,
+   "area": 2734,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -139,7 +139,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3217,
+   "area": 3231,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -178,5 +178,5 @@
    "slug": "ribknit-melange-9c8577"
   }
  ],
- "fp": "8b8ba896"
+ "fp": "59a36088"
 }

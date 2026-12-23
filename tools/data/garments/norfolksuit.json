@@ -7,12 +7,12 @@
   "machines": 8,
   "cloths": 2,
   "buy": "400 cm off the roll in 2 cloths",
-  "seam": 3755.0271357304196,
-  "thread": 221.15167757635552,
-  "sewMin": 175.69491752221978,
+  "seam": 3738.423191446504,
+  "thread": 220.92078763474143,
+  "sewMin": 175.3281354357267,
   "cutMin": 143,
   "level": "Advanced",
-  "weight": 1391
+  "weight": 1386
  },
  "notions": [
   "Knickerbockers: fly zip: one zip about 13 cm long",
@@ -22,8 +22,8 @@
   "1 × button, 1.5 cm across",
   "1 × belt buckle, to take a belt 4.6 cm wide",
   "5 × metal ring, 0.8 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 72 cm (nine tenths of the 80 cm of edge it goes on), plus 10 cm to spare",
-  "Iron-on interfacing for knickerbockers: turn-up cuff, left, knickerbockers: turn-up cuff, right, knickerbockers: waistband, collar, belt, belt end with holes: about 2600 cm²",
+  "Narrow elastic, 6 to 10 mm wide: about 69 cm (nine tenths of the 77 cm of edge it goes on), plus 10 cm to spare",
+  "Iron-on interfacing for knickerbockers: turn-up cuff, left, knickerbockers: turn-up cuff, right, knickerbockers: waistband, collar, belt, belt end with holes: about 2500 cm²",
   "Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 2400 cm²"
  ],
@@ -292,7 +292,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 28643,
+   "area": 28557,
    "buyText": "340 cm of 150 cm wide",
    "ids": [
     "knFrontL",
@@ -334,7 +334,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3926,
+   "area": 3890,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -389,5 +389,5 @@
    "slug": "herringbone-solid-5a4c3a"
   }
  ],
- "fp": "6f799972"
+ "fp": "d5ab49ca"
 }

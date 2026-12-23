@@ -97,7 +97,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - 2 × press stud, 0.6 cm across
-- Narrow elastic, 6 to 10 mm wide: about 79 cm (nine tenths of the 87 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 78 cm (nine tenths of the 87 cm of edge it goes on), plus 10 cm to spare
 - Iron-on interfacing for crinoline: waistband, left, crinoline: waistband, right, waistband, left, waistband, right: about 500 cm²
 - Sewing thread: about 160 m in all, so one 200 m reel
 

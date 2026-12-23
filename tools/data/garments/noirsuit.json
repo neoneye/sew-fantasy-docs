@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 2,
   "buy": "310 cm off the roll in 2 cloths",
-  "seam": 1794.8909627980963,
-  "thread": 146.40647560814983,
-  "sewMin": 103.34909806870922,
+  "seam": 1789.6864720706124,
+  "thread": 146.72216966168958,
+  "sewMin": 103.23453180574059,
   "cutMin": 113,
   "level": "Advanced",
-  "weight": 906
+  "weight": 905
  },
  "notions": [
   "2 × button, 2.3 cm across",
@@ -210,7 +210,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23343,
+   "area": 23392,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "skirtYokeF",
@@ -247,7 +247,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3066,
+   "area": 3041,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "collar"
@@ -291,5 +291,5 @@
    "slug": "foxfur-solid-1c1a1b"
   }
  ],
- "fp": "bc831da3"
+ "fp": "e696d10f"
 }

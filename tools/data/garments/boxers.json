@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 500.4042275576325,
-  "thread": 88.01894071556688,
-  "sewMin": 27.246603682327112,
+  "seam": 501.6368418282042,
+  "thread": 88.23131919091557,
+  "sewMin": 27.284790138519433,
   "cutMin": 56,
   "level": "Beginner",
   "weight": 78
  },
  "notions": [
-  "Wide elastic for the elastic waistband, 3.1 cm wide: 72 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the elastic waistband, 3.1 cm wide: 73 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Sewing thread: about 90 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -95,7 +95,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3358,
+   "area": 3365,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 738,
+   "area": 743,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "band"
@@ -150,5 +150,5 @@
    "slug": "ponte-solid-333338"
   }
  ],
- "fp": "eecd86fd"
+ "fp": "2877da64"
 }

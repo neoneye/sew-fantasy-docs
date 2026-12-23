@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 341.96101289989974,
-  "thread": 12.374908361197193,
-  "sewMin": 18.238934334338797,
+  "seam": 339.4496501614992,
+  "thread": 12.304590204521977,
+  "sewMin": 18.243892955529986,
   "cutMin": 38,
   "level": "Beginner",
   "weight": 587
@@ -98,5 +98,5 @@
    "slug": "chainmail-harlequin-d6b25a"
   }
  ],
- "fp": "83dddc82"
+ "fp": "47ec68ad"
 }

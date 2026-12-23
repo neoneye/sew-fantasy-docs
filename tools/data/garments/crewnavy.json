@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 1091.5839117642784,
-  "thread": 174.26505356012927,
-  "sewMin": 63.52317579039916,
+  "seam": 1096.837574311058,
+  "thread": 175.0439381433584,
+  "sewMin": 63.67426816348339,
   "cutMin": 63,
   "level": "Advanced",
   "weight": 220
  },
  "notions": [
-  "Back zip: one zip about 48 cm long",
+  "Back zip: one zip about 49 cm long",
   "Clear elastic, 6 to 8 mm wide: about 80 cm, for step 8",
   "Sewing thread: about 180 m in all, so one 200 m reel"
  ],
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13745,
+   "area": 13743,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -176,5 +176,5 @@
    "slug": "jersey-solid-1a2438"
   }
  ],
- "fp": "d875dcf4"
+ "fp": "e4c7d8ce"
 }

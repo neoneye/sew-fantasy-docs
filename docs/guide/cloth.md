@@ -31,6 +31,11 @@ one garment of the look lit instead, it changes only that one, for another worn 
 
 Below the sliders stand the garment's name and a list of what was changed. The settings are remembered.
 
+After each Randomize the mannequin says what it thinks. A caption beside it names what the outfit is for, and the mannequin
+has a remark about it, some of them on what it is wearing. It moves its head to go with the remark; the pose it was given
+comes back on leaving the Lab. There are 64 occasions, and the caption counts how many of them have come up (kept in this browser).
+Nowhere else on the page does the mannequin speak.
+
 ## Categories
 
 ![Categories: products and textures as a list of groups](../images/categories.jpg)

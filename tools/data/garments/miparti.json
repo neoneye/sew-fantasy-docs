@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "340 cm off the roll in 2 cloths",
-  "seam": 1566.2038432789793,
-  "thread": 186.0815562648459,
-  "sewMin": 72.20161469805899,
+  "seam": 1569.371988382688,
+  "thread": 186.5603633867702,
+  "sewMin": 72.33149554496,
   "cutMin": 96,
   "level": "Intermediate",
   "weight": 285
@@ -163,7 +163,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9359,
+   "area": 9368,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -190,7 +190,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8432,
+   "area": 8440,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -236,5 +236,5 @@
    "slug": "jersey-solid-c0182a"
   }
  ],
- "fp": "734d4f47"
+ "fp": "b413993d"
 }

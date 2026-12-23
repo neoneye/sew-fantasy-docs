@@ -1,5 +1,5 @@
 ---
-description: "Burgundy plaid skirt suit, white knee socks: burgundy flannel (tartan) and white fine rib. 13 pattern pieces, about USD 30 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Burgundy plaid skirt suit, white knee socks: burgundy flannel (tartan) and white fine rib. 13 pattern pieces, about USD 28 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/plaidsuit.jpg
 ---
 
@@ -42,14 +42,14 @@ Wikipedia: [Flannel](https://en.wikipedia.org/wiki/Flannel) · [Tartan](https://
 
 **Fine rib, solid colour**, white  
 A knit, about 200 g/m², stretches 90 %. A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.  
-To buy: 60 cm of 150 cm wide, about **USD&nbsp;10 / EUR&nbsp;9**.  
+To buy: 50 cm of 150 cm wide, about **USD&nbsp;8 / EUR&nbsp;7**.  
 Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting))
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;30 / EUR&nbsp;26**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;28 / EUR&nbsp;24**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -88,7 +88,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - 4 × metal button or ornament, 1.9 cm across
-- Narrow elastic, 6 to 10 mm wide: about 70 cm (nine tenths of the 77 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 67 cm (nine tenths of the 74 cm of edge it goes on), plus 10 cm to spare
 - Iron-on interfacing for front placket: about 100 cm²
 - Sewing thread: about 180 m in all, so one 200 m reel
 

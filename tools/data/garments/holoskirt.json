@@ -7,10 +7,10 @@
   "machines": 2,
   "cloths": 1,
   "buy": "70 cm of 150 cm wide",
-  "seam": 768.4229303149725,
-  "thread": 136.54941388446693,
-  "sewMin": 31.43018712644217,
-  "cutMin": 36,
+  "seam": 771.1143624363158,
+  "thread": 137.02801293649424,
+  "sewMin": 31.507683380000053,
+  "cutMin": 37,
   "level": "Beginner",
   "weight": 99
  },
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4707,
+   "area": 4729,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "holopvc-solid-f0dcea"
   }
  ],
- "fp": "b09f5a4c"
+ "fp": "3858964"
 }

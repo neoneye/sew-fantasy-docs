@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 1150.9039633227285,
-  "thread": 141.44818232913963,
-  "sewMin": 49.42843655727325,
+  "seam": 1151.8325889157118,
+  "thread": 141.70960987340442,
+  "sewMin": 49.440122987571584,
   "cutMin": 56,
   "level": "Intermediate",
   "weight": 124
  },
  "notions": [
   "Front zip: one zip about 35 cm long",
-  "Narrow elastic, 6 to 10 mm wide: about 160 cm (nine tenths of the 178 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 161 cm (nine tenths of the 178 cm of edge it goes on), plus 10 cm to spare",
   "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 3",
   "Sewing thread: about 150 m in all, so one 200 m reel"
  ],
@@ -109,7 +109,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4329,
+   "area": 4332,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "front",
@@ -131,7 +131,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2206,
+   "area": 2210,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "sleeveL",
@@ -162,5 +162,5 @@
    "slug": "tricot-solid-d3222b"
   }
  ],
- "fp": "243fde16"
+ "fp": "f82b52de"
 }

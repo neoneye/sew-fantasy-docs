@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "120 cm off the roll in 2 cloths",
-  "seam": 1121.2212621668432,
-  "thread": 36.04419534067161,
-  "sewMin": 360.1893451480624,
+  "seam": 1121.865988329827,
+  "thread": 36.06224767323515,
+  "sewMin": 360.1778947326454,
   "cutMin": 103,
   "level": "Intermediate",
   "weight": 93
@@ -183,7 +183,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2866,
+   "area": 2856,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "buskL",
@@ -216,7 +216,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 893,
+   "area": 898,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "laceL",
@@ -270,5 +270,5 @@
    "slug": "satin-solid-141416"
   }
  ],
- "fp": "4403564a"
+ "fp": "731f3598"
 }

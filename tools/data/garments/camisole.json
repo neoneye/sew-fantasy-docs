@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 4,
   "buy": "190 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 786.2179047006838,
-  "thread": 37.932598001383994,
-  "sewMin": 69.78329885983649,
+  "seam": 787.9529025729034,
+  "thread": 37.971236473065126,
+  "sewMin": 69.8100385245593,
   "cutMin": 121,
   "level": "Advanced",
   "weight": 50
@@ -188,7 +188,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4518,
+   "area": 4546,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -214,7 +214,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 969,
+   "area": 968,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frillNF",
@@ -239,7 +239,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 558,
+   "area": 557,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "ribF",
@@ -264,8 +264,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 729,
-   "buyText": "A remnant at least 72 cm × 28 cm",
+   "area": 722,
+   "buyText": "A remnant at least 71 cm × 27 cm",
    "ids": [
     "yokeF",
     "yokeB"
@@ -327,5 +327,5 @@
    "slug": "satin-solid-7cc8c4"
   }
  ],
- "fp": "fb9bd9d"
+ "fp": "73e9275d"
 }

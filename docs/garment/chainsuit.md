@@ -1,5 +1,5 @@
 ---
-description: "White chain monokini: white swim tricot and gold metal mesh. 7 pattern pieces, about USD 119 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "White chain monokini: white swim tricot and gold metal mesh. 7 pattern pieces, about USD 137 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/chainsuit.jpg
 ---
 
@@ -42,14 +42,14 @@ Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Span
 
 **Metal mesh, solid colour**, gold  
 A woven cloth, about 900 g/m², no stretch. Thousands of small metal plates, each held to its neighbours by four rings. It drapes like heavy cloth but is not sewn through: panels are joined by opening rings with pliers, and cut with snips. The machine steps shown here are where a cloth lining and the straps are sewn.  
-To buy: 60 cm of 150 cm wide, about **USD&nbsp;108 / EUR&nbsp;93**.  
+To buy: 70 cm of 150 cm wide, about **USD&nbsp;126 / EUR&nbsp;108**.  
 Wikipedia: [Mail (armour)](https://en.wikipedia.org/wiki/Mail_(armour))
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;119 / EUR&nbsp;102**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;137 / EUR&nbsp;118**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -78,7 +78,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - 1 × metal ring, 3 cm across
-- Narrow elastic, 6 to 10 mm wide: about 271 cm (nine tenths of the 301 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 269 cm (nine tenths of the 299 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 140 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=chainsuit), made by the app for any figure.

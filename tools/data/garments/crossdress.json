@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 774.8842840578528,
-  "thread": 22.396759953619878,
-  "sewMin": 33.439899061948324,
+  "seam": 776.4193590155908,
+  "thread": 22.43974205243654,
+  "sewMin": 33.48514686775256,
   "cutMin": 46,
   "level": "Beginner",
-  "weight": 137
+  "weight": 138
  },
  "notions": [
   "Back zip: one zip about 27 cm long",
@@ -95,7 +95,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8593,
+   "area": 8596,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "skF",
@@ -123,5 +123,5 @@
    "slug": "jersey-solid-17171a"
   }
  ],
- "fp": "6b122061"
+ "fp": "47b2d3ce"
 }

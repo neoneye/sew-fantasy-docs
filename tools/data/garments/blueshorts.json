@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 439.80478072943833,
-  "thread": 77.40720157502533,
-  "sewMin": 23.037678674541713,
+  "seam": 440.97010964819265,
+  "thread": 77.6100105706019,
+  "sewMin": 23.072931153724248,
   "cutMin": 38,
   "level": "Beginner",
-  "weight": 65
+  "weight": 66
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.6 cm wide: 66 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3266,
+   "area": 3277,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "spandex-solid-0097cd"
   }
  ],
- "fp": "a4185da9"
+ "fp": "6abe4f36"
 }

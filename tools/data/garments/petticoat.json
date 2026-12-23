@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "220 cm of 150 cm wide",
-  "seam": 1080.9137785495354,
-  "thread": 172.53198744004138,
-  "sewMin": 32.34656968713195,
+  "seam": 1084.0377533553058,
+  "thread": 173.01309686392838,
+  "sewMin": 32.39358261236568,
   "cutMin": 58,
   "level": "Beginner",
-  "weight": 143
+  "weight": 144
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 164 cm (nine tenths of the 182 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 165 cm (nine tenths of the 183 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 180 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 19056,
+   "area": 19141,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -127,5 +127,5 @@
    "slug": "batiste-solid-f6f3ec"
   }
  ],
- "fp": "b5164f99"
+ "fp": "c217a7d7"
 }

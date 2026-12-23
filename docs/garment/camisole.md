@@ -72,7 +72,7 @@ Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
 
 **Hosiery net, guipure flowers**, white  
 A knit, about 60 g/m², stretches 120 %. A warp-knitted net of nylon and elastane: thin yarns looped into an open grid of diamonds. It is mostly holes, so what you see through it is the skin (here the mannequin).  
-To buy: a remnant at least 72 cm × 28 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 71 cm × 27 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://en.wikipedia.org/wiki/Nylon) · [Guipure](https://en.wikipedia.org/wiki/Guipure)
 
 </div>

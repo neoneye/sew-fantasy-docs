@@ -42,7 +42,7 @@ Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Silk](https://en
 
 **Stretch mesh (sheer), lace**, black  
 A knit, about 80 g/m², stretches 100 %. A fine warp-knitted net of nylon and elastane, so thin that it is half see-through: the skin and whatever is worn under it show.  
-To buy: a remnant at least 52 cm × 19 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 55 cm × 19 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Tulle (netting)](https://en.wikipedia.org/wiki/Tulle_(netting)) · [Lace](https://en.wikipedia.org/wiki/Lace)
 
 </div>
@@ -82,7 +82,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Back zip: one zip about 47 cm long
-- Narrow elastic, 6 to 10 mm wide: about 155 cm (nine tenths of the 172 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 156 cm (nine tenths of the 173 cm of edge it goes on), plus 10 cm to spare
 - Iron-on interfacing for sleeve band, left, sleeve band, right: about 200 cm²
 - Sewing thread: about 40 m in all, so one 200 m reel
 - Thin lining or pocketing cloth: about 4700 cm²

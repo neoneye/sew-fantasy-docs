@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 1508.4574552461638,
-  "thread": 120.56761269180953,
-  "sewMin": 52.846890489866524,
+  "seam": 1509.1501499448452,
+  "thread": 120.64631507391313,
+  "sewMin": 52.87839036527967,
   "cutMin": 49,
   "level": "Intermediate",
-  "weight": 448
+  "weight": 449
  },
  "notions": [
-  "Back zip: one zip about 25 cm long",
+  "Back zip: one zip about 26 cm long",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -95,7 +95,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14937,
+   "area": 14970,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -121,5 +121,5 @@
    "slug": "sequin-fadedroses-c4d8cf"
   }
  ],
- "fp": "ef312dd3"
+ "fp": "ddea60fc"
 }

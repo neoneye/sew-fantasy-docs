@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 1151.8473383601406,
-  "thread": 32.25172547408394,
-  "sewMin": 71.83432877043408,
+  "seam": 1146.2860854269513,
+  "thread": 32.096010391954636,
+  "sewMin": 71.73716032857564,
   "cutMin": 105,
   "level": "Intermediate",
-  "weight": 398
+  "weight": 397
  },
  "notions": [
   "Back zip: one zip about 38 cm long",
@@ -148,7 +148,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 33361,
+   "area": 33259,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -176,7 +176,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2841,
+   "area": 2840,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "bowLoopL",
@@ -221,5 +221,5 @@
    "slug": "satin-solid-ef8f73"
   }
  ],
- "fp": "7d1fd759"
+ "fp": "f80b2db7"
 }

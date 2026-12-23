@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "220 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 1351.7966446718642,
-  "thread": 58.69164297198611,
-  "sewMin": 66.3723981358834,
+  "seam": 1352.6848831698014,
+  "thread": 58.70201990782213,
+  "sewMin": 66.39881987161635,
   "cutMin": 109,
   "level": "Advanced",
   "weight": 335
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10251,
+   "area": 10258,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "frontCL",
@@ -197,7 +197,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4378,
+   "area": 4381,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeFL",
@@ -221,7 +221,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 612,
+   "area": 610,
    "buyText": "A remnant at least 127 cm × 9.7 cm",
    "ids": [
     "edgeFL",
@@ -277,5 +277,5 @@
    "slug": "tricot-edgelace-5e1a26"
   }
  ],
- "fp": "699b54aa"
+ "fp": "69bc8885"
 }

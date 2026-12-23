@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "140 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 934.9852423263887,
-  "thread": 77.76138303423868,
-  "sewMin": 84.2341070626171,
+  "seam": 935.0544609187172,
+  "thread": 77.91100899988841,
+  "sewMin": 84.25582046314057,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 91
@@ -160,7 +160,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11876,
+   "area": 11886,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -189,7 +189,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 156,
+   "area": 155,
    "buyText": "A remnant at least 15 cm × 15 cm",
    "ids": [
     "bowLoopL",
@@ -231,5 +231,5 @@
    "slug": "satin-solid-141416"
   }
  ],
- "fp": "487c5f23"
+ "fp": "f7af91a0"
 }

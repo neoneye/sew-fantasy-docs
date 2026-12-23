@@ -1,5 +1,5 @@
 ---
-description: "Red velvet corset dress, black lace: burgundy stretch velvet, black satin, black hosiery net (fine flowered lace), black hosiery net (ladder lace) and black fine net (plain sheer net). 44 pattern pieces, about USD 45 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Red velvet corset dress, black lace: burgundy stretch velvet, black satin, black hosiery net (fine flowered lace), black hosiery net (ladder lace) and black fine net (plain sheer net). 44 pattern pieces, about USD 46 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/gothdress.jpg
 ---
 
@@ -42,7 +42,7 @@ Wikipedia: [Velvet](https://en.wikipedia.org/wiki/Velvet)
 
 **Satin, solid colour**, black  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
-To buy: 70 cm of 150 cm wide, about **USD&nbsp;7 / EUR&nbsp;6**.  
+To buy: 60 cm of 150 cm wide, about **USD&nbsp;6 / EUR&nbsp;5**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
 
 </div>
@@ -87,14 +87,14 @@ Wikipedia: [Hosiery](https://en.wikipedia.org/wiki/Hosiery) · [Nylon](https://e
 
 **Fine net (sheer), plain sheer net**, black  
 A knit, about 45 g/m², stretches 20 %. A fine, soft net that is half see-through. Dots of velvety flock may be glued to it.  
-To buy: 80 cm of 150 cm wide, about **USD&nbsp;11 / EUR&nbsp;9**.  
+To buy: 90 cm of 150 cm wide, about **USD&nbsp;13 / EUR&nbsp;11**.  
 Wikipedia: [Flocking (texture)](https://en.wikipedia.org/wiki/Flocking_(texture))
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;45 / EUR&nbsp;39**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;46 / EUR&nbsp;40**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

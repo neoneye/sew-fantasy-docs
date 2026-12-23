@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "180 cm off the roll in 2 cloths",
-  "seam": 567.7607207298915,
-  "thread": 97.57911526032315,
-  "sewMin": 34.749552936297626,
+  "seam": 564.8560250528287,
+  "thread": 97.05494709583245,
+  "sewMin": 34.68804377557939,
   "cutMin": 79,
   "level": "Beginner",
   "weight": 467
@@ -110,7 +110,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12355,
+   "area": 12352,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -135,7 +135,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1707,
+   "area": 1705,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -173,5 +173,5 @@
    "slug": "ribknit-melange-ef8fb1"
   }
  ],
- "fp": "5daf10e"
+ "fp": "5e5319d7"
 }

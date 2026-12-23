@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 933.3284685823508,
-  "thread": 138.31526710397264,
-  "sewMin": 49.00839113590581,
+  "seam": 932.7663204508794,
+  "thread": 138.38821965385307,
+  "sewMin": 49.01616991456101,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 90
  },
  "notions": [
-  "1 × trim, 12.4 cm across",
-  "1 × trim, 11.9 cm across",
+  "1 × trim, 12.5 cm across",
+  "1 × trim, 12 cm across",
   "1 × trim, 11.3 cm across",
   "1 × trim, 11.6 cm across",
   "1 × trim, 12.6 cm across",
@@ -97,7 +97,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6940,
+   "area": 6950,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "front",
@@ -121,5 +121,5 @@
    "slug": "crepe-solid-0c0c0e"
   }
  ],
- "fp": "f09a0f06"
+ "fp": "2791b9a4"
 }

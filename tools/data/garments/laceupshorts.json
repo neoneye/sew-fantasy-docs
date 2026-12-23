@@ -7,10 +7,10 @@
   "machines": 4,
   "cloths": 4,
   "buy": "160 cm off the roll in 2 cloths, 2 small remnants",
-  "seam": 915.9241009145976,
-  "thread": 88.6291655527746,
-  "sewMin": 163.2932949200689,
-  "cutMin": 100,
+  "seam": 917.5669166171928,
+  "thread": 88.84326473419196,
+  "sewMin": 163.33549451679002,
+  "cutMin": 101,
   "level": "Advanced",
   "weight": 110
  },
@@ -170,7 +170,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2870,
+   "area": 2882,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -196,7 +196,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 362,
+   "area": 360,
    "buyText": "A remnant at least 29 cm × 26 cm",
    "ids": [
     "stripInL",
@@ -219,7 +219,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 595,
+   "area": 592,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "cordL1",
@@ -305,5 +305,5 @@
    "slug": "pu-solid-141416"
   }
  ],
- "fp": "1392fd36"
+ "fp": "f41d2ad1"
 }

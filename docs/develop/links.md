@@ -77,6 +77,10 @@ Everything after the `?` in the page's address picks what it opens with. For exa
 A measurement or a pose is set by its key: `armOut`, `armFwd`, `elbow`, `stance`, `headTurn`, `headNod` and, for the
 figure's right side alone, `armOutR`, `armFwdR`, `elbowR`, `stanceR`. A garment's fit sliders are set by theirs.
 
+The figure's build is `muscle`, `belly` and `soft`, each 0 to 100. The measurements of
+[Your own measurements](../guide/model.md#your-own-measurements) are `neckG`, `backLen`, `forearmG`, `wristG`, `thighG`, `kneeG`,
+`calfG` and `ankleG`, in cm.
+
 ## For screenshots and reviews
 
 | Parameter | What it does |

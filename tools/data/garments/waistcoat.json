@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "140 cm off the roll in 2 cloths",
-  "seam": 441.69350552821584,
-  "thread": 21.36741815479004,
-  "sewMin": 43.93733916094073,
+  "seam": 442.4044506362694,
+  "thread": 21.38732461781554,
+  "sewMin": 43.94841241078102,
   "cutMin": 49,
   "level": "Beginner",
   "weight": 78
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4268,
+   "area": 4287,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -104,7 +104,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2415,
+   "area": 2389,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "back"
@@ -132,5 +132,5 @@
    "slug": "satin-solid-2a2522"
   }
  ],
- "fp": "da322a5e"
+ "fp": "feb8d1e2"
 }

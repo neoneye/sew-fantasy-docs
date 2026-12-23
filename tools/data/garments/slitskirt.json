@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 708.7221930745486,
-  "thread": 124.83768270912014,
-  "sewMin": 34.2206313979959,
+  "seam": 710.245220283867,
+  "thread": 125.11079870979859,
+  "sewMin": 34.27555270317265,
   "cutMin": 44,
   "level": "Beginner",
-  "weight": 164
+  "weight": 165
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -91,7 +91,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12650,
+   "area": 12709,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -115,5 +115,5 @@
    "slug": "crepe-solid-b3141f"
   }
  ],
- "fp": "b4fd2031"
+ "fp": "8758d755"
 }

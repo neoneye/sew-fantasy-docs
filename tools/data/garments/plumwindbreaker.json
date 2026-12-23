@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 4,
   "buy": "190 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 1076.2266633859347,
-  "thread": 75.03099717295,
-  "sewMin": 70.76085094893169,
+  "seam": 1081.8338973024997,
+  "thread": 75.48800204121343,
+  "sewMin": 70.93185469681534,
   "cutMin": 140,
   "level": "Advanced",
   "weight": 135
  },
  "notions": [
-  "Front zip: one zip about 61 cm long",
+  "Front zip: one zip about 60 cm long",
   "Pocket zip, left: one zip about 13 cm long",
   "Pocket zip, right: one zip about 13 cm long",
   "2 × metal ring, 0.8 cm across",
@@ -212,7 +212,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8120,
+   "area": 8080,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -240,7 +240,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3147,
+   "area": 3135,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeFL",
@@ -268,7 +268,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1438,
+   "area": 1445,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -292,7 +292,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 159,
+   "area": 158,
    "buyText": "A remnant at least 7.4 cm × 27 cm",
    "ids": [
     "cordL",
@@ -359,5 +359,5 @@
    "slug": "nylontaffeta-solid-2a1822"
   }
  ],
- "fp": "55caf3aa"
+ "fp": "7dc5f77f"
 }

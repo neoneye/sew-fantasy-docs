@@ -7,15 +7,15 @@
   "machines": 5,
   "cloths": 2,
   "buy": "150 cm off the roll in 2 cloths",
-  "seam": 1673.2520167127743,
-  "thread": 196.01464976679236,
-  "sewMin": 61.72927364577201,
+  "seam": 1676.1808764393613,
+  "thread": 196.58112761608137,
+  "sewMin": 61.7816966046232,
   "cutMin": 70,
   "level": "Intermediate",
   "weight": 107
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 413 cm (nine tenths of the 459 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 415 cm (nine tenths of the 461 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker"
  ],
  "machines": [
@@ -135,7 +135,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5444,
+   "area": 5445,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -198,5 +198,5 @@
    "slug": "tricot-solid-d81e2c"
   }
  ],
- "fp": "704bc9af"
+ "fp": "1530df34"
 }

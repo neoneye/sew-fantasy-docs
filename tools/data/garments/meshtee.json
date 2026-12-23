@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "310 cm off the roll in 3 cloths",
-  "seam": 869.3952723665656,
-  "thread": 81.78844544498399,
-  "sewMin": 39.51034043980868,
+  "seam": 873.661967514576,
+  "thread": 81.9681978507838,
+  "sewMin": 39.58310894749119,
   "cutMin": 79,
   "level": "Advanced",
   "weight": 96
@@ -107,7 +107,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9017,
+   "area": 9028,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "front",
@@ -130,7 +130,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 415,
+   "area": 416,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "collar"
@@ -189,5 +189,5 @@
    "slug": "tricot-solid-141418"
   }
  ],
- "fp": "afc670c1"
+ "fp": "466553b3"
 }

@@ -60,7 +60,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Wide elastic for the elastic waistband, 1.6 cm wide: 83 cm (nine tenths of the band, plus 2 cm to overlap)
-- Narrow elastic, 6 to 10 mm wide: about 102 cm (nine tenths of the 114 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 101 cm (nine tenths of the 112 cm of edge it goes on), plus 10 cm to spare
 - Iron-on interfacing for elastic waistband: about 200 cm²
 - Sewing thread: about 20 m in all, so one 200 m reel
 

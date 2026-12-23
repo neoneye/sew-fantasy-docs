@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "310 cm off the roll in 2 cloths",
-  "seam": 1339.68131375044,
-  "thread": 236.55773357107654,
-  "sewMin": 102.33871566091926,
+  "seam": 1339.5942736031366,
+  "thread": 236.5393204938548,
+  "sewMin": 102.35807550293916,
   "cutMin": 68,
   "level": "Beginner",
-  "weight": 263
+  "weight": 260
  },
  "notions": [
   "26 × press stud, 1.1 cm across",
@@ -108,7 +108,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11641,
+   "area": 11533,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -165,5 +165,5 @@
    "slug": "gloss-solid-f3f3f1"
   }
  ],
- "fp": "9e78b411"
+ "fp": "90c6ffe9"
 }

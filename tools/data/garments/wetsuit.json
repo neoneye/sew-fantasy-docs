@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "240 cm of 150 cm wide",
-  "seam": 1189.9569116819075,
-  "thread": 171.093002790873,
-  "sewMin": 63.21763650619887,
+  "seam": 1196.2965192322224,
+  "thread": 171.9473046603517,
+  "sewMin": 63.38522062497335,
   "cutMin": 61,
   "level": "Advanced",
-  "weight": 894
+  "weight": 890
  },
  "notions": [
   "Through zip: one zip about 119 cm long",
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14426,
+   "area": 14352,
    "buyText": "240 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -166,5 +166,5 @@
    "slug": "neoprene-solid-17181b"
   }
  ],
- "fp": "55b5b39f"
+ "fp": "ad226856"
 }

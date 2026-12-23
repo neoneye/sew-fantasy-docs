@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 2,
   "buy": "130 cm off the roll in 2 cloths",
-  "seam": 574.242721076101,
-  "thread": 91.63496216107809,
-  "sewMin": 74.18263531000149,
+  "seam": 574.2954835264694,
+  "thread": 91.69790665534568,
+  "sewMin": 74.19128648542844,
   "cutMin": 71,
   "level": "Intermediate",
   "weight": 146
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5471,
+   "area": 5457,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -166,7 +166,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 877,
+   "area": 878,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "weltL",
@@ -203,5 +203,5 @@
    "slug": "ribknit-solid-706865"
   }
  ],
- "fp": "f6c94b0"
+ "fp": "4ce682ce"
 }

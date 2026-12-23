@@ -61,8 +61,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- 82 × press stud, 0.7 cm across
-- Wide elastic for the elastic waistband, 1.2 cm wide: 72 cm (nine tenths of the band, plus 2 cm to overlap)
+- 83 × press stud, 0.7 cm across
+- Wide elastic for the elastic waistband, 1.2 cm wide: 73 cm (nine tenths of the band, plus 2 cm to overlap)
 - Sewing thread: about 80 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=studshorts), made by the app for any figure.

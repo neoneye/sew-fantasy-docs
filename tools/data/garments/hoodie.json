@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 3,
   "buy": "240 cm off the roll in 3 cloths",
-  "seam": 1404.4812617968464,
-  "thread": 147.72694500906488,
-  "sewMin": 71.38583951745517,
+  "seam": 1387.0923105590682,
+  "thread": 147.40359382094078,
+  "sewMin": 71.08896172963274,
   "cutMin": 107,
   "level": "Advanced",
-  "weight": 507
+  "weight": 506
  },
  "notions": [
   "Front zip, left half: one zip about 19 cm long",
@@ -162,7 +162,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13663,
+   "area": 13632,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "front",
@@ -189,7 +189,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1508,
+   "area": 1514,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -212,7 +212,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 191,
+   "area": 192,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "cordL",
@@ -260,5 +260,5 @@
    "slug": "sweat-solid-141416"
   }
  ],
- "fp": "49b57c27"
+ "fp": "b8288f58"
 }

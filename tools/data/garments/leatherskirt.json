@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 722.1063721980555,
-  "thread": 128.1563161153165,
-  "sewMin": 30.528081354043024,
+  "seam": 723.8541103789825,
+  "thread": 128.46313682708825,
+  "sewMin": 30.58398942039059,
   "cutMin": 38,
   "level": "Beginner",
-  "weight": 181
+  "weight": 182
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5671,
+   "area": 5698,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "pu-solid-141416"
   }
  ],
- "fp": "84ede3a3"
+ "fp": "1550e69a"
 }

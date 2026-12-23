@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 567.1397814747952,
-  "thread": 97.4203089515885,
-  "sewMin": 32.816348212923884,
+  "seam": 568.3570562115452,
+  "thread": 97.63207503562946,
+  "sewMin": 32.8715855206281,
   "cutMin": 44,
   "level": "Beginner",
-  "weight": 334
+  "weight": 333
  },
  "notions": [
   "Wide elastic for the elastic waistband, 4.8 cm wide: 71 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -91,7 +91,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10114,
+   "area": 10104,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -117,5 +117,5 @@
    "slug": "ponte-solid-1b1b20"
   }
  ],
- "fp": "352e0f61"
+ "fp": "9a1b4446"
 }

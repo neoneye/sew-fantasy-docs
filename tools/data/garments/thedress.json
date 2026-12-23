@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "210 cm off the roll in 2 cloths",
-  "seam": 2487.2529840892084,
-  "thread": 113.02221790249814,
-  "sewMin": 72.98408627961635,
+  "seam": 2490.446114015766,
+  "thread": 113.165603038231,
+  "sewMin": 73.0596597272197,
   "cutMin": 93,
   "level": "Intermediate",
   "weight": 278
@@ -151,7 +151,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7861,
+   "area": 7874,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -176,7 +176,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4763,
+   "area": 4767,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "strapL",
@@ -226,5 +226,5 @@
    "slug": "thedress-lace-15161b"
   }
  ],
- "fp": "54e27a1e"
+ "fp": "f710f50a"
 }

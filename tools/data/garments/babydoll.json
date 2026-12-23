@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "120 cm of 150 cm wide",
-  "seam": 1032.8882175764686,
-  "thread": 64.16024027431595,
-  "sewMin": 44.63518861319538,
+  "seam": 1035.2303020326674,
+  "thread": 64.28089631058587,
+  "sewMin": 44.68053836467038,
   "cutMin": 51,
   "level": "Intermediate",
   "weight": 101
  },
  "notions": [
-  "Back zip: one zip about 49 cm long",
+  "Back zip: one zip about 50 cm long",
   "Sewing thread: about 70 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8401,
+   "area": 8432,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "rayon-floral-f0d3dc"
   }
  ],
- "fp": "fae84497"
+ "fp": "d4589ea6"
 }

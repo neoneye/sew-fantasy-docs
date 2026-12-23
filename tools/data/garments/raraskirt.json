@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 7,
   "buy": "240 cm off the roll in 2 cloths, 5 small remnants",
-  "seam": 1595.474492300671,
-  "thread": 215.5858605451239,
-  "sewMin": 58.2967797717417,
+  "seam": 1604.8603847841414,
+  "thread": 216.91991271139793,
+  "sewMin": 58.49672763636591,
   "cutMin": 114,
   "level": "Intermediate",
   "weight": 218
  },
  "notions": [
-  "Wide elastic for the leggings: elastic waistband, 4.9 cm wide: 73 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Narrow elastic, 6 to 10 mm wide: about 143 cm (nine tenths of the 158 cm of edge it goes on), plus 10 cm to spare",
+  "Wide elastic for the leggings: elastic waistband, 4.9 cm wide: 74 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Narrow elastic, 6 to 10 mm wide: about 143 cm (nine tenths of the 159 cm of edge it goes on), plus 10 cm to spare",
   "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
   "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
  ],
@@ -173,7 +173,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5253,
+   "area": 5273,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -198,7 +198,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9051,
+   "area": 9023,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -222,7 +222,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 137,
+   "area": 138,
    "buyText": "A remnant at least 50 cm × 6.4 cm",
    "ids": [
     "bangle1L",
@@ -283,7 +283,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 74,
+   "area": 75,
    "buyText": "A remnant at least 27 cm × 6.4 cm",
    "ids": [
     "bangle4L"
@@ -303,8 +303,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 78,
-   "buyText": "A remnant at least 28 cm × 6.4 cm",
+   "area": 80,
+   "buyText": "A remnant at least 29 cm × 6.4 cm",
    "ids": [
     "bangle6L"
    ]
@@ -385,5 +385,5 @@
    "slug": "latex-solid-c8f51e"
   }
  ],
- "fp": "91f1f446"
+ "fp": "b865559c"
 }

@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 1260.9998472216,
-  "thread": 80.62092523440766,
-  "sewMin": 97.13873421706407,
+  "seam": 1259.3252114353372,
+  "thread": 80.72037302739409,
+  "sewMin": 97.11783080077545,
   "cutMin": 73,
   "level": "Advanced",
-  "weight": 496
+  "weight": 497
  },
  "notions": [
   "7 × metal button or ornament, 1.1 cm across",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12412,
+   "area": 12421,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -213,5 +213,5 @@
    "slug": "denim-acidwash-3b5a8c"
   }
  ],
- "fp": "8513094f"
+ "fp": "dd43741"
 }

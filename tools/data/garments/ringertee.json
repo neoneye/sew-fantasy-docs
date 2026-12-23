@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "60 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 395.74465980324845,
-  "thread": 68.67038556951732,
-  "sewMin": 29.86806735639614,
+  "seam": 394.8569494348755,
+  "thread": 68.51288496538146,
+  "sewMin": 29.843977983320176,
   "cutMin": 48,
   "level": "Beginner",
   "weight": 67
@@ -103,7 +103,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3605,
+   "area": 3598,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "front",
@@ -126,8 +126,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 488,
-   "buyText": "A remnant at least 119 cm × 8.3 cm",
+   "area": 482,
+   "buyText": "A remnant at least 117 cm × 8.3 cm",
    "ids": [
     "neckBand",
     "ringBandL",
@@ -160,5 +160,5 @@
    "slug": "finerib-solid-c8202c"
   }
  ],
- "fp": "a497c92"
+ "fp": "fbe20dcd"
 }

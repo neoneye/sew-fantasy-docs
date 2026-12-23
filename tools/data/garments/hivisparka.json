@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "300 cm off the roll in 2 cloths",
-  "seam": 1722.24400238602,
-  "thread": 70.70392933898546,
-  "sewMin": 57.77138584393644,
+  "seam": 1725.1335778389316,
+  "thread": 70.83711144789667,
+  "sewMin": 57.82128796781424,
   "cutMin": 83,
   "level": "Advanced",
   "weight": 324
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15720,
+   "area": 15743,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -151,7 +151,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2544,
+   "area": 2549,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "tapeBody1",
@@ -192,5 +192,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "93248f4"
+ "fp": "1e72d336"
 }

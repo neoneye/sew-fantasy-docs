@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "260 cm of 150 cm wide",
-  "seam": 1273.0761017837347,
-  "thread": 182.81249622895427,
-  "sewMin": 67.10650627982741,
+  "seam": 1273.3676242229226,
+  "thread": 182.8359734985559,
+  "sewMin": 67.13653885161155,
   "cutMin": 69,
   "level": "Advanced",
-  "weight": 579
+  "weight": 576
  },
  "notions": [
   "Elastic 2.5 cm wide for the back waist: three quarters of the length of the back waist edge (given under The pieces)",
@@ -137,7 +137,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22251,
+   "area": 22159,
    "buyText": "260 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -171,5 +171,5 @@
    "slug": "chino-solid-f0691c"
   }
  ],
- "fp": "3f160ddf"
+ "fp": "14ced157"
 }

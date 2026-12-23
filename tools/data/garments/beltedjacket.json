@@ -7,15 +7,15 @@
   "machines": 1,
   "cloths": 1,
   "buy": "2.41 m² of skin (about 26 sq ft), in skins with a clear area of at least 36 cm × 125 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
-  "seam": 2003.2872844824221,
-  "thread": 56.092043965507806,
-  "sewMin": 92.53691218417107,
+  "seam": 1996.951269230066,
+  "thread": 55.91463553844184,
+  "sewMin": 92.40271381380107,
   "cutMin": 82,
   "level": "Advanced",
-  "weight": 966
+  "weight": 964
  },
  "notions": [
-  "Front zip: one zip about 59 cm long",
+  "Front zip: one zip about 58 cm long",
   "Wrist zip, left: one zip about 12 cm long",
   "Wrist zip, right: one zip about 12 cm long",
   "1 × belt buckle, to take a belt 4.8 cm wide",
@@ -155,8 +155,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 2.4143829955384657,
-   "area": 18572,
+   "skin": 2.409622146462448,
+   "area": 18536,
    "buyText": "2.41 m² of skin (about 26 sq ft), in skins with a clear area of at least 36 cm × 125 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -204,5 +204,5 @@
    "slug": "nappa-solid-46413e"
   }
  ],
- "fp": "c76c8e58"
+ "fp": "116beef0"
 }

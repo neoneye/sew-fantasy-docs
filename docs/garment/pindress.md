@@ -59,8 +59,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- 1 × trim, 12.4 cm across
-- 1 × trim, 11.9 cm across
+- 1 × trim, 12.5 cm across
+- 1 × trim, 12 cm across
 - 1 × trim, 11.3 cm across
 - 1 × trim, 11.6 cm across
 - 1 × trim, 12.6 cm across

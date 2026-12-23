@@ -62,7 +62,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Narrow elastic, 6 to 10 mm wide: about 194 cm (nine tenths of the 215 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 195 cm (nine tenths of the 216 cm of edge it goes on), plus 10 cm to spare
 - Clear elastic, 6 to 8 mm wide: about 10 cm, for step 3
 - Sewing thread: about 140 m in all, so one 200 m reel
 

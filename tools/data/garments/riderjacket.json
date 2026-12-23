@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 3,
   "buy": "2.15 m² of leather, 1 small remnant",
-  "seam": 1634.4953562932537,
-  "thread": 45.76586997621111,
-  "sewMin": 154.8372344060199,
+  "seam": 1632.428599066921,
+  "thread": 45.708000773873785,
+  "sewMin": 154.7813347907262,
   "cutMin": 130,
   "level": "Advanced",
-  "weight": 1085
+  "weight": 1083
  },
  "notions": [
   "Front zip, left half: one zip about 51 cm long",
@@ -233,8 +233,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 2.103516025519959,
-   "area": 16181,
+   "skin": 2.100997086011875,
+   "area": 16162,
    "buyText": "2.10 m² of skin (about 23 sq ft), in skins with a clear area of at least 57 cm × 93 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -271,7 +271,7 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.05088400211843949,
+   "skin": 0.05087564652005848,
    "area": 391,
    "buyText": "0.05 m² of skin (about 1 sq ft), in skins with a clear area of at least 2.4 cm × 35 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
@@ -358,5 +358,5 @@
    "slug": "leather-solid-7a4526"
   }
  ],
- "fp": "8e1fd72e"
+ "fp": "e4062e7c"
 }

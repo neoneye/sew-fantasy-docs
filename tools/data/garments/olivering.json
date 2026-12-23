@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1258.624938196228,
-  "thread": 134.72677617628432,
-  "sewMin": 50.3900701259999,
+  "seam": 1256.1988203187045,
+  "thread": 134.3397873991121,
+  "sewMin": 50.33018164833364,
   "cutMin": 49,
   "level": "Beginner",
-  "weight": 56
+  "weight": 55
  },
  "notions": [
   "2 × metal ring, 3.4 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 253 cm (nine tenths of the 281 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 252 cm (nine tenths of the 280 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 140 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2776,
+   "area": 2768,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,5 +154,5 @@
    "slug": "gloss-solid-6c7748"
   }
  ],
- "fp": "5bd88376"
+ "fp": "2a5f591"
 }

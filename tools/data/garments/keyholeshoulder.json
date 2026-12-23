@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 1044.7040729983346,
-  "thread": 53.48153289744265,
-  "sewMin": 61.220613139730936,
+  "seam": 1047.189166872993,
+  "thread": 53.59010415057346,
+  "sewMin": 61.3138783935693,
   "cutMin": 51,
   "level": "Advanced",
-  "weight": 344
+  "weight": 345
  },
  "notions": [
-  "Back zip: one zip about 64 cm long",
+  "Back zip: one zip about 65 cm long",
   "3 × trim, 1.9 cm across",
   "Sewing thread: about 60 m in all, so one 200 m reel"
  ],
@@ -132,7 +132,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10433,
+   "area": 10445,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "skF",
@@ -162,5 +162,5 @@
    "slug": "ponte-solid-6b1220"
   }
  ],
- "fp": "3df61d6f"
+ "fp": "313f38ca"
 }

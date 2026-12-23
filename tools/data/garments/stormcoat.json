@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "290 cm off the roll in 1 cloth, 0.15 m² of leather",
-  "seam": 1675.6757963104676,
-  "thread": 100.59266353581867,
-  "sewMin": 83.84411204055982,
+  "seam": 1675.9141127487358,
+  "thread": 100.6410397344647,
+  "sewMin": 83.88009690431521,
   "cutMin": 85,
   "level": "Advanced",
-  "weight": 806
+  "weight": 808
  },
  "notions": [
   "8 × dark button, 2 cm across",
@@ -129,7 +129,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22843,
+   "area": 22893,
    "buyText": "290 cm of 150 cm wide",
    "ids": [
     "front",
@@ -153,8 +153,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.15100322219848633,
-   "area": 1162,
+   "skin": 0.15090272888183595,
+   "area": 1161,
    "buyText": "0.15 m² of skin (about 2 sq ft), in skins with a clear area of at least 6 cm × 99 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "epauletteL",
@@ -190,5 +190,5 @@
    "slug": "leather-solid-2a1a12"
   }
  ],
- "fp": "9b38c27e"
+ "fp": "cd352cba"
 }

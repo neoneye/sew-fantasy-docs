@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "170 cm of 150 cm wide",
-  "seam": 511.17050723878793,
-  "thread": 87.82771826407907,
-  "sewMin": 28.449401999004543,
+  "seam": 513.8331654442871,
+  "thread": 88.30134036766104,
+  "sewMin": 28.529761911135772,
   "cutMin": 43,
   "level": "Beginner",
   "weight": 137
@@ -87,7 +87,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8575,
+   "area": 8566,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -113,5 +113,5 @@
    "slug": "jersey-melange-5d6a8c"
   }
  ],
- "fp": "cdac786a"
+ "fp": "f1afdc3a"
 }

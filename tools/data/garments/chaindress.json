@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 933.7684633193921,
-  "thread": 58.27135195835479,
-  "sewMin": 42.982420827553575,
+  "seam": 934.280809527939,
+  "thread": 58.355379927980394,
+  "sewMin": 43.01952629224031,
   "cutMin": 50,
   "level": "Intermediate",
-  "weight": 637
+  "weight": 638
  },
  "notions": [
-  "Back zip: one zip about 48 cm long",
+  "Back zip: one zip about 49 cm long",
   "Sewing thread: about 60 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7082,
+   "area": 7093,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "chainmail-solid-c9ccd2"
   }
  ],
- "fp": "2bf6acc9"
+ "fp": "e36db67"
 }

@@ -81,7 +81,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Fly zip: one zip about 13 cm long
 - 1 × button, 1.5 cm across
 - 3 × button, 2.3 cm across
-- Iron-on interfacing for waistband, collar: about 1300 cm²
+- Iron-on interfacing for waistband, collar: about 1200 cm²
 - Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 21500 cm²
 

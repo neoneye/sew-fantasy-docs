@@ -1,5 +1,5 @@
 ---
-description: "Teal damask qipao: teal satin (damask). 5 pattern pieces, about USD 12 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Teal damask qipao: teal satin (damask). 5 pattern pieces, about USD 9 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/damaskqipao.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the dresses in Sew Fantasy, made of teal satin (damask). It is cut as 5 p
 
 **Satin, damask**, teal  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
-To buy: 120 cm of 150 cm wide, about **USD&nbsp;12 / EUR&nbsp;10**.  
+To buy: 90 cm of 150 cm wide, about **USD&nbsp;9 / EUR&nbsp;8**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin) · [Damask](https://en.wikipedia.org/wiki/Damask)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;12 / EUR&nbsp;10**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;9 / EUR&nbsp;8**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

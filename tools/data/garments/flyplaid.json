@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 3,
   "buy": "330 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 2197.3205584245616,
-  "thread": 249.36697452331867,
-  "sewMin": 132.74117915643262,
+  "seam": 2196.262597921956,
+  "thread": 249.34986848168873,
+  "sewMin": 132.75412354070528,
   "cutMin": 109,
   "level": "Advanced",
-  "weight": 456
+  "weight": 457
  },
  "notions": [
   "9 × button, 1.1 cm across",
@@ -197,7 +197,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11815,
+   "area": 11820,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -226,7 +226,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11830,
+   "area": 11878,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -299,5 +299,5 @@
    "slug": "lame-solid-c8ccd2"
   }
  ],
- "fp": "b4510a03"
+ "fp": "e60d251b"
 }

@@ -42,7 +42,7 @@ Wikipedia: [Suede](https://en.wikipedia.org/wiki/Suede)
 
 **Shearling (sheepskin fleece), solid colour**, beige  
 Leather, about 1300 g/m², no stretch. A sheepskin tanned with its wool on, worn suede side out and wool side in, so that the wool shows only where it is turned back, at the collar, cuffs and edges. It is cut skin by skin, and the seams are lapped and sewn through or butted and covered with tape.  
-To buy: 0.34 m² of skin (about 4 sq ft), in skins with a clear area of at least 18 cm × 75 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;47 / EUR&nbsp;40**.  
+To buy: 0.33 m² of skin (about 4 sq ft), in skins with a clear area of at least 18 cm × 75 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;47 / EUR&nbsp;40**.  
 Wikipedia: [Shearling](https://en.wikipedia.org/wiki/Shearling)
 
 </div>

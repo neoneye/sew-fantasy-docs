@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 2,
   "buy": "250 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1215.1620065054115,
-  "thread": 34.724536182151525,
-  "sewMin": 88.3623879170106,
+  "seam": 1217.3277158048306,
+  "thread": 34.785176042535255,
+  "sewMin": 88.38499467920175,
   "cutMin": 114,
   "level": "Intermediate",
   "weight": 293
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 38 cm (nine tenths of the 43 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 39 cm (nine tenths of the 43 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for cuff, left, cuff, right: about 200 cm²",
   "Sewing thread: about 40 m in all, so one 200 m reel"
  ],
@@ -180,7 +180,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22332,
+   "area": 22356,
    "buyText": "250 cm of 150 cm wide",
    "ids": [
     "front",
@@ -269,5 +269,5 @@
    "slug": "satin-solid-f1ebe2"
   }
  ],
- "fp": "83bffa70"
+ "fp": "34b581d2"
 }

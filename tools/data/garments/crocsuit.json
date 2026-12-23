@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 3,
   "buy": "2.90 m² of leather",
-  "seam": 2236.8681596028864,
-  "thread": 68.63230846888082,
-  "sewMin": 135.7324399839079,
+  "seam": 2243.3131576683422,
+  "thread": 68.8127684147136,
+  "sewMin": 135.93463212048212,
   "cutMin": 136,
   "level": "Advanced",
-  "weight": 1379
+  "weight": 1380
  },
  "notions": [
   "Trouser fly zip: one zip about 12 cm long",
@@ -228,9 +228,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.391672687673354,
-   "area": 10705,
-   "buyText": "1.39 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.3968299187930697,
+   "area": 10745,
+   "buyText": "1.40 m² of skin (about 16 sq ft), in skins with a clear area of at least 40 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontRo",
     "frontRi",
@@ -263,9 +263,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.4640671826724956,
-   "area": 11262,
-   "buyText": "1.46 m² of skin (about 16 sq ft), in skins with a clear area of at least 43 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.4632464809100323,
+   "area": 11256,
+   "buyText": "1.46 m² of skin (about 16 sq ft), in skins with a clear area of at least 43 cm × 97 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
     "backL",
@@ -287,8 +287,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.04011210610709876,
-   "area": 309,
+   "skin": 0.03890760527804422,
+   "area": 299,
    "buyText": "0.04 m² of skin (about 1 sq ft), in skins with a clear area of at least 16 cm × 25 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "slitUnder"
@@ -343,5 +343,5 @@
    "slug": "croc-solid-571a1d"
   }
  ],
- "fp": "90e9044a"
+ "fp": "c25fff87"
 }

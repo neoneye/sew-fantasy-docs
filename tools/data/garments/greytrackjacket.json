@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 5,
   "buy": "290 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 973.0362376068279,
-  "thread": 136.2842083915891,
-  "sewMin": 62.42005199125434,
+  "seam": 972.598814819453,
+  "thread": 136.27349149149023,
+  "sewMin": 62.406543216271736,
   "cutMin": 196,
   "level": "Advanced",
   "weight": 295
@@ -246,7 +246,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8284,
+   "area": 8275,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -279,7 +279,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2030,
+   "area": 2050,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontRL",
@@ -306,7 +306,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 967,
+   "area": 961,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "slvBlueL",
@@ -333,7 +333,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1300,
+   "area": 1305,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -357,8 +357,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 171,
-   "buyText": "A remnant at least 13 cm × 20 cm",
+   "area": 164,
+   "buyText": "A remnant at least 13 cm × 19 cm",
    "ids": [
     "pipe1L",
     "pipe2L",
@@ -448,5 +448,5 @@
    "slug": "satinlycra-solid-53555e"
   }
  ],
- "fp": "493496dd"
+ "fp": "249a0c0a"
 }

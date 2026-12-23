@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 2,
   "buy": "280 cm off the roll in 2 cloths",
-  "seam": 1241.0008322706165,
-  "thread": 218.88981132198867,
-  "sewMin": 53.7654692593544,
+  "seam": 1241.6237353762249,
+  "thread": 219.00140914211863,
+  "sewMin": 53.77841173666971,
   "cutMin": 68,
   "level": "Beginner",
-  "weight": 207
+  "weight": 208
  },
  "notions": [
   "Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker"
@@ -102,7 +102,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8501,
+   "area": 8522,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -123,7 +123,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4454,
+   "area": 4459,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "sideL",
@@ -159,5 +159,5 @@
    "slug": "jersey-solid-17171a"
   }
  ],
- "fp": "b4066966"
+ "fp": "77363178"
 }

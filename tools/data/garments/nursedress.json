@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 964.5588873416328,
-  "thread": 57.078338069588185,
-  "sewMin": 50.17784737243387,
+  "seam": 964.5682833827775,
+  "thread": 57.12367386613835,
+  "sewMin": 50.178908570565646,
   "cutMin": 49,
   "level": "Intermediate",
   "weight": 132
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 11466,
+   "area": 11463,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "front",
@@ -140,5 +140,5 @@
    "slug": "poplin-solid-a8c6e4"
   }
  ],
- "fp": "49587272"
+ "fp": "3d3679eb"
 }

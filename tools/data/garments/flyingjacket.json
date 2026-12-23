@@ -6,13 +6,13 @@
   "steps": 13,
   "machines": 3,
   "cloths": 2,
-  "buy": "2.19 m² of leather",
-  "seam": 1103.9674169831537,
-  "thread": 35.4110876755283,
-  "sewMin": 76.1090137937882,
+  "buy": "2.18 m² of leather",
+  "seam": 1127.9218176010736,
+  "thread": 36.081810892830056,
+  "sewMin": 76.52010272551836,
   "cutMin": 92,
   "level": "Advanced",
-  "weight": 936
+  "weight": 932
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -163,8 +163,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.8473611509946295,
-   "area": 14210,
+   "skin": 1.8482140949405552,
+   "area": 14217,
    "buyText": "1.85 m² of skin (about 20 sq ft), in skins with a clear area of at least 30 cm × 70 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontL",
@@ -196,9 +196,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.33885697185677943,
-   "area": 2607,
-   "buyText": "0.34 m² of skin (about 4 sq ft), in skins with a clear area of at least 18 cm × 75 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 0.3347735015219075,
+   "area": 2575,
+   "buyText": "0.33 m² of skin (about 4 sq ft), in skins with a clear area of at least 18 cm × 75 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "collar"
    ]
@@ -237,5 +237,5 @@
    "slug": "shearling-solid-d9c6a2"
   }
  ],
- "fp": "1354ce72"
+ "fp": "456d90ac"
 }

@@ -106,7 +106,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 - 6 × dark button, 1.6 cm across
 - 1 × belt buckle, to take a belt 2.6 cm wide
-- Narrow elastic, 6 to 10 mm wide: about 169 cm (nine tenths of the 188 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 170 cm (nine tenths of the 189 cm of edge it goes on), plus 10 cm to spare
 - Clear elastic, 6 to 8 mm wide: about 30 cm, for step 3
 - Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch
 - Sewing thread: about 300 m in all, so two 200 m reels, or cones for the overlocker

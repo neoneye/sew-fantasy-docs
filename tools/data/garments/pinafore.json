@@ -7,15 +7,15 @@
   "machines": 5,
   "cloths": 2,
   "buy": "220 cm off the roll in 2 cloths",
-  "seam": 1688.306278636267,
-  "thread": 171.0890656149986,
-  "sewMin": 76.90297556482994,
+  "seam": 1689.8303009061483,
+  "thread": 171.35560152467195,
+  "sewMin": 76.96371555322173,
   "cutMin": 89,
   "level": "Advanced",
-  "weight": 503
+  "weight": 504
  },
  "notions": [
-  "Back zip: one zip about 48 cm long",
+  "Back zip: one zip about 49 cm long",
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
   "Sewing thread: about 180 m in all, so one 200 m reel"
  ],
@@ -168,7 +168,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10364,
+   "area": 10382,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -195,7 +195,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5516,
+   "area": 5515,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "teeFront",
@@ -237,5 +237,5 @@
    "slug": "denim-solid-5677a6"
   }
  ],
- "fp": "cb2988ce"
+ "fp": "e98a694f"
 }

@@ -84,7 +84,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Wide elastic for the elastic waistband, 4.6 cm wide: 66 cm (nine tenths of the band, plus 2 cm to overlap)
-- Narrow elastic, 6 to 10 mm wide: about 185 cm (nine tenths of the 206 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 186 cm (nine tenths of the 206 cm of edge it goes on), plus 10 cm to spare
 - Clear elastic, 6 to 8 mm wide: about 10 cm, for step 3
 - Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
 

@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 645.6083740579713,
-  "thread": 44.171233782410674,
-  "sewMin": 36.52205537210605,
+  "seam": 645.6567323399958,
+  "thread": 44.255274586293595,
+  "sewMin": 36.572225003695294,
   "cutMin": 50,
   "level": "Intermediate",
-  "weight": 158
+  "weight": 159
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 35 cm (nine tenths of the 39 cm of edge it goes on), plus 10 cm to spare",
@@ -111,7 +111,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6090,
+   "area": 6104,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "bodL",
@@ -143,5 +143,5 @@
    "slug": "vinyl-solid-d0101f"
   }
  ],
- "fp": "f17dacb1"
+ "fp": "e58f32bb"
 }

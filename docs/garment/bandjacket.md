@@ -1,5 +1,5 @@
 ---
-description: "Red band jacket, gold braid: burgundy wool gabardine, burgundy wool gabardine (gold braid) and gold satin. 29 pattern pieces, about USD 54 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Red band jacket, gold braid: burgundy wool gabardine, burgundy wool gabardine (gold braid) and gold satin. 29 pattern pieces, about USD 55 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bandjacket.jpg
 ---
 
@@ -57,14 +57,14 @@ Wikipedia: [Gabardine](https://en.wikipedia.org/wiki/Gabardine) · [Wool](https:
 
 **Satin, solid colour**, gold  
 A woven cloth, about 110 g/m², no stretch. Long floating warp threads make the smooth, shiny face.  
-To buy: 40 cm of 150 cm wide, about **USD&nbsp;4 / EUR&nbsp;3**.  
+To buy: 50 cm of 150 cm wide, about **USD&nbsp;5 / EUR&nbsp;4**.  
 Wikipedia: [Satin](https://en.wikipedia.org/wiki/Satin)
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;54 / EUR&nbsp;46**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;55 / EUR&nbsp;47**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

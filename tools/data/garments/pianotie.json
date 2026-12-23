@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "200 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 1099.988199756444,
-  "thread": 85.73707172013336,
-  "sewMin": 94.4907962188653,
+  "seam": 1099.6707695189282,
+  "thread": 85.87426461006639,
+  "sewMin": 94.50622188763059,
   "cutMin": 86,
   "level": "Advanced",
   "weight": 163
@@ -152,7 +152,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13435,
+   "area": 13434,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -181,7 +181,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 750,
+   "area": 746,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "tieBlade"
@@ -246,5 +246,5 @@
    "slug": "satin-solid-f6f4ee"
   }
  ],
- "fp": "caa8b8ea"
+ "fp": "65b2066e"
 }

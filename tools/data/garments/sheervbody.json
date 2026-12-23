@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 3,
   "buy": "270 cm off the roll in 3 cloths",
-  "seam": 2338.8456564694843,
-  "thread": 301.85715226696925,
-  "sewMin": 88.61129312496797,
+  "seam": 2336.8855118335546,
+  "thread": 301.46336355982623,
+  "sewMin": 88.55433246864924,
   "cutMin": 75,
   "level": "Advanced",
   "weight": 76
  },
  "notions": [
-  "Back zip: one zip about 53 cm long",
-  "Narrow elastic, 6 to 10 mm wide: about 238 cm (nine tenths of the 265 cm of edge it goes on), plus 10 cm to spare",
+  "Back zip: one zip about 54 cm long",
+  "Narrow elastic, 6 to 10 mm wide: about 239 cm (nine tenths of the 265 cm of edge it goes on), plus 10 cm to spare",
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 5",
   "Sewing thread: about 310 m in all, so two 200 m reels, or cones for the overlocker"
  ],
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4017,
+   "area": 4016,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -144,7 +144,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 472,
+   "area": 471,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "ribbonL",
@@ -205,5 +205,5 @@
    "slug": "shinyribbon-solid-2a2a30"
   }
  ],
- "fp": "f3e9a105"
+ "fp": "c200b9f9"
 }

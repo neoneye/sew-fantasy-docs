@@ -6,13 +6,13 @@
   "steps": 10,
   "machines": 3,
   "cloths": 2,
-  "buy": "180 cm off the roll in 2 cloths",
-  "seam": 1203.5505649589886,
-  "thread": 54.22027130526932,
-  "sewMin": 61.74526384589041,
+  "buy": "190 cm off the roll in 2 cloths",
+  "seam": 1223.2077652872047,
+  "thread": 54.817601932501034,
+  "sewMin": 62.11228903157417,
   "cutMin": 88,
   "level": "Advanced",
-  "weight": 298
+  "weight": 299
  },
  "notions": [
   "6 × metal button or ornament, 1.8 cm across",
@@ -148,7 +148,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10771,
+   "area": 10800,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "front",
@@ -168,13 +168,13 @@
    "stretch": 0,
    "note": "Satin with a metallised thread in the weft, so its face shines like foil. It frays badly, creases sharply and shows every needle mark.",
    "main": false,
-   "buy": 40,
+   "buy": 50,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 625,
-   "buyText": "40 cm of 150 cm wide",
+   "area": 651,
+   "buyText": "50 cm of 150 cm wide",
    "ids": [
     "tapeArmL1",
     "tapeArmL2",
@@ -219,5 +219,5 @@
    "slug": "lame-solid-d3a536"
   }
  ],
- "fp": "7d592a8e"
+ "fp": "a0ad55b2"
 }

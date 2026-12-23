@@ -7,18 +7,18 @@
   "machines": 5,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 1863.0431592883078,
-  "thread": 114.42951762204657,
-  "sewMin": 115.80755761673075,
-  "cutMin": 105,
+  "seam": 1855.8565241314313,
+  "thread": 114.04280019781665,
+  "sewMin": 115.63228590582051,
+  "cutMin": 104,
   "level": "Advanced",
-  "weight": 411
+  "weight": 407
  },
  "notions": [
   "7 × button, 1.1 cm across",
   "2 × metal button or ornament, 1.2 cm across",
   "1 × belt buckle, to take a belt 3 cm wide",
-  "Iron-on interfacing for collar, front band, turned-back cuff, left, turned-back cuff, right, belt: about 1800 cm²",
+  "Iron-on interfacing for collar, front band, turned-back cuff, left, turned-back cuff, right, belt: about 1700 cm²",
   "Sewing thread: about 120 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -194,7 +194,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17824,
+   "area": 17709,
    "buyText": "230 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -221,7 +221,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3390,
+   "area": 3318,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "yoke",
@@ -271,5 +271,5 @@
    "slug": "corduroy-solid-8a3f3a"
   }
  ],
- "fp": "3652336b"
+ "fp": "a2d3ec25"
 }

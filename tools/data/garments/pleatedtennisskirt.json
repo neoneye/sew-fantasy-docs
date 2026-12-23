@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "70 cm of 150 cm wide",
-  "seam": 638.6302171659398,
-  "thread": 113.35907763044622,
-  "sewMin": 28.414413194859797,
+  "seam": 639.8420376236311,
+  "thread": 113.57018596613793,
+  "sewMin": 28.457164116543588,
   "cutMin": 36,
   "level": "Beginner",
   "weight": 82
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4317,
+   "area": 4338,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "tricot-solid-f4f4f1"
   }
  ],
- "fp": "ab1df0e1"
+ "fp": "9b37d8e0"
 }

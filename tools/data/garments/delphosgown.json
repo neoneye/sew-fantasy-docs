@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "190 cm of 150 cm wide",
-  "seam": 1063.0486561099447,
-  "thread": 81.56338985079933,
-  "sewMin": 36.811676773416,
+  "seam": 1061.1664018751705,
+  "thread": 81.54963367698309,
+  "sewMin": 36.79902388268091,
   "cutMin": 49,
   "level": "Beginner",
   "weight": 97
@@ -86,7 +86,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16177,
+   "area": 16181,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "front",
@@ -110,5 +110,5 @@
    "slug": "delphos-solid-c9b38a"
   }
  ],
- "fp": "d0f654e3"
+ "fp": "9563ad67"
 }

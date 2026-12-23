@@ -37,6 +37,33 @@ in a link it is `&upperArm=34`.
 
 There are also [figures after people's published measurements](people.md).
 
+## Muscle and fat
+
+Two people with the same chest, waist and hips can look quite different. Three sliders say where the flesh is; none of them
+changes those three girths, and the clothes are drafted over the result.
+
+- **Muscle** (`&muscle=80`): the chest and the broad muscle of the back stand out, the furrow of the spine and the line down
+  the belly get deeper, and near the top of the range the stomach muscles show.
+- **Belly, flat to round** (`&belly=60`): how far the belly stands out in front.
+- **Softness** (`&soft=70`): folds where the body bends: over the hip bones, across the back under the shoulder blades, and in
+  front of the armpits.
+
+Each starting figure has its own values: Man has some muscle, the two 3XL figures a belly and soft folds.
+
+## Your own measurements
+
+A mannequin with your own body: type what the tape measure says, in centimetres. The first eight are the sliders at the top
+of the page. The other eight are neck, back from nape to waist, forearm, wrist, thigh halfway down, knee, calf and ankle;
+point at one to read where the tape goes. A field left empty follows from the others, and shows in grey what it comes to.
+A number too large or too small for the figure is brought to the nearest that works. **Reset** goes back to the starting
+figure.
+
+The measurements are kept in this browser and sent nowhere. In a link they are `neckG`, `backLen`, `forearmG`, `wristG`,
+`thighG`, `kneeG`, `calfG` and `ankleG`; anybody who gets such a link can read them.
+
+Tape snugly, not tightly, over thin clothes, and stand as you usually do. Chest, waist and hips matter most, then height and
+inside leg. Then set the three sliders above by eye, in front of a mirror.
+
 ## Head
 
 The head is sculpted like a shop mannequin's: hollow eye sockets without eyes, a nose with two nostrils under it, closed lips, a jaw and two plain

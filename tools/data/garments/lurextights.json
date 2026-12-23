@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 1,
   "buy": "100 cm of 150 cm wide",
-  "seam": 289.2627283001424,
-  "thread": 49.1746638110242,
-  "sewMin": 18.482423373559268,
+  "seam": 290.4849604011858,
+  "thread": 49.38244326820158,
+  "sewMin": 18.52726851671242,
   "cutMin": 36,
   "level": "Beginner",
-  "weight": 81
+  "weight": 80
  },
  "notions": [
   "Wide elastic for the waist elastic, 1.2 cm wide: 58 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -71,7 +71,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6715,
+   "area": 6708,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -93,5 +93,5 @@
    "slug": "lurex-solid-6a3a86"
   }
  ],
- "fp": "51a7fc4b"
+ "fp": "1eb2796c"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 4,
   "buy": "150 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 283.905354442803,
-  "thread": 38.992309379970344,
-  "sewMin": 28.27046873610751,
+  "seam": 282.3908652563644,
+  "thread": 38.75903105933859,
+  "sewMin": 28.227078362131873,
   "cutMin": 85,
   "level": "Intermediate",
   "weight": 27
@@ -124,7 +124,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1232,
+   "area": 1223,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -147,7 +147,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 279,
+   "area": 266,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "edgeF",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 896,
+   "area": 903,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "laceL",
@@ -241,5 +241,5 @@
    "slug": "net-picot-f0a9b4"
   }
  ],
- "fp": "24f1dfee"
+ "fp": "8b436ac2"
 }

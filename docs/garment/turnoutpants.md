@@ -42,7 +42,7 @@ Wikipedia: [Cotton duck](https://en.wikipedia.org/wiki/Cotton_duck)
 
 **Reflective cloth, triple trim: silver between lime stripes (placement print)**, silver  
 A woven cloth, about 160 g/m², no stretch. A cloth coated with millions of tiny glass beads over an aluminium layer. Each bead sends light straight back to where it came from, so the cloth is dull grey by day and blazes white in headlamps or a camera flash.  
-To buy: 70 cm of 150 cm wide.  
+To buy: 60 cm of 150 cm wide.  
 Wikipedia: [Retroreflective sheeting](https://en.wikipedia.org/wiki/Retroreflective_sheeting)
 
 </div>

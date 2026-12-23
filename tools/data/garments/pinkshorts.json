@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 888.5533416538791,
-  "thread": 78.32706813681023,
-  "sewMin": 48.75924140337978,
+  "seam": 892.2351642372373,
+  "thread": 78.74780399470696,
+  "sewMin": 48.818567257032825,
   "cutMin": 41,
   "level": "Intermediate",
   "weight": 116
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6440,
+   "area": 6452,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -147,5 +147,5 @@
    "slug": "linen-solid-f5b7c7"
   }
  ],
- "fp": "111eb7e8"
+ "fp": "17d97901"
 }

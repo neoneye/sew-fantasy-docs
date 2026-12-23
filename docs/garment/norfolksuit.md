@@ -103,8 +103,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - 1 × button, 1.5 cm across
 - 1 × belt buckle, to take a belt 4.6 cm wide
 - 5 × metal ring, 0.8 cm across
-- Narrow elastic, 6 to 10 mm wide: about 72 cm (nine tenths of the 80 cm of edge it goes on), plus 10 cm to spare
-- Iron-on interfacing for knickerbockers: turn-up cuff, left, knickerbockers: turn-up cuff, right, knickerbockers: waistband, collar, belt, belt end with holes: about 2600 cm²
+- Narrow elastic, 6 to 10 mm wide: about 69 cm (nine tenths of the 77 cm of edge it goes on), plus 10 cm to spare
+- Iron-on interfacing for knickerbockers: turn-up cuff, left, knickerbockers: turn-up cuff, right, knickerbockers: waistband, collar, belt, belt end with holes: about 2500 cm²
 - Sewing thread: about 230 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 2400 cm²
 

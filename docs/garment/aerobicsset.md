@@ -72,7 +72,7 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 **Terry towelling, solid colour**, yellow  
 A woven cloth, about 380 g/m², stretches 4 %. A cotton woven with an extra warp that is left in little uncut loops on the face, so it drinks up water. The loops snag, and a cut edge sheds them, so every edge is overlocked at once.  
-To buy: a remnant at least 42 cm × 11 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 43 cm × 11 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Terrycloth](https://en.wikipedia.org/wiki/Terrycloth)
 
 </div>
@@ -130,7 +130,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Wide elastic for the waist elastic of the tights, 1.3 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)
-- Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 254 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 230 cm (nine tenths of the 255 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=aerobicsset), made by the app for any figure.

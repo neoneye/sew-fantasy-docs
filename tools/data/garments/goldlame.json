@@ -7,17 +7,17 @@
   "machines": 4,
   "cloths": 3,
   "buy": "330 cm off the roll in 3 cloths",
-  "seam": 1350.095825388618,
-  "thread": 39.3026831108813,
-  "sewMin": 62.424458852668096,
+  "seam": 1376.775441166949,
+  "thread": 40.04971235267456,
+  "sewMin": 62.8854623472579,
   "cutMin": 117,
   "level": "Advanced",
-  "weight": 367
+  "weight": 365
  },
  "notions": [
   "1 × metal button or ornament, 2 cm across",
   "Iron-on interfacing for collar: about 700 cm²",
-  "Sewing thread: about 40 m in all, so one 200 m reel",
+  "Sewing thread: about 50 m in all, so one 200 m reel",
   "Thin lining or pocketing cloth: about 4800 cm²"
  ],
  "machines": [
@@ -173,7 +173,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14830,
+   "area": 14820,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -200,7 +200,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4012,
+   "area": 3983,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "collar",
@@ -227,7 +227,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 483,
+   "area": 482,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "studsL",
@@ -279,5 +279,5 @@
    "slug": "rhinestone-solid-d6ad45"
   }
  ],
- "fp": "50ed552e"
+ "fp": "dc7c2258"
 }

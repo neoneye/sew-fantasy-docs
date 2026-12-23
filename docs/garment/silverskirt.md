@@ -60,7 +60,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.
-- Sewing thread: about 110 m in all, so one 200 m reel
+- Sewing thread: about 120 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=silverskirt), made by the app for any figure.
 

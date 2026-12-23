@@ -6,10 +6,10 @@
   "steps": 8,
   "machines": 2,
   "cloths": 3,
-  "buy": "210 cm off the roll in 3 cloths",
-  "seam": 637.2447093160999,
-  "thread": 27.76455301746701,
-  "sewMin": 37.543645832850935,
+  "buy": "220 cm off the roll in 3 cloths",
+  "seam": 637.9696400381781,
+  "thread": 27.78879688609584,
+  "sewMin": 37.57142817551891,
   "cutMin": 115,
   "level": "Intermediate",
   "weight": 59
@@ -161,7 +161,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3354,
+   "area": 3342,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -190,7 +190,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1664,
+   "area": 1665,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "stripPL",
@@ -212,13 +212,13 @@
    "stretch": 0,
    "note": "Long floating warp threads make the smooth, shiny face.",
    "main": false,
-   "buy": 40,
+   "buy": 50,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1076,
-   "buyText": "40 cm of 150 cm wide",
+   "area": 1103,
+   "buyText": "50 cm of 150 cm wide",
    "ids": [
     "sideL",
     "sideR"
@@ -271,5 +271,5 @@
    "slug": "net-finelace-f58fb8"
   }
  ],
- "fp": "b8d7f71c"
+ "fp": "478ae40d"
 }

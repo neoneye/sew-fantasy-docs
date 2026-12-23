@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "270 cm off the roll in 3 cloths",
-  "seam": 1875.3798423700168,
-  "thread": 68.86717062140819,
-  "sewMin": 156.929913881863,
+  "seam": 1875.0736832863859,
+  "thread": 68.88325802122793,
+  "sewMin": 156.89877185566962,
   "cutMin": 131,
   "level": "Advanced",
   "weight": 338
@@ -202,7 +202,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10182,
+   "area": 10183,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontRo",
@@ -262,7 +262,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1150,
+   "area": 1151,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "laceL",
@@ -320,5 +320,5 @@
    "slug": "satin-solid-0b0b0c"
   }
  ],
- "fp": "5c1f2e36"
+ "fp": "b3a21888"
 }

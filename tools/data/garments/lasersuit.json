@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 2,
   "buy": "160 cm off the roll in 2 cloths",
-  "seam": 1122.0612427984759,
-  "thread": 124.41135132818202,
-  "sewMin": 44.99866224143786,
+  "seam": 1122.1350874651057,
+  "thread": 124.5437757861106,
+  "sewMin": 44.99527033846991,
   "cutMin": 54,
   "level": "Beginner",
   "weight": 77
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 213 cm (nine tenths of the 237 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 214 cm (nine tenths of the 238 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2350,
+   "area": 2339,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "back",
@@ -122,7 +122,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1718,
+   "area": 1729,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front"
@@ -152,5 +152,5 @@
    "slug": "tricot-solid-151517"
   }
  ],
- "fp": "836b9307"
+ "fp": "2d4e8056"
 }

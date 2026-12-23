@@ -99,7 +99,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 - 1 × metal button or ornament, 2 cm across
 - Iron-on interfacing for collar: about 700 cm²
-- Sewing thread: about 40 m in all, so one 200 m reel
+- Sewing thread: about 50 m in all, so one 200 m reel
 - Thin lining or pocketing cloth: about 4800 cm²
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=goldlame), made by the app for any figure.

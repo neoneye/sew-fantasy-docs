@@ -110,7 +110,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Front zip: one zip about 58 cm long
+- Front zip: one zip about 57 cm long
 - Narrow elastic, 6 to 10 mm wide: about 68 cm (nine tenths of the 76 cm of edge it goes on), plus 10 cm to spare
 - Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch
 - Iron-on interfacing for mandarin collar, cuff, left, cuff, right: about 200 cm²

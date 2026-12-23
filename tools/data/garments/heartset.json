@@ -7,16 +7,16 @@
   "machines": 3,
   "cloths": 2,
   "buy": "110 cm off the roll in 2 cloths",
-  "seam": 932.594343380187,
-  "thread": 45.432530092784404,
-  "sewMin": 73.25969481572785,
+  "seam": 932.3222374869928,
+  "thread": 45.36191469374354,
+  "sewMin": 73.24094520993609,
   "cutMin": 151,
   "level": "Beginner",
   "weight": 64
  },
  "notions": [
   "3 × trim, 1.8 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 259 cm (nine tenths of the 287 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 259 cm (nine tenths of the 288 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 50 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -228,7 +228,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1414,
+   "area": 1411,
    "buyText": "40 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -253,7 +253,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1904,
+   "area": 1905,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "laceIL",
@@ -347,5 +347,5 @@
    "slug": "tricot-edgelace-f27fb4"
   }
  ],
- "fp": "6e1ddb50"
+ "fp": "5e657de5"
 }

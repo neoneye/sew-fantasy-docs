@@ -7,16 +7,16 @@
   "machines": 3,
   "cloths": 3,
   "buy": "620 cm off the roll in 3 cloths",
-  "seam": 3093.641200472382,
-  "thread": 129.22195361322667,
-  "sewMin": 147.72008250863362,
+  "seam": 3092.5556241903164,
+  "thread": 129.19155747732887,
+  "sewMin": 147.7121373375341,
   "cutMin": 187,
   "level": "Intermediate",
   "weight": 421
  },
  "notions": [
   "2 × press stud, 0.6 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 79 cm (nine tenths of the 87 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 78 cm (nine tenths of the 87 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for crinoline: waistband, left, crinoline: waistband, right, waistband, left, waistband, right: about 500 cm²",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
@@ -225,7 +225,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 31276,
+   "area": 31243,
    "buyText": "310 cm of 150 cm wide",
    "ids": [
     "gore1",
@@ -254,7 +254,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8729,
+   "area": 8722,
    "buyText": "190 cm of 150 cm wide",
    "ids": [
     "hoop1a",
@@ -287,7 +287,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5850,
+   "area": 5848,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "tape1",
@@ -363,5 +363,5 @@
    "slug": "taffeta-tartan-1f4a3a"
   }
  ],
- "fp": "96a56b6d"
+ "fp": "be67cd10"
 }

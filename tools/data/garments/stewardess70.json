@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 1,
   "buy": "150 cm of 150 cm wide",
-  "seam": 908.6396950006953,
-  "thread": 52.34143381940844,
-  "sewMin": 49.03062444335595,
+  "seam": 907.8325138571296,
+  "thread": 52.36398487412089,
+  "sewMin": 49.00866601053243,
   "cutMin": 48,
   "level": "Intermediate",
   "weight": 136
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10488,
+   "area": 10489,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -140,5 +140,5 @@
    "slug": "crepe-solid-e5631f"
   }
  ],
- "fp": "f730a765"
+ "fp": "f2b8708c"
 }

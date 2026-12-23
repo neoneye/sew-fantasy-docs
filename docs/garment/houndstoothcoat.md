@@ -1,5 +1,5 @@
 ---
-description: "Brown houndstooth coat: brown wool coating (houndstooth). 15 pattern pieces, about USD 128 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Brown houndstooth coat: brown wool coating (houndstooth). 15 pattern pieces, about USD 104 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/houndstoothcoat.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the coats in Sew Fantasy, made of brown wool coating (houndstooth). It is
 
 **Wool coating, houndstooth**, brown  
 A woven cloth, about 480 g/m², stretches 2 %. A heavy woollen twill, fulled and brushed until the weave is closed, as in coats. It does not fray, can be steamed into shape, and is pressed with a cloth over it, or it turns shiny.  
-To buy: 320 cm of 150 cm wide, about **USD&nbsp;128 / EUR&nbsp;110**.  
+To buy: 260 cm of 150 cm wide, about **USD&nbsp;104 / EUR&nbsp;89**.  
 Wikipedia: [Wool](https://en.wikipedia.org/wiki/Wool) · [Houndstooth](https://en.wikipedia.org/wiki/Houndstooth)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;128 / EUR&nbsp;110**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;104 / EUR&nbsp;89**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

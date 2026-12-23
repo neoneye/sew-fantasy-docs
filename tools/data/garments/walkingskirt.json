@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "210 cm of 150 cm wide",
-  "seam": 979.9389753920098,
-  "thread": 173.38652864330595,
-  "sewMin": 37.7749972335196,
+  "seam": 982.2691472022887,
+  "thread": 173.79987611920453,
+  "sewMin": 37.839243582886766,
   "cutMin": 51,
   "level": "Beginner",
-  "weight": 485
+  "weight": 487
  },
  "notions": [
   "Elastic: step 5 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 17981,
+   "area": 18055,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -107,5 +107,5 @@
    "slug": "gabardine-solid-1f2a44"
   }
  ],
- "fp": "8ddd7aa4"
+ "fp": "1565a0cc"
 }

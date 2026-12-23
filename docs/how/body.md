@@ -28,7 +28,18 @@ room over them hid the arms and the sleeves. An arm held forwards or bent at the
 alone. The resting pose the patterns are drafted on is moved the same way, so a sleeve is drafted on the arm where it
 hangs. In Relaxed, Woman 3XL's arms hang out about 35° and the large man's 22°; the slim figures are as posed.
 
+## Muscle, belly and soft folds
+
+`formAt` in `parts/shared-01-body.js` says how far the skin stands out over the plain section at an angle and a height: the
+belly, the flanks, the back and the chest. The sections at the bust, waist and hips are solved with it in place, so the tape
+girths stay as asked. It is part of the section that every garment is drafted on. `hollow` holds what cloth spans, such as the
+furrow of the spine and the hollows round the collarbones, and is on the figure alone.
+
 ## The lower body
+
+The fold under each cheek is an arc: highest at the cleft, lowest under the middle of the cheek, and up again towards the
+side (`foldUp`), with a hollow under it along the same arc (`tuck`).
+
 
 Each side of the lower body is one surface: the thigh, whose ring opens out into half of the hip section over the 6 cm
 above the crotch line. The inside of each thigh swells in to the centre line just below the crotch, so the gap between

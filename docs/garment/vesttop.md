@@ -60,7 +60,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Front zip: one zip about 43 cm long
+- Front zip: one zip about 42 cm long
 - Sewing thread: about 20 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=vesttop), made by the app for any figure.

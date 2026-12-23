@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "180 cm of 150 cm wide",
-  "seam": 1176.0367935118825,
-  "thread": 74.12634899102376,
-  "sewMin": 65.18682141703184,
+  "seam": 1176.6629039334841,
+  "thread": 74.18921641232254,
+  "sewMin": 65.23392723024466,
   "cutMin": 54,
   "level": "Intermediate",
-  "weight": 415
+  "weight": 416
  },
  "notions": [
   "9 × dark button, 1.4 cm across",
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15963,
+   "area": 15998,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -140,5 +140,5 @@
    "slug": "chino-bandstripe-3a3b42"
   }
  ],
- "fp": "87eadce8"
+ "fp": "c26c1654"
 }

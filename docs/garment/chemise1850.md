@@ -1,5 +1,5 @@
 ---
-description: "Linen chemise, short sleeves, to the knee: cream linen. 7 pattern pieces, about USD 46 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Linen chemise, short sleeves, to the knee: cream linen. 7 pattern pieces, about USD 44 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/chemise1850.jpg
 ---
 
@@ -27,14 +27,14 @@ A garment in Sew Fantasy, in *Lingerie and corsets*, *Dresses* and *The 1850s*, 
 
 **Linen, solid colour**, cream  
 A woven cloth, about 180 g/m², no stretch. Plain weave of flax; the uneven yarn shows as slubs.  
-To buy: 210 cm of 150 cm wide, about **USD&nbsp;46 / EUR&nbsp;40**.  
+To buy: 200 cm of 150 cm wide, about **USD&nbsp;44 / EUR&nbsp;38**.  
 Wikipedia: [Linen](https://en.wikipedia.org/wiki/Linen)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;46 / EUR&nbsp;40**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;44 / EUR&nbsp;38**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

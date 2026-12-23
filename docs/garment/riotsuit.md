@@ -133,7 +133,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Fly zip: one zip about 13 cm long
-- Vest: front zip: one zip about 58 cm long
+- Vest: front zip: one zip about 57 cm long
 - 1 × dark button, 1.5 cm across
 - 9 × dark button, 1.1 cm across
 - 2 × metal shank button, 1.2 cm across

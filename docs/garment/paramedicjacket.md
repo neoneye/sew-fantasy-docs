@@ -42,7 +42,7 @@ Wikipedia: [High-visibility clothing](https://en.wikipedia.org/wiki/High-visibil
 
 **Reflective cloth, solid colour**, silver  
 A woven cloth, about 160 g/m², no stretch. A cloth coated with millions of tiny glass beads over an aluminium layer. Each bead sends light straight back to where it came from, so the cloth is dull grey by day and blazes white in headlamps or a camera flash.  
-To buy: 130 cm of 150 cm wide.  
+To buy: 140 cm of 150 cm wide.  
 Wikipedia: [Retroreflective sheeting](https://en.wikipedia.org/wiki/Retroreflective_sheeting)
 
 </div>

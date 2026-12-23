@@ -7,9 +7,9 @@
   "machines": 5,
   "cloths": 4,
   "buy": "340 cm off the roll in 4 cloths",
-  "seam": 2948.6075537528036,
-  "thread": 173.5689241715222,
-  "sewMin": 162.90939342629892,
+  "seam": 2951.317228129237,
+  "thread": 173.4095443996854,
+  "sewMin": 162.87014743127287,
   "cutMin": 192,
   "level": "Beginner",
   "weight": 251
@@ -235,7 +235,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8630,
+   "area": 8645,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "front",
@@ -256,7 +256,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2530,
+   "area": 2534,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "strand1",
@@ -297,7 +297,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 992,
+   "area": 993,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "strand2",
@@ -324,7 +324,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 667,
+   "area": 668,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "cordL",
@@ -410,5 +410,5 @@
    "slug": "sequin-solid-e6bb4a"
   }
  ],
- "fp": "6806fdc5"
+ "fp": "b02856dd"
 }

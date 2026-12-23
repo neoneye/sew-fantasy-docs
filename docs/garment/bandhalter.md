@@ -1,5 +1,5 @@
 ---
-description: "White halter top, wide bands: white swim tricot. 10 pattern pieces, about USD 8 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "White halter top, wide bands: white swim tricot. 10 pattern pieces, about USD 10 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bandhalter.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the tops in Sew Fantasy, made of white swim tricot. It is cut as 10 patte
 
 **Swim tricot, solid colour**, white  
 A knit, about 190 g/m², stretches 80 %. Warp-knitted nylon with about 20 % elastane (spandex, Lycra): stretches both ways and snaps back.  
-To buy: 50 cm of 150 cm wide, about **USD&nbsp;8 / EUR&nbsp;7**.  
+To buy: 60 cm of 150 cm wide, about **USD&nbsp;10 / EUR&nbsp;9**.  
 Wikipedia: [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting) · [Spandex](https://en.wikipedia.org/wiki/Spandex)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;8 / EUR&nbsp;7**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;10 / EUR&nbsp;9**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

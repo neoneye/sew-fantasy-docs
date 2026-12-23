@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "140 cm of 150 cm wide",
-  "seam": 982.7856626966601,
-  "thread": 82.45540068245941,
-  "sewMin": 83.90719556002469,
+  "seam": 982.9008529845044,
+  "thread": 82.60470694710253,
+  "sewMin": 83.93031226035194,
   "cutMin": 61,
   "level": "Advanced",
   "weight": 154
@@ -140,7 +140,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12845,
+   "area": 12844,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -176,5 +176,5 @@
    "slug": "silksatin-solid-f4b3c6"
   }
  ],
- "fp": "b61cebba"
+ "fp": "3dc3748"
 }

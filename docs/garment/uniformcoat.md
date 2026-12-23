@@ -57,7 +57,7 @@ Wikipedia: [Chino cloth](https://en.wikipedia.org/wiki/Chino_cloth)
 
 **Chino twill, solid colour**, red  
 A woven cloth, about 260 g/m², no stretch. A fine, steep cotton twill, dyed after weaving.  
-To buy: a remnant at least 9.4 cm × 12 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 9 cm × 12 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Chino cloth](https://en.wikipedia.org/wiki/Chino_cloth)
 
 </div>

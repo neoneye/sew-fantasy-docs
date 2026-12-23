@@ -7,9 +7,9 @@
   "machines": 1,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 185.59819419622988,
-  "thread": 6.946749437494436,
-  "sewMin": 13.742853671309524,
+  "seam": 184.49621160018583,
+  "thread": 6.915893924805204,
+  "sewMin": 13.742859510117949,
   "cutMin": 35,
   "level": "Beginner",
   "weight": 249
@@ -70,7 +70,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2765,
+   "area": 2769,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "skF",
@@ -94,5 +94,5 @@
    "slug": "chainmail-solid-e0b548"
   }
  ],
- "fp": "db72e5ea"
+ "fp": "6199c8cf"
 }

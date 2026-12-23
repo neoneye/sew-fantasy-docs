@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "140 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 652.6391149507871,
-  "thread": 93.95401025745578,
-  "sewMin": 72.04754826575916,
+  "seam": 651.8331433143204,
+  "thread": 93.85239841289695,
+  "sewMin": 72.02580138150765,
   "cutMin": 82,
   "level": "Intermediate",
   "weight": 224
@@ -144,7 +144,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7420,
+   "area": 7414,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 809,
+   "area": 807,
    "buyText": "20 cm of 150 cm wide",
    "ids": [
     "weltL",
@@ -191,8 +191,8 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 587,
-   "buyText": "A remnant at least 111 cm × 12 cm",
+   "area": 583,
+   "buyText": "A remnant at least 110 cm × 12 cm",
    "ids": [
     "neckBand",
     "cuffL",
@@ -238,5 +238,5 @@
    "slug": "finerib-solid-5c6371"
   }
  ],
- "fp": "57e4f7d"
+ "fp": "251135b5"
 }

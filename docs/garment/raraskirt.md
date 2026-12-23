@@ -117,7 +117,7 @@ Wikipedia: [Latex clothing](https://en.wikipedia.org/wiki/Latex_clothing)
 
 **Latex sheet, solid colour**, yellow  
 A knit, about 300 g/m², stretches 90 %. Natural rubber rolled into a sheet about 0.4 mm thick, not a cloth at all: it has no weave, stretches far and springs back. Latex garments are not sewn: the pieces are cut with a knife, their edges overlapped by a few millimetres and glued with rubber cement. It is polished with a silicone dressing, which gives it its mirror shine.  
-To buy: a remnant at least 28 cm × 6.4 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 29 cm × 6.4 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Latex clothing](https://en.wikipedia.org/wiki/Latex_clothing)
 
 </div>
@@ -158,8 +158,8 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Wide elastic for the leggings: elastic waistband, 4.9 cm wide: 73 cm (nine tenths of the band, plus 2 cm to overlap)
-- Narrow elastic, 6 to 10 mm wide: about 143 cm (nine tenths of the 158 cm of edge it goes on), plus 10 cm to spare
+- Wide elastic for the leggings: elastic waistband, 4.9 cm wide: 74 cm (nine tenths of the band, plus 2 cm to overlap)
+- Narrow elastic, 6 to 10 mm wide: about 143 cm (nine tenths of the 159 cm of edge it goes on), plus 10 cm to spare
 - Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch
 - Sewing thread: about 220 m in all, so two 200 m reels, or cones for the overlocker
 

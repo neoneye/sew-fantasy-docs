@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 2,
   "buy": "180 cm off the roll in 2 cloths",
-  "seam": 496.29054894576745,
-  "thread": 84.36939332078046,
-  "sewMin": 32.426598921943906,
+  "seam": 494.579528545357,
+  "thread": 84.07851985271067,
+  "sewMin": 32.364862201409096,
   "cutMin": 80,
   "level": "Beginner",
-  "weight": 402
+  "weight": 401
  },
  "notions": [
   "Sewing thread: about 90 m in all, so one 200 m reel"
@@ -110,7 +110,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10959,
+   "area": 10957,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -135,7 +135,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1211,
+   "area": 1206,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -175,5 +175,5 @@
    "slug": "ribknit-solid-9c9490"
   }
  ],
- "fp": "f007e7e6"
+ "fp": "5f1109c0"
 }

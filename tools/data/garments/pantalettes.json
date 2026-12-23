@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "240 cm off the roll in 2 cloths",
-  "seam": 596.0160003883582,
-  "thread": 21.7729971594336,
-  "sewMin": 33.8871019588221,
+  "seam": 598.0671274122683,
+  "thread": 21.83003094236041,
+  "sewMin": 33.89661026972637,
   "cutMin": 97,
   "level": "Intermediate",
   "weight": 87
@@ -141,7 +141,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10635,
+   "area": 10643,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -218,5 +218,5 @@
    "slug": "net-guipure-f5f2ea"
   }
  ],
- "fp": "ca5da396"
+ "fp": "7fa744dd"
 }

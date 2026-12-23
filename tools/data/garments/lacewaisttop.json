@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "110 cm off the roll in 2 cloths",
-  "seam": 573.5290490650048,
-  "thread": 100.61015225695542,
-  "sewMin": 36.16691798859676,
+  "seam": 587.8962958356999,
+  "thread": 103.19764527332109,
+  "sewMin": 36.470249042838105,
   "cutMin": 66,
   "level": "Intermediate",
   "weight": 58
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3249,
+   "area": 3272,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -141,7 +141,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 921,
+   "area": 922,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "bandF",
@@ -176,5 +176,5 @@
    "slug": "net-finelace-0e0e10"
   }
  ],
- "fp": "756384a2"
+ "fp": "43c53902"
 }

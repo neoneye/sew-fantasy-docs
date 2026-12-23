@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 1,
   "buy": "300 cm of 150 cm wide",
-  "seam": 1481.296551503719,
-  "thread": 98.85433173554583,
-  "sewMin": 78.96623445099956,
+  "seam": 1481.6873161088213,
+  "thread": 98.9096301305208,
+  "sewMin": 79.00569176228943,
   "cutMin": 61,
   "level": "Intermediate",
-  "weight": 403
+  "weight": 404
  },
  "notions": [
   "13 × dark button, 1.1 cm across",
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22393,
+   "area": 22440,
    "buyText": "300 cm of 150 cm wide",
    "ids": [
     "front",
@@ -140,5 +140,5 @@
    "slug": "linen-solid-d8cbae"
   }
  ],
- "fp": "f5b20355"
+ "fp": "a8fc2d50"
 }

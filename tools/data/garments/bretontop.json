@@ -6,13 +6,13 @@
   "steps": 6,
   "machines": 2,
   "cloths": 1,
-  "buy": "130 cm of 150 cm wide",
-  "seam": 629.6063189839499,
-  "thread": 35.72416944321262,
-  "sewMin": 29.35801883517668,
+  "buy": "140 cm of 150 cm wide",
+  "seam": 631.3388671209694,
+  "thread": 35.815920221285054,
+  "sewMin": 29.402999880532512,
   "cutMin": 40,
   "level": "Beginner",
-  "weight": 131
+  "weight": 132
  },
  "notions": [
   "Sewing thread: about 40 m in all, so one 200 m reel"
@@ -81,13 +81,13 @@
    "stretch": 35,
    "note": "Single knit, the T-shirt fabric: columns of little V-shaped loops.",
    "main": true,
-   "buy": 130,
+   "buy": 140,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8203,
-   "buyText": "130 cm of 150 cm wide",
+   "area": 8227,
+   "buyText": "140 cm of 150 cm wide",
    "ids": [
     "front",
     "back",
@@ -110,5 +110,5 @@
    "slug": "jersey-breton-1d2a55"
   }
  ],
- "fp": "401bb7a8"
+ "fp": "c9192280"
 }

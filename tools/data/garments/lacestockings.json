@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 2,
   "buy": "130 cm off the roll in 2 cloths",
-  "seam": 236.40272440142962,
-  "thread": 30.369312724257046,
-  "sewMin": 14.50547013195434,
+  "seam": 237.08525906249477,
+  "thread": 30.50873279234724,
+  "sewMin": 14.536708550919153,
   "cutMin": 51,
   "level": "Beginner",
   "weight": 31
@@ -75,7 +75,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3742,
+   "area": 3727,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "legL",
@@ -96,7 +96,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1488,
+   "area": 1489,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "weltL",
@@ -126,5 +126,5 @@
    "slug": "net-lace-141416"
   }
  ],
- "fp": "601251d1"
+ "fp": "db7ecffd"
 }

@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 397.061462185126,
-  "thread": 27.088645105001884,
-  "sewMin": 31.192411356338262,
+  "seam": 396.85328947145854,
+  "thread": 27.126986282446932,
+  "sewMin": 31.222280391549997,
   "cutMin": 46,
   "level": "Beginner",
   "weight": 66
@@ -111,7 +111,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5093,
+   "area": 5098,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodL",
@@ -141,5 +141,5 @@
    "slug": "crepe-solid-f1efec"
   }
  ],
- "fp": "5ac21b38"
+ "fp": "80cdeebc"
 }

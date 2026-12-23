@@ -7,12 +7,12 @@
   "machines": 1,
   "cloths": 2,
   "buy": "270 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 1532.7218221903508,
-  "thread": 42.916211021329815,
-  "sewMin": 72.87952436137523,
+  "seam": 1531.016761360997,
+  "thread": 42.86846931810791,
+  "sewMin": 72.86589700345225,
   "cutMin": 87,
   "level": "Advanced",
-  "weight": 600
+  "weight": 601
  },
  "notions": [
   "Front zip: one zip about 59 cm long",
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 23026,
+   "area": 23048,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -227,5 +227,5 @@
    "slug": "satin-solid-0c0c0e"
   }
  ],
- "fp": "c418888b"
+ "fp": "bdce941b"
 }

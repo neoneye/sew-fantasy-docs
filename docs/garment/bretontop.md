@@ -1,5 +1,5 @@
 ---
-description: "Navy and white Breton top: navy cotton jersey (breton stripes). 4 pattern pieces, about USD 16 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Navy and white Breton top: navy cotton jersey (breton stripes). 4 pattern pieces, about USD 17 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bretontop.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the tops in Sew Fantasy, made of navy cotton jersey (breton stripes). It 
 
 **Cotton jersey, breton stripes**, navy  
 A knit, about 160 g/m², stretches 35 %. Single knit, the T-shirt fabric: columns of little V-shaped loops.  
-To buy: 130 cm of 150 cm wide, about **USD&nbsp;16 / EUR&nbsp;14**.  
+To buy: 140 cm of 150 cm wide, about **USD&nbsp;17 / EUR&nbsp;15**.  
 Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [Cotton](https://en.wikipedia.org/wiki/Cotton) · [Breton shirt](https://en.wikipedia.org/wiki/Breton_shirt)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;16 / EUR&nbsp;14**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;17 / EUR&nbsp;15**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

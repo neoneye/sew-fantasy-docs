@@ -7,16 +7,16 @@
   "machines": 3,
   "cloths": 1,
   "buy": "170 cm of 150 cm wide",
-  "seam": 526.2277825608,
-  "thread": 88.65586840678974,
-  "sewMin": 30.200356587704746,
+  "seam": 528.8904437625059,
+  "thread": 89.12949067516308,
+  "sewMin": 30.28071654977275,
   "cutMin": 43,
   "level": "Beginner",
   "weight": 137
  },
  "notions": [
   "Wide elastic for the elastic waistband, 7.5 cm wide: 64 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Narrow elastic, 6 to 10 mm wide: about 26 cm (nine tenths of the 29 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 27 cm (nine tenths of the 29 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 90 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -96,7 +96,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8575,
+   "area": 8566,
    "buyText": "170 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -122,5 +122,5 @@
    "slug": "jersey-solid-8a9460"
   }
  ],
- "fp": "1375e3fd"
+ "fp": "f6b4276d"
 }

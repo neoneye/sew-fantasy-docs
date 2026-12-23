@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "60 cm off the roll in 1 cloth, 1 small remnant",
-  "seam": 517.8201358409194,
-  "thread": 67.85410440599651,
-  "sewMin": 29.86937551155004,
+  "seam": 515.270213266334,
+  "thread": 67.7182498303479,
+  "sewMin": 29.858271823413602,
   "cutMin": 58,
   "level": "Beginner",
   "weight": 68
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2253,
+   "area": 2246,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "cupL",
@@ -180,5 +180,5 @@
    "slug": "crinkle-solid-f4f2ec"
   }
  ],
- "fp": "d5b65549"
+ "fp": "166491ab"
 }

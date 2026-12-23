@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 2,
   "buy": "230 cm off the roll in 2 cloths",
-  "seam": 1115.6459667173363,
-  "thread": 115.56665012534192,
-  "sewMin": 59.0637972895031,
+  "seam": 1117.9146127129861,
+  "thread": 115.72521114560635,
+  "sewMin": 59.099872207839994,
   "cutMin": 102,
   "level": "Intermediate",
-  "weight": 301
+  "weight": 303
  },
  "notions": [
   "Back zip: one zip about 56 cm long",
@@ -161,7 +161,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10524,
+   "area": 10586,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -192,7 +192,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6142,
+   "area": 6124,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -238,5 +238,5 @@
    "slug": "flocknet-flockdots-0f0f11"
   }
  ],
- "fp": "c15fd554"
+ "fp": "fbfde7f1"
 }

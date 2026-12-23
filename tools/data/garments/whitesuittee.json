@@ -6,13 +6,13 @@
   "steps": 30,
   "machines": 8,
   "cloths": 2,
-  "buy": "410 cm off the roll in 2 cloths",
-  "seam": 3413.858469122716,
-  "thread": 320.031497327288,
-  "sewMin": 195.90621220226348,
+  "buy": "400 cm off the roll in 2 cloths",
+  "seam": 3391.7825814028956,
+  "thread": 319.602429272389,
+  "sewMin": 195.49400268395866,
   "cutMin": 160,
   "level": "Advanced",
-  "weight": 671
+  "weight": 668
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -21,7 +21,7 @@
   "Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1",
   "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
   "Iron-on interfacing for waistband, collar: about 2300 cm²",
-  "Sewing thread: about 330 m in all, so two 200 m reels, or cones for the overlocker",
+  "Sewing thread: about 320 m in all, so two 200 m reels, or cones for the overlocker",
   "Thin lining or pocketing cloth: about 22500 cm²"
  ],
  "machines": [
@@ -320,13 +320,13 @@
    "stretch": 0,
    "note": "Plain weave of flax; the uneven yarn shows as slubs.",
    "main": true,
-   "buy": 340,
+   "buy": 330,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 33005,
-   "buyText": "340 cm of 150 cm wide",
+   "area": 32813,
+   "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
     "backL",
@@ -371,7 +371,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4819,
+   "area": 4814,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "teeFront",
@@ -432,5 +432,5 @@
    "slug": "linen-solid-f3f1ea"
   }
  ],
- "fp": "ba1dd533"
+ "fp": "89bd6fc1"
 }

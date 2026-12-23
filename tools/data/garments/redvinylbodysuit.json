@@ -7,16 +7,16 @@
   "machines": 4,
   "cloths": 1,
   "buy": "130 cm of 150 cm wide",
-  "seam": 1261.244335851778,
-  "thread": 160.18552522648798,
-  "sewMin": 55.16235685290265,
+  "seam": 1261.9628473491462,
+  "thread": 160.4196617361041,
+  "sewMin": 55.17007436953696,
   "cutMin": 45,
   "level": "Advanced",
   "weight": 192
  },
  "notions": [
   "Front zip: one zip about 38 cm long",
-  "Narrow elastic, 6 to 10 mm wide: about 153 cm (nine tenths of the 170 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 154 cm (nine tenths of the 171 cm of edge it goes on), plus 10 cm to spare",
   "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 3",
   "Sewing thread: about 170 m in all, so one 200 m reel"
  ],
@@ -117,7 +117,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7373,
+   "area": 7380,
    "buyText": "130 cm of 150 cm wide",
    "ids": [
     "front",
@@ -145,5 +145,5 @@
    "slug": "vinyl-solid-c8101c"
   }
  ],
- "fp": "9c81fa47"
+ "fp": "f857bce4"
 }

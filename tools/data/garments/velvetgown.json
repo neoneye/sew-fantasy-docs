@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 2,
   "buy": "260 cm off the roll in 2 cloths",
-  "seam": 855.8130432578871,
-  "thread": 135.06919224000728,
-  "sewMin": 49.030584574150474,
+  "seam": 855.5456690957818,
+  "thread": 135.0331636928713,
+  "sewMin": 49.008976867631574,
   "cutMin": 89,
   "level": "Intermediate",
-  "weight": 216
+  "weight": 215
  },
  "notions": [
-  "Narrow elastic, 6 to 10 mm wide: about 42 cm (nine tenths of the 46 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 42 cm (nine tenths of the 47 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 140 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5594,
+   "area": 5578,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -150,7 +150,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15577,
+   "area": 15557,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -192,5 +192,5 @@
    "slug": "flocknet-sheernet-0f0f11"
   }
  ],
- "fp": "769e88f9"
+ "fp": "e1923097"
 }

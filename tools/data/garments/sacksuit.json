@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "330 cm of 150 cm wide",
-  "seam": 2832.2558508940656,
-  "thread": 231.26147318485732,
-  "sewMin": 172.92326584786218,
+  "seam": 2851.634113220731,
+  "thread": 231.97267147103491,
+  "sewMin": 173.2710934323807,
   "cutMin": 124,
   "level": "Advanced",
-  "weight": 509
+  "weight": 507
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -271,7 +271,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29948,
+   "area": 29802,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -341,5 +341,5 @@
    "slug": "flannel-melange-5f6066"
   }
  ],
- "fp": "b3b6a15a"
+ "fp": "51d1d480"
 }

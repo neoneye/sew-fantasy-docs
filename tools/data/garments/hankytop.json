@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 3,
   "buy": "230 cm off the roll in 3 cloths",
-  "seam": 633.5276240238377,
-  "thread": 42.49890107517737,
-  "sewMin": 24.628702436305918,
+  "seam": 631.9574759911225,
+  "thread": 42.37900336496559,
+  "sewMin": 24.61763986238537,
   "cutMin": 67,
   "level": "Intermediate",
   "weight": 31
@@ -91,7 +91,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1869,
+   "area": 1888,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "front",
@@ -112,7 +112,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 372,
+   "area": 370,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "strapL",
@@ -171,5 +171,5 @@
    "slug": "clearpvc-solid-e9edf0"
   }
  ],
- "fp": "e950f5ec"
+ "fp": "6b4b45f"
 }

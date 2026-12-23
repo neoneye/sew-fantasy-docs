@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 3,
   "buy": "220 cm off the roll in 3 cloths",
-  "seam": 823.1792264865229,
-  "thread": 142.35496900624892,
-  "sewMin": 44.20551255312611,
+  "seam": 821.3477599752271,
+  "thread": 142.03672005638433,
+  "sewMin": 44.150892917560355,
   "cutMin": 96,
   "level": "Intermediate",
   "weight": 522
@@ -123,7 +123,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5565,
+   "area": 5564,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "front",
@@ -146,7 +146,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2155,
+   "area": 2150,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -170,7 +170,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5488,
+   "area": 5473,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "skirt1",
@@ -215,5 +215,5 @@
    "slug": "lambswool-solid-b3cff0"
   }
  ],
- "fp": "fa43d76a"
+ "fp": "6376264"
 }

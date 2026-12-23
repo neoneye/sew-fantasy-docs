@@ -7,15 +7,15 @@
   "machines": 1,
   "cloths": 2,
   "buy": "310 cm off the roll in 2 cloths",
-  "seam": 1416.2213159862035,
-  "thread": 39.6541968476137,
-  "sewMin": 53.12050804232233,
+  "seam": 1414.248588434084,
+  "thread": 39.598960476154346,
+  "sewMin": 53.09859257958266,
   "cutMin": 69,
   "level": "Intermediate",
-  "weight": 221
+  "weight": 220
  },
  "notions": [
-  "Front zip: one zip about 52 cm long",
+  "Front zip: one zip about 51 cm long",
   "Iron-on interfacing for stand collar: about 500 cm²",
   "Sewing thread: about 40 m in all, so one 200 m reel"
  ],
@@ -104,7 +104,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8680,
+   "area": 8670,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -127,7 +127,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4024,
+   "area": 4019,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "tapeBody1",
@@ -163,5 +163,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "16c777a2"
+ "fp": "780bc14"
 }

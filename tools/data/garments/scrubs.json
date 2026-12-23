@@ -7,12 +7,12 @@
   "machines": 4,
   "cloths": 1,
   "buy": "270 cm of 150 cm wide",
-  "seam": 1328.6279077704232,
-  "thread": 153.76635986296313,
-  "sewMin": 61.80529583048438,
+  "seam": 1327.085707968376,
+  "thread": 153.7638737186096,
+  "sewMin": 61.800764082570346,
   "cutMin": 68,
   "level": "Intermediate",
-  "weight": 242
+  "weight": 241
  },
  "notions": [
   "Wide elastic for the trouser elastic waistband, 4.9 cm wide: 87 cm (nine tenths of the band, plus 2 cm to overlap)",
@@ -136,7 +136,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 21052,
+   "area": 20924,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -170,5 +170,5 @@
    "slug": "poplin-solid-2f8f8a"
   }
  ],
- "fp": "8305d778"
+ "fp": "2f3009f6"
 }

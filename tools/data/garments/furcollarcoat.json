@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "430 cm off the roll in 2 cloths",
-  "seam": 1823.0251562802973,
-  "thread": 55.54470437584832,
-  "sewMin": 98.2516104556977,
+  "seam": 1815.0316024795573,
+  "thread": 55.320884869427594,
+  "sewMin": 98.08798545330885,
   "cutMin": 105,
   "level": "Advanced",
-  "weight": 1698
+  "weight": 1694
  },
  "notions": [
   "3 × button, 2.3 cm across",
@@ -165,7 +165,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29522,
+   "area": 29593,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -198,7 +198,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3126,
+   "area": 3040,
    "buyText": "100 cm of 150 cm wide",
    "ids": [
     "collar"
@@ -238,5 +238,5 @@
    "slug": "foxfur-solid-3a0c18"
   }
  ],
- "fp": "bf6cf94d"
+ "fp": "d0fc5a5b"
 }

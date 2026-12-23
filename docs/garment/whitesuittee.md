@@ -1,5 +1,5 @@
 ---
-description: "White linen suit over a pink T-shirt, sleeves pushed up: white linen and peach cotton jersey. 32 pattern pieces, about USD 83 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "White linen suit over a pink T-shirt, sleeves pushed up: white linen and peach cotton jersey. 32 pattern pieces, about USD 81 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/whitesuittee.jpg
 ---
 
@@ -27,7 +27,7 @@ A garment in Sew Fantasy, in *Trousers*, *Jackets*, *Two-piece sets* and *The 19
 
 **Linen, solid colour**, white  
 A woven cloth, about 180 g/m², no stretch. Plain weave of flax; the uneven yarn shows as slubs.  
-To buy: 340 cm of 150 cm wide, about **USD&nbsp;75 / EUR&nbsp;65**.  
+To buy: 330 cm of 150 cm wide, about **USD&nbsp;73 / EUR&nbsp;63**.  
 Wikipedia: [Linen](https://en.wikipedia.org/wiki/Linen)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Jersey (fabric)](https://en.wikipedia.org/wiki/Jersey_(fabric)) · [
 
 </div>
 
-**The cloths in all: about USD&nbsp;83 / EUR&nbsp;71**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;81 / EUR&nbsp;70**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -106,7 +106,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Clear elastic, 6 to 8 mm wide: about 20 cm, for step 1
 - Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch
 - Iron-on interfacing for waistband, collar: about 2300 cm²
-- Sewing thread: about 330 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 320 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 22500 cm²
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=whitesuittee), made by the app for any figure.

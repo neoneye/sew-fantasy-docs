@@ -1,5 +1,5 @@
 ---
-description: "Teal-violet cropped bomber: teal two-colour foil taffeta. 8 pattern pieces, about USD 28 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Teal-violet cropped bomber: teal two-colour foil taffeta. 8 pattern pieces, about USD 20 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/bomber.jpg
 ---
 
@@ -27,14 +27,14 @@ One of the jackets in Sew Fantasy, made of teal two-colour foil taffeta. It is c
 
 **Two-colour foil taffeta, solid colour**, teal  
 A woven cloth, about 110 g/m², no stretch. A thin taffeta with a metallic film whose colour depends on the angle: turned towards the eye it is one colour, and at a slant another (here violet). The film is built like the wing of a beetle, from layers thin enough to interfere with light.  
-To buy: 140 cm of 150 cm wide, about **USD&nbsp;28 / EUR&nbsp;24**.  
+To buy: 100 cm of 150 cm wide, about **USD&nbsp;20 / EUR&nbsp;17**.  
 Wikipedia: [Taffeta](https://en.wikipedia.org/wiki/Taffeta) · [Iridescence](https://en.wikipedia.org/wiki/Iridescence)
 
 </div>
 
 </div>
 
-**The cloth in all: about USD&nbsp;28 / EUR&nbsp;24**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloth in all: about USD&nbsp;20 / EUR&nbsp;17**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

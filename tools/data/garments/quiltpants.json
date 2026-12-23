@@ -7,16 +7,16 @@
   "machines": 2,
   "cloths": 2,
   "buy": "330 cm off the roll in 2 cloths",
-  "seam": 838.2399843977362,
-  "thread": 93.91456882906078,
-  "sewMin": 38.71071656231031,
+  "seam": 839.6778594356131,
+  "thread": 93.92876637443632,
+  "sewMin": 38.748067951284874,
   "cutMin": 72,
   "level": "Beginner",
-  "weight": 326
+  "weight": 327
  },
  "notions": [
   "Wide elastic for the elastic waistband, 5.3 cm wide: 91 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Narrow elastic, 6 to 10 mm wide: about 78 cm (nine tenths of the 87 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 79 cm (nine tenths of the 88 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for elastic waistband: about 600 cm²",
   "Sewing thread: about 100 m in all, so one 200 m reel"
  ],
@@ -105,7 +105,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14778,
+   "area": 14802,
    "buyText": "210 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -130,7 +130,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1373,
+   "area": 1374,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "band"
@@ -162,5 +162,5 @@
    "slug": "poplin-solid-5c4638"
   }
  ],
- "fp": "b61cae4c"
+ "fp": "24154ba4"
 }

@@ -6,10 +6,10 @@
   "steps": 9,
   "machines": 2,
   "cloths": 3,
-  "buy": "280 cm off the roll in 3 cloths",
-  "seam": 1493.967199582635,
-  "thread": 60.55441525721247,
-  "sewMin": 53.577622598382206,
+  "buy": "290 cm off the roll in 3 cloths",
+  "seam": 1496.31246727323,
+  "thread": 60.667807006509264,
+  "sewMin": 53.626252340953755,
   "cutMin": 95,
   "level": "Advanced",
   "weight": 253
@@ -128,7 +128,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7519,
+   "area": 7538,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -145,13 +145,13 @@
    "stretch": 0,
    "note": "A cloth coated with millions of tiny glass beads over an aluminium layer. Each bead sends light straight back to where it came from, so the cloth is dull grey by day and blazes white in headlamps or a camera flash.",
    "main": false,
-   "buy": 130,
+   "buy": 140,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2426,
-   "buyText": "130 cm of 150 cm wide",
+   "area": 2431,
+   "buyText": "140 cm of 150 cm wide",
    "ids": [
     "tapeBody1",
     "tapeBody2",
@@ -175,7 +175,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2912,
+   "area": 2914,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "sleeveL",
@@ -220,5 +220,5 @@
    "slug": "reflective-solid-c9ccd2"
   }
  ],
- "fp": "e887d9e6"
+ "fp": "e9f968bd"
 }

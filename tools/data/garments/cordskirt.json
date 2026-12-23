@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "140 cm off the roll in 2 cloths",
-  "seam": 936.143448137522,
-  "thread": 63.77438970128456,
-  "sewMin": 57.21979539344939,
+  "seam": 939.922565396186,
+  "thread": 63.87629724805757,
+  "sewMin": 57.30908109088618,
   "cutMin": 81,
   "level": "Intermediate",
-  "weight": 255
+  "weight": 256
  },
  "notions": [
   "Side zip: one zip about 19 cm long",
@@ -137,7 +137,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7369,
+   "area": 7413,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "skirt1",
@@ -204,5 +204,5 @@
    "slug": "net-finelace-f7f5f0"
   }
  ],
- "fp": "930e39c4"
+ "fp": "3d5224ea"
 }

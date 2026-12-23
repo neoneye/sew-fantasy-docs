@@ -7,16 +7,16 @@
   "machines": 3,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 441.3274334972824,
-  "thread": 77.56679228397408,
-  "sewMin": 193.2161794681704,
+  "seam": 442.56429867249994,
+  "thread": 77.78029516663639,
+  "sewMin": 195.25329419607382,
   "cutMin": 41,
   "level": "Intermediate",
   "weight": 116
  },
  "notions": [
-  "82 × press stud, 0.7 cm across",
-  "Wide elastic for the elastic waistband, 1.2 cm wide: 72 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "83 × press stud, 0.7 cm across",
+  "Wide elastic for the elastic waistband, 1.2 cm wide: 73 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Sewing thread: about 80 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -104,7 +104,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3626,
+   "area": 3640,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -132,5 +132,5 @@
    "slug": "pu-solid-141416"
   }
  ],
- "fp": "b407a99b"
+ "fp": "516e6609"
 }

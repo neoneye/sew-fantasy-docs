@@ -90,7 +90,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Shirring elastic (elastic thread) for the bobbin: about 9 m, so one 20 m reel
-- Narrow elastic, 6 to 10 mm wide: about 119 cm (nine tenths of the 133 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 120 cm (nine tenths of the 133 cm of edge it goes on), plus 10 cm to spare
 - Sewing thread: about 310 m in all, so two 200 m reels, or cones for the overlocker
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=tierdress), made by the app for any figure.

@@ -83,7 +83,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Back zip: one zip about 43 cm long
+- Back zip: one zip about 44 cm long
 - Clear elastic, 6 to 8 mm wide: about 80 cm, for step 9
 - Sewing thread: about 150 m in all, so one 200 m reel
 

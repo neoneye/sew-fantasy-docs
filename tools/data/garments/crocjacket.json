@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "1.40 m² of leather",
-  "seam": 1315.8958303209695,
-  "thread": 41.34508324898714,
-  "sewMin": 82.35129383243424,
+  "seam": 1319.872624263785,
+  "thread": 41.45643347938597,
+  "sewMin": 82.46059913522058,
   "cutMin": 95,
   "level": "Advanced",
-  "weight": 776
+  "weight": 778
  },
  "notions": [
   "3 × trim, 1.9 cm across",
@@ -170,9 +170,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 1.3606146476733543,
-   "area": 10466,
-   "buyText": "1.36 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 1.36577187879307,
+   "area": 10506,
+   "buyText": "1.37 m² of skin (about 15 sq ft), in skins with a clear area of at least 40 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontRo",
     "frontRi",
@@ -205,8 +205,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.04011210610709876,
-   "area": 309,
+   "skin": 0.03890760527804422,
+   "area": 299,
    "buyText": "0.04 m² of skin (about 1 sq ft), in skins with a clear area of at least 16 cm × 25 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "slitUnder"
@@ -248,5 +248,5 @@
    "slug": "croc-solid-571a1d"
   }
  ],
- "fp": "5fcd026d"
+ "fp": "98cfb669"
 }

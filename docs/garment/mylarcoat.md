@@ -83,7 +83,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - 6 × metal shank button, 1.6 cm across
 - 1 × belt buckle, to take a belt 2.6 cm wide
 - Iron-on interfacing for front placket: about 1400 cm²
-- Sewing thread: about 80 m in all, so one 200 m reel
+- Sewing thread: about 90 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=mylarcoat), made by the app for any figure.
 

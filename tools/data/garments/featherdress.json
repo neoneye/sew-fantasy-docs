@@ -7,15 +7,15 @@
   "machines": 3,
   "cloths": 1,
   "buy": "90 cm of 150 cm wide",
-  "seam": 1031.5972170959838,
-  "thread": 66.88657851803565,
-  "sewMin": 44.76192588318177,
-  "cutMin": 51,
+  "seam": 1032.2979053768586,
+  "thread": 66.98293211898876,
+  "sewMin": 44.80797562153675,
+  "cutMin": 52,
   "level": "Intermediate",
-  "weight": 183
+  "weight": 184
  },
  "notions": [
-  "Back zip: one zip about 48 cm long",
+  "Back zip: one zip about 49 cm long",
   "Sewing thread: about 70 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -115,7 +115,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8331,
+   "area": 8347,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "bodF",
@@ -147,5 +147,5 @@
    "slug": "feathers-solid-f3efe6"
   }
  ],
- "fp": "af1b92e5"
+ "fp": "8eb30d4"
 }

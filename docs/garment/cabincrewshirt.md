@@ -1,5 +1,5 @@
 ---
-description: "Pale blue cabin crew shirt, short sleeves, and a navy skirt: light blue cotton poplin and navy wool gabardine. 17 pattern pieces, about USD 38 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Pale blue cabin crew shirt, short sleeves, and a navy skirt: light blue cotton poplin and navy wool gabardine. 17 pattern pieces, about USD 41 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/cabincrewshirt.jpg
 ---
 
@@ -38,14 +38,14 @@ Wikipedia: [Poplin](https://en.wikipedia.org/wiki/Poplin)
 
 **Wool gabardine, solid colour**, navy  
 A woven cloth, about 270 g/m², stretches 4 %. A firm, close twill of worsted wool with a little elastane. It takes a sharp crease, can be shaped with steam, and hardly frays.  
-To buy: 70 cm of 150 cm wide, about **USD&nbsp;25 / EUR&nbsp;22**.  
+To buy: 80 cm of 150 cm wide, about **USD&nbsp;28 / EUR&nbsp;24**.  
 Wikipedia: [Gabardine](https://en.wikipedia.org/wiki/Gabardine) · [Wool](https://en.wikipedia.org/wiki/Wool)
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;38 / EUR&nbsp;33**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;41 / EUR&nbsp;35**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

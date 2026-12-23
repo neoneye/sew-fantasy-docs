@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 1,
   "buy": "330 cm of 150 cm wide",
-  "seam": 2840.751854929425,
-  "thread": 228.32636088479498,
-  "sewMin": 164.81486741143175,
+  "seam": 2863.1734039618477,
+  "thread": 229.16041776445235,
+  "sewMin": 165.22162666425515,
   "cutMin": 124,
   "level": "Advanced",
-  "weight": 417
+  "weight": 415
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -271,7 +271,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 29794,
+   "area": 29652,
    "buyText": "330 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -341,5 +341,5 @@
    "slug": "seersucker-seerstripe-6f8fc4"
   }
  ],
- "fp": "54f700e5"
+ "fp": "a6864c2c"
 }

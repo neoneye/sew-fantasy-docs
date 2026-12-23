@@ -7,9 +7,9 @@
   "machines": 2,
   "cloths": 1,
   "buy": "110 cm of 150 cm wide",
-  "seam": 486.2895423090715,
-  "thread": 85.67472036269851,
-  "sewMin": 24.898107678105262,
+  "seam": 484.3218960743794,
+  "thread": 85.33452790597502,
+  "sewMin": 24.88786677354397,
   "cutMin": 37,
   "level": "Beginner",
   "weight": 301
@@ -78,7 +78,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7932,
+   "area": 7934,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "front",
@@ -100,5 +100,5 @@
    "slug": "stockinette-solid-efecf0"
   }
  ],
- "fp": "8053f1e1"
+ "fp": "fb9f12d5"
 }

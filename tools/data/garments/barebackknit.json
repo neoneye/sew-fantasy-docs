@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 3,
   "buy": "210 cm off the roll in 3 cloths",
-  "seam": 705.4374728247996,
-  "thread": 96.55812845556781,
-  "sewMin": 35.436060302152825,
+  "seam": 705.6546278695815,
+  "thread": 96.48166691731552,
+  "sewMin": 35.42377597852667,
   "cutMin": 88,
   "level": "Intermediate",
-  "weight": 257
+  "weight": 258
  },
  "notions": [
   "Elastic: step 3 calls for it, but the model does not give its length. Measure it on the wearer.",
@@ -119,7 +119,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4170,
+   "area": 4187,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontC",
@@ -146,7 +146,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 946,
+   "area": 953,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "cableL",
@@ -167,7 +167,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 971,
+   "area": 952,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "back"
@@ -211,5 +211,5 @@
    "slug": "stockinette-solid-2f2f33"
   }
  ],
- "fp": "cc6f8e69"
+ "fp": "a695e59d"
 }

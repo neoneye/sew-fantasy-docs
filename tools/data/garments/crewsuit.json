@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "310 cm of 150 cm wide",
-  "seam": 1284.7302763801667,
-  "thread": 183.90322230579494,
-  "sewMin": 67.48252450832008,
+  "seam": 1286.501614376702,
+  "thread": 184.19122934461703,
+  "sewMin": 67.54390525666342,
   "cutMin": 69,
   "level": "Advanced",
   "weight": 458
@@ -137,7 +137,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 22924,
+   "area": 22893,
    "buyText": "310 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -171,5 +171,5 @@
    "slug": "silverquilt-solid-c5c9d0"
   }
  ],
- "fp": "16dce9f8"
+ "fp": "465a7a16"
 }

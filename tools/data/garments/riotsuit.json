@@ -7,16 +7,16 @@
   "machines": 7,
   "cloths": 4,
   "buy": "480 cm off the roll in 3 cloths, 1 small remnant",
-  "seam": 3555.004144921625,
-  "thread": 307.5335390893075,
-  "sewMin": 239.41731510811522,
+  "seam": 3555.3805585554956,
+  "thread": 307.77727415751747,
+  "sewMin": 239.4787642576098,
   "cutMin": 201,
   "level": "Advanced",
-  "weight": 1111
+  "weight": 1109
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
-  "Vest: front zip: one zip about 58 cm long",
+  "Vest: front zip: one zip about 57 cm long",
   "1 × dark button, 1.5 cm across",
   "9 × dark button, 1.1 cm across",
   "2 × metal shank button, 1.2 cm across",
@@ -362,7 +362,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 25090,
+   "area": 24998,
    "buyText": "290 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -408,7 +408,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9227,
+   "area": 9226,
    "buyText": "110 cm of 150 cm wide",
    "ids": [
     "vestFrontL",
@@ -457,7 +457,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 265,
+   "area": 264,
    "buyText": "A remnant at least 48 cm × 9.1 cm",
    "ids": [
     "vestCollar"
@@ -537,5 +537,5 @@
    "slug": "ribknit-solid-4a4c52"
   }
  ],
- "fp": "95a5676b"
+ "fp": "f7b9e28e"
 }

@@ -65,7 +65,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Front zip: one zip about 59 cm long
+- Front zip: one zip about 58 cm long
 - Wrist zip, left: one zip about 12 cm long
 - Wrist zip, right: one zip about 12 cm long
 - 1 × belt buckle, to take a belt 4.8 cm wide

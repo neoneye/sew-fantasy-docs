@@ -118,12 +118,12 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Pocket zip: one zip about 19 cm long
-- Front zip, left half: one zip about 21 cm long
-- Front zip, right half: one zip about 21 cm long
+- Front zip, left half: one zip about 20 cm long
+- Front zip, right half: one zip about 20 cm long
 - 2 × cord end cap, 0.4 cm across
 - 1 × cord stopper, 1.8 cm across
 - Narrow elastic, 6 to 10 mm wide: about 168 cm (nine tenths of the 187 cm of edge it goes on), plus 10 cm to spare
-- Iron-on interfacing for chest band, front, chest band, back, chest band, left sleeve, chest band, right sleeve: about 1800 cm²
+- Iron-on interfacing for chest band, front, chest band, back, chest band, left sleeve, chest band, right sleeve: about 1700 cm²
 - Sewing thread: about 90 m in all, so one 200 m reel
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=redanorak), made by the app for any figure.

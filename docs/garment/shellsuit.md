@@ -139,10 +139,10 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Pocket zip, left: one zip about 13 cm long
 - Pocket zip, right: one zip about 13 cm long
 - 2 × metal ring, 0.8 cm across
-- Wide elastic for the trouser elastic waistband, 4.9 cm wide: 87 cm (nine tenths of the band, plus 2 cm to overlap)
+- Wide elastic for the trouser elastic waistband, 4.9 cm wide: 88 cm (nine tenths of the band, plus 2 cm to overlap)
 - Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch
 - Iron-on interfacing for trouser elastic waistband: about 500 cm²
-- Sewing thread: about 190 m in all, so two 200 m reels, or cones for the overlocker
+- Sewing thread: about 200 m in all, so two 200 m reels, or cones for the overlocker
 - Thin lining or pocketing cloth: about 4000 cm²
 
 The pattern, the cutting layout and every step in detail are in [its sewing instructions](https://neoneye.github.io/sew-fantasy/?stage=finished&tab=export&g=shellsuit), made by the app for any figure.

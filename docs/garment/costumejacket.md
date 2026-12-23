@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of black smooth nappa leather and red sa
 
 **Smooth nappa leather, solid colour**, black  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 1.30 m² of skin (about 14 sq ft), in skins with a clear area of at least 50 cm × 96 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;123 / EUR&nbsp;106**.  
+To buy: 1.29 m² of skin (about 14 sq ft), in skins with a clear area of at least 51 cm × 97 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;123 / EUR&nbsp;106**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>

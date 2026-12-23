@@ -7,12 +7,12 @@
   "machines": 6,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 2640.484388854125,
-  "thread": 238.70902228786386,
-  "sewMin": 150.18497932501754,
+  "seam": 2642.9080474395028,
+  "thread": 238.92839885282623,
+  "sewMin": 150.26150321297,
   "cutMin": 115,
   "level": "Advanced",
-  "weight": 652
+  "weight": 650
  },
  "notions": [
   "Trousers: fly zip: one zip about 13 cm long",
@@ -226,7 +226,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 24074,
+   "area": 23992,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "legFrontL",
@@ -307,5 +307,5 @@
    "slug": "satin-solid-d8262c"
   }
  ],
- "fp": "6d11bf20"
+ "fp": "3ce942d1"
 }

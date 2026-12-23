@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 2,
   "buy": "350 cm off the roll in 2 cloths",
-  "seam": 1475.3873345542925,
-  "thread": 158.0572843536975,
-  "sewMin": 68.084430095069,
+  "seam": 1478.804741913404,
+  "thread": 158.46216152649234,
+  "sewMin": 68.1956141749365,
   "cutMin": 82,
   "level": "Intermediate",
   "weight": 236
@@ -139,7 +139,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15538,
+   "area": 15606,
    "buyText": "270 cm of 150 cm wide",
    "ids": [
     "yokeF",
@@ -163,7 +163,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4098,
+   "area": 4080,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -200,5 +200,5 @@
    "slug": "silksatin-solid-b0186a"
   }
  ],
- "fp": "c7c9e929"
+ "fp": "63c798de"
 }

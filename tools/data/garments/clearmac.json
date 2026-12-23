@@ -7,17 +7,17 @@
   "machines": 6,
   "cloths": 3,
   "buy": "580 cm off the roll in 3 cloths",
-  "seam": 3103.3283082153375,
-  "thread": 290.02938136382664,
-  "sewMin": 132.59723453019805,
+  "seam": 3104.7512339719156,
+  "thread": 290.35788964856124,
+  "sewMin": 132.65018483361717,
   "cutMin": 119,
   "level": "Advanced",
-  "weight": 854
+  "weight": 855
  },
  "notions": [
   "6 × dark button, 1.6 cm across",
   "1 × belt buckle, to take a belt 2.6 cm wide",
-  "Narrow elastic, 6 to 10 mm wide: about 169 cm (nine tenths of the 188 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 170 cm (nine tenths of the 189 cm of edge it goes on), plus 10 cm to spare",
   "Clear elastic, 6 to 8 mm wide: about 30 cm, for step 3",
   "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
   "Sewing thread: about 300 m in all, so two 200 m reels, or cones for the overlocker"
@@ -191,7 +191,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 25849,
+   "area": 25887,
    "buyText": "280 cm of 150 cm wide",
    "ids": [
     "xFront",
@@ -216,7 +216,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 9076,
+   "area": 9085,
    "buyText": "180 cm of 150 cm wide",
    "ids": [
     "front",
@@ -241,7 +241,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 731,
+   "area": 730,
    "buyText": "120 cm of 150 cm wide",
    "ids": [
     "belt"
@@ -287,5 +287,5 @@
    "slug": "pu-solid-17171a"
   }
  ],
- "fp": "f6bcd48e"
+ "fp": "dcedd4c7"
 }

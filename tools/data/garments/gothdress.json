@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 5,
   "buy": "360 cm off the roll in 5 cloths",
-  "seam": 1545.265827287649,
-  "thread": 178.47032423502523,
-  "sewMin": 64.95466566683612,
+  "seam": 1549.2503386856897,
+  "thread": 179.30969200825191,
+  "sewMin": 65.04756849343731,
   "cutMin": 227,
   "level": "Advanced",
-  "weight": 206
+  "weight": 207
  },
  "notions": [
   "Narrow elastic, 6 to 10 mm wide: about 215 cm (nine tenths of the 239 cm of edge it goes on), plus 10 cm to spare",
@@ -279,7 +279,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4506,
+   "area": 4519,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "frontC",
@@ -299,13 +299,13 @@
    "stretch": 0,
    "note": "Long floating warp threads make the smooth, shiny face.",
    "main": false,
-   "buy": 70,
+   "buy": 60,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2638,
-   "buyText": "70 cm of 150 cm wide",
+   "area": 2636,
+   "buyText": "60 cm of 150 cm wide",
    "ids": [
     "strapL",
     "bowLLoopF",
@@ -345,7 +345,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6224,
+   "area": 6257,
    "buyText": "90 cm of 150 cm wide",
    "ids": [
     "neckFrill",
@@ -373,7 +373,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 821,
+   "area": 822,
    "buyText": "50 cm of 150 cm wide",
    "ids": [
     "trim0",
@@ -392,13 +392,13 @@
    "stretch": 20,
    "note": "A fine, soft net that is half see-through. Dots of velvety flock may be glued to it.",
    "main": false,
-   "buy": 80,
+   "buy": 90,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3989,
-   "buyText": "80 cm of 150 cm wide",
+   "area": 4015,
+   "buyText": "90 cm of 150 cm wide",
    "ids": [
     "net1",
     "net2"
@@ -491,5 +491,5 @@
    "slug": "flocknet-sheernet-0f0f11"
   }
  ],
- "fp": "c6546672"
+ "fp": "cb84f9fc"
 }

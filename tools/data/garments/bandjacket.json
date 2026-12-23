@@ -6,13 +6,13 @@
   "steps": 11,
   "machines": 2,
   "cloths": 3,
-  "buy": "180 cm off the roll in 2 cloths, 1 small remnant",
-  "seam": 1331.8663947769169,
-  "thread": 37.29225905375367,
-  "sewMin": 86.2795579156892,
+  "buy": "190 cm off the roll in 2 cloths, 1 small remnant",
+  "seam": 1339.4677468322968,
+  "thread": 37.50509691130431,
+  "sewMin": 86.39548192389887,
   "cutMin": 133,
   "level": "Advanced",
-  "weight": 312
+  "weight": 310
  },
  "notions": [
   "12 × press stud, 1.9 cm across",
@@ -208,7 +208,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 10869,
+   "area": 10824,
    "buyText": "140 cm of 150 cm wide",
    "ids": [
     "frontCL",
@@ -264,13 +264,13 @@
    "stretch": 0,
    "note": "Long floating warp threads make the smooth, shiny face.",
    "main": false,
-   "buy": 40,
+   "buy": 50,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 498,
-   "buyText": "40 cm of 150 cm wide",
+   "area": 508,
+   "buyText": "50 cm of 150 cm wide",
    "ids": [
     "goldL1",
     "goldL2",
@@ -336,5 +336,5 @@
    "slug": "gabardine-goldbraid-8f1228"
   }
  ],
- "fp": "1e0f2703"
+ "fp": "71f73c48"
 }

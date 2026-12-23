@@ -7,15 +7,15 @@
   "machines": 4,
   "cloths": 1,
   "buy": "200 cm of 150 cm wide",
-  "seam": 932.5627817682846,
-  "thread": 127.4452063732879,
-  "sewMin": 46.99238280265218,
+  "seam": 933.3555666409359,
+  "thread": 127.58314869990099,
+  "sewMin": 47.02463643913539,
   "cutMin": 62,
   "level": "Beginner",
   "weight": 176
  },
  "notions": [
-  "Wide elastic for the elastic waistband, 4.9 cm wide: 92 cm (nine tenths of the band, plus 2 cm to overlap)",
+  "Wide elastic for the elastic waistband, 4.9 cm wide: 93 cm (nine tenths of the band, plus 2 cm to overlap)",
   "Iron-on interfacing for elastic waistband: about 500 cm²",
   "Sewing thread: about 130 m in all, so one 200 m reel"
  ],
@@ -120,7 +120,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 15289,
+   "area": 15306,
    "buyText": "200 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -154,5 +154,5 @@
    "slug": "poplin-solid-5f6652"
   }
  ],
- "fp": "bee39e22"
+ "fp": "6fa59545"
 }

@@ -130,7 +130,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 **Also needed:**
 
 - Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)
-- Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 255 cm of edge it goes on), plus 10 cm to spare
+- Narrow elastic, 6 to 10 mm wide: about 230 cm (nine tenths of the 256 cm of edge it goes on), plus 10 cm to spare
 - Iron-on interfacing for belt of the bum bag: about 200 cm²
 - Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker
 

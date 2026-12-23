@@ -7,16 +7,16 @@
   "machines": 5,
   "cloths": 5,
   "buy": "280 cm off the roll in 4 cloths, 1 small remnant",
-  "seam": 1620.4151161813118,
-  "thread": 209.01043052894738,
-  "sewMin": 77.1486141880502,
+  "seam": 1619.8229821615014,
+  "thread": 209.01821741100576,
+  "sewMin": 77.15247840538467,
   "cutMin": 119,
   "level": "Advanced",
-  "weight": 237
+  "weight": 238
  },
  "notions": [
   "Wide elastic for the shorts: elastic waistband, 4.6 cm wide: 62 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Narrow elastic, 6 to 10 mm wide: about 229 cm (nine tenths of the 255 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 230 cm (nine tenths of the 256 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for belt of the bum bag: about 200 cm²",
   "Sewing thread: about 210 m in all, so two 200 m reels, or cones for the overlocker"
  ],
@@ -169,7 +169,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4241,
+   "area": 4239,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -193,7 +193,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 5078,
+   "area": 5084,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -217,7 +217,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1096,
+   "area": 1107,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "sockL",
@@ -258,7 +258,7 @@
    "small": true,
    "hide": false,
    "skin": 0,
-   "area": 325,
+   "area": 330,
    "buyText": "A remnant at least 22 cm × 22 cm",
    "ids": [
     "bagPouch"
@@ -321,5 +321,5 @@
    "slug": "nylontaffeta-solid-c8f51e"
   }
  ],
- "fp": "2505008"
+ "fp": "430f73ff"
 }

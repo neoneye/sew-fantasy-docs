@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 2,
   "buy": "310 cm off the roll in 2 cloths",
-  "seam": 1786.5271398004875,
-  "thread": 259.1585994805755,
-  "sewMin": 81.86572866153436,
+  "seam": 1791.3109335309014,
+  "thread": 259.8660856463181,
+  "sewMin": 81.99968231487063,
   "cutMin": 87,
   "level": "Advanced",
   "weight": 514
@@ -156,7 +156,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 16138,
+   "area": 16135,
    "buyText": "240 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -223,5 +223,5 @@
    "slug": "rhinestone-solid-d6d8dc"
   }
  ],
- "fp": "9f2169d"
+ "fp": "e05ee4cd"
 }

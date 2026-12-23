@@ -7,12 +7,12 @@
   "machines": 5,
   "cloths": 1,
   "buy": "220 cm of 150 cm wide",
-  "seam": 1686.6260378652669,
-  "thread": 195.66661227620511,
-  "sewMin": 64.52317512257372,
+  "seam": 1687.55436259182,
+  "thread": 195.8336297517989,
+  "sewMin": 64.5559213843652,
   "cutMin": 48,
   "level": "Intermediate",
-  "weight": 236
+  "weight": 233
  },
  "notions": [
   "Fly zip: one zip about 13 cm long",
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 13859,
+   "area": 13731,
    "buyText": "220 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -147,5 +147,5 @@
    "slug": "flannel-greycheck-8a8a8e"
   }
  ],
- "fp": "f66d25e"
+ "fp": "c0248465"
 }

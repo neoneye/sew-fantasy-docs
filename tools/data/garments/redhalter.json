@@ -7,12 +7,12 @@
   "machines": 3,
   "cloths": 2,
   "buy": "70 cm off the roll in 1 cloth, 0.31 m² of leather",
-  "seam": 992.5412800591264,
-  "thread": 31.841155841655535,
-  "sewMin": 79.84015862613839,
+  "seam": 993.1510025342873,
+  "thread": 31.858228070960042,
+  "sewMin": 79.81575618888203,
   "cutMin": 103,
   "level": "Intermediate",
-  "weight": 134
+  "weight": 133
  },
  "notions": [
   "4 × press stud, 0.6 cm across",
@@ -171,9 +171,9 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.3114022224674627,
-   "area": 2395,
-   "buyText": "0.31 m² of skin (about 4 sq ft), in skins with a clear area of at least 22 cm × 40 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
+   "skin": 0.3101850344514381,
+   "area": 2386,
+   "buyText": "0.31 m² of skin (about 4 sq ft), in skins with a clear area of at least 21 cm × 40 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "buskL",
     "buskR",
@@ -205,7 +205,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 847,
+   "area": 852,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "laceL",
@@ -259,5 +259,5 @@
    "slug": "satin-solid-6e1019"
   }
  ],
- "fp": "ac4208f8"
+ "fp": "47ba8e55"
 }

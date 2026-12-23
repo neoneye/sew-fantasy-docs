@@ -42,7 +42,7 @@ Wikipedia: [Voile](https://en.wikipedia.org/wiki/Voile)
 
 **Metallic satin (lamé), solid colour**, gold  
 A woven cloth, about 120 g/m², no stretch. Satin with a metallised thread in the weft, so its face shines like foil. It frays badly, creases sharply and shows every needle mark.  
-To buy: a remnant at least 96 cm × 9 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 96 cm × 9.1 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Lamé (fabric)](https://en.wikipedia.org/wiki/Lam%C3%A9_(fabric))
 
 </div>

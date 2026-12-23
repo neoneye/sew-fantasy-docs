@@ -7,16 +7,16 @@
   "machines": 1,
   "cloths": 1,
   "buy": "160 cm of 150 cm wide",
-  "seam": 436.05666760796487,
-  "thread": 12.209586693023015,
-  "sewMin": 27.176421544218794,
+  "seam": 435.4583942449808,
+  "thread": 12.192835038859462,
+  "sewMin": 27.130519093390465,
   "cutMin": 55,
   "level": "Beginner",
   "weight": 64
  },
  "notions": [
   "Wide elastic for the elastic waistband, 1.6 cm wide: 83 cm (nine tenths of the band, plus 2 cm to overlap)",
-  "Narrow elastic, 6 to 10 mm wide: about 102 cm (nine tenths of the 114 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 101 cm (nine tenths of the 112 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for elastic waistband: about 200 cm²",
   "Sewing thread: about 20 m in all, so one 200 m reel"
  ],
@@ -101,7 +101,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 8493,
+   "area": 8490,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -135,5 +135,5 @@
    "slug": "batiste-solid-f2cbd0"
   }
  ],
- "fp": "9c6b31ec"
+ "fp": "fe48dc45"
 }

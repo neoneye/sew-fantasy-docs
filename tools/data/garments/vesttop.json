@@ -7,15 +7,15 @@
   "machines": 1,
   "cloths": 1,
   "buy": "60 cm of 150 cm wide",
-  "seam": 395.4142656908406,
-  "thread": 11.071599439343533,
-  "sewMin": 25.027963064701925,
+  "seam": 396.46741790247256,
+  "thread": 11.10108770126923,
+  "sewMin": 25.063051982167195,
   "cutMin": 36,
   "level": "Intermediate",
   "weight": 152
  },
  "notions": [
-  "Front zip: one zip about 43 cm long",
+  "Front zip: one zip about 42 cm long",
   "Sewing thread: about 20 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -83,7 +83,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4752,
+   "area": 4740,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -107,5 +107,5 @@
    "slug": "pu-solid-151517"
   }
  ],
- "fp": "383da12"
+ "fp": "5ebdf931"
 }

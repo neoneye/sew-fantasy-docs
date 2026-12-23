@@ -6,17 +6,17 @@
   "steps": 17,
   "machines": 6,
   "cloths": 2,
-  "buy": "210 cm off the roll in 2 cloths",
-  "seam": 1478.989747676911,
-  "thread": 171.1822247293575,
-  "sewMin": 85.55266052679542,
+  "buy": "200 cm off the roll in 2 cloths",
+  "seam": 1479.107252070337,
+  "thread": 171.40883850002484,
+  "sewMin": 85.53197129628218,
   "cutMin": 89,
   "level": "Advanced",
   "weight": 286
  },
  "notions": [
   "4 × metal button or ornament, 1.9 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 70 cm (nine tenths of the 77 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 67 cm (nine tenths of the 74 cm of edge it goes on), plus 10 cm to spare",
   "Iron-on interfacing for front placket: about 100 cm²",
   "Sewing thread: about 180 m in all, so one 200 m reel"
  ],
@@ -185,7 +185,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 12540,
+   "area": 12579,
    "buyText": "150 cm of 150 cm wide",
    "ids": [
     "front",
@@ -208,13 +208,13 @@
    "stretch": 90,
    "note": "A cotton and elastane knit, one stitch plain and one purl, so narrow columns stand up along the cloth. It stretches sideways like a spring.",
    "main": false,
-   "buy": 60,
+   "buy": 50,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3617,
-   "buyText": "60 cm of 150 cm wide",
+   "area": 3584,
+   "buyText": "50 cm of 150 cm wide",
    "ids": [
     "legL",
     "weltL",
@@ -254,5 +254,5 @@
    "slug": "flannel-tartan-6d1f2e"
   }
  ],
- "fp": "f8b1d731"
+ "fp": "1d4d92dd"
 }

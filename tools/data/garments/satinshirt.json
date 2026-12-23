@@ -7,15 +7,15 @@
   "machines": 2,
   "cloths": 4,
   "buy": "290 cm off the roll in 4 cloths",
-  "seam": 800.1865489831388,
-  "thread": 39.414056493652424,
-  "sewMin": 40.288445202362325,
+  "seam": 801.9327529607622,
+  "thread": 39.50665028849243,
+  "sewMin": 40.33580041840739,
   "cutMin": 94,
   "level": "Advanced",
   "weight": 93
  },
  "notions": [
-  "Front zip: one zip about 58 cm long",
+  "Front zip: one zip about 57 cm long",
   "Narrow elastic, 6 to 10 mm wide: about 68 cm (nine tenths of the 76 cm of edge it goes on), plus 10 cm to spare",
   "Narrow stay tape, 6 mm wide, for the seams where a stretch cloth meets one that does not stretch",
   "Iron-on interfacing for mandarin collar, cuff, left, cuff, right: about 200 cm²",
@@ -114,7 +114,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 599,
+   "area": 600,
    "buyText": "60 cm of 150 cm wide",
    "ids": [
     "collar",
@@ -136,7 +136,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2876,
+   "area": 2885,
    "buyText": "70 cm of 150 cm wide",
    "ids": [
     "sleeveL",
@@ -157,7 +157,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2620,
+   "area": 2669,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front"
@@ -177,7 +177,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 2606,
+   "area": 2570,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "back"
@@ -225,5 +225,5 @@
    "slug": "silksatin-mintdense-a2d8b2"
   }
  ],
- "fp": "c89a6560"
+ "fp": "904c5e39"
 }

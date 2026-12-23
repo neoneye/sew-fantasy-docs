@@ -1,5 +1,5 @@
 ---
-description: "Red zip jacket, metal-mesh shoulders: red smooth nappa leather and silver ring mesh. 16 pattern pieces, about USD 177 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Red zip jacket, metal-mesh shoulders: red smooth nappa leather and silver ring mesh. 16 pattern pieces, about USD 176 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/zipjacket.jpg
 ---
 
@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of red smooth nappa leather and silver r
 
 **Smooth nappa leather, solid colour**, red  
 Leather, about 520 g/m², no stretch. A soft, full-grain lambskin or calfskin with the grain left almost flat and a light glaze on top, so it shows a broad sheen and soft folds, not a pebbled surface. It is thinner than jacket leather and is the usual leather for close trousers and gloves.  
-To buy: 1.81 m² of skin (about 20 sq ft), in skins with a clear area of at least 27 cm × 108 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;172 / EUR&nbsp;148**.  
+To buy: 1.81 m² of skin (about 20 sq ft), in skins with a clear area of at least 27 cm × 107 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;171 / EUR&nbsp;147**.  
 Wikipedia: [Nappa leather](https://en.wikipedia.org/wiki/Nappa_leather)
 
 </div>
@@ -49,7 +49,7 @@ Wikipedia: [Mail (armour)](https://en.wikipedia.org/wiki/Mail_(armour))
 
 </div>
 
-**The cloths in all: about USD&nbsp;177 / EUR&nbsp;152**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;176 / EUR&nbsp;151**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 
@@ -111,10 +111,10 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 - Hem band zip: one zip about 10 cm long
 - Armhole zip: one zip about 55 cm long
 - Upper arm zip: one zip about 8 cm long
-- Forearm zip: one zip about 18 cm long
+- Forearm zip: one zip about 19 cm long
 - Armhole zip: one zip about 55 cm long
 - Upper arm zip: one zip about 8 cm long
-- Forearm zip: one zip about 18 cm long
+- Forearm zip: one zip about 19 cm long
 - 10 × press stud, 1 cm across
 - Elastic: step 7 calls for it, but the model does not give its length. Measure it on the wearer.
 - Sewing thread: about 60 m in all, so one 200 m reel

@@ -27,7 +27,7 @@ One of the jackets in Sew Fantasy, made of red crocodile-embossed leather and bu
 
 **Crocodile-embossed leather, solid colour**, red  
 Leather, about 720 g/m², no stretch. Cowhide pressed between heated plates that carry a crocodile skin: rows of large, nearly square tiles from the belly, shrinking to small rounded scales towards the flanks. The plate is taken from a real hide, so no two rows are alike. The tops of the scales take a glaze and rub paler with wear; the grooves stay dark.  
-To buy: 1.36 m² of skin (about 15 sq ft), in skins with a clear area of at least 38 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;109 / EUR&nbsp;94**.  
+To buy: 1.37 m² of skin (about 15 sq ft), in skins with a clear area of at least 40 cm × 60 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances, about **USD&nbsp;109 / EUR&nbsp;94**.  
 Wikipedia: [Leather](https://en.wikipedia.org/wiki/Leather)
 
 </div>

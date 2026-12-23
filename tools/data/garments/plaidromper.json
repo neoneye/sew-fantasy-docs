@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1148.9865979783715,
-  "thread": 127.04639312201215,
-  "sewMin": 46.08629399871389,
+  "seam": 1147.07446929524,
+  "thread": 126.90384688029758,
+  "sewMin": 46.06092824887934,
   "cutMin": 39,
   "level": "Beginner",
   "weight": 84
@@ -99,7 +99,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 4427,
+   "area": 4428,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "front",
@@ -125,5 +125,5 @@
    "slug": "tricot-windowplaid-f1e9da"
   }
  ],
- "fp": "cdeff61f"
+ "fp": "89f267d5"
 }

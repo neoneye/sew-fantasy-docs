@@ -7,9 +7,9 @@
   "machines": 3,
   "cloths": 3,
   "buy": "110 cm off the roll in 2 cloths, 0.60 m² of leather",
-  "seam": 954.9549502528149,
-  "thread": 61.08821760491761,
-  "sewMin": 75.94053882764554,
+  "seam": 954.2859410189103,
+  "thread": 61.21775358574415,
+  "sewMin": 75.91223234181018,
   "cutMin": 147,
   "level": "Advanced",
   "weight": 681
@@ -213,7 +213,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 6461,
+   "area": 6466,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontR",
@@ -234,8 +234,8 @@
    "width": 150,
    "small": false,
    "hide": true,
-   "skin": 0.6027751641718577,
-   "area": 4637,
+   "skin": 0.6018994630538992,
+   "area": 4630,
    "buyText": "0.60 m² of skin (about 7 sq ft), in skins with a clear area of at least 17 cm × 55 cm, its length along the backbone: wide enough for the widest piece and long enough for the longest, with their allowances",
    "ids": [
     "frontRL",
@@ -274,7 +274,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 1653,
+   "area": 1655,
    "buyText": "30 cm of 150 cm wide",
    "ids": [
     "cuffL",
@@ -341,5 +341,5 @@
    "slug": "ribknit-varsitystripe-8f1a26"
   }
  ],
- "fp": "4136c226"
+ "fp": "3ca29f26"
 }

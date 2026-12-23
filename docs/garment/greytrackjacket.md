@@ -87,7 +87,7 @@ Wikipedia: [Ribbing (knitting)](https://en.wikipedia.org/wiki/Ribbing_(knitting)
 
 **Satin lycra, solid colour**, brown  
 A knit, about 210 g/m², stretches 70 %. Warp-knitted nylon and elastane whose long, bright floats all lie one way on the face, so it has the broad, soft shine of satin and still stretches both ways.  
-To buy: a remnant at least 13 cm × 20 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
+To buy: a remnant at least 13 cm × 19 cm, about **USD&nbsp;1 / EUR&nbsp;1**.  
 Wikipedia: [Spandex](https://en.wikipedia.org/wiki/Spandex) · [Warp knitting](https://en.wikipedia.org/wiki/Warp_knitting)
 
 </div>

@@ -65,7 +65,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Back zip: one zip about 64 cm long
+- Back zip: one zip about 65 cm long
 - 3 × trim, 1.9 cm across
 - Sewing thread: about 60 m in all, so one 200 m reel
 

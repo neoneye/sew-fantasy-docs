@@ -75,7 +75,7 @@ Searches in shops, with the words filled in. Sew Fantasy earns nothing from them
 
 **Also needed:**
 
-- Front zip: one zip about 52 cm long
+- Front zip: one zip about 51 cm long
 - Iron-on interfacing for stand collar: about 500 cm²
 - Sewing thread: about 40 m in all, so one 200 m reel
 

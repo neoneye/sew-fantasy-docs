@@ -7,12 +7,12 @@
   "machines": 2,
   "cloths": 1,
   "buy": "160 cm of 150 cm wide",
-  "seam": 1176.5853519256207,
-  "thread": 81.93092452120138,
-  "sewMin": 47.6432975324199,
+  "seam": 1177.0994127859183,
+  "thread": 82.00995045214788,
+  "sewMin": 47.66964169261623,
   "cutMin": 52,
   "level": "Beginner",
-  "weight": 439
+  "weight": 440
  },
  "notions": [
   "Sewing thread: about 90 m in all, so one 200 m reel"
@@ -94,7 +94,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 14649,
+   "area": 14675,
    "buyText": "160 cm of 150 cm wide",
    "ids": [
     "skF",
@@ -122,5 +122,5 @@
    "slug": "sequin-solid-b9e2c8"
   }
  ],
- "fp": "b7751e18"
+ "fp": "d980af56"
 }

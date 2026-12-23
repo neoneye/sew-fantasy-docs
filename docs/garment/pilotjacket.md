@@ -1,5 +1,5 @@
 ---
-description: "Airline captain's jacket, four gold rings: navy wool gabardine and gold metallic satin. 14 pattern pieces, about USD 56 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
+description: "Airline captain's jacket, four gold rings: navy wool gabardine and gold metallic satin. 14 pattern pieces, about USD 58 of cloth. See it worn on a 3D mannequin, how its cloth shines, and where to find one."
 image: media/garments/pilotjacket.jpg
 ---
 
@@ -42,14 +42,14 @@ Wikipedia: [Gabardine](https://en.wikipedia.org/wiki/Gabardine) · [Wool](https:
 
 **Metallic satin (lamé), solid colour**, gold  
 A woven cloth, about 120 g/m², no stretch. Satin with a metallised thread in the weft, so its face shines like foil. It frays badly, creases sharply and shows every needle mark.  
-To buy: 40 cm of 150 cm wide, about **USD&nbsp;7 / EUR&nbsp;6**.  
+To buy: 50 cm of 150 cm wide, about **USD&nbsp;9 / EUR&nbsp;8**.  
 Wikipedia: [Lamé (fabric)](https://en.wikipedia.org/wiki/Lam%C3%A9_(fabric))
 
 </div>
 
 </div>
 
-**The cloths in all: about USD&nbsp;56 / EUR&nbsp;48**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
+**The cloths in all: about USD&nbsp;58 / EUR&nbsp;50**, for the standard woman, size M, at typical shop prices (December 2026; 1 USD = 0.86 EUR). Zips, buttons, elastic and thread are not counted.
 
 ## Find it
 

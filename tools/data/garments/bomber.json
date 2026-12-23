@@ -6,10 +6,10 @@
   "steps": 9,
   "machines": 3,
   "cloths": 1,
-  "buy": "140 cm of 150 cm wide",
-  "seam": 612.7881795785896,
-  "thread": 42.83175800807618,
-  "sewMin": 37.31494274316785,
+  "buy": "100 cm of 150 cm wide",
+  "seam": 613.2959882601373,
+  "thread": 42.835844381845426,
+  "sewMin": 37.34917959089627,
   "cutMin": 51,
   "level": "Advanced",
   "weight": 86
@@ -116,13 +116,13 @@
    "stretch": 0,
    "note": "A thin taffeta with a metallic film whose colour depends on the angle: turned towards the eye it is one colour, and at a slant another (here violet). The film is built like the wing of a beetle, from layers thin enough to interfere with light.",
    "main": true,
-   "buy": 140,
+   "buy": 100,
    "width": 150,
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 7848,
-   "buyText": "140 cm of 150 cm wide",
+   "area": 7861,
+   "buyText": "100 cm of 150 cm wide",
    "ids": [
     "front",
     "back",
@@ -153,5 +153,5 @@
    "slug": "duofoil-solid-35c4c8"
   }
  ],
- "fp": "2dab36ea"
+ "fp": "accd9055"
 }

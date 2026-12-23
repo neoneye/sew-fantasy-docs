@@ -7,9 +7,9 @@
   "machines": 4,
   "cloths": 1,
   "buy": "80 cm of 150 cm wide",
-  "seam": 1329.3052739502962,
-  "thread": 142.92071919936106,
-  "sewMin": 51.415477727611815,
+  "seam": 1327.539518758071,
+  "thread": 142.65012211137216,
+  "sewMin": 51.37196527269471,
   "cutMin": 49,
   "level": "Beginner",
   "weight": 62
@@ -17,7 +17,7 @@
  "notions": [
   "1 × metal ring, 3 cm across",
   "1 × metal ring, 2.6 cm across",
-  "Narrow elastic, 6 to 10 mm wide: about 272 cm (nine tenths of the 302 cm of edge it goes on), plus 10 cm to spare",
+  "Narrow elastic, 6 to 10 mm wide: about 271 cm (nine tenths of the 301 cm of edge it goes on), plus 10 cm to spare",
   "Sewing thread: about 150 m in all, so one 200 m reel"
  ],
  "machines": [
@@ -121,7 +121,7 @@
    "small": false,
    "hide": false,
    "skin": 0,
-   "area": 3247,
+   "area": 3245,
    "buyText": "80 cm of 150 cm wide",
    "ids": [
     "frontL",
@@ -155,5 +155,5 @@
    "slug": "tricot-solid-141416"
   }
  ],
- "fp": "e4d61a5e"
+ "fp": "4445d694"
 }

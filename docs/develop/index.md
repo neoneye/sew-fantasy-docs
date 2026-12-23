@@ -149,7 +149,6 @@ In the order they are joined:
 | `parts/ui-07b-grab.js` | taking hold of the figure on the Pose page |
 | `parts/ui-07c-handles.js` | handles on the Pose page |
 | `parts/ui-07d-look.js` | the look on the page: choosing and taking off a garment, the bar of the garments worn |
-| `parts/ui-07e-verdict.js` | what the mannequin says of its outfit after Randomize on Cloth → Lab |
 | `parts/ui-08-loop.js` | resizing, pose animation, the frame loop |
 | `parts/ui-09b-document.js` | the instructions on the page: their gallery, saving, printing, picture export |
 | `parts/ui-09d-pattern.js` | the page's order, and saving the pattern as PDF or DXF |

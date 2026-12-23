@@ -8,7 +8,7 @@ Three subtabs: **Lab** draws a garment at random, **Categories** lists them all,
 
 ## Lab
 
-![The Lab with a grey check tiered dress](../images/lab.jpg)
+![The Lab with a pink sequin swimsuit](../images/lab.jpg)
 
 **Randomize** (or the space bar) picks what the figure wears. With **All** lit in the bar over the view (as it is at
 first), it makes a new outfit: a garment from the whole catalogue, then what it needs to dress the figure (a bottom for a
@@ -30,11 +30,6 @@ one garment of the look lit instead, it changes only that one, for another worn 
   any cloth.
 
 Below the sliders stand the garment's name and a list of what was changed. The settings are remembered.
-
-After each Randomize the mannequin says what it thinks. A caption beside it names what the outfit is for, and the mannequin
-has a remark about it, some of them on what it is wearing. It moves its head to go with the remark; the pose it was given
-comes back on leaving the Lab. There are 64 occasions, and the caption counts how many of them have come up (kept in this browser).
-Nowhere else on the page does the mannequin speak.
 
 ## Categories
 
